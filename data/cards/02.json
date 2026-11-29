@@ -2482,6 +2482,7 @@
    "block": null,
    "arrowDirection": null,
    "gameText": "Fellowship: Exert a Dwarf to make an opponent draw 2 cards. That player then chooses to either discard 2 Shadow cards from hand or skip his or her next Shadow phase.",
+   "lore": "“‘It is not despair, for despair is only for those who see the end beyond all doubt.'”",
    "versions": [
     {
      "wikiId": "LOTR-EN02S015.0",
@@ -2496,7 +2497,8 @@
       "signet": "None",
       "block": "None",
       "arrowDirection": "None",
-      "gameText": "Fellowship: Exert a Dwarf to make an opponent draw 2 cards. That player then chooses to either discard 2 Shadow cards from hand or skip his or her next Shadow phase."
+      "gameText": "Fellowship: Exert a Dwarf to make an opponent draw 2 cards. That player then chooses to either discard 2 Shadow cards from hand or skip his or her next Shadow phase.",
+      "lore": "“‘It is not despair, for despair is only for those who see the end beyond all doubt.'”"
      },
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/02/LOTR-EN02S015.0_card.jpg",

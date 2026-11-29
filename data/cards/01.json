@@ -25654,6 +25654,7 @@
    "block": null,
    "arrowDirection": null,
    "gameText": "Maneuver: Spot a ranger to discard a roaming minion.",
+   "lore": "“‘They were men... once.'”",
    "versions": [
     {
      "wikiId": "LOTR-EN01S119.0",
@@ -25668,7 +25669,8 @@
       "signet": "None",
       "block": "None",
       "arrowDirection": "None",
-      "gameText": "Maneuver: Spot a ranger to discard a roaming minion."
+      "gameText": "Maneuver: Spot a ranger to discard a roaming minion.",
+      "lore": "“‘They were men... once.'”"
      },
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/01/LOTR-EN01S119.0_card.jpg",
@@ -43251,6 +43253,7 @@
    "block": null,
    "arrowDirection": null,
    "gameText": "Search. To play, exert a [MORIA] Orc. Plays to your support area. While the fellowship is at site 5 or higher, each companion's twilight cost is +2.",
+   "lore": "“‘This foe is beyond any of you! Run!'”",
    "versions": [
     {
      "wikiId": "LOTR-EN01S202.0",
@@ -43265,7 +43268,8 @@
       "signet": "None",
       "block": "None",
       "arrowDirection": "None",
-      "gameText": "Search. To play, exert a [MORIA] Orc. Plays to your support area. While the fellowship is at site 5 or higher, each companion's twilight cost is +2."
+      "gameText": "Search. To play, exert a [MORIA] Orc. Plays to your support area. While the fellowship is at site 5 or higher, each companion's twilight cost is +2.",
+      "lore": "“‘This foe is beyond any of you! Run!'”"
      },
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/01/LOTR-EN01S202.0_card.jpg",

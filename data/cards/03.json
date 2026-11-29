@@ -8919,6 +8919,7 @@
    "block": null,
    "arrowDirection": null,
    "gameText": "Maneuver: Spot an [ISENGARD] minion to exhaust Aragorn. The Free Peoples player may add 2 burdens to prevent this.",
+   "lore": "“‘Where is the Ring?'”",
    "versions": [
     {
      "wikiId": "LOTR-EN03S050.0",
@@ -8933,7 +8934,8 @@
       "signet": "None",
       "block": "None",
       "arrowDirection": "None",
-      "gameText": "Maneuver: Spot an [ISENGARD] minion to exhaust Aragorn. The Free Peoples player may add 2 burdens to prevent this."
+      "gameText": "Maneuver: Spot an [ISENGARD] minion to exhaust Aragorn. The Free Peoples player may add 2 burdens to prevent this.",
+      "lore": "“‘Where is the Ring?'”"
      },
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/03/LOTR-EN03S050.0_card.jpg",
@@ -18894,6 +18896,7 @@
    "block": null,
    "arrowDirection": null,
    "gameText": "Maneuver: Spot a [SAURON] minion to discard Bilbo. The Free Peoples player may discard 2 Free Peoples conditions to prevent this.",
+   "lore": "“‘No, wait, it's here in my pocket. Isn't that... isn't that odd now?'”",
    "versions": [
     {
      "wikiId": "LOTR-EN03S105.0",
@@ -18908,7 +18911,8 @@
       "signet": "None",
       "block": "None",
       "arrowDirection": "None",
-      "gameText": "Maneuver: Spot a [SAURON] minion to discard Bilbo. The Free Peoples player may discard 2 Free Peoples conditions to prevent this."
+      "gameText": "Maneuver: Spot a [SAURON] minion to discard Bilbo. The Free Peoples player may discard 2 Free Peoples conditions to prevent this.",
+      "lore": "“‘No, wait, it's here in my pocket. Isn't that... isn't that odd now?'”"
      },
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/03/LOTR-EN03S105.0_card.jpg",

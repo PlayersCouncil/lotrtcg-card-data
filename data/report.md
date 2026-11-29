@@ -1,16 +1,17 @@
 # Card data report
 
-Wiki revision 131546, Gemp `master`, CDN manifest `172533fcd7fc`.
+Wiki revision 131567, Gemp `master`, CDN manifest `172533fcd7fc`.
 
 Where the wiki, Gemp and the CDN disagree. Fix the source (usually the wiki) and the next build picks it up.
 
-## One-off Gemp ID exceptions applied (overrides.json) (1)
+## One-off Gemp ID exceptions applied (overrides.json) (2)
 
+- wiki: `LOTR-EN00S085.0`, gempId: `0_85`, wikiTitle: `Olog-Hai Bestial`, gempTitle: `Beastly Olog-hai`
 - wiki: `LOTR-EN18S058.0`, wikiGempId: `18_58`, gempId: `17_35`
 
-## Wiki cards whose Gemp ID points at a different card (1)
+## Wiki cards whose Gemp ID points at a different card (0)
 
-- wiki: `LOTR-EN00S085.0`, wikiTitle: `Olog-Hai Bestial`, gempId: `0_85`, gempTitle: `Beastly Olog-hai`
+None.
 
 ## Wiki Gemp IDs with no Gemp blueprint (0)
 
@@ -156,9 +157,74 @@ None.
 
 None.
 
-## Values that differ between the wiki and Gemp (3)
+## Values that differ between the wiki and Gemp (68)
 
 - gempId: `100_1`, wiki: `LOTR-ENV0S001.0`, title: `Rath Dínen`, field: `arrowDirection`, gemp: `right`, wiki_value: `left`
+- gempId: `30_16`, wiki: `HDG-EN30S016.0`, title: `Óin, Knowledgeable Healer`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `30_18`, wiki: `HDG-EN30S018.0`, title: `Ori, Dwarven Chronicler`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `30_21`, wiki: `HDG-EN30S021.0`, title: `Elrond, Elven Lord`, field: `homeSites`, gemp: `['3H']`, wiki_value: `['3']`
+- gempId: `30_22`, wiki: `HDG-EN30S022.0`, title: `Bard, The Bowman`, field: `homeSites`, gemp: `['6H']`, wiki_value: `['6']`
+- gempId: `30_43`, wiki: `HDG-EN30S043.0`, title: `Bilbo, Expert Burglar`, field: `canBearRing`, gemp: `True`, wiki_value: `False`
+- gempId: `30_44`, wiki: `HDG-EN30S044.0`, title: `Bilbo, Collector of Treasures`, field: `canBearRing`, gemp: `True`, wiki_value: `False`
+- gempId: `30_45`, wiki: `HDG-EN30S045.0`, title: `Bilbo, Master in Riddles`, field: `canBearRing`, gemp: `True`, wiki_value: `False`
+- gempId: `30_46`, wiki: `HDG-EN30S046.0`, title: `Bilbo, Reliable Companion`, field: `canBearRing`, gemp: `True`, wiki_value: `False`
+- gempId: `30_49`, wiki: `HDG-EN30S049.0`, title: `Bag End`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_5`, wiki: `HDG-EN30S005.0`, title: `Bifur, Inarticulate`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `30_50`, wiki: `HDG-EN30S050.0`, title: `The Troll Hoard`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_51`, wiki: `HDG-EN30S051.0`, title: `Rivendell`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_52`, wiki: `HDG-EN30S052.0`, title: `Goblin Town`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_53`, wiki: `HDG-EN30S053.0`, title: `Mirkwood`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_54`, wiki: `HDG-EN30S054.0`, title: `Esgaroth`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_55`, wiki: `HDG-EN30S055.0`, title: `Erebor`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_56`, wiki: `HDG-EN30S056.0`, title: `Smaug's Den`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_57`, wiki: `HDG-EN30S057.0`, title: `Battle of the Five Armies`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_58`, wiki: `HDG-EN30S058.0`, title: `Bilbo's Kitchen`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_59`, wiki: `HDG-EN30S059.0`, title: `Trollshaw Forest`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_6`, wiki: `HDG-EN30S006.0`, title: `Bofur, Encouraging Fellow`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `30_60`, wiki: `HDG-EN30S060.0`, title: `Rhudaur`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_61`, wiki: `HDG-EN30S061.0`, title: `Wooded Steep Cliff`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_62`, wiki: `HDG-EN30S062.0`, title: `Old Forest Road`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_63`, wiki: `HDG-EN30S063.0`, title: `Lake-Town`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_64`, wiki: `HDG-EN30S064.0`, title: `Dale`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_65`, wiki: `HDG-EN30S065.0`, title: `Ravenhill`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `30_7`, wiki: `HDG-EN30S007.0`, title: `Bombur, Chief Cook`, field: `strengthMod`, gemp: `2`, wiki_value: `None`
+- gempId: `30_8`, wiki: `HDG-EN30S008.0`, title: `Dori, Really a decent fellow`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `31_10`, wiki: `HDG-EN31S010.0`, title: `Tauriel, Staunch Defender`, field: `homeSites`, gemp: `['5H']`, wiki_value: `['5']`
+- gempId: `31_12`, wiki: `HDG-EN31S012.0`, title: `Thranduil, Elven King`, field: `homeSites`, gemp: `['5H']`, wiki_value: `['5']`
+- gempId: `31_13`, wiki: `HDG-EN31S013.0`, title: `Beorn, Skin-Changer`, field: `strengthMod`, gemp: `2`, wiki_value: `None`
+- gempId: `31_13`, wiki: `HDG-EN31S013.0`, title: `Beorn, Skin-Changer`, field: `vitalityMod`, gemp: `1`, wiki_value: `None`
+- gempId: `31_15`, wiki: `HDG-EN31S015.0`, title: `Gwaihir, Lord of the Eagles`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `31_17`, wiki: `HDG-EN31S017.0`, title: `Radagast, The Brown`, field: `homeSites`, gemp: `['5H']`, wiki_value: `['5']`
+- gempId: `31_42`, wiki: `HDG-EN31S042.0`, title: `Old Thrush, Messenger Bird`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `31_44`, wiki: `HDG-EN31S044.0`, title: `Beorn's House`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `31_45`, wiki: `HDG-EN31S045.0`, title: `Underground Lake`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `31_46`, wiki: `HDG-EN31S046.0`, title: `Forest River`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `31_47`, wiki: `HDG-EN31S047.0`, title: `Thrór's Throne`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `31_8`, wiki: `HDG-EN31S008.0`, title: `Elf Army`, field: `homeSites`, gemp: `['5H']`, wiki_value: `['5']`
+- gempId: `31_9`, wiki: `HDG-EN31S009.0`, title: `Legolas, Prince of Mirkwood`, field: `homeSites`, gemp: `['5H']`, wiki_value: `['5']`
+- gempId: `32_13`, wiki: `HDG-EN32S013.0`, title: `Galadriel, Elven Lady`, field: `homeSites`, gemp: `['3H']`, wiki_value: `['3']`
+- gempId: `32_15`, wiki: `HDG-EN32S015.0`, title: `Baïn, Son of Bard`, field: `homeSites`, gemp: `['6H']`, wiki_value: `['6']`
+- gempId: `32_17`, wiki: `HDG-EN32S017.0`, title: `Esgaroth Volunteers`, field: `homeSites`, gemp: `['6H']`, wiki_value: `['6']`
+- gempId: `32_19`, wiki: `HDG-EN32S019.0`, title: `Percy, Bard's Lieutenant`, field: `homeSites`, gemp: `['6H']`, wiki_value: `['6']`
+- gempId: `32_2`, wiki: `HDG-EN32S002.0`, title: `Dain Ironfoot, Lord of the Iron Hills`, field: `homeSites`, gemp: `['9H']`, wiki_value: `['9']`
+- gempId: `32_20`, wiki: `HDG-EN32S020.0`, title: `The Master, Master of Lake-Town`, field: `homeSites`, gemp: `['6H']`, wiki_value: `['6']`
+- gempId: `32_24`, wiki: `HDG-EN32S024.0`, title: `Saruman, The White`, field: `homeSites`, gemp: `['3H']`, wiki_value: `['3']`
+- gempId: `32_46`, wiki: `HDG-EN32S046.0`, title: `Dol Guldur`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `32_47`, wiki: `HDG-EN32S047.0`, title: `Town Hall`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `32_48`, wiki: `HDG-EN32S048.0`, title: `Secret Door`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `32_49`, wiki: `HDG-EN32S049.0`, title: `Northern Slopes`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `32_5`, wiki: `HDG-EN32S005.0`, title: `Iron Hills Army`, field: `homeSites`, gemp: `['9H']`, wiki_value: `['9']`
+- gempId: `32_8`, wiki: `HDG-EN32S008.0`, title: `Roäc, Son of Carc`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `32_9`, wiki: `HDG-EN32S009.0`, title: `Thráin, Father of Thorin`, field: `strengthMod`, gemp: `1`, wiki_value: `None`
+- gempId: `33_12`, wiki: `HDG-EN33S012.0`, title: `Thrór, Overthrown King`, field: `resistance`, gemp: `None`, wiki_value: `6`
+- gempId: `33_14`, wiki: `HDG-EN33S014.0`, title: `Lindir, Elven Minstrel`, field: `homeSites`, gemp: `['3H']`, wiki_value: `['3']`
+- gempId: `33_16`, wiki: `HDG-EN33S016.0`, title: `Rivendell Scout`, field: `homeSites`, gemp: `['3H']`, wiki_value: `['3']`
+- gempId: `33_19`, wiki: `HDG-EN33S019.0`, title: `Betsy Butterbur, Prancing Pony Proprietor`, field: `homeSites`, gemp: `['1H']`, wiki_value: `['1']`
+- gempId: `33_53`, wiki: `HDG-EN33S053.0`, title: `Master Worrywort, Hobbit Farmer`, field: `homeSites`, gemp: `['1H']`, wiki_value: `['1']`
+- gempId: `33_55`, wiki: `HDG-EN33S055.0`, title: `Prancing Pony`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `33_56`, wiki: `HDG-EN33S056.0`, title: `Great East Road`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `33_57`, wiki: `HDG-EN33S057.0`, title: `The Last Homely House`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
+- gempId: `33_58`, wiki: `HDG-EN33S058.0`, title: `Front Gate of Erebor`, field: `arrowDirection`, gemp: ``, wiki_value: `right`
 - gempId: `5_119`, wiki: `LOTR-EN05S119.0`, title: `Nan Curunír`, field: `arrowDirection`, gemp: `left`, wiki_value: `right`
 - gempId: `5_120`, wiki: `LOTR-EN05S120.0`, title: `Caverns of Isengard`, field: `arrowDirection`, gemp: `right`, wiki_value: `left`
 
@@ -193,19 +259,22 @@ None.
 
 None.
 
-## English cards, versions and alternate printings with no image in the tree (0)
+## English cards, versions and alternate printings with no image in the tree (10)
+
+- gempId: `30_10`, wikiId: `HDG-EN30A010.0`, file: `HDG-EN30A010.0_card.jpg`, what: `alt`
+- gempId: `30_12`, wikiId: `HDG-EN30A012.0`, file: `HDG-EN30A012.0_card.jpg`, what: `alt`
+- gempId: `30_14`, wikiId: `HDG-EN30A014.0`, file: `HDG-EN30A014.0_card.jpg`, what: `alt`
+- gempId: `30_19`, wikiId: `HDG-EN30A019.0`, file: `HDG-EN30A019.0_card.jpg`, what: `alt`
+- gempId: `30_21`, wikiId: `HDG-EN30A021.0`, file: `HDG-EN30A021.0_card.jpg`, what: `alt`
+- gempId: `30_22`, wikiId: `HDG-EN30A022.0`, file: `HDG-EN30A022.0_card.jpg`, what: `alt`
+- gempId: `30_24`, wikiId: `HDG-EN30A024.0`, file: `HDG-EN30A024.0_card.jpg`, what: `alt`
+- gempId: `30_30`, wikiId: `HDG-EN30A030.0`, file: `HDG-EN30A030.0_card.jpg`, what: `alt`
+- gempId: `30_34`, wikiId: `HDG-EN30A034.0`, file: `HDG-EN30A034.0_card.jpg`, what: `alt`
+- gempId: `30_37`, wikiId: `HDG-EN30A037.0`, file: `HDG-EN30A037.0_card.jpg`, what: `alt`
+
+## Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any) (0)
 
 None.
-
-## Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any) (7)
-
-- wiki: `LOTR-EN01S119.0`, storedOn: `What Are They? (1C119)/Data`, wikiUrl: `https://wiki.lotrtcgpc.net/wiki/What_Are_They%3F_(1C119)`
-- wiki: `LOTR-EN01S202.0`, storedOn: `What Is This New Devilry? (1U202)/Data`, wikiUrl: `https://wiki.lotrtcgpc.net/wiki/What_Is_This_New_Devilry%3F_(1U202)`
-- wiki: `LOTR-EN02S015.0`, storedOn: `What Are We Waiting For? (2R15)/Data`, wikiUrl: `https://wiki.lotrtcgpc.net/wiki/What_Are_We_Waiting_For%3F_(2R15)`
-- wiki: `LOTR-EN03S050.0`, storedOn: `Can You Protect Me From Yourself? (3R50)/Data`, wikiUrl: `https://wiki.lotrtcgpc.net/wiki/Can_You_Protect_Me_From_Yourself%3F_(3R50)`
-- wiki: `LOTR-EN03S105.0`, storedOn: `Why Shouldn't I Keep It? (3R105)/Data`, wikiUrl: `https://wiki.lotrtcgpc.net/wiki/Why_Shouldn%27t_I_Keep_It%3F_(3R105)`
-- wiki: `LOTR-EN04S213.0`, storedOn: `What Did You Discover? (4R213)/Data`, wikiUrl: `https://wiki.lotrtcgpc.net/wiki/What_Did_You_Discover%3F_(4R213)`
-- wiki: `LOTR-EN04S214.0`, storedOn: `Where Has Grima Stowed It? (4R214)/Data`, wikiUrl: `https://wiki.lotrtcgpc.net/wiki/Where_Has_Grima_Stowed_It%3F_(4R214)`
 
 ## Cards or revisions the format timeline names that this build doesn't have (0)
 

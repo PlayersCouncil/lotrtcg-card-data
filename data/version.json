@@ -1,11 +1,11 @@
 {
  "schemaVersion": 2,
- "contentHash": "29bbc4b7d5488cd4fb623434953f7116444677fe474830b6e3a3a4e1ad0b7b90",
- "builtAt": "2026-11-26T18:48:51Z",
+ "contentHash": "29a5ac0cbd7478128eadd125fb1080989d78ac9cc43497fcd3249b51cde9f191",
+ "builtAt": "2026-11-29T18:44:36Z",
  "sources": {
   "wiki": {
-   "revid": 131546,
-   "timestamp": "2026-11-26T18:21:17Z"
+   "revid": 131567,
+   "timestamp": "2026-11-29T18:12:40Z"
   },
   "gemp": {
    "repo": "PlayersCouncil/gemp-lotr",
@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "cards": 3325,
+  "cards": 3580,
   "errata": 266,
-  "sets": 40,
+  "sets": 44,
   "errataBatches": 33
  },
  "timeline": {

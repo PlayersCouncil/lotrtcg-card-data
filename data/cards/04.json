@@ -32082,6 +32082,7 @@
    "block": null,
    "arrowDirection": null,
    "gameText": "Search. Plays to your support area. Each time the fellowship moves during the regroup phase, you may discard 2 cards from hand to take an [ISENGARD] tracker from your discard pile into hand.",
+   "lore": "“‘The scouts have come back at last.'”",
    "versions": [
     {
      "wikiId": "LOTR-EN04S213.0",
@@ -32096,7 +32097,8 @@
       "signet": "None",
       "block": "None",
       "arrowDirection": "None",
-      "gameText": "Search. Plays to your support area. Each time the fellowship moves during the regroup phase, you may discard 2 cards from hand to take an [ISENGARD] tracker from your discard pile into hand."
+      "gameText": "Search. Plays to your support area. Each time the fellowship moves during the regroup phase, you may discard 2 cards from hand to take an [ISENGARD] tracker from your discard pile into hand.",
+      "lore": "“‘The scouts have come back at last.'”"
      },
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/04/LOTR-EN04S213.0_card.jpg",
@@ -32220,13 +32222,14 @@
    "culture": "Isengard",
    "side": "Shadow",
    "type": "Event",
-   "title": "Where Has Grima Stowed It?",
+   "title": "Where Has Gríma Stowed It?",
    "unique": false,
    "twilight": 2,
    "signet": null,
    "block": null,
    "arrowDirection": null,
    "gameText": "Maneuver: Spot Grima to discard a possession borne by an ally or unbound companion.",
+   "lore": "“‘Loth was he to render up the keys. Many other things are there which men have missed.'”",
    "versions": [
     {
      "wikiId": "LOTR-EN04S214.0",
@@ -32235,13 +32238,14 @@
      "releaseDate": null,
      "batch": null,
      "fields": {
-      "title": "Where Has Grima Stowed It?",
+      "title": "Where Has Gríma Stowed It?",
       "unique": false,
       "twilight": 2,
       "signet": "None",
       "block": "None",
       "arrowDirection": "None",
-      "gameText": "Maneuver: Spot Grima to discard a possession borne by an ally or unbound companion."
+      "gameText": "Maneuver: Spot Grima to discard a possession borne by an ally or unbound companion.",
+      "lore": "“‘Loth was he to render up the keys. Many other things are there which men have missed.'”"
      },
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/04/LOTR-EN04S214.0_card.jpg",

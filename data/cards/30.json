@@ -1,0 +1,3965 @@
+{
+ "set": "30",
+ "cards": [
+  {
+   "id": "30_1",
+   "set": "30",
+   "number": 1,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S001.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Ancestral_Knowledge_(30HDG1)",
+   "collInfo": "30HDG1",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "Ancestral Knowledge",
+   "unique": false,
+   "subtypes": "Maneuver",
+   "twilight": 2,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Exert a Dwarf character to discard a condition (or 2 conditions if you can spot 4 Shadow conditions).",
+   "lore": "'If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S001.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Ancestral Knowledge",
+      "unique": false,
+      "subtypes": "Maneuver",
+      "twilight": 2,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Exert a Dwarf character to discard a condition (or 2 conditions if you can spot 4 Shadow conditions).",
+      "lore": "'If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S001.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S001.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_2",
+   "set": "30",
+   "number": 2,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S002.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Balin,_Brother_of_Dwalin_(30HDG2)",
+   "collInfo": "30HDG2",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Balin",
+   "subtitle": "Brother of Dwalin",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 3,
+   "strength": 7,
+   "vitality": 3,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Fellowship: Exert Balin to shuffle a Free Peoples event from your discard pile into your draw deck.",
+   "lore": "'That is when I saw him; the young dwarf prince facing down the Pale Orc.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S002.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Balin",
+      "subtitle": "Brother of Dwalin",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Fellowship: Exert Balin to shuffle a Free Peoples event from your discard pile into your draw deck.",
+      "lore": "'That is when I saw him; the young dwarf prince facing down the Pale Orc.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S002.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S002.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_3",
+   "set": "30",
+   "number": 3,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S003.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Battle_Fury_(30HDG3)",
+   "collInfo": "30HDG3",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "Battle Fury",
+   "unique": false,
+   "subtypes": "Skirmish",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Make a Dwarf character strength +3 (or +4 if he bears a [Dwarven] follower).",
+   "lore": "The Dwarves quickly dispatch Orcs with their mighty battle axes.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S003.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Battle Fury",
+      "unique": false,
+      "subtypes": "Skirmish",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Make a Dwarf character strength +3 (or +4 if he bears a [Dwarven] follower).",
+      "lore": "The Dwarves quickly dispatch Orcs with their mighty battle axes."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S003.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S003.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_4",
+   "set": "30",
+   "number": 4,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S004.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Battle_of_Azanulbizar_(30HDG4)",
+   "collInfo": "30HDG4",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "Battle of Azanulbizar",
+   "unique": false,
+   "subtypes": "Maneuver",
+   "twilight": 0,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Exert a Dwarf character to wound 2 Orcs or to wound 1 Orc twice.",
+   "lore": "It was the greatest battle of the War of Dwarves and Orcs, and was a decisive victory for the Dwarves.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S004.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Battle of Azanulbizar",
+      "unique": false,
+      "subtypes": "Maneuver",
+      "twilight": 0,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Exert a Dwarf character to wound 2 Orcs or to wound 1 Orc twice.",
+      "lore": "It was the greatest battle of the War of Dwarves and Orcs, and was a decisive victory for the Dwarves."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S004.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S004.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_5",
+   "set": "30",
+   "number": 5,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S005.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bifur,_Inarticulate_(30HDG5)",
+   "collInfo": "30HDG5",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Follower",
+   "title": "Bifur",
+   "subtitle": "Inarticulate",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Aid – Exert a companion. (At the start of the maneuver phase, you may exert a companion to transfer this to a companion.) Each time bearer wins a fierce skirmish, you may discard a condition from play.",
+   "lore": "Bifur has the rusting remains of an Orc axe embedded in his forehead.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S005.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bifur",
+      "subtitle": "Inarticulate",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Aid – Exert a companion. (At the start of the maneuver phase, you may exert a companion to transfer this to a companion.) Each time bearer wins a fierce skirmish, you may discard a condition from play.",
+      "lore": "Bifur has the rusting remains of an Orc axe embedded in his forehead."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S005.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S005.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_6",
+   "set": "30",
+   "number": 6,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S006.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bofur,_Encouraging_Fellow_(30HDG6)",
+   "collInfo": "30HDG6",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Follower",
+   "title": "Bofur",
+   "subtitle": "Encouraging Fellow",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 2,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Aid – Add a doubt. (At the start of the maneuver phase, you may add a doubt to transfer this to a companion.) Response: If bearer is about to take a wound, transfer Bofur to your support area to prevent that wound.",
+   "lore": "Bofur has a desastrous tendency to state the obvious...",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S006.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bofur",
+      "subtitle": "Encouraging Fellow",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Aid – Add a doubt. (At the start of the maneuver phase, you may add a doubt to transfer this to a companion.) Response: If bearer is about to take a wound, transfer Bofur to your support area to prevent that wound.",
+      "lore": "Bofur has a desastrous tendency to state the obvious..."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S006.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S006.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_7",
+   "set": "30",
+   "number": 7,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S007.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bombur,_Chief_Cook_(30HDG7)",
+   "collInfo": "30HDG7",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Follower",
+   "title": "Bombur",
+   "subtitle": "Chief Cook",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Aid – Exert a [Dwarven] companion. (At the start of the maneuver phase, you may exert a [Dwarven] companion to transfer this to a companion.) Bearer is damage +1.",
+   "lore": "His immense size and voracious appetite causes frequent problems.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S007.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bombur",
+      "subtitle": "Chief Cook",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Aid – Exert a [Dwarven] companion. (At the start of the maneuver phase, you may exert a [Dwarven] companion to transfer this to a companion.) Bearer is damage +1.",
+      "lore": "His immense size and voracious appetite causes frequent problems."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S007.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S007.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_8",
+   "set": "30",
+   "number": 8,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S008.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Dori,_Really_a_decent_fellow_(30HDG8)",
+   "collInfo": "30HDG8",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Follower",
+   "title": "Dori",
+   "subtitle": "Really a decent fellow",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Aid – Exert Bilbo. (At the start of the maneuver phase, you may exert Bilbo to transfer this to a companion.) Bearer may not be overwhelmed unless his strength is tripled.",
+   "lore": "'Dori was really a decent fellow in spite of his grumbling.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S008.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Dori",
+      "subtitle": "Really a decent fellow",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Aid – Exert Bilbo. (At the start of the maneuver phase, you may exert Bilbo to transfer this to a companion.) Bearer may not be overwhelmed unless his strength is tripled.",
+      "lore": "'Dori was really a decent fellow in spite of his grumbling.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S008.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S008.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_9",
+   "set": "30",
+   "number": 9,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S009.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Dwalin,_Brother_of_Balin_(30HDG9)",
+   "collInfo": "30HDG9",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Dwalin",
+   "subtitle": "Brother of Balin",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 3,
+   "strength": 7,
+   "vitality": 3,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Damage +1. Maneuver: Exert Dwalin to make him defender +1 until the regroup phase.",
+   "lore": "'Proud, brave and one of the tallest of the Dwarves.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S009.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Dwalin",
+      "subtitle": "Brother of Balin",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Damage +1. Maneuver: Exert Dwalin to make him defender +1 until the regroup phase.",
+      "lore": "'Proud, brave and one of the tallest of the Dwarves.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S009.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S009.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_10",
+   "set": "30",
+   "number": 10,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S010.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Fili,_Brother_of_Kili_(30HDG10)",
+   "collInfo": "30HDG10",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Fili",
+   "subtitle": "Brother of Kili",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 2,
+   "strength": 6,
+   "vitality": 3,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Damage +1. Response: If a [Dwarven] companion is about to take a wound, exert Fili and add (1) to prevent that wound.",
+   "lore": "'Kili, grab my hand! Kili...'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S010.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Fili",
+      "subtitle": "Brother of Kili",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Damage +1. Response: If a [Dwarven] companion is about to take a wound, exert Fili and add (1) to prevent that wound.",
+      "lore": "'Kili, grab my hand! Kili...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S010.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F010.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S010.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F010.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A010.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Fili,_Brother_of_Kili_(30P10P)",
+     "gempId": "30_10",
+     "subset": "A",
+     "collInfo": "30P10"
+    }
+   ]
+  },
+  {
+   "id": "30_11",
+   "set": "30",
+   "number": 11,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S011.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Gloin,_Father_of_Gimli_(30HDG11)",
+   "collInfo": "30HDG11",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Glóin",
+   "subtitle": "Father of Gimli",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 2,
+   "strength": 6,
+   "vitality": 3,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Damage +1. Skirmish: Exert Glóin to make him strength +3.",
+   "lore": "'What does he say? Does he offer us insult?'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S011.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Glóin",
+      "subtitle": "Father of Gimli",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Damage +1. Skirmish: Exert Glóin to make him strength +3.",
+      "lore": "'What does he say? Does he offer us insult?'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S011.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S011.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_12",
+   "set": "30",
+   "number": 12,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S012.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Kili,_Brother_of_Fili_(30HDG12)",
+   "collInfo": "30HDG12",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Kili",
+   "subtitle": "Brother of Fili",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 2,
+   "strength": 6,
+   "vitality": 3,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Archer. Archery: Exert Kili to wound a minion; Kili does not add to the fellowship archery total.",
+   "lore": "He is a skilled fighter and expert archer, having been trained with weapons from an early age.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S012.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Kili",
+      "subtitle": "Brother of Fili",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Archer. Archery: Exert Kili to wound a minion; Kili does not add to the fellowship archery total.",
+      "lore": "He is a skilled fighter and expert archer, having been trained with weapons from an early age."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S012.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F012.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S012.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F012.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A012.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Kili,_Brother_of_Fili_(30P12P)",
+     "gempId": "30_12",
+     "subset": "A",
+     "collInfo": "30P12"
+    }
+   ]
+  },
+  {
+   "id": "30_13",
+   "set": "30",
+   "number": 13,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S013.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Lore_of_Imladris_(30HDG13)",
+   "collInfo": "30HDG13",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "Lore of Imladris",
+   "unique": false,
+   "subtypes": "Maneuver",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Heal a companion (or 2 Dwarf companions if you spot Elrond).",
+   "lore": "'Elrond has cured you: he has tended you for days, ever since you were brought in.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S013.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Lore of Imladris",
+      "unique": false,
+      "subtypes": "Maneuver",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Heal a companion (or 2 Dwarf companions if you spot Elrond).",
+      "lore": "'Elrond has cured you: he has tended you for days, ever since you were brought in.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S013.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S013.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_14",
+   "set": "30",
+   "number": 14,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S014.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Noble_intentions_(30HDG14)",
+   "collInfo": "30HDG14",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "Noble intentions",
+   "unique": false,
+   "subtypes": "Skirmish",
+   "twilight": 0,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Exert a companion (except Bilbo) to make Bilbo strength +3.",
+   "lore": "'The most that can be said for the dwarves is this: they intended to pay Bilbo really handsomely for his services... but they would all have done their best to get him out of trouble, if he got into it...'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S014.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Noble intentions",
+      "unique": false,
+      "subtypes": "Skirmish",
+      "twilight": 0,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Exert a companion (except Bilbo) to make Bilbo strength +3.",
+      "lore": "'The most that can be said for the dwarves is this: they intended to pay Bilbo really handsomely for his services... but they would all have done their best to get him out of trouble, if he got into it...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S014.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F014.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S014.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F014.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A014.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Noble_Intentions_(30P14P)",
+     "gempId": "30_14",
+     "subset": "A",
+     "collInfo": "30P14"
+    }
+   ]
+  },
+  {
+   "id": "30_15",
+   "set": "30",
+   "number": 15,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S015.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Nori,_Of_the_Blue_Mountains_(30HDG15)",
+   "collInfo": "30HDG15",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Nori",
+   "subtitle": "Of the Blue Mountains",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 3,
+   "strength": 7,
+   "vitality": 3,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Maneuver: Exert Nori twice and discard a [Dwarven] follower to discard a possession.",
+   "lore": "A Dwarf of independent spirit and inclinations, Nori was accustomed to relying on himself and trusting his own resourcefulness.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S015.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Nori",
+      "subtitle": "Of the Blue Mountains",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Maneuver: Exert Nori twice and discard a [Dwarven] follower to discard a possession.",
+      "lore": "A Dwarf of independent spirit and inclinations, Nori was accustomed to relying on himself and trusting his own resourcefulness."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S015.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S015.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_16",
+   "set": "30",
+   "number": 16,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S016.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Oin,_Knowledgeable_Healer_(30HDG16)",
+   "collInfo": "30HDG16",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Follower",
+   "title": "Óin",
+   "subtitle": "Knowledgeable Healer",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Aid – Discard a [Dwarven] card from hand. (At the start of the maneuver phase, you may discard a [Dwarven] card from hand to transfer this to a companion.) When you transfer Óin, heal bearer.",
+   "lore": "Well read with an enquiring mind, Óin is the healer among the Company.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S016.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Óin",
+      "subtitle": "Knowledgeable Healer",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Aid – Discard a [Dwarven] card from hand. (At the start of the maneuver phase, you may discard a [Dwarven] card from hand to transfer this to a companion.) When you transfer Óin, heal bearer.",
+      "lore": "Well read with an enquiring mind, Óin is the healer among the Company."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S016.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S016.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_17",
+   "set": "30",
+   "number": 17,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S017.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Orcrist_(30HDG17)",
+   "collInfo": "30HDG17",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Artifact",
+   "title": "Orcrist",
+   "unique": true,
+   "subtypes": "Hand Weapon",
+   "twilight": 2,
+   "strengthMod": "+2",
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Bearer must be Thorin. He is damage +1. Each time Thorin wins a skirmish, you may wound an Orc.",
+   "lore": "The Elves of Gondolin had named it Orcrist and it had killed hundreds of orcs in its time.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S017.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Orcrist",
+      "unique": true,
+      "subtypes": "Hand Weapon",
+      "twilight": 2,
+      "strengthMod": "+2",
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Bearer must be Thorin. He is damage +1. Each time Thorin wins a skirmish, you may wound an Orc.",
+      "lore": "The Elves of Gondolin had named it Orcrist and it had killed hundreds of orcs in its time."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S017.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S017.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_18",
+   "set": "30",
+   "number": 18,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S018.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Ori,_Dwarven_Chronicler_(30HDG18)",
+   "collInfo": "30HDG18",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Follower",
+   "title": "Ori",
+   "subtitle": "Dwarven Chronicler",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Aid – Discard a [Dwarven] card from hand. (At the start of the maneuver phase, you may discard a [Dwarven] card from hand to transfer this to a companion.) When you transfer Ori to Balin, you may draw 3 cards.",
+   "lore": "'Ori is said to be the youngest of the company.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S018.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Ori",
+      "subtitle": "Dwarven Chronicler",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Aid – Discard a [Dwarven] card from hand. (At the start of the maneuver phase, you may discard a [Dwarven] card from hand to transfer this to a companion.) When you transfer Ori to Balin, you may draw 3 cards.",
+      "lore": "'Ori is said to be the youngest of the company.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S018.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S018.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_19",
+   "set": "30",
+   "number": 19,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S019.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Thorin,_Oakenshield_(30HDG19)",
+   "collInfo": "30HDG19",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Thorin",
+   "subtitle": "Oakenshield",
+   "unique": true,
+   "subtypes": "Dwarf",
+   "twilight": 2,
+   "strength": 7,
+   "vitality": 4,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Damage +1. Thorin is strength +1 for each [Dwarven] follower he bears. Fellowship: Discard a [Dwarven] follower to place a [Dwarven] artifact from your discard pile beneath your draw deck.",
+   "lore": "'We will seize this chance to take back Erebor.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S019.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Thorin",
+      "subtitle": "Oakenshield",
+      "unique": true,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 7,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Damage +1. Thorin is strength +1 for each [Dwarven] follower he bears. Fellowship: Discard a [Dwarven] follower to place a [Dwarven] artifact from your discard pile beneath your draw deck.",
+      "lore": "'We will seize this chance to take back Erebor.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S019.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F019.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S019.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F019.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A019.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Thorin,_Oakenshield_(30P19P)",
+     "gempId": "30_19",
+     "subset": "A",
+     "collInfo": "30P19"
+    }
+   ]
+  },
+  {
+   "id": "30_20",
+   "set": "30",
+   "number": 20,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S020.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/To_me!_O_my_kinsfolk!_(30HDG20)",
+   "collInfo": "30HDG20",
+   "rarity": "S",
+   "culture": "Dwarven",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "To me! O my kinsfolk!",
+   "unique": false,
+   "subtypes": "Fellowship",
+   "twilight": 0,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Play a [Dwarven] follower from your discard pile.",
+   "lore": "'To me! To me! Elves and Men! To me! O my kinsfolk!'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S020.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "To me! O my kinsfolk!",
+      "unique": false,
+      "subtypes": "Fellowship",
+      "twilight": 0,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Play a [Dwarven] follower from your discard pile.",
+      "lore": "'To me! To me! Elves and Men! To me! O my kinsfolk!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S020.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S020.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_21",
+   "set": "30",
+   "number": 21,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S021.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Elrond,_Elven_Lord_(30HDG21)",
+   "collInfo": "30HDG21",
+   "rarity": "S",
+   "culture": "Elven",
+   "side": "Free Peoples",
+   "type": "Ally",
+   "title": "Elrond",
+   "subtitle": "Elven Lord",
+   "unique": true,
+   "subtypes": "Elf",
+   "twilight": 4,
+   "strength": 8,
+   "vitality": 4,
+   "siteNumber": 3,
+   "signet": null,
+   "block": "Hobbit",
+   "arrowDirection": null,
+   "gameText": "Wise. At the start of each of your turns, you may heal a Wise ally (or heal Elrond twice). Regroup: Exert Elrond twice to heal a companion.",
+   "lore": "'What will happen if your plan should fail?'",
+   "homeSites": [
+    "3"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S021.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Elrond",
+      "subtitle": "Elven Lord",
+      "unique": true,
+      "subtypes": "Elf",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "Hobbit",
+      "arrowDirection": "None",
+      "gameText": "Wise. At the start of each of your turns, you may heal a Wise ally (or heal Elrond twice). Regroup: Exert Elrond twice to heal a companion.",
+      "lore": "'What will happen if your plan should fail?'",
+      "homeSites": [
+       "3"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S021.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F021.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S021.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F021.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A021.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Elrond,_Elven_Lord_(30P21P)",
+     "gempId": "30_21",
+     "subset": "A",
+     "collInfo": "30P21"
+    }
+   ]
+  },
+  {
+   "id": "30_22",
+   "set": "30",
+   "number": 22,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S022.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bard,_The_Bowman_(30HDG22)",
+   "collInfo": "30HDG22",
+   "rarity": "S",
+   "culture": "Esgaroth",
+   "side": "Free Peoples",
+   "type": "Ally",
+   "title": "Bard",
+   "subtitle": "The Bowman",
+   "unique": true,
+   "subtypes": "Man",
+   "twilight": 2,
+   "strength": 6,
+   "vitality": 3,
+   "siteNumber": 6,
+   "signet": null,
+   "block": "Hobbit",
+   "arrowDirection": null,
+   "gameText": "Archer. Regroup: Exert Bard to wound a minion. If that minion is Smaug, wound it again.",
+   "lore": "'You have no right to enter that mountain!'",
+   "homeSites": [
+    "6"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S022.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bard",
+      "subtitle": "The Bowman",
+      "unique": true,
+      "subtypes": "Man",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "siteNumber": 6,
+      "signet": "None",
+      "block": "Hobbit",
+      "arrowDirection": "None",
+      "gameText": "Archer. Regroup: Exert Bard to wound a minion. If that minion is Smaug, wound it again.",
+      "lore": "'You have no right to enter that mountain!'",
+      "homeSites": [
+       "6"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S022.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F022.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S022.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F022.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A022.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bard,_The_Bowman_(30P22P)",
+     "gempId": "30_22",
+     "subset": "A",
+     "collInfo": "30P22"
+    }
+   ]
+  },
+  {
+   "id": "30_23",
+   "set": "30",
+   "number": 23,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S023.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/A_Wizard_Is_Never_Late_(30HDG23)",
+   "collInfo": "30HDG23",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "A Wizard Is Never Late",
+   "unique": false,
+   "subtypes": "Fellowship",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Play Gandalf or an ally (except a Dwarf) from your draw deck or discard pile.",
+   "lore": "'Gandalf, for four hundred years, we have lived in peace - a hard-won, watchful peace.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S023.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "A Wizard Is Never Late",
+      "unique": false,
+      "subtypes": "Fellowship",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Play Gandalf or an ally (except a Dwarf) from your draw deck or discard pile.",
+      "lore": "'Gandalf, for four hundred years, we have lived in peace - a hard-won, watchful peace.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S023.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S023.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_24",
+   "set": "30",
+   "number": 24,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S024.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Dawn_Take_You_All!_(30HDG24)",
+   "collInfo": "30HDG24",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "Dawn Take You All!",
+   "unique": false,
+   "subtypes": "Skirmish",
+   "twilight": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Spell. Exert Gandalf twice to wound a minion twice or to discard a Troll.",
+   "lore": "'Are we, are we at peace? Trolls have come down from the mountains, they are raiding villages...'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S024.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Dawn Take You All!",
+      "unique": false,
+      "subtypes": "Skirmish",
+      "twilight": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Spell. Exert Gandalf twice to wound a minion twice or to discard a Troll.",
+      "lore": "'Are we, are we at peace? Trolls have come down from the mountains, they are raiding villages...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S024.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F024.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S024.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F024.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A024.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Dawn_Take_You_All!_(30P24P)",
+     "gempId": "30_24",
+     "subset": "A",
+     "collInfo": "30P24"
+    }
+   ]
+  },
+  {
+   "id": "30_25",
+   "set": "30",
+   "number": 25,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S025.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Leader_of_Dwarves_(30HDG25)",
+   "collInfo": "30HDG25",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Gandalf",
+   "subtitle": "Leader of Dwarves",
+   "unique": true,
+   "subtypes": "Wizard",
+   "twilight": 2,
+   "strength": 7,
+   "vitality": 4,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Wise. Each time you reconcile, you may draw 2 cards. Skirmish: Play a [Gandalf] skirmish event and add a doubt to play a Dwarf from your draw deck. Skirmish: Play a [Dwarven] skirmish event to make an Orc skirmishing Bilbo strength -2.",
+   "lore": "'You do know my name... I am Gandalf.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S025.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Gandalf",
+      "subtitle": "Leader of Dwarves",
+      "unique": true,
+      "subtypes": "Wizard",
+      "twilight": 2,
+      "strength": 7,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Wise. Each time you reconcile, you may draw 2 cards. Skirmish: Play a [Gandalf] skirmish event and add a doubt to play a Dwarf from your draw deck. Skirmish: Play a [Dwarven] skirmish event to make an Orc skirmishing Bilbo strength -2.",
+      "lore": "'You do know my name... I am Gandalf.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S025.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S025.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_26",
+   "set": "30",
+   "number": 26,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S026.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Friend_of_Thorin_(30HDG26)",
+   "collInfo": "30HDG26",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Gandalf",
+   "subtitle": "Friend of Thorin",
+   "unique": true,
+   "subtypes": "Wizard",
+   "twilight": 1,
+   "strength": 7,
+   "vitality": 4,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Wise. While you can spot 2 [Dwarven] followers, Gandalf cannot be discarded. The twilight cost of Thorin is -2. Fellowship: Discard a [Dwarven] follower and add a doubt to draw 3 cards.",
+   "lore": "'Well, that's decided. It will be very good for you...'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S026.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Gandalf",
+      "subtitle": "Friend of Thorin",
+      "unique": true,
+      "subtypes": "Wizard",
+      "twilight": 1,
+      "strength": 7,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Wise. While you can spot 2 [Dwarven] followers, Gandalf cannot be discarded. The twilight cost of Thorin is -2. Fellowship: Discard a [Dwarven] follower and add a doubt to draw 3 cards.",
+      "lore": "'Well, that's decided. It will be very good for you...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S026.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S026.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_27",
+   "set": "30",
+   "number": 27,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S027.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_The_Grey_(30HDG27)",
+   "collInfo": "30HDG27",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Gandalf",
+   "subtitle": "The Grey",
+   "unique": true,
+   "subtypes": "Wizard",
+   "twilight": 2,
+   "strength": 7,
+   "vitality": 4,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Wise. Each time you play a [Gandalf] event, you may wound a minion (except Smaug). Fellowship: Add 2 doubts to play an artifact or a Dwarf companion from your draw deck or discard pile.",
+   "lore": "'Dragon sickness is a malady that affects all of us.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S027.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Gandalf",
+      "subtitle": "The Grey",
+      "unique": true,
+      "subtypes": "Wizard",
+      "twilight": 2,
+      "strength": 7,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Wise. Each time you play a [Gandalf] event, you may wound a minion (except Smaug). Fellowship: Add 2 doubts to play an artifact or a Dwarf companion from your draw deck or discard pile.",
+      "lore": "'Dragon sickness is a malady that affects all of us.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S027.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S027.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_28",
+   "set": "30",
+   "number": 28,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S028.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Leader_of_the_Company_(30HDG28)",
+   "collInfo": "30HDG28",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Gandalf",
+   "subtitle": "Leader of the Company",
+   "unique": true,
+   "subtypes": "Wizard",
+   "twilight": 4,
+   "strength": 7,
+   "vitality": 4,
+   "resistance": 6,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Wise. Gandalf cannot be discarded. At the start of each of your turns, you may add a doubt to play a Dwarf companion from your draw deck.",
+   "lore": "'I cannot forsake them! They are in grave danger.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S028.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Gandalf",
+      "subtitle": "Leader of the Company",
+      "unique": true,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 7,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Wise. Gandalf cannot be discarded. At the start of each of your turns, you may add a doubt to play a Dwarf companion from your draw deck.",
+      "lore": "'I cannot forsake them! They are in grave danger.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S028.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S028.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_29",
+   "set": "30",
+   "number": 29,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S029.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Glamdring_(30HDG29)",
+   "collInfo": "30HDG29",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Artifact",
+   "title": "Glamdring",
+   "unique": true,
+   "subtypes": "Hand Weapon",
+   "twilight": 2,
+   "strengthMod": "+2",
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Bearer must be Gandalf. Each time Gandalf wins a skirmish, you may remove a doubt.",
+   "lore": "'This Gandalf, was Glamdring, Foehammer that the king of Gondolin once wore. Keep them well!'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S029.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Glamdring",
+      "unique": true,
+      "subtypes": "Hand Weapon",
+      "twilight": 2,
+      "strengthMod": "+2",
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Bearer must be Gandalf. Each time Gandalf wins a skirmish, you may remove a doubt.",
+      "lore": "'This Gandalf, was Glamdring, Foehammer that the king of Gondolin once wore. Keep them well!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S029.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S029.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_30",
+   "set": "30",
+   "number": 30,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S030.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/He_gives_me_courage_(30HDG30)",
+   "collInfo": "30HDG30",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "He gives me courage",
+   "unique": false,
+   "subtypes": "Maneuver",
+   "twilight": 2,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Spot Gandalf to remove a doubt (or 2 doubts, if you exert Gandalf and a [Elven] Wise ally).",
+   "lore": "'Perhaps because I am afraid, and he gives me courage.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S030.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "He gives me courage",
+      "unique": false,
+      "subtypes": "Maneuver",
+      "twilight": 2,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Spot Gandalf to remove a doubt (or 2 doubts, if you exert Gandalf and a [Elven] Wise ally).",
+      "lore": "'Perhaps because I am afraid, and he gives me courage.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S030.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F030.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S030.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F030.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A030.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/He_Gives_Me_Courage_(30P30P)",
+     "gempId": "30_30",
+     "subset": "A",
+     "collInfo": "30P30"
+    }
+   ]
+  },
+  {
+   "id": "30_31",
+   "set": "30",
+   "number": 31,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S031.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Take_up_arms._Fight!_(30HDG31)",
+   "collInfo": "30HDG31",
+   "rarity": "S",
+   "culture": "Gandalf",
+   "side": "Free Peoples",
+   "type": "Event",
+   "title": "Take up arms. Fight!",
+   "unique": false,
+   "subtypes": "Skirmish",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Spell. Spot Gandalf to make a minion strength -3.",
+   "lore": "'Take up arms. Fight. Fight!'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S031.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Take up arms. Fight!",
+      "unique": false,
+      "subtypes": "Skirmish",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Spell. Spot Gandalf to make a minion strength -3.",
+      "lore": "'Take up arms. Fight. Fight!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S031.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S031.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_32",
+   "set": "30",
+   "number": 32,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S032.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Anger_(30HDG32)",
+   "collInfo": "30HDG32",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Event",
+   "title": "Anger",
+   "unique": false,
+   "subtypes": "Skirmish",
+   "twilight": 1,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Make a minion strength +2 (or +4 if skirmishing a character bearing a follower).",
+   "lore": "'Out jumped the goblins, big goblins, great ugly-looking goblins, lots of goblins, before you could say rocks and blocks.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S032.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Anger",
+      "unique": false,
+      "subtypes": "Skirmish",
+      "twilight": 1,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Make a minion strength +2 (or +4 if skirmishing a character bearing a follower).",
+      "lore": "'Out jumped the goblins, big goblins, great ugly-looking goblins, lots of goblins, before you could say rocks and blocks.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S032.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S032.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_33",
+   "set": "30",
+   "number": 33,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S033.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Fimbul,_Orkish_Assassin_(30HDG33)",
+   "collInfo": "30HDG33",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Minion",
+   "title": "Fimbul",
+   "subtitle": "Orkish Assassin",
+   "unique": true,
+   "subtypes": "Orc",
+   "twilight": 2,
+   "strength": 7,
+   "vitality": 2,
+   "siteNumber": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Damage +1. To play, exert an Orc. Shadow: Discard Fimbul from play to play a minion from your draw deck.",
+   "lore": "His strong will and keen senses were only surpassed by his burning hatred for Dwarves.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S033.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Fimbul",
+      "subtitle": "Orkish Assassin",
+      "unique": true,
+      "subtypes": "Orc",
+      "twilight": 2,
+      "strength": 7,
+      "vitality": 2,
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Damage +1. To play, exert an Orc. Shadow: Discard Fimbul from play to play a minion from your draw deck.",
+      "lore": "His strong will and keen senses were only surpassed by his burning hatred for Dwarves."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S033.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S033.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_34",
+   "set": "30",
+   "number": 34,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S034.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Hatred_Rekindled_(30HDG34)",
+   "collInfo": "30HDG34",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Condition",
+   "title": "Hatred Rekindled",
+   "unique": false,
+   "subtypes": "Support Area",
+   "twilight": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Shadow: Discard 3 cards from hand to play an Orc from your discard pile.",
+   "lore": "'Down, heedless of order, rushed all the dwarves of Dain to his help. Down too came many of the Lake-men, for Bard could not restrain them...'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S034.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Hatred Rekindled",
+      "unique": false,
+      "subtypes": "Support Area",
+      "twilight": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Shadow: Discard 3 cards from hand to play an Orc from your discard pile.",
+      "lore": "'Down, heedless of order, rushed all the dwarves of Dain to his help. Down too came many of the Lake-men, for Bard could not restrain them...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S034.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F034.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S034.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F034.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A034.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Hatred_Rekindled_(30P34P)",
+     "gempId": "30_34",
+     "subset": "A",
+     "collInfo": "30P34"
+    }
+   ]
+  },
+  {
+   "id": "30_35",
+   "set": "30",
+   "number": 35,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S035.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Host_of_Thousands_(30HDG35)",
+   "collInfo": "30HDG35",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Event",
+   "title": "Host of Thousands",
+   "unique": false,
+   "subtypes": "Shadow",
+   "twilight": 0,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Play an Orc from your discard pile.",
+   "lore": "'Goblins had scaled the Mountain from the other side and already many were on the slopes above the Gate...'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S035.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Host of Thousands",
+      "unique": false,
+      "subtypes": "Shadow",
+      "twilight": 0,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Play an Orc from your discard pile.",
+      "lore": "'Goblins had scaled the Mountain from the other side and already many were on the slopes above the Gate...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S035.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S035.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_36",
+   "set": "30",
+   "number": 36,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S036.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Narzug,_Orkish_Assassin_(30HDG36)",
+   "collInfo": "30HDG36",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Minion",
+   "title": "Narzug",
+   "subtitle": "Orkish Assassin",
+   "unique": true,
+   "subtypes": "Orc",
+   "twilight": 2,
+   "strength": 6,
+   "vitality": 2,
+   "siteNumber": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Archer. When Narzug is killed or discarded from play (except during the regroup phase), you may remove (3) to wound an ally twice.",
+   "lore": "'The Dwarf runt will never be King!'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S036.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Narzug",
+      "subtitle": "Orkish Assassin",
+      "unique": true,
+      "subtypes": "Orc",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 2,
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Archer. When Narzug is killed or discarded from play (except during the regroup phase), you may remove (3) to wound an ally twice.",
+      "lore": "'The Dwarf runt will never be King!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S036.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S036.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_37",
+   "set": "30",
+   "number": 37,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S037.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Not_at_Home_(30HDG37)",
+   "collInfo": "30HDG37",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Condition",
+   "title": "Not at Home",
+   "unique": true,
+   "subtypes": "Support Area",
+   "twilight": 2,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "If there is a [Dwarven] companion in the dead pile, each [Dwarven] companion comes into play exhausted. Regroup: Place a Shadow card (except Smaug) from your discard pile on top of your draw deck. Discard this condition.",
+   "lore": "'I'm sure the rain has got into the dry clothes.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S037.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Not at Home",
+      "unique": true,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "If there is a [Dwarven] companion in the dead pile, each [Dwarven] companion comes into play exhausted. Regroup: Place a Shadow card (except Smaug) from your discard pile on top of your draw deck. Discard this condition.",
+      "lore": "'I'm sure the rain has got into the dry clothes.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S037.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F037.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S037.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F037.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": [
+    {
+     "wikiId": "HDG-EN30A037.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Not_at_Home_(30P37P)",
+     "gempId": "30_37",
+     "subset": "A",
+     "collInfo": "30P37"
+    }
+   ]
+  },
+  {
+   "id": "30_38",
+   "set": "30",
+   "number": 38,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S038.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Orkish_Marauder_(30HDG38)",
+   "collInfo": "30HDG38",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Minion",
+   "title": "Orkish Marauder",
+   "unique": false,
+   "subtypes": "Orc",
+   "twilight": 3,
+   "strength": 8,
+   "vitality": 2,
+   "siteNumber": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "When you play this minion, you may spot 4 [Dwarven] followers to exhaust a [Dwarven] companion. Maneuver: Spot 7 companions and remove (2) to wound a companion (except Bilbo).",
+   "lore": "'The scent is fresh! They took the mountain pass.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S038.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Orkish Marauder",
+      "unique": false,
+      "subtypes": "Orc",
+      "twilight": 3,
+      "strength": 8,
+      "vitality": 2,
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "When you play this minion, you may spot 4 [Dwarven] followers to exhaust a [Dwarven] companion. Maneuver: Spot 7 companions and remove (2) to wound a companion (except Bilbo).",
+      "lore": "'The scent is fresh! They took the mountain pass.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S038.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S038.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_39",
+   "set": "30",
+   "number": 39,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S039.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Orkish_Aggressor_(30HDG39)",
+   "collInfo": "30HDG39",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Minion",
+   "title": "Orkish Aggressor",
+   "unique": false,
+   "subtypes": "Orc",
+   "twilight": 2,
+   "strength": 6,
+   "vitality": 2,
+   "siteNumber": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Assignment: Assign this minion to skirmish Bilbo. The Free Peoples player may add a doubt to discard this minion.",
+   "lore": "'Suddenly a rogue goblin attacks him and as they fight they fall off the bridge...'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S039.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Orkish Aggressor",
+      "unique": false,
+      "subtypes": "Orc",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 2,
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Assignment: Assign this minion to skirmish Bilbo. The Free Peoples player may add a doubt to discard this minion.",
+      "lore": "'Suddenly a rogue goblin attacks him and as they fight they fall off the bridge...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S039.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S039.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_40",
+   "set": "30",
+   "number": 40,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S040.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Watchful_Orc_(30HDG40)",
+   "collInfo": "30HDG40",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Minion",
+   "title": "Watchful Orc",
+   "unique": false,
+   "subtypes": "Orc",
+   "twilight": 4,
+   "strength": 8,
+   "vitality": 3,
+   "siteNumber": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "When you play this minion, you may play the fellowship's next site (replacing opponent's site if necessary). Shadow: Exert this minion twice to make each site on the adventure path gain battleground, mountain, forest or underground until the end of the turn.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S040.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Watchful Orc",
+      "unique": false,
+      "subtypes": "Orc",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 3,
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "When you play this minion, you may play the fellowship's next site (replacing opponent's site if necessary). Shadow: Exert this minion twice to make each site on the adventure path gain battleground, mountain, forest or underground until the end of the turn."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S040.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S040.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_41",
+   "set": "30",
+   "number": 41,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S041.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Yazneg,_Orkish_Assassin_(30HDG41)",
+   "collInfo": "30HDG41",
+   "rarity": "S",
+   "culture": "Gundabad",
+   "side": "Shadow",
+   "type": "Minion",
+   "title": "Yazneg",
+   "subtitle": "Orkish Assassin",
+   "unique": true,
+   "subtypes": "Orc",
+   "twilight": 1,
+   "strength": 5,
+   "vitality": 2,
+   "siteNumber": 3,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Maneuver: Remove (3) and discard this minion from play to discard a follower.",
+   "lore": "Yazneg detects the Dwarves and focuses his attack on them in a last ditch effort to claim the head of their leader Thorin Oakenshield, for his master.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S041.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Yazneg",
+      "subtitle": "Orkish Assassin",
+      "unique": true,
+      "subtypes": "Orc",
+      "twilight": 1,
+      "strength": 5,
+      "vitality": 2,
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Maneuver: Remove (3) and discard this minion from play to discard a follower.",
+      "lore": "Yazneg detects the Dwarves and focuses his attack on them in a last ditch effort to claim the head of their leader Thorin Oakenshield, for his master."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S041.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S041.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_42",
+   "set": "30",
+   "number": 42,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S042.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Goblin_Footman_(30HDG42)",
+   "collInfo": "30HDG42",
+   "rarity": "S",
+   "culture": "Moria",
+   "side": "Shadow",
+   "type": "Minion",
+   "title": "Goblin Footman",
+   "unique": false,
+   "subtypes": "Orc",
+   "twilight": 3,
+   "strength": 8,
+   "vitality": 1,
+   "siteNumber": 4,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "When you play this minion, you may play a possession from your discard pile on your minion.",
+   "lore": "Goblin weapons include scimitars, axes, and spears, as well as bows.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S042.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Goblin Footman",
+      "unique": false,
+      "subtypes": "Orc",
+      "twilight": 3,
+      "strength": 8,
+      "vitality": 1,
+      "siteNumber": 4,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "When you play this minion, you may play a possession from your discard pile on your minion.",
+      "lore": "Goblin weapons include scimitars, axes, and spears, as well as bows."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S042.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S042.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_43",
+   "set": "30",
+   "number": 43,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S043.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bilbo,_Expert_Burglar_(30HDG43)",
+   "collInfo": "30HDG43",
+   "rarity": "S",
+   "culture": "Shire",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Bilbo",
+   "subtitle": "Expert Burglar",
+   "unique": true,
+   "subtypes": "Hobbit",
+   "twilight": 0,
+   "strength": 3,
+   "vitality": 4,
+   "resistance": 8,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Burglar. Each time you play a [Dwarven] fellowship event, you may draw 2 cards. Fellowship or Skirmish: Discard a [Dwarven] follower to make Bilbo strength +1 (or +2 if you spot Gollum) until the regroup phase.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S043.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo",
+      "subtitle": "Expert Burglar",
+      "unique": true,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Burglar. Each time Bilbo wins a skirmish, you may draw 3 cards and then discard 2 cards from hand. Skirmish: Add 2 doubts to cancel a skirmish involving Gollum."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S043.0_card.jpg"
+     }
+    },
+    {
+     "wikiId": "HDG-EN30S043.1",
+     "revision": 1,
+     "issuer": "Player's Council",
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo",
+      "subtitle": "Expert Burglar",
+      "unique": true,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "gameText": "Burglar. Each time you play a [Dwarven] fellowship event, you may draw 2 cards. Fellowship or Skirmish: Discard a [Dwarven] follower to make Bilbo strength +1 (or +2 if you spot Gollum) until the regroup phase."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S043.1_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S043.1_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_44",
+   "set": "30",
+   "number": 44,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S044.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bilbo,_Collector_of_Treasures_(30HDG44)",
+   "collInfo": "30HDG44",
+   "rarity": "S",
+   "culture": "Shire",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Bilbo",
+   "subtitle": "Collector of Treasures",
+   "unique": true,
+   "subtypes": "Hobbit",
+   "twilight": 0,
+   "strength": 3,
+   "vitality": 4,
+   "resistance": 8,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Burglar. When you discard a card from hand to transfer a follower, you may draw 2 cards. Skirmish: If Bilbo is skirmishing Smaug or Gollum, add a doubt to make Bilbo strength +3 (limit +3).",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S044.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo",
+      "subtitle": "Collector of Treasures",
+      "unique": true,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Burglar. While skirmishing Gollum, Bilbo is strength +2. Each time Bilbo wins a skirmish, you may take a Free Peoples artifact into hand from your draw deck."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S044.0_card.jpg"
+     }
+    },
+    {
+     "wikiId": "HDG-EN30S044.1",
+     "revision": 1,
+     "issuer": "Player's Council",
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo",
+      "subtitle": "Collector of Treasures",
+      "unique": true,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "gameText": "Burglar. When you discard a card from hand to transfer a follower, you may draw 2 cards. Skirmish: If Bilbo is skirmishing Smaug or Gollum, add a doubt to make Bilbo strength +3 (limit +3)."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S044.1_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S044.1_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_45",
+   "set": "30",
+   "number": 45,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S045.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bilbo,_Master_in_Riddles_(30HDG45)",
+   "collInfo": "30HDG45",
+   "rarity": "S",
+   "culture": "Shire",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Bilbo",
+   "subtitle": "Master in Riddles",
+   "unique": true,
+   "subtypes": "Hobbit",
+   "twilight": 0,
+   "strength": 3,
+   "vitality": 4,
+   "resistance": 8,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Burglar. While skirmishing Smaug or Gollum, Bilbo is strength +2. Each time a companion heals, you may spot a minion to draw a card.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S045.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo",
+      "subtitle": "Master in Riddles",
+      "unique": true,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Burglar. Each time Bilbo wins a skimirsh, you may draw 3 cards. Skirmish: Discard 2 cards from hand to make Gollum strength -2 (limit -4)."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S045.0_card.jpg"
+     }
+    },
+    {
+     "wikiId": "HDG-EN30S045.1",
+     "revision": 1,
+     "issuer": "Player's Council",
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo",
+      "subtitle": "Master in Riddles",
+      "unique": true,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "gameText": "Burglar. While skirmishing Smaug or Gollum, Bilbo is strength +2. Each time a companion heals, you may spot a minion to draw a card."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S045.1_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S045.1_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_46",
+   "set": "30",
+   "number": 46,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S046.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bilbo,_Reliable_Companion_(30HDG46)",
+   "collInfo": "30HDG46",
+   "rarity": "S",
+   "culture": "Shire",
+   "side": "Free Peoples",
+   "type": "Companion",
+   "title": "Bilbo",
+   "subtitle": "Reliable Companion",
+   "unique": true,
+   "subtypes": "Hobbit",
+   "twilight": 0,
+   "strength": 3,
+   "vitality": 4,
+   "resistance": 8,
+   "canBearRing": false,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Burglar. Bilbo cannot be overwhelmed by Smaug or Gollum unless his strength is tripled. Skirmish: Play a [Dwarven] skirmish event to draw 2 cards (or 4 cards if Bilbo is skirmishing).",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S046.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo",
+      "subtitle": "Reliable Companion",
+      "unique": true,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "canBearRing": false,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Burglar. Bilbo cannot be overwhelmed by Gollum unless his strength is tripled. ResponseÂ : If Bilbo wins a skirmish, reconcile your hand (limit once per turn)."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S046.0_card.jpg"
+     }
+    },
+    {
+     "wikiId": "HDG-EN30S046.1",
+     "revision": 1,
+     "issuer": "Player's Council",
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo",
+      "subtitle": "Reliable Companion",
+      "unique": true,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "gameText": "Burglar. Bilbo cannot be overwhelmed by Smaug or Gollum unless his strength is tripled. Skirmish: Play a [Dwarven] skirmish event to draw 2 cards (or 4 cards if Bilbo is skirmishing)."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S046.1_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S046.1_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_47",
+   "set": "30",
+   "number": 47,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S047.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Sting_(30HDG47)",
+   "collInfo": "30HDG47",
+   "rarity": "S",
+   "culture": "Shire",
+   "side": "Free Peoples",
+   "type": "Artifact",
+   "title": "Sting",
+   "unique": true,
+   "subtypes": "Hand Weapon",
+   "twilight": 1,
+   "strengthMod": "+2",
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Bearer must be Bilbo. Each time Bilbo wins a skirmish in which you played a [Dwarven] event, you may discard a condition.",
+   "lore": "'I will give you a name, and I will call you Sting.'",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S047.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Sting",
+      "unique": true,
+      "subtypes": "Hand Weapon",
+      "twilight": 1,
+      "strengthMod": "+2",
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Bearer must be Bilbo. Each time Bilbo wins a skirmish in which you played a [Dwarven] event, you may discard a condition.",
+      "lore": "'I will give you a name, and I will call you Sting.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S047.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S047.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_48",
+   "set": "30",
+   "number": 48,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S048.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/The_One_Ring_(30HDG48)",
+   "collInfo": "30HDG48",
+   "rarity": "S",
+   "culture": "Shire",
+   "side": "Free Peoples",
+   "type": "Artifact",
+   "title": "The One Ring",
+   "unique": true,
+   "subtypes": "Ring",
+   "twilight": 0,
+   "vitalityMod": "+1",
+   "resistanceMod": "+1",
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Bearer must be Bilbo. While wearing The One Ring, Bilbo is strength +2, and each time he is about to take a wound in a skirmish, add a doubt instead. Skirmish: Add a doubt to wear The One Ring until the regroup phase.",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S048.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "The One Ring",
+      "unique": true,
+      "subtypes": "Ring",
+      "twilight": 0,
+      "vitalityMod": "+1",
+      "resistanceMod": "+1",
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Bearer must be Bilbo. While wearing The One Ring, Bilbo is strength +2, and each time he is about to take a wound in a skirmish, add a doubt instead. Skirmish: Add a doubt to wear The One Ring until the regroup phase."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S048.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S048.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_49",
+   "set": "30",
+   "number": 49,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S049.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bag_End_(30HDG49)",
+   "collInfo": "30HDG49",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Bag End",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 1,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 0,
+   "arrowDirection": "Right",
+   "gameText": "Fellowship: Play a [Dwarven] follower to draw a card.",
+   "homeSites": [
+    "1"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S049.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bag End",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 1,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 0,
+      "arrowDirection": "Right",
+      "gameText": "Fellowship: Play a [Dwarven] follower to draw a card.",
+      "homeSites": [
+       "1"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S049.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S049.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_50",
+   "set": "30",
+   "number": 50,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S050.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/The_Troll_Hoard_(30HDG50)",
+   "collInfo": "30HDG50",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "The Troll Hoard",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 2,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 3,
+   "arrowDirection": "Right",
+   "gameText": "Forest. Underground. At the start of your fellowship phase, you may play a hand weapon from your draw deck.",
+   "homeSites": [
+    "2"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S050.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "The Troll Hoard",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 2,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 3,
+      "arrowDirection": "Right",
+      "gameText": "Forest. Underground. At the start of your fellowship phase, you may play a hand weapon from your draw deck.",
+      "homeSites": [
+       "2"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S050.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S050.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_51",
+   "set": "30",
+   "number": 51,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S051.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Rivendell_(30HDG51)",
+   "collInfo": "30HDG51",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Rivendell",
+   "unique": false,
+   "subtypes": "Sanctuary",
+   "siteNumber": 3,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 1,
+   "arrowDirection": "Right",
+   "gameText": "Sanctuary. Trolls cannot be played at Rivendell.",
+   "homeSites": [
+    "3"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S051.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Rivendell",
+      "unique": false,
+      "subtypes": "Sanctuary",
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 1,
+      "arrowDirection": "Right",
+      "gameText": "Sanctuary. Trolls cannot be played at Rivendell.",
+      "homeSites": [
+       "3"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S051.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S051.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_52",
+   "set": "30",
+   "number": 52,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S052.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Goblin_Town_(30HDG52)",
+   "collInfo": "30HDG52",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Goblin Town",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 4,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 4,
+   "arrowDirection": "Right",
+   "gameText": "Underground. Maneuver: Play the One Ring from your draw deck.",
+   "homeSites": [
+    "4"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S052.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Goblin Town",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 4,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 4,
+      "arrowDirection": "Right",
+      "gameText": "Underground. Maneuver: Play the One Ring from your draw deck.",
+      "homeSites": [
+       "4"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S052.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S052.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_53",
+   "set": "30",
+   "number": 53,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S053.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Mirkwood_(30HDG53)",
+   "collInfo": "30HDG53",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Mirkwood",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 5,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 6,
+   "arrowDirection": "Right",
+   "gameText": "Forest. When the fellowship moves to Mirkwood, discard Gandalf.",
+   "homeSites": [
+    "5"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S053.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Mirkwood",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 5,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 6,
+      "arrowDirection": "Right",
+      "gameText": "Forest. When the fellowship moves to Mirkwood, discard Gandalf.",
+      "homeSites": [
+       "5"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S053.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S053.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_54",
+   "set": "30",
+   "number": 54,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S054.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Esgaroth_(30HDG54)",
+   "collInfo": "30HDG54",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Esgaroth",
+   "unique": false,
+   "subtypes": "Sanctuary",
+   "siteNumber": 6,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 3,
+   "arrowDirection": "Right",
+   "gameText": "River. Sanctuary. At the start of the regroup phase, you may play a [Esgaroth] or [Dwarven] ally from your draw deck.",
+   "homeSites": [
+    "6"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S054.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Esgaroth",
+      "unique": false,
+      "subtypes": "Sanctuary",
+      "siteNumber": 6,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 3,
+      "arrowDirection": "Right",
+      "gameText": "River. Sanctuary. At the start of the regroup phase, you may play a [Esgaroth] or [Dwarven] ally from your draw deck.",
+      "homeSites": [
+       "6"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S054.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S054.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_55",
+   "set": "30",
+   "number": 55,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S055.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Erebor_(30HDG55)",
+   "collInfo": "30HDG55",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Erebor",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 7,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 6,
+   "arrowDirection": "Right",
+   "gameText": "Mountain. River. Shadow: Exert 2 minions and spot 6 companions to draw 2 cards.",
+   "homeSites": [
+    "7"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S055.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Erebor",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 7,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 6,
+      "arrowDirection": "Right",
+      "gameText": "Mountain. River. Shadow: Exert 2 minions and spot 6 companions to draw 2 cards.",
+      "homeSites": [
+       "7"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S055.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S055.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_56",
+   "set": "30",
+   "number": 56,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S056.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Smaug%27s_Den_(30HDG56)",
+   "collInfo": "30HDG56",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Smaug's Den",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 8,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 8,
+   "arrowDirection": "Right",
+   "gameText": "Mountain. Underground. Shadow: Play Smaug from your draw deck or discard pile.",
+   "homeSites": [
+    "8"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S056.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Smaug's Den",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 8,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 8,
+      "arrowDirection": "Right",
+      "gameText": "Mountain. Underground. Shadow: Play Smaug from your draw deck or discard pile.",
+      "homeSites": [
+       "8"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S056.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S056.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_57",
+   "set": "30",
+   "number": 57,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S057.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Battle_of_the_Five_Armies_(30HDG57)",
+   "collInfo": "30HDG57",
+   "rarity": "S",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Battle of the Five Armies",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 9,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 9,
+   "arrowDirection": "Right",
+   "gameText": "Mountain. Battleground. Shadow: Remove 2 doubts to play a minion from your discard pile (except Smaug).",
+   "homeSites": [
+    "9"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S057.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Battle of the Five Armies",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 9,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 9,
+      "arrowDirection": "Right",
+      "gameText": "Mountain. Battleground. Shadow: Remove 2 doubts to play a minion from your discard pile (except Smaug).",
+      "homeSites": [
+       "9"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S057.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S057.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_58",
+   "set": "30",
+   "number": 58,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S058.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bilbo%27s_Kitchen_(30HDG58)",
+   "collInfo": "30HDG58",
+   "rarity": "FP",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Bilbo's Kitchen",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 1,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 0,
+   "arrowDirection": "Right",
+   "gameText": "At the start of your fellowship phase, you may exert a companion to play a [Dwarven] follower from your draw deck.",
+   "homeSites": [
+    "1"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S058.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Bilbo's Kitchen",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 1,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 0,
+      "arrowDirection": "Right",
+      "gameText": "At the start of your fellowship phase, you may exert a companion to play a [Dwarven] follower from your draw deck.",
+      "homeSites": [
+       "1"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S058.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S058.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_59",
+   "set": "30",
+   "number": 59,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S059.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Trollshaw_Forest_(30HDG59)",
+   "collInfo": "30HDG59",
+   "rarity": "FP",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Trollshaw Forest",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 2,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 2,
+   "arrowDirection": "Right",
+   "gameText": "Forest. At the start of the maneuver phase, each player may play a hand weapon from his or her draw deck.",
+   "homeSites": [
+    "2"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S059.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Trollshaw Forest",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 2,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 2,
+      "arrowDirection": "Right",
+      "gameText": "Forest. At the start of the maneuver phase, each player may play a hand weapon from his or her draw deck.",
+      "homeSites": [
+       "2"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S059.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S059.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_60",
+   "set": "30",
+   "number": 60,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S060.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Rhudaur_(30HDG60)",
+   "collInfo": "30HDG60",
+   "rarity": "FP",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Rhudaur",
+   "unique": false,
+   "subtypes": "Sanctuary",
+   "siteNumber": 3,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 1,
+   "arrowDirection": "Right",
+   "gameText": "Plains. Sanctuary. Shadow: Exert your fierce minion to play a condition from your draw deck (limit once per turn).",
+   "homeSites": [
+    "3"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S060.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Rhudaur",
+      "unique": false,
+      "subtypes": "Sanctuary",
+      "siteNumber": 3,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 1,
+      "arrowDirection": "Right",
+      "gameText": "Plains. Sanctuary. Shadow: Exert your fierce minion to play a condition from your draw deck (limit once per turn).",
+      "homeSites": [
+       "3"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S060.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S060.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_61",
+   "set": "30",
+   "number": 61,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S061.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Wooded_Steep_Cliff_(30HDG61)",
+   "collInfo": "30HDG61",
+   "rarity": "FP",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Wooded Steep Cliff",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 4,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 3,
+   "arrowDirection": "Right",
+   "gameText": "Mountain. Forest. When the fellowship moves to Wooded Steep Cliff, Thorin or 2 other companions must exert.",
+   "homeSites": [
+    "4"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S061.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Wooded Steep Cliff",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 4,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 3,
+      "arrowDirection": "Right",
+      "gameText": "Mountain. Forest. When the fellowship moves to Wooded Steep Cliff, Thorin or 2 other companions must exert.",
+      "homeSites": [
+       "4"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S061.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S061.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_62",
+   "set": "30",
+   "number": 62,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S062.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Old_Forest_Road_(30HDG62)",
+   "collInfo": "30HDG62",
+   "rarity": "FP",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Old Forest Road",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 5,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 6,
+   "arrowDirection": "Right",
+   "gameText": "Forest. At the start of the Shadow phase, you may discard Gandalf to play a minion from your discard pile.",
+   "homeSites": [
+    "5"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S062.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Old Forest Road",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 5,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 6,
+      "arrowDirection": "Right",
+      "gameText": "Forest. At the start of the Shadow phase, you may discard Gandalf to play a minion from your discard pile.",
+      "homeSites": [
+       "5"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S062.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S062.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_63",
+   "set": "30",
+   "number": 63,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S063.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Lake-Town_(30HDG63)",
+   "collInfo": "30HDG63",
+   "rarity": "FP",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Lake-Town",
+   "unique": false,
+   "subtypes": "Sanctuary",
+   "siteNumber": 6,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 3,
+   "arrowDirection": "Right",
+   "gameText": "River. Sanctuary. The twilight cost of the first Orc played at Lake-Town each turn is -2.",
+   "homeSites": [
+    "6"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S063.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Lake-Town",
+      "unique": false,
+      "subtypes": "Sanctuary",
+      "siteNumber": 6,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 3,
+      "arrowDirection": "Right",
+      "gameText": "River. Sanctuary. The twilight cost of the first Orc played at Lake-Town each turn is -2.",
+      "homeSites": [
+       "6"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S063.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S063.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_64",
+   "set": "30",
+   "number": 64,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S064.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Dale_(30HDG64)",
+   "collInfo": "30HDG64",
+   "rarity": "FP",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Dale",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 7,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 6,
+   "arrowDirection": "Right",
+   "gameText": "Mountain. Regroup: Spot your minion and 6 companions to make the fellowship move again this turn (if the move limit allows).",
+   "homeSites": [
+    "7"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S064.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Dale",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 7,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 6,
+      "arrowDirection": "Right",
+      "gameText": "Mountain. Regroup: Spot your minion and 6 companions to make the fellowship move again this turn (if the move limit allows).",
+      "homeSites": [
+       "7"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S064.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S064.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_65",
+   "set": "30",
+   "number": 65,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S065.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Ravenhill_(30HDG65)",
+   "collInfo": "30HDG65",
+   "rarity": "FP",
+   "culture": null,
+   "side": null,
+   "type": "Site",
+   "title": "Ravenhill",
+   "unique": false,
+   "subtypes": "Standard",
+   "siteNumber": 9,
+   "signet": null,
+   "block": "Hobbit",
+   "shadowNumber": 8,
+   "arrowDirection": "Right",
+   "gameText": "Mountain. Maneuver: Remove your minion from the game to play a minion from your discard pile. Its twilight cost is -2.",
+   "homeSites": [
+    "9"
+   ],
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S065.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Ravenhill",
+      "unique": false,
+      "subtypes": "Standard",
+      "siteNumber": 9,
+      "signet": "None",
+      "block": "Hobbit",
+      "shadowNumber": 8,
+      "arrowDirection": "Right",
+      "gameText": "Mountain. Maneuver: Remove your minion from the game to play a minion from your discard pile. Its twilight cost is -2.",
+      "homeSites": [
+       "9"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S065.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S065.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  },
+  {
+   "id": "30_66",
+   "set": "30",
+   "number": 66,
+   "kind": "card",
+   "source": "wiki",
+   "wikiId": "HDG-EN30S066.0",
+   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Smaug,_The_Golden_(30HDG66)",
+   "collInfo": "30HDG66",
+   "rarity": "S",
+   "culture": "Smaug",
+   "side": "Shadow",
+   "type": "Minion",
+   "title": "Smaug",
+   "subtitle": "The Golden",
+   "unique": true,
+   "subtypes": "Dragon",
+   "twilight": 16,
+   "strength": 17,
+   "vitality": 5,
+   "siteNumber": 7,
+   "signet": null,
+   "block": null,
+   "arrowDirection": null,
+   "gameText": "Damage +2. Fierce. Discard Smaug if not at a mountain. For each Dwarf, Man and Elf you spot, Smaug's twilight cost is -1. Regroup: Exert Smaug and discard another minion to discard a Free Peoples card (except a companion, Bard or a Ring).",
+   "versions": [
+    {
+     "wikiId": "HDG-EN30S066.0",
+     "revision": 0,
+     "issuer": null,
+     "releaseDate": null,
+     "batch": null,
+     "fields": {
+      "title": "Smaug",
+      "subtitle": "The Golden",
+      "unique": true,
+      "subtypes": "Dragon",
+      "twilight": 16,
+      "strength": 17,
+      "vitality": 5,
+      "siteNumber": 7,
+      "signet": "None",
+      "block": "None",
+      "arrowDirection": "None",
+      "gameText": "Damage +2. Fierce. Discard Smaug if not at a mountain. For each Dwarf, Man and Elf you spot, Smaug's twilight cost is -1. Regroup: Exert Smaug and discard another minion to discard a Free Peoples card (except a companion, Bard or a Ring)."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S066.0_card.jpg"
+     }
+    }
+   ],
+   "translations": [],
+   "images": {
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S066.0_card.jpg"
+   },
+   "reprints": [],
+   "alts": []
+  }
+ ]
+}

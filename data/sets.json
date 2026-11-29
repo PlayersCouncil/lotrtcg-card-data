@@ -240,6 +240,54 @@
   "file": "cards/19.json"
  },
  {
+  "set": "30",
+  "wikiSet": "30",
+  "name": "The Hobbit Draft Game: Main Deck",
+  "abbreviation": "HDG:MD",
+  "creator": "-Enola-",
+  "releaseDate": "2014-10-22",
+  "official": false,
+  "kind": "fan",
+  "cards": 66,
+  "file": "cards/30.json"
+ },
+ {
+  "set": "31",
+  "wikiSet": "31",
+  "name": "The Hobbit Draft Game: The Short Rest",
+  "abbreviation": "HDG:SR",
+  "creator": "-Enola-",
+  "releaseDate": "2014-10-22",
+  "official": false,
+  "kind": "fan",
+  "cards": 61,
+  "file": "cards/31.json"
+ },
+ {
+  "set": "32",
+  "wikiSet": "32",
+  "name": "The Hobbit Draft Game: The Clouds Burst",
+  "abbreviation": "HDG:CB",
+  "creator": "-Enola-",
+  "releaseDate": "2016-08-29",
+  "official": false,
+  "kind": "fan",
+  "cards": 67,
+  "file": "cards/32.json"
+ },
+ {
+  "set": "33",
+  "wikiSet": "33",
+  "name": "The Hobbit Draft Game: Fire and Water",
+  "abbreviation": "HDG:FW",
+  "creator": "-Enola-",
+  "releaseDate": null,
+  "official": false,
+  "kind": "fan",
+  "cards": 61,
+  "file": "cards/33.json"
+ },
+ {
   "set": "51",
   "wikiSet": null,
   "name": "The Fellowship of the Ring (PC errata)",

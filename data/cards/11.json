@@ -9867,7 +9867,20 @@
    "reprints": [
     "0_85"
    ],
-   "alts": []
+   "alts": [
+    {
+     "wikiId": "LOTR-EN00S085.0",
+     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Olog-Hai_Bestial_(0P85)",
+     "gempId": "0_85",
+     "subset": "F",
+     "collInfo": "0P85",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/00/LOTR-EN00S085.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/00/LOTR-EN00F085.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/00/LOTR-EN00S085.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "11_109",
