@@ -548,15 +548,13 @@
       "lore": "'Kili, grab my hand! Kili...'"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S010.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F010.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S010.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S010.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F010.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S010.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -565,7 +563,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Fili,_Brother_of_Kili_(30P10P)",
      "gempId": "30_10",
      "subset": "A",
-     "collInfo": "30P10"
+     "collInfo": "30P10",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A010.0_card.jpg"
+     }
     }
    ]
   },
@@ -682,15 +683,13 @@
       "lore": "He is a skilled fighter and expert archer, having been trained with weapons from an early age."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S012.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F012.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S012.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S012.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F012.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S012.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -699,7 +698,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Kili,_Brother_of_Fili_(30P12P)",
      "gempId": "30_12",
      "subset": "A",
-     "collInfo": "30P12"
+     "collInfo": "30P12",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A012.0_card.jpg"
+     }
     }
    ]
   },
@@ -796,15 +798,13 @@
       "lore": "'The most that can be said for the dwarves is this: they intended to pay Bilbo really handsomely for his services... but they would all have done their best to get him out of trouble, if he got into it...'"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S014.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F014.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S014.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S014.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F014.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S014.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -813,7 +813,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Noble_Intentions_(30P14P)",
      "gempId": "30_14",
      "subset": "A",
-     "collInfo": "30P14"
+     "collInfo": "30P14",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A014.0_card.jpg"
+     }
     }
    ]
   },
@@ -1092,15 +1095,13 @@
       "lore": "'We will seize this chance to take back Erebor.'"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S019.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F019.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S019.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S019.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F019.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S019.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -1109,7 +1110,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Thorin,_Oakenshield_(30P19P)",
      "gempId": "30_19",
      "subset": "A",
-     "collInfo": "30P19"
+     "collInfo": "30P19",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A019.0_card.jpg"
+     }
     }
    ]
   },
@@ -1220,15 +1224,13 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S021.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F021.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S021.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S021.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F021.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S021.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -1237,7 +1239,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Elrond,_Elven_Lord_(30P21P)",
      "gempId": "30_21",
      "subset": "A",
-     "collInfo": "30P21"
+     "collInfo": "30P21",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A021.0_card.jpg"
+     }
     }
    ]
   },
@@ -1296,15 +1301,13 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S022.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F022.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S022.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S022.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F022.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S022.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -1313,7 +1316,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Bard,_The_Bowman_(30P22P)",
      "gempId": "30_22",
      "subset": "A",
-     "collInfo": "30P22"
+     "collInfo": "30P22",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A022.0_card.jpg"
+     }
     }
    ]
   },
@@ -1410,15 +1416,13 @@
       "lore": "'Are we, are we at peace? Trolls have come down from the mountains, they are raiding villages...'"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S024.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F024.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S024.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S024.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F024.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S024.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -1427,7 +1431,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Dawn_Take_You_All!_(30P24P)",
      "gempId": "30_24",
      "subset": "A",
-     "collInfo": "30P24"
+     "collInfo": "30P24",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A024.0_card.jpg"
+     }
     }
    ]
   },
@@ -1774,15 +1781,13 @@
       "lore": "'Perhaps because I am afraid, and he gives me courage.'"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S030.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F030.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S030.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S030.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F030.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S030.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -1791,7 +1796,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/He_Gives_Me_Courage_(30P30P)",
      "gempId": "30_30",
      "subset": "A",
-     "collInfo": "30P30"
+     "collInfo": "30P30",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A030.0_card.jpg"
+     }
     }
    ]
   },
@@ -2000,15 +2008,13 @@
       "lore": "'Down, heedless of order, rushed all the dwarves of Dain to his help. Down too came many of the Lake-men, for Bard could not restrain them...'"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S034.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F034.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S034.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S034.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F034.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S034.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -2017,7 +2023,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Hatred_Rekindled_(30P34P)",
      "gempId": "30_34",
      "subset": "A",
-     "collInfo": "30P34"
+     "collInfo": "30P34",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A034.0_card.jpg"
+     }
     }
    ]
   },
@@ -2174,15 +2183,13 @@
       "lore": "'I'm sure the rain has got into the dry clothes.'"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S037.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F037.0_card.jpg"
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S037.0_card.jpg"
      }
     }
    ],
    "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S037.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30F037.0_card.jpg"
+    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30S037.0_card.jpg"
    },
    "reprints": [],
    "alts": [
@@ -2191,7 +2198,10 @@
      "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Not_at_Home_(30P37P)",
      "gempId": "30_37",
      "subset": "A",
-     "collInfo": "30P37"
+     "collInfo": "30P37",
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/30/HDG-EN30A037.0_card.jpg"
+     }
     }
    ]
   },

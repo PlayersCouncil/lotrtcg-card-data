@@ -1231,68 +1231,7 @@
   "LOTR-EN15S081.1"
  ],
  "revisionWithoutIssuer": [],
- "noImage": [
-  {
-   "gempId": "30_10",
-   "wikiId": "HDG-EN30A010.0",
-   "file": "HDG-EN30A010.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_12",
-   "wikiId": "HDG-EN30A012.0",
-   "file": "HDG-EN30A012.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_14",
-   "wikiId": "HDG-EN30A014.0",
-   "file": "HDG-EN30A014.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_19",
-   "wikiId": "HDG-EN30A019.0",
-   "file": "HDG-EN30A019.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_21",
-   "wikiId": "HDG-EN30A021.0",
-   "file": "HDG-EN30A021.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_22",
-   "wikiId": "HDG-EN30A022.0",
-   "file": "HDG-EN30A022.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_24",
-   "wikiId": "HDG-EN30A024.0",
-   "file": "HDG-EN30A024.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_30",
-   "wikiId": "HDG-EN30A030.0",
-   "file": "HDG-EN30A030.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_34",
-   "wikiId": "HDG-EN30A034.0",
-   "file": "HDG-EN30A034.0_card.jpg",
-   "what": "alt"
-  },
-  {
-   "gempId": "30_37",
-   "wikiId": "HDG-EN30A037.0",
-   "file": "HDG-EN30A037.0_card.jpg",
-   "what": "alt"
-  }
- ],
+ "noImage": [],
  "oddDataPage": [],
  "timeline": [],
  "unusableGempId": [],
@@ -1384,7 +1323,7 @@
   "textHygiene": 0,
   "decipherErrataWithoutDate": 3,
   "revisionWithoutIssuer": 0,
-  "noImage": 10,
+  "noImage": 0,
   "oddDataPage": 0,
   "timeline": 0,
   "unusableGempId": 0,
