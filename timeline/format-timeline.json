@@ -1,11 +1,11 @@
 {
- "schema": "format-timeline/2",
- "generatedAt": "2026-11-12T02:39:11",
+ "schema": "format-timeline/3",
+ "generatedAt": "2026-12-01T13:05:15",
  "generatedBy": "decipher-map ru_formats.py",
  "description": "RULINGS / FORMATS: the format timeline. Every event that changed what a deck could legally be (a set or card\nbecoming legal, an X-list or R-list change, a rotation, a rules change counted as a boundary), the official formats'\nspans, Gemp's best-fit format for each era, and the micro-formats: each official format cut at every boundary that\naffects it, named <Family>-<YYYY-MM> ('Standard-2004-07-13' when two start in one month).",
  "cardData": {
-  "contentHash": "7886fd2eeab60b5df871c209ecd70a70eaa4c70a18e6cc0aaa8198ecf514d425",
-  "builtAt": "2026-11-11T21:47:21Z"
+  "contentHash": "29a5ac0cbd7478128eadd125fb1080989d78ac9cc43497fcd3249b51cde9f191",
+  "builtAt": "2026-11-29T18:44:36Z"
  },
  "gempFormatsSource": {
   "repo": "PlayersCouncil/gemp-lotr",
@@ -108,6 +108,13 @@
    "kind": "errata",
    "cards": [
     {
+     "card": "1_235",
+     "title": "Úlairë Otsëa",
+     "set": "1",
+     "revision": 1,
+     "change": "Clarification in FAQ-EN_2001-11-20"
+    },
+    {
      "card": "1_3",
      "title": "Axe Strike",
      "set": "1",
@@ -129,9 +136,14 @@
      "change": "Errata in FAQ-EN_2001-11-20"
     }
    ],
-   "title": "Errata: Axe Strike, Ford of Bruinen, Far-seeing Eyes",
+   "title": "Errata: 4 cards",
    "detail": "Effective: the date of FAQ-EN_2001-11-20.",
    "sources": [
+    {
+     "url": "https://wiki.lotrtcgpc.net/wiki/File:FAQ-EN_2001-11-20.pdf",
+     "clause": "FAQ-EN_2001-11-20#card/1_235.1",
+     "quote": "Úlairë Otsëa: Shadow: Exert Úlairë Ostëa to make a {culture:wraith} minion fierce until the regroup phase."
+    },
     {
      "url": "https://wiki.lotrtcgpc.net/wiki/File:FAQ-EN_2001-11-20.pdf",
      "clause": "FAQ-EN_2001-11-20#card/1_3.1",
@@ -258,7 +270,7 @@
     {
      "url": "https://wiki.lotrtcgpc.net/wiki/DecipherArchive:decipher.com/lordoftherings/tournaments/The_Lord_of_the_Rings%E2%84%A2_TCG_Tournament_Legal_Cardlist/2002-02-12",
      "captured": "20020212070435",
-     "quote": "The Balrog, Durin's Bane: 3/1/02 or release of Mines of Moria Starter Decks (whichever comes first)",
+     "quote": "The Balrog, Durin's Bane: 3/1/02 or release of Mines of Moria Starter Decks (whichever comes first)",
      "archived": "https://web.archive.org/web/20020212070435/http://www.decipher.com:80/lordoftherings/tournaments/legalcardlist.html"
     }
    ],
@@ -8582,6 +8594,20 @@
      "Shadows rules (sites from set 11 on, no site numbers)"
     ]
    ],
+   "sitePaths": [
+    [
+     "2002-11-13",
+     "towers"
+    ],
+    [
+     "2003-11-12",
+     "king"
+    ],
+    [
+     "2004-11-10",
+     "shadows"
+    ]
+   ],
    "note": "Decipher first named Open on 2002-09-27 (\"The Two Towers to Add New Keywords, Gameplay Formats, and More!\"), as one of the formats that \"will also come into being with the release of The Two Towers\"; The Two Towers Deluxe Rulebook (2002-11-06) defines it (\"all cards, except Fellowship block sites\"). Playable from 2002-11-13, when The Two Towers became constructed-legal.",
    "reprintsKeepLegal": null,
    "drawn": [
@@ -8661,6 +8687,20 @@
      "Shadows rules"
     ]
    ],
+   "sitePaths": [
+    [
+     "2003-03-25",
+     "towers"
+    ],
+    [
+     "2003-11-12",
+     "king"
+    ],
+    [
+     "2004-11-10",
+     "shadows"
+    ]
+   ],
    "note": "DGMA's new tournament format; the Standard Format Exclusion List page is dated 3/25/03.",
    "reprintsKeepLegal": {
     "note": "From the 2005 rotation on: \"When a card is reprinted, all older versions of this card will also be legal\".",
@@ -8734,6 +8774,12 @@
      "Shadows rules"
     ]
    ],
+   "sitePaths": [
+    [
+     "2005-03-25",
+     "shadows"
+    ]
+   ],
    "note": "\"The new Expanded Format for the LOTR TCG constructed play will go live with Black Rider on March 25th, 2005.\"",
    "reprintsKeepLegal": null,
    "drawn": [
@@ -8780,6 +8826,12 @@
      "Fellowship sites"
     ]
    ],
+   "sitePaths": [
+    [
+     "2001-11-06",
+     "fellowship"
+    ]
+   ],
    "note": "Before The Two Towers there were no formats: every legal card was a Fellowship block card, so the era is shown as Fellowship block (across all three columns), a name it got only with the formats announced on 2002-09-27.",
    "source": null,
    "reprintsKeepLegal": null,
@@ -8822,6 +8874,12 @@
      "Towers sites"
     ]
    ],
+   "sitePaths": [
+    [
+     "2002-11-13",
+     "towers"
+    ]
+   ],
    "note": null,
    "source": null,
    "reprintsKeepLegal": null,
@@ -8862,6 +8920,12 @@
      "King sites"
     ]
    ],
+   "sitePaths": [
+    [
+     "2003-11-12",
+     "king"
+    ]
+   ],
    "note": "Comprehensive Rules 3.0 (2004-05) gives King block as sets 7, 8 and 10 (CR 2.0's \"7, 8, and 9\" was the plan before Reflections).",
    "source": null,
    "reprintsKeepLegal": null,
@@ -8900,6 +8964,12 @@
     [
      "2004-11-10",
      "Shadows rules"
+    ]
+   ],
+   "sitePaths": [
+    [
+     "2004-11-10",
+     "shadows"
     ]
    ],
    "note": "Comprehensive Rules 4.0 (2004-10) adds War of the Ring block (sets 11, 12 and 13).",
@@ -8944,6 +9014,12 @@
     [
      "2006-06-16",
      "Shadows rules"
+    ]
+   ],
+   "sitePaths": [
+    [
+     "2006-06-16",
+     "shadows"
     ]
    ],
    "note": "The Hunters, Rise of Saruman and Treachery & Deceit (Gemp's hunter_block: 15, 17, 18; The Wraith Collection and Age's End are outside it). Decipher names the block (\"the first set in the Hunters block\", fanHQ article 928, 2006-05) and the online game ran Hunters Block games, but no rules document lists it among the formats, so its set list is Gemp's. No block followed, so it has no end.",
@@ -8991,6 +9067,12 @@
     [
      "2021-03-28",
      "Fellowship sites"
+    ]
+   ],
+   "sitePaths": [
+    [
+     "2021-03-28",
+     "fellowship"
     ]
    ],
    "note": "Fellowship block with the PC errata, no X- or R-lists, and the Ring-bearer able to cancel skirmishes (PC CRD 2021-03-28). Set V1 from its beta (2021-12-18).",
@@ -9047,6 +9129,16 @@
     [
      "2024-04-20",
      "Multipath: any Movie-era site path, one per deck, shown by a Map card"
+    ]
+   ],
+   "sitePaths": [
+    [
+     "2021-03-28",
+     "king"
+    ],
+    [
+     "2024-04-20",
+     "multipath"
     ]
    ],
    "note": "Movie block (sets 1-10) with the PC errata, King block sites, and the Decipher X-list except the PC-errata'd cards (PC CRD 2021-03-28). The X-list empties as the PC errata come out (pc_lists). Sets V1-V3 as each became legal.",
@@ -9110,6 +9202,12 @@
     [
      "2021-03-28",
      "Shadows rules"
+    ]
+   ],
+   "sitePaths": [
+    [
+     "2021-03-28",
+     "shadows"
     ]
    ],
    "note": "Every Decipher set with the PC errata, Shadows sites, and the Decipher X- and R-lists except the PC-errata'd cards (PC CRD 2021-03-28). The lists empty as the PC errata come out (pc_lists).",
@@ -9634,6 +9732,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites (no Fellowship block sites)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -9679,6 +9778,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -9705,7 +9808,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 15,
+   "decipherErrata": 16,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -10090,6 +10193,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites (no Fellowship block sites)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -10135,6 +10239,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -10161,7 +10269,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 15,
+   "decipherErrata": 16,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -10545,6 +10653,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites (no Fellowship block sites)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -10590,6 +10699,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -10624,7 +10737,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 17,
+   "decipherErrata": 18,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -10978,6 +11091,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites (no Fellowship block sites)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -11023,6 +11137,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -11061,7 +11179,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 18,
+   "decipherErrata": 19,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -11401,6 +11519,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites (no Fellowship block sites)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -11446,6 +11565,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -11488,7 +11611,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -11856,6 +11979,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites (no Fellowship block sites)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -11898,6 +12022,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -11951,7 +12079,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 21,
+   "decipherErrata": 22,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -12290,6 +12418,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -12332,6 +12461,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -12393,7 +12526,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 23,
+   "decipherErrata": 24,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -12957,6 +13090,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -12999,6 +13133,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -13064,7 +13202,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 24,
+   "decipherErrata": 25,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -13618,6 +13756,7 @@
    ],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -13660,6 +13799,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -13725,7 +13868,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 24,
+   "decipherErrata": 25,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -14287,6 +14430,7 @@
    ],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -14329,6 +14473,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -14414,7 +14562,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 29,
+   "decipherErrata": 30,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -14901,6 +15049,7 @@
    ],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -14943,6 +15092,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -15044,7 +15197,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 33,
+   "decipherErrata": 34,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -15472,6 +15625,7 @@
    ],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -15514,6 +15668,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -15619,7 +15777,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 34,
+   "decipherErrata": 35,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -16091,6 +16249,7 @@
    ],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -16137,6 +16296,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -16274,7 +16437,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -16613,6 +16776,7 @@
    ],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -16659,6 +16823,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -16796,7 +16964,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -17123,6 +17291,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -17169,6 +17338,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -17306,7 +17479,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -17678,6 +17851,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -17724,6 +17898,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -17865,7 +18043,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -18243,6 +18421,7 @@
    ],
    "lists": {},
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -18289,6 +18468,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -18430,7 +18613,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -18884,6 +19067,7 @@
    ],
    "lists": {},
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -18930,6 +19114,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -19071,7 +19259,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -19750,6 +19938,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -19796,6 +19985,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -19937,7 +20130,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -20602,6 +20795,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -20648,6 +20842,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -20789,7 +20987,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -21454,6 +21652,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -21500,6 +21699,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -21641,7 +21844,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -22238,6 +22441,21 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -22306,6 +22524,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -22352,6 +22571,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -22493,7 +22716,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -23088,6 +23311,21 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -23157,6 +23395,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -23203,6 +23442,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -23344,7 +23587,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -23481,8 +23724,38 @@
      }
     },
     {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_46",
      "title": "Nice Fish",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -23563,6 +23836,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -23609,6 +23883,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -23754,7 +24032,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -23889,6 +24167,36 @@
       "list": "rlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -23959,6 +24267,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -24005,6 +24314,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -24150,7 +24463,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -24284,6 +24597,36 @@
       "list": "rlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -24355,6 +24698,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -24401,6 +24745,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -24546,7 +24894,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -24678,6 +25026,36 @@
       "legal": true,
       "list": "rlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -24811,6 +25189,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -24857,6 +25236,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -25002,7 +25385,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -25133,6 +25516,36 @@
       "legal": true,
       "list": "rlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -25507,6 +25920,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -25553,6 +25967,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -25698,7 +26116,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -25827,6 +26245,36 @@
       "legal": true,
       "list": "rlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -26201,6 +26649,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -26247,6 +26696,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -26424,7 +26877,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 53,
+   "decipherErrata": 54,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -26553,6 +27006,36 @@
       "legal": true,
       "list": "rlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -26810,6 +27293,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -26856,6 +27340,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -27081,7 +27569,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -27180,6 +27668,36 @@
       "legal": true,
       "list": null,
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     }
    ],
@@ -27258,6 +27776,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -27320,6 +27839,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -27545,7 +28068,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -27644,6 +28167,36 @@
       "legal": true,
       "list": null,
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     }
    ],
@@ -27720,6 +28273,7 @@
     }
    },
    "sites": "Shadows rules (sites from set 11 on, no site numbers)",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -27787,6 +28341,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -28012,7 +28570,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -28112,6 +28670,36 @@
       "list": null,
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -28161,6 +28749,7 @@
     }
    },
    "sites": "Towers sites (as open)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -28206,6 +28795,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -28232,7 +28825,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 15,
+   "decipherErrata": 16,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -28413,6 +29006,7 @@
     }
    },
    "sites": "Towers sites (as open)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -28458,6 +29052,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -28492,7 +29090,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 17,
+   "decipherErrata": 18,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -28643,6 +29241,7 @@
     }
    },
    "sites": "Towers sites (as open)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -28688,6 +29287,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -28726,7 +29329,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 18,
+   "decipherErrata": 19,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -28863,6 +29466,7 @@
     }
    },
    "sites": "Towers sites (as open)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -28908,6 +29512,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -28950,7 +29558,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -29115,6 +29723,7 @@
     }
    },
    "sites": "Towers sites (as open)",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -29157,6 +29766,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -29210,7 +29823,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 21,
+   "decipherErrata": 22,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -29346,6 +29959,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -29388,6 +30002,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -29449,7 +30067,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 23,
+   "decipherErrata": 24,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -29840,6 +30458,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -29882,6 +30501,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -29947,7 +30570,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 24,
+   "decipherErrata": 25,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -30328,6 +30951,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -30370,6 +30994,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -30435,7 +31063,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 24,
+   "decipherErrata": 25,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -30887,6 +31515,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -30929,6 +31558,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -30994,7 +31627,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 24,
+   "decipherErrata": 25,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -31371,6 +32004,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -31413,6 +32047,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -31498,7 +32136,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 29,
+   "decipherErrata": 30,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -31800,6 +32438,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -31842,6 +32481,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -31943,7 +32586,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 33,
+   "decipherErrata": 34,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -32186,6 +32829,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -32228,6 +32872,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -32333,7 +32981,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 34,
+   "decipherErrata": 35,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -32620,6 +33268,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -32666,6 +33315,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -32803,7 +33456,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -32957,6 +33610,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -33003,6 +33657,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -33140,7 +33798,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -33284,6 +33942,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -33330,6 +33989,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -33467,7 +34130,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -33584,6 +34247,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -33630,6 +34294,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -33767,7 +34435,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -33834,6 +34502,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -33880,6 +34549,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -34017,7 +34690,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -34131,6 +34804,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -34177,6 +34851,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -34314,7 +34992,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 43,
+   "decipherErrata": 44,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -34413,6 +35091,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -34459,6 +35138,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -34600,7 +35283,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -34685,6 +35368,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -34731,6 +35415,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -34872,7 +35560,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -34962,6 +35650,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -35008,6 +35697,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -35149,7 +35842,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -35326,6 +36019,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -35372,6 +36066,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -35513,7 +36211,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -35935,6 +36633,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -35981,6 +36680,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -36122,7 +36825,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -36513,6 +37216,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -36796,6 +37500,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -37009,6 +37714,21 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -37079,6 +37799,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -37290,6 +38011,21 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -37361,6 +38097,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -37587,6 +38324,21 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -37657,6 +38409,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -37892,6 +38645,21 @@
      }
     },
     {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_46",
      "title": "Nice Fish",
      "change": "text",
@@ -37919,6 +38687,21 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     }
    ],
@@ -37989,6 +38772,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -38228,6 +39012,21 @@
      }
     },
     {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_64",
      "title": "Madril",
      "change": "list",
@@ -38240,6 +39039,21 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     }
    ],
@@ -38311,6 +39125,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -38549,6 +39364,21 @@
      }
     },
     {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_64",
      "title": "Madril",
      "change": "list",
@@ -38561,6 +39391,21 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     }
    ],
@@ -38630,6 +39475,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -38865,6 +39711,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     }
    ],
@@ -38935,6 +39811,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -39169,6 +40046,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -39300,6 +40207,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -39533,6 +40441,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -39905,6 +40843,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -40136,6 +41075,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -40510,6 +41479,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -40758,6 +41728,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -41014,6 +42014,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -41281,6 +42282,36 @@
       "list": null,
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -41357,6 +42388,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -41640,6 +42672,36 @@
       "list": null,
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -41714,6 +42776,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -42002,6 +43065,36 @@
       "list": null,
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -42058,6 +43151,7 @@
    ],
    "lists": {},
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -42104,6 +43198,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -42245,7 +43343,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -42959,6 +44057,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -43005,6 +44104,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -43146,7 +44249,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -43380,6 +44483,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -43426,6 +44530,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -43567,7 +44675,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -43699,6 +44807,21 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -43801,6 +44924,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -43847,6 +44971,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -43988,7 +45116,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -44118,6 +45246,21 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -44221,6 +45364,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -44267,6 +45411,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -44408,7 +45556,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -44545,8 +45693,38 @@
      }
     },
     {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_46",
      "title": "Nice Fish",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -44661,6 +45839,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -44707,6 +45886,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -44852,7 +46035,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -44987,6 +46170,36 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -45091,6 +46304,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -45137,6 +46351,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -45282,7 +46500,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -45416,6 +46634,36 @@
       "list": "xlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -45521,6 +46769,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -45567,6 +46816,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -45712,7 +46965,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -45844,6 +47097,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -46011,6 +47294,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -46057,6 +47341,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -46202,7 +47490,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -46333,6 +47621,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -46741,6 +48059,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -46787,6 +48106,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -46932,7 +48255,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 45,
+   "decipherErrata": 46,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -47061,6 +48384,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -47469,6 +48822,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -47515,6 +48869,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -47692,7 +49050,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 53,
+   "decipherErrata": 54,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -47821,6 +49179,36 @@
       "legal": true,
       "list": "xlist",
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -48112,6 +49500,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -48158,6 +49547,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -48383,7 +49776,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -48482,6 +49875,36 @@
       "legal": true,
       "list": null,
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     }
    ],
@@ -48594,6 +50017,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -48656,6 +50080,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -48881,7 +50309,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -48980,6 +50408,36 @@
       "legal": true,
       "list": null,
       "revision": 0
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     }
    ],
@@ -49090,6 +50548,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -49157,6 +50616,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -49382,7 +50845,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -49482,6 +50945,36 @@
       "list": null,
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -49504,6 +50997,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": false,
     "rule-of-4": false,
@@ -49679,6 +51173,21 @@
      }
     },
     {
+     "card": "1_235",
+     "title": "Úlairë Otsëa",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "1_263",
      "title": "Orc Banner",
      "change": "text",
@@ -49810,6 +51319,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": false,
@@ -49827,13 +51337,17 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_338",
       "revision": 1
      }
     ],
     "pc": []
    },
-   "decipherErrata": 3,
+   "decipherErrata": 4,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -50083,6 +51597,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": false,
@@ -50104,13 +51619,17 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_338",
       "revision": 1
      }
     ],
     "pc": []
    },
-   "decipherErrata": 4,
+   "decipherErrata": 5,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -50360,6 +51879,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": false,
@@ -50385,13 +51905,17 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_338",
       "revision": 1
      }
     ],
     "pc": []
    },
-   "decipherErrata": 5,
+   "decipherErrata": 6,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -50631,6 +52155,7 @@
    ],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": false,
@@ -50656,13 +52181,17 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_338",
       "revision": 1
      }
     ],
     "pc": []
    },
-   "decipherErrata": 5,
+   "decipherErrata": 6,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -50897,6 +52426,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": false,
@@ -50922,13 +52452,17 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_338",
       "revision": 1
      }
     ],
     "pc": []
    },
-   "decipherErrata": 5,
+   "decipherErrata": 6,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -51164,6 +52698,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -51193,13 +52728,17 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_338",
       "revision": 1
      }
     ],
     "pc": []
    },
-   "decipherErrata": 6,
+   "decipherErrata": 7,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -51414,6 +52953,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -51447,6 +52987,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -51457,7 +53001,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 8,
+   "decipherErrata": 9,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -51643,6 +53187,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -51676,6 +53221,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -51690,7 +53239,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 9,
+   "decipherErrata": 10,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -51889,6 +53438,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -51934,6 +53484,10 @@
       "revision": 1
      },
      {
+      "card": "1_235",
+      "revision": 1
+     },
+     {
       "card": "1_318",
       "revision": 1
      },
@@ -51960,7 +53514,7 @@
     ],
     "pc": []
    },
-   "decipherErrata": 15,
+   "decipherErrata": 16,
    "pcErrata": null,
    "aliases": [],
    "base": {
@@ -52052,6 +53606,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -52158,6 +53713,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -52263,6 +53819,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -52347,6 +53904,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -52421,6 +53979,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -52527,6 +54086,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Towers sites",
+   "sitePath": "towers",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -52609,6 +54169,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -52858,6 +54419,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -53101,6 +54663,7 @@
    ],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -53343,6 +54906,7 @@
    ],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -53530,6 +55094,7 @@
    ],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -53707,6 +55272,7 @@
    ],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -53916,6 +55482,7 @@
    ],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54048,6 +55615,7 @@
    ],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54181,6 +55749,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54329,6 +55898,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "King sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54465,6 +56035,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54551,6 +56122,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54638,6 +56210,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54725,6 +56298,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54775,6 +56349,21 @@
       "list": "rlist",
       "revision": 0
      }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
     }
    ],
    "ruleDelta": {}
@@ -54809,6 +56398,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54836,6 +56426,21 @@
     {
      "card": "15_46",
      "title": "Nice Fish",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -54880,6 +56485,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54908,7 +56514,23 @@
      "18"
     ]
    },
-   "delta": [],
+   "delta": [
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    }
+   ],
    "ruleDelta": {}
   },
   {
@@ -54941,6 +56563,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -54969,6 +56592,21 @@
     ]
    },
    "delta": [
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
     {
      "card": "17_15",
      "title": "A New Light",
@@ -55063,6 +56701,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -55089,6 +56728,21 @@
     "extraSets": []
    },
    "delta": [
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
     {
      "card": "17_15",
      "title": "A New Light",
@@ -55423,6 +57077,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -55481,6 +57136,21 @@
     "extraSets": []
    },
    "delta": [
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
     {
      "card": "18_8",
      "title": "Elven Armaments",
@@ -55698,6 +57368,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -55799,11 +57470,27 @@
    "base": {
     "gemp": "hunter_block",
     "name": "Hunters Block",
-    "fit": "exact",
+    "fit": "close",
     "basis": "rule",
     "extraSets": []
    },
-   "delta": [],
+   "delta": [
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    }
+   ],
    "ruleDelta": {}
   },
   {
@@ -55841,6 +57528,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -55958,11 +57646,27 @@
    "base": {
     "gemp": "hunter_block",
     "name": "Hunters Block",
-    "fit": "exact",
+    "fit": "close",
     "basis": "rule",
     "extraSets": []
    },
-   "delta": [],
+   "delta": [
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    }
+   ],
    "ruleDelta": {}
   },
   {
@@ -55998,6 +57702,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -56120,11 +57825,27 @@
    "base": {
     "gemp": "hunter_block",
     "name": "Hunters Block",
-    "fit": "exact",
+    "fit": "close",
     "basis": "rule",
     "extraSets": []
    },
-   "delta": [],
+   "delta": [
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    }
+   ],
    "ruleDelta": {}
   },
   {
@@ -56147,6 +57868,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -56193,6 +57915,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -56323,7 +58049,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 22,
    "aliases": [],
    "base": {
@@ -57748,6 +59474,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -58120,6 +59861,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -58166,6 +59908,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -58304,7 +60050,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 24,
    "aliases": [],
    "base": {
@@ -59729,6 +61475,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -60101,6 +61862,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -60147,6 +61909,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -60289,7 +62055,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 25,
    "aliases": [],
    "base": {
@@ -61699,6 +63465,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -62073,6 +63854,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -62119,6 +63901,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -62301,7 +64087,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 35,
    "aliases": [],
    "base": {
@@ -63574,6 +65360,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -63945,7 +65746,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -64232,6 +66033,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -64278,6 +66080,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -64460,7 +66266,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 35,
    "aliases": [],
    "base": {
@@ -65703,6 +67509,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -66074,7 +67895,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -66361,6 +68182,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -66407,6 +68229,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -66745,7 +68571,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 74,
    "aliases": [],
    "base": {
@@ -67568,6 +69394,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -67804,7 +69645,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -68091,6 +69932,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -68137,6 +69979,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -68475,7 +70321,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 74,
    "aliases": [],
    "base": {
@@ -69298,6 +71144,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -69534,7 +71395,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -69816,6 +71677,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -69862,6 +71724,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -70208,7 +72074,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 76,
    "aliases": [],
    "base": {
@@ -71001,6 +72867,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -71222,7 +73103,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -71504,6 +73385,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -71550,6 +73432,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -71984,7 +73870,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 98,
    "aliases": [],
    "base": {
@@ -72642,6 +74528,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_50",
      "title": "Can You Protect Me From Yourself?",
      "change": "text",
@@ -72848,7 +74749,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -73040,6 +74941,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -73086,6 +74988,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -73528,7 +75434,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 100,
    "aliases": [],
    "base": {
@@ -74156,6 +76062,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_50",
      "title": "Can You Protect Me From Yourself?",
      "change": "text",
@@ -74347,7 +76268,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -74539,6 +76460,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -74585,6 +76507,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -75107,7 +77033,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 120,
    "aliases": [],
    "base": {
@@ -75585,6 +77511,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_53",
      "title": "Hate and Anger",
      "change": "text",
@@ -75731,7 +77672,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -75818,6 +77759,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -75864,6 +77806,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -76402,7 +78348,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 124,
    "aliases": [],
    "base": {
@@ -76805,6 +78751,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_53",
      "title": "Hate and Anger",
      "change": "text",
@@ -76936,7 +78897,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -77008,6 +78969,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -77054,6 +79016,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -77596,7 +79562,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 125,
    "aliases": [],
    "base": {
@@ -77969,6 +79935,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_53",
      "title": "Hate and Anger",
      "change": "text",
@@ -78085,7 +80066,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -78157,6 +80138,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -78203,6 +80185,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -78809,7 +80795,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 141,
    "aliases": [],
    "base": {
@@ -78972,6 +80958,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_53",
      "title": "Hate and Anger",
      "change": "text",
@@ -79045,6 +81046,21 @@
       "list": null,
       "revision": 2
      }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
+     }
     }
    ],
    "ruleDelta": {}
@@ -79070,6 +81086,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -79116,6 +81133,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -79770,7 +81791,7 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 153,
    "aliases": [],
    "base": {
@@ -79798,8 +81819,38 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_66",
      "title": "Orthanc Berserker",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
+     }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
      "change": "text",
      "micro": {
       "legal": true,
@@ -79836,6 +81887,7 @@
    "extraCards": [],
    "lists": {},
    "sites": "Fellowship sites",
+   "sitePath": "fellowship",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -79882,6 +81934,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -80536,18 +82592,49 @@
      }
     ]
    },
-   "decipherErrata": 19,
+   "decipherErrata": 20,
    "pcErrata": 153,
    "aliases": [],
    "base": {
     "gemp": "pc_fotr_block",
     "name": "Fellowship Block (PC)",
-    "fit": "exact",
+    "fit": "close",
     "basis": "override",
     "extraSets": [],
     "note": "A PC format: its PC hall format, whatever the extra sets."
    },
-   "delta": [],
+   "delta": [
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
+     }
+    }
+   ],
    "ruleDelta": {}
   },
   {
@@ -80592,6 +82679,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -80640,6 +82728,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -80870,7 +82962,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 22,
    "aliases": [],
    "base": {
@@ -82293,6 +84385,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -84052,6 +86159,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -84100,6 +86208,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -84338,7 +86450,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 24,
    "aliases": [],
    "base": {
@@ -85755,6 +87867,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -87509,6 +89636,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -87557,6 +89685,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -87835,7 +89967,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 34,
    "aliases": [],
    "base": {
@@ -89252,6 +91384,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -90884,6 +93031,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -90932,6 +93080,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -91214,7 +93366,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 35,
    "aliases": [],
    "base": {
@@ -92613,6 +94765,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -94247,6 +96414,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -94295,6 +96463,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -94641,7 +96813,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 51,
    "aliases": [],
    "base": {
@@ -95904,6 +98076,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -97473,7 +99660,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -97777,6 +99964,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -97825,6 +100013,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -98183,7 +100375,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 54,
    "aliases": [],
    "base": {
@@ -99446,6 +101638,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -101000,7 +103207,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -101304,6 +103511,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -101352,6 +103560,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -101710,7 +103922,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 54,
    "aliases": [],
    "base": {
@@ -102943,6 +105155,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -104482,7 +106709,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -104786,6 +107013,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -104834,6 +107062,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -105384,7 +107616,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 102,
    "aliases": [],
    "base": {
@@ -106197,6 +108429,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -107481,7 +109728,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -107785,6 +110032,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -107833,6 +110081,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -108383,7 +110635,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 102,
    "aliases": [],
    "base": {
@@ -109196,6 +111448,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -110480,7 +112747,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -110780,6 +113047,7 @@
     }
    },
    "sites": "King block sites",
+   "sitePath": "king",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -110828,6 +113096,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -111414,7 +113686,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 111,
    "aliases": [],
    "base": {
@@ -112197,6 +114469,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -113331,7 +115618,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -113631,6 +115918,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -113679,6 +115967,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -114265,7 +116557,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 111,
    "aliases": [],
    "base": {
@@ -115048,6 +117340,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -116182,7 +118489,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -116477,6 +118784,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -116525,6 +118833,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -117231,7 +119543,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 141,
    "aliases": [],
    "base": {
@@ -117879,6 +120191,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -118863,7 +121190,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -119068,6 +121395,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -119116,6 +121444,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -119830,7 +122162,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 143,
    "aliases": [],
    "base": {
@@ -120448,6 +122780,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -121417,7 +123764,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -121624,6 +123971,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -121672,6 +124020,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -122578,7 +124930,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 191,
    "aliases": [],
    "base": {
@@ -123045,6 +125397,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -123534,7 +125901,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -123695,6 +126062,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -123743,6 +126111,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -124673,7 +127045,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 197,
    "aliases": [],
    "base": {
@@ -125065,6 +127437,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -125539,7 +127926,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -125670,6 +128057,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -125718,6 +128106,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -126656,7 +129048,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 199,
    "aliases": [],
    "base": {
@@ -127018,6 +129410,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -127462,7 +129869,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -127565,6 +129972,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -127613,6 +130021,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -128663,7 +131075,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 227,
    "aliases": [],
    "base": {
@@ -128823,6 +131235,21 @@
       "legal": true,
       "list": null,
       "revision": 3
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -128988,6 +131415,21 @@
       "legal": true,
       "list": null,
       "revision": 1
+     }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
      }
     },
     {
@@ -129644,6 +132086,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -129692,6 +132135,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -130962,7 +133409,7 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 282,
    "aliases": [],
    "base": {
@@ -130987,6 +133434,21 @@
       "legal": true,
       "list": null,
       "revision": 2
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -131017,6 +133479,21 @@
       "legal": true,
       "list": null,
       "revision": 1
+     }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
      }
     },
     {
@@ -131133,6 +133610,7 @@
     }
    },
    "sites": "Multipath: any Movie-era site path, one per deck, shown by a Map card",
+   "sitePath": "multipath",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -131181,6 +133659,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -132467,18 +134949,49 @@
      }
     ]
    },
-   "decipherErrata": 44,
+   "decipherErrata": 45,
    "pcErrata": 286,
    "aliases": [],
    "base": {
     "gemp": "pc_movie",
     "name": "Movie Block (PC)",
-    "fit": "exact",
+    "fit": "close",
     "basis": "override",
     "extraSets": [],
     "note": "A PC format: its PC hall format, whatever the extra sets."
    },
-   "delta": [],
+   "delta": [
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
+     }
+    }
+   ],
    "ruleDelta": {}
   },
   {
@@ -132566,6 +135079,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -132613,6 +135127,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -132927,7 +135445,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 22,
    "aliases": [],
    "base": {
@@ -134454,6 +136972,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -136302,8 +138835,53 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "13_188",
      "title": "Courtyard Parapet",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
      "change": "text",
      "micro": {
       "legal": true,
@@ -136389,6 +138967,21 @@
       "legal": true,
       "list": null,
       "revision": 2
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -136917,6 +139510,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -136964,6 +139558,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -137286,7 +139884,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 24,
    "aliases": [],
    "base": {
@@ -138807,6 +141405,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -140655,8 +143268,53 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "13_188",
      "title": "Courtyard Parapet",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
      "change": "text",
      "micro": {
       "legal": true,
@@ -140742,6 +143400,21 @@
       "legal": true,
       "list": null,
       "revision": 2
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -141258,6 +143931,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -141305,6 +143979,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -141691,7 +144369,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 40,
    "aliases": [],
    "base": {
@@ -143212,6 +145890,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -144862,6 +147555,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -144934,6 +147672,21 @@
       "legal": true,
       "list": null,
       "revision": 2
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -145448,6 +148201,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -145495,6 +148249,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -145885,7 +148643,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 41,
    "aliases": [],
    "base": {
@@ -147388,6 +150146,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -149038,6 +151811,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -149110,6 +151928,21 @@
       "legal": true,
       "list": null,
       "revision": 2
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -149626,6 +152459,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -149673,6 +152507,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -150163,7 +153001,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 66,
    "aliases": [],
    "base": {
@@ -151517,6 +154355,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -153135,6 +155988,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -153177,6 +156075,21 @@
       "legal": true,
       "list": null,
       "revision": 2
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -153536,7 +156449,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -153872,6 +156785,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -153919,6 +156833,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -154421,7 +157339,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 69,
    "aliases": [],
    "base": {
@@ -155775,6 +158693,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -157378,6 +160311,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -157420,6 +160398,21 @@
       "legal": true,
       "list": null,
       "revision": 2
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
      }
     },
     {
@@ -157779,7 +160772,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -158115,6 +161108,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -158162,6 +161156,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -158668,7 +161666,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 70,
    "aliases": [],
    "base": {
@@ -159992,6 +162990,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -161580,6 +164593,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -161597,6 +164655,21 @@
     {
      "card": "15_17",
      "title": "Haldir",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -161951,7 +165024,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -162289,6 +165362,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -162336,6 +165410,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -163114,7 +166192,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 138,
    "aliases": [],
    "base": {
@@ -164017,6 +167095,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -165320,6 +168413,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -165337,6 +168475,21 @@
     {
      "card": "15_17",
      "title": "Haldir",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -165436,7 +168589,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -165773,6 +168926,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -165820,6 +168974,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -166598,7 +169756,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 138,
    "aliases": [],
    "base": {
@@ -167501,6 +170659,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -168804,6 +171977,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -168821,6 +172039,21 @@
     {
      "card": "15_17",
      "title": "Haldir",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -168920,7 +172153,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -169252,6 +172485,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -169299,6 +172533,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -170113,7 +173351,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 147,
    "aliases": [],
    "base": {
@@ -170999,6 +174237,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_41",
      "title": "Gondor Bowmen",
      "change": "text",
@@ -172139,6 +175392,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -172156,6 +175454,21 @@
     {
      "card": "15_17",
      "title": "Haldir",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -172255,7 +175568,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -172587,6 +175900,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -172634,6 +175948,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -173572,7 +176890,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 178,
    "aliases": [],
    "base": {
@@ -174310,6 +177628,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -175298,6 +178631,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -175315,6 +178693,21 @@
     {
      "card": "15_17",
      "title": "Haldir",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -175414,7 +178807,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -175656,6 +179049,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -175703,6 +179097,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -176649,7 +180047,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 180,
    "aliases": [],
    "base": {
@@ -177357,6 +180755,21 @@
     {
      "card": "3_30",
      "title": "Deep in Thought",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
      "change": "text",
      "micro": {
       "legal": true,
@@ -178330,6 +181743,51 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "15_14",
      "title": "Elven Warrior",
      "change": "text",
@@ -178347,6 +181805,21 @@
     {
      "card": "15_17",
      "title": "Haldir",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
      "change": "text",
      "micro": {
       "legal": true,
@@ -178446,7 +181919,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -178690,6 +182163,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -178737,6 +182211,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -179903,7 +183381,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 235,
    "aliases": [],
    "base": {
@@ -180473,6 +183951,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_53",
      "title": "Hate and Anger",
      "change": "text",
@@ -180923,6 +184416,66 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "17_24",
      "title": "Shadowfax",
      "change": "text",
@@ -180964,7 +184517,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -181162,6 +184715,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -181209,6 +184763,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -182399,7 +185957,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 241,
    "aliases": [],
    "base": {
@@ -182894,6 +186452,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_53",
      "title": "Hate and Anger",
      "change": "text",
@@ -183329,6 +186902,66 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "101_1",
      "title": "Hospitality of the Dwarves",
      "change": "text",
@@ -183355,7 +186988,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -183523,6 +187156,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -183570,6 +187204,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -184768,7 +188406,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 243,
    "aliases": [],
    "base": {
@@ -185233,6 +188871,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_53",
      "title": "Hate and Anger",
      "change": "text",
@@ -185638,6 +189291,66 @@
      }
     },
     {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "101_1",
      "title": "Hospitality of the Dwarves",
      "change": "text",
@@ -185664,7 +189377,7 @@
      "base": {
       "legal": true,
       "list": null,
-      "revision": 1
+      "revision": 2
      }
     },
     {
@@ -185804,6 +189517,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -185851,6 +189565,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -187161,7 +190879,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 271,
    "aliases": [],
    "base": {
@@ -187414,6 +191132,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_53",
      "title": "Hate and Anger",
      "change": "text",
@@ -187576,6 +191309,81 @@
       "legal": true,
       "list": null,
       "revision": 1
+     }
+    },
+    {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
      }
     },
     {
@@ -188269,6 +192077,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -188316,6 +192125,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -189846,7 +193659,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 326,
    "aliases": [],
    "base": {
@@ -189964,6 +193777,21 @@
      }
     },
     {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
      "card": "3_66",
      "title": "Orthanc Berserker",
      "change": "text",
@@ -189991,6 +193819,81 @@
       "legal": true,
       "list": null,
       "revision": 1
+     }
+    },
+    {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
      }
     },
     {
@@ -190144,6 +194047,7 @@
     }
    },
    "sites": "Shadows rules",
+   "sitePath": "shadows",
    "rules": {
     "sites-always-active": true,
     "rule-of-4": true,
@@ -190191,6 +194095,10 @@
      },
      {
       "card": "1_211",
+      "revision": 1
+     },
+     {
+      "card": "1_235",
       "revision": 1
      },
      {
@@ -191737,7 +195645,7 @@
      }
     ]
    },
-   "decipherErrata": 65,
+   "decipherErrata": 66,
    "pcErrata": 330,
    "aliases": [],
    "base": {
@@ -191838,6 +195746,96 @@
       "list": null,
       "revision": 0
      }
+    },
+    {
+     "card": "3_31",
+     "title": "Depart Silently",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_102",
+     "title": "Worn Battleaxe",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_135",
+     "title": "Rider’s Bow",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "13_190",
+     "title": "Doors of Durin",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "15_81",
+     "title": "Grieving the Fallen",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 0
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     }
+    },
+    {
+     "card": "101_3",
+     "title": "Gimli",
+     "change": "text",
+     "micro": {
+      "legal": true,
+      "list": null,
+      "revision": 1
+     },
+     "base": {
+      "legal": true,
+      "list": null,
+      "revision": 2
+     }
     }
    ],
    "ruleDelta": {}
@@ -191865,6 +195863,55 @@
    "family": "PC-Movie"
   }
  ],
+ "sitePaths": {
+  "fellowship": {
+   "name": "Fellowship block sites",
+   "block": "Fellowship",
+   "allows": [
+    "fellowship"
+   ],
+   "limitedGemp": "limited_fotr"
+  },
+  "towers": {
+   "name": "Towers block sites",
+   "block": "Towers",
+   "allows": [
+    "towers"
+   ],
+   "limitedGemp": "limited_ttt"
+  },
+  "king": {
+   "name": "King block sites",
+   "block": "King",
+   "allows": [
+    "king"
+   ],
+   "limitedGemp": "limited_king"
+  },
+  "shadows": {
+   "name": "Shadows sites (set 11 on; no site numbers)",
+   "block": "Shadows",
+   "allows": [
+    "shadows"
+   ],
+   "limitedGemp": "limited_shadows"
+  },
+  "hobbit": {
+   "name": "The Hobbit Draft Game sites",
+   "block": "Hobbit",
+   "allows": [
+    "hobbit"
+   ]
+  },
+  "multipath": {
+   "name": "Multipath: any one Movie-era path per deck",
+   "allows": [
+    "fellowship",
+    "towers",
+    "king"
+   ]
+  }
+ },
  "sets": {
   "1": {
    "name": "The Fellowship of the Ring",
@@ -192007,6 +196054,390 @@
    "released": "2025-12-13",
    "legal": "2025-12-13",
    "pc": true
+  }
+ },
+ "names": {
+  "entries": [
+   {
+    "id": "pc-fellowship",
+    "name": "PC-Fellowship",
+    "pattern": "\\bpc\\W{0,3}(fotr|fellowship)|\\bpc\\W{0,3}playtest\\W{0,3}(fotr|fellowship)|\\b(fellowship|fotr) block\\s*\\(pc\\)",
+    "prose": "\\bpc\\W{0,3}(fotr|fellowship)|\\bpc\\W{0,3}playtest\\W{0,3}(fotr|fellowship)|\\b(fellowship|fotr) block\\s*\\(pc\\)",
+    "title": true,
+    "family": "pc_fellowship"
+   },
+   {
+    "id": "pc-movie",
+    "name": "PC-Movie",
+    "pattern": "\\bpc\\W{0,3}movie|\\bpc\\W{0,3}playtest\\W{0,3}movie|\\bmovie block\\s*\\(pc\\)",
+    "prose": "\\bpc\\W{0,3}movie|\\bpc\\W{0,3}playtest\\W{0,3}movie|\\bmovie block\\s*\\(pc\\)",
+    "title": true,
+    "family": "pc_movie"
+   },
+   {
+    "id": "pc-expanded",
+    "name": "PC-Expanded",
+    "pattern": "\\bpc\\W{0,3}expanded|\\bpc\\W{0,3}playtest\\W{0,3}expanded|\\bexpanded\\s*\\(pc\\)",
+    "prose": "\\bpc\\W{0,3}expanded|\\bpc\\W{0,3}playtest\\W{0,3}expanded|\\bexpanded\\s*\\(pc\\)",
+    "title": true,
+    "family": "pc_expanded"
+   },
+   {
+    "id": "pc-towers",
+    "name": "Towers Block (PC)",
+    "pattern": "\\bpc\\W{0,3}(ttt|towers?)( block)?\\b|\\btowers block\\s*\\(pc\\)",
+    "prose": "\\bpc\\W{0,3}(ttt|towers?)( block)?\\b|\\btowers block\\s*\\(pc\\)",
+    "gemp": "pc_ttt_block",
+    "question": "Gemp's Towers Block (PC) is a playtest format with no timeline format."
+   },
+   {
+    "id": "pc-king",
+    "name": "King Block (PC)",
+    "pattern": "\\bpc\\W{0,3}king( block)?\\b|\\bking block\\s*\\(pc\\)",
+    "prose": "\\bpc\\W{0,3}king( block)?\\b|\\bking block\\s*\\(pc\\)",
+    "gemp": "pc_king_block",
+    "question": "Gemp's King Block (PC) is a playtest format with no timeline format."
+   },
+   {
+    "id": "war-of-the-clones",
+    "name": "War of the Clones",
+    "pattern": "\\bwar of the clones\\b",
+    "prose": "\\bwar of the clones\\b",
+    "question": "An unknown format name."
+   },
+   {
+    "id": "man-and-monster",
+    "name": "Man and Monster",
+    "pattern": "\\bman (and|&) monster\\b",
+    "prose": "\\bman (and|&) monster\\b",
+    "question": "An unknown format name."
+   },
+   {
+    "id": "ppe",
+    "name": "PPE",
+    "pattern": "\\bppe\\b",
+    "question": "An unknown format name."
+   },
+   {
+    "id": "enhanced-towers-standard",
+    "name": "Enhanced Towers Standard",
+    "pattern": "\\benhanced (towers?|ttt|tt) standard\\b",
+    "prose": "\\benhanced (towers?|ttt|tt) standard\\b",
+    "family": "enhanced_towers_standard",
+    "fan": true,
+    "gemp": "ts_reflections",
+    "note": "Gemp's Enhanced Towers Standard: Towers Standard (sets 1-6) with Reflections, Expanded Middle-earth and The Wraith Collection (sets 9, 14, 16)."
+   },
+   {
+    "id": "multipath",
+    "name": "Pre-Shadows Multipath",
+    "pattern": "\\b(pre\\W?shadows )?multi\\W?path\\b",
+    "prose": "\\bpre\\W?shadows multi\\W?path\\b|\\bmulti\\W?path (format|decks?|league|tournament)\\b",
+    "family": "multipath",
+    "fan": true,
+    "gemp": "multipath",
+    "note": "Gemp's Pre-Shadows Multipath: sets 1-10, any Movie-era site path."
+   },
+   {
+    "id": "austrian",
+    "name": "Austrian",
+    "pattern": "\\baustrian\\b",
+    "prose": "\\baustrian\\b",
+    "family": "austrian",
+    "fan": true,
+    "note": "A deck built from sets 1-10 plus 14, 16 and 19, or from sets 7-19; each side may use either, with the format's own X- and R-lists. Made to let Movie Block decks play Standard decks without Expanded's combos. First created on The Last Homely House forums; supported on mLOTRO, not on Gemp.",
+    "source": {
+     "url": "https://wiki.lotrtcgpc.net/wiki/Austrian",
+     "note": "The wiki gives no creation date."
+    }
+   },
+   {
+    "id": "highlander",
+    "name": "Highlander",
+    "pattern": "\\bhighlander\\b",
+    "prose": "\\bhighlander\\b",
+    "family": "highlander",
+    "fan": true,
+    "gempVariants": [
+     {
+      "gemp": "fotr_highlander",
+      "match": "\\b(fellowship|fotr)\\b",
+      "until": "2002-11-13"
+     },
+     {
+      "gemp": "movie_highlander",
+      "match": "\\bmovie\\b",
+      "until": null
+     }
+    ],
+    "note": "Gemp has Fellowship Block - Highlander (sets 1-3) and Movie Block - Highlander (sets 1-10)."
+   },
+   {
+    "id": "poorman",
+    "name": "Poorman's",
+    "pattern": "\\bpoor\\W?man\\W?s\\b|\\bpoor\\W?man\\b|\\bno\\W?rare (format|lotr)\\b",
+    "prose": "\\bpoor\\W?man\\W?s\\b|\\bpoor\\W?man\\b|\\bno\\W?rare (format|lotr)\\b",
+    "family": "poorman",
+    "fan": true,
+    "gempVariants": [
+     {
+      "gemp": "fotr_poorman",
+      "match": "\\b(fellowship|fotr)\\b",
+      "until": "2002-11-13"
+     },
+     {
+      "gemp": "movie_poorman",
+      "match": "\\bmovie\\b",
+      "until": null
+     }
+    ],
+    "note": "Gemp has Fellowship Block - Poorman's (sets 1-3) and Movie Block - Poorman's (sets 1-8 and 10)."
+   },
+   {
+    "id": "culture-shock",
+    "name": "Culture Shock",
+    "pattern": "\\bculture shock\\b",
+    "prose": "\\bculture shock\\b",
+    "family": "culture_shock",
+    "fan": true,
+    "note": "No more than one culture per side. Went out of vogue when that became the norm (Ketura)."
+   },
+   {
+    "id": "casual",
+    "name": "Casual",
+    "pattern": "\\bcasual\\b|\\bchaos( format)?\\b|\\bc/u\\b|\\bno official forma",
+    "notFormat": true
+   },
+   {
+    "id": "movie-no-glr",
+    "name": "Movie Block, no GLR",
+    "pattern": "\\bmovie( block)?\\b.*\\bno glr\\b|\\bno glr\\b.*\\bmovie\\b",
+    "family": "standard",
+    "window": {
+     "start": "2003-11-12",
+     "end": "2004-08-30"
+    },
+    "pin": "standard@2004-08-30",
+    "gemp": "movie_exp",
+    "pcTwin": "pc_movie"
+   },
+   {
+    "id": "towers-standard",
+    "name": "Towers Standard",
+    "pattern": "\\b(towers?|tt|ttt|two towers?) standard\\b|^ts$|\\bdecipher towers standard\\b",
+    "prose": "\\b(towers?|ttt|two towers?) standard\\b",
+    "family": "standard",
+    "window": {
+     "start": "2003-03-25",
+     "end": "2003-11-12"
+    },
+    "pin": "standard@2003-11-04",
+    "gemp": "towers_standard"
+   },
+   {
+    "id": "king-standard",
+    "name": "King Standard",
+    "pattern": "\\b(king|rotk|return of the king) standard\\b|^ks$",
+    "prose": "\\b(king|rotk|return of the king) standard\\b",
+    "family": "standard",
+    "window": {
+     "start": "2003-11-12",
+     "end": "2004-11-10"
+    },
+    "pin": "standard@2003-12-02",
+    "gemp": "rotk_sta"
+   },
+   {
+    "id": "war-standard",
+    "name": "War of the Ring Standard",
+    "pattern": "\\b(war of the ring|wotr) standard\\b",
+    "prose": "\\b(war of the ring|wotr) standard\\b",
+    "family": "standard",
+    "window": {
+     "start": "2005-03-25",
+     "end": "2006-06-16"
+    },
+    "gemp": "war_standard"
+   },
+   {
+    "id": "bloodlines-standard",
+    "name": "Bloodlines Standard",
+    "pattern": "\\bbloodlines standard\\b",
+    "prose": "\\bbloodlines standard\\b",
+    "family": "standard",
+    "window": {
+     "start": "2005-08-19",
+     "end": "2006-02-24"
+    },
+    "note": "Read as an era name, as Towers Standard is: Standard as it stood while Bloodlines (set 13) was the newest set. The evidence is two 2005 decks (\"Standard Format (post Bloodlines, pre Middle Earth)\", \"Bloodlines expanded deck\") and two TLHH decks of May 2010 posted a week apart as \"Bloodlines Standard\" and \"Bloodlines Expanded\". No source defines either name (Ketura agreed to the reading, 2026-11-30)."
+   },
+   {
+    "id": "bloodlines-expanded",
+    "name": "Bloodlines Expanded",
+    "pattern": "\\bbloodlines expanded\\b",
+    "prose": "\\bbloodlines expanded\\b",
+    "family": "expanded",
+    "window": {
+     "start": "2005-08-19",
+     "end": "2006-02-24"
+    },
+    "pcTwin": "pc_expanded",
+    "note": "Expanded as it stood while Bloodlines (set 13) was the newest set; see Bloodlines Standard."
+   },
+   {
+    "id": "movie",
+    "name": "Movie Block",
+    "pattern": "\\bmovie\\b",
+    "prose": "\\bmovie (block|format)\\b|\\bdecipher movie\\b",
+    "eventName": "\\bmovie\\b",
+    "family": "standard",
+    "window": {
+     "start": "2003-11-12",
+     "end": "2004-08-30"
+    },
+    "pin": "standard@2004-08-30",
+    "gemp": "movie",
+    "pcTwin": "pc_movie",
+    "note": "Movie Block is Standard from King block to Shadows (sets 1-10), a named era of Standard; the TLHH Movie board and Gemp's Movie Block. The window could also start at standard@2004-05-19 (Mount Doom's Standard)."
+   },
+   {
+    "id": "fotr-block",
+    "name": "Fellowship Block",
+    "pattern": "\\b(fellowship|fotr|fellow)( of the ring)? ?block\\b|\\bblock (fotr|fellowship)\\b|^(fb|fotr|fellowship)$|\\bdecipher (fotr|fellowship)\\b|\\b(fotr|fellowship) format\\b",
+    "prose": "\\b(fellowship|fotr)( of the ring)? block\\b",
+    "earlyMonths": 1,
+    "title": true,
+    "family": "fotr_block"
+   },
+   {
+    "id": "ttt-block",
+    "name": "Towers Block",
+    "pattern": "\\b(towers?|tt|ttt|2t|2 towers|two towers|the two towers|twin towers)\\W?block\\b|\\bblock (tt|ttt)\\b|^(ttt|tt|two towers|ttt only|ttt closed)$|\\b(tt|ttt|t\\.t\\.|two towers?|towers?) ?format\\b|\\bbloc deux tours\\b",
+    "prose": "\\b(two towers|towers?|ttt) block\\b",
+    "earlyMonths": 1,
+    "title": true,
+    "family": "ttt_block"
+   },
+   {
+    "id": "king-block",
+    "name": "King Block",
+    "pattern": "\\b(king|rotk|return of the king) (block|format)\\b",
+    "prose": "\\b(king|rotk|return of the king) block\\b",
+    "earlyMonths": 1,
+    "title": true,
+    "family": "king_block"
+   },
+   {
+    "id": "war-block",
+    "name": "War of the Ring Block",
+    "pattern": "\\b(war of the ring|wotr|war) block\\b|^wotr$",
+    "prose": "\\b(war of the ring|wotr|war) block\\b",
+    "earlyMonths": 1,
+    "title": true,
+    "family": "war_block"
+   },
+   {
+    "id": "hunter-block",
+    "name": "Hunters Block",
+    "pattern": "\\bhunters?\\W?block\\b",
+    "prose": "\\bhunters?\\W?block\\b",
+    "earlyMonths": 1,
+    "title": true,
+    "family": "hunter_block"
+   },
+   {
+    "id": "extended",
+    "name": "Extended",
+    "pattern": "\\bextended\\b",
+    "family": "expanded",
+    "question": "\"Extended\" is taken as Expanded."
+   },
+   {
+    "id": "expanded",
+    "name": "Expanded",
+    "pattern": "\\bexpanded\\b|\\bexpnaded\\b",
+    "prose": "\\bexpanded\\b",
+    "family": "expanded",
+    "pcTwin": "pc_expanded"
+   },
+   {
+    "id": "unlimited",
+    "name": "Unlimited",
+    "pattern": "\\bunlimited\\b",
+    "family": "open",
+    "question": "\"Unlimited\" is taken as Open.",
+    "beforeStart": "no-family"
+   },
+   {
+    "id": "open",
+    "name": "Open",
+    "pattern": "\\bopen\\b",
+    "prose": "\\bopen (format|decks?|tournaments?|events?)\\b|\\bin open\\b|(?<![a-z] )\\bopen:",
+    "earlyMonths": 6,
+    "family": "open",
+    "beforeStart": "no-family",
+    "note": "Open began with The Two Towers (2002-11-13). It was announced before it was legal, and decks were posted from spoiler lists, so in the six months before that the name is the format and takes its first micro-format (Ketura). Earlier than that, a deck called Open names no format. In running text \"Open:\" after a word is a tournament's name (\"Texas Open: San Angelo\"), not the format."
+   },
+   {
+    "id": "standard",
+    "name": "Standard",
+    "pattern": "\\bstandar[dt]\\b|\\bstanderd\\b|\\bstd\\b|\\btype ?(2|ii)\\b|\\bt2\\b",
+    "prose": "\\b(standard|type ?(2|ii)|t2)\\b",
+    "family": "standard"
+   }
+  ],
+  "formatWords": {
+   "other_game": "\\bendor\\b|death ?star|star wars|star trek",
+   "sealed": "\\bsealed\\b",
+   "draft": "\\bdraft\\b",
+   "limited": "\\blimited\\b",
+   "constructed": "\\bconstructed\\b",
+   "multiplayer": "\\bmulti\\W?player\\b|\\b2\\s*v\\s*2\\b|\\bteam (game|play)\\b"
+  },
+  "boards": {
+   "fellowship": "Fellowship Block",
+   "fellowship block": "Fellowship Block",
+   "towers": "Towers Block",
+   "tower block": "Towers Block",
+   "towers block": "Towers Block",
+   "king": "King Block",
+   "king block": "King Block",
+   "wotr": "War of the Ring Block",
+   "war of the ring block": "War of the Ring Block",
+   "hunters": "Hunters Block",
+   "hunter block": "Hunters Block",
+   "movie": "Movie Block",
+   "expanded": "Expanded",
+   "open": "Open",
+   "standard": "Standard",
+   "towers standard": "Towers Standard",
+   "king standard": "King Standard",
+   "poorman's": "Poorman's",
+   "austrian": "Austrian",
+   "pc formats": "pc"
+  },
+  "pcTwins": {
+   "fotr_block": "pc_fellowship",
+   "expanded": "pc_expanded"
+  },
+  "gempFamilies": {
+   "fotr1_block": "fotr_block",
+   "fotr2_block": "fotr_block",
+   "ttt1_block": "ttt_block",
+   "ttt2_block": "ttt_block",
+   "king1_block": "king_block",
+   "king2_block": "king_block",
+   "war_block11": "war_block",
+   "war_block12": "war_block",
+   "war_block14": null,
+   "ttt_standard": "standard",
+   "bohd_standard": "standard",
+   "ts_no_fotr": null,
+   "open_legacy": "open",
+   "movie7": "standard",
+   "movie8": "standard",
+   "movie9": "standard",
+   "movie_sans9": "standard"
   }
  }
 }
