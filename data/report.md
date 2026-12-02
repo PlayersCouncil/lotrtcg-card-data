@@ -1,6 +1,6 @@
 # Card data report
 
-Wiki revision 131567, Gemp `master`, CDN manifest `172533fcd7fc`.
+Wiki revision 131567, Gemp `master`, CDN manifest `a3b0598466c0`.
 
 Where the wiki, Gemp and the CDN disagree. Fix the source (usually the wiki) and the next build picks it up.
 
@@ -259,18 +259,9 @@ None.
 
 None.
 
-## English cards, versions and alternate printings with no image in the tree (10)
+## English cards, versions and alternate printings with no image in the tree (0)
 
-- gempId: `30_10`, wikiId: `HDG-EN30A010.0`, file: `HDG-EN30A010.0_card.jpg`, what: `alt`
-- gempId: `30_12`, wikiId: `HDG-EN30A012.0`, file: `HDG-EN30A012.0_card.jpg`, what: `alt`
-- gempId: `30_14`, wikiId: `HDG-EN30A014.0`, file: `HDG-EN30A014.0_card.jpg`, what: `alt`
-- gempId: `30_19`, wikiId: `HDG-EN30A019.0`, file: `HDG-EN30A019.0_card.jpg`, what: `alt`
-- gempId: `30_21`, wikiId: `HDG-EN30A021.0`, file: `HDG-EN30A021.0_card.jpg`, what: `alt`
-- gempId: `30_22`, wikiId: `HDG-EN30A022.0`, file: `HDG-EN30A022.0_card.jpg`, what: `alt`
-- gempId: `30_24`, wikiId: `HDG-EN30A024.0`, file: `HDG-EN30A024.0_card.jpg`, what: `alt`
-- gempId: `30_30`, wikiId: `HDG-EN30A030.0`, file: `HDG-EN30A030.0_card.jpg`, what: `alt`
-- gempId: `30_34`, wikiId: `HDG-EN30A034.0`, file: `HDG-EN30A034.0_card.jpg`, what: `alt`
-- gempId: `30_37`, wikiId: `HDG-EN30A037.0`, file: `HDG-EN30A037.0_card.jpg`, what: `alt`
+None.
 
 ## Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any) (0)
 
