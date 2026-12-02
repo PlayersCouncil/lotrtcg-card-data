@@ -1,11 +1,11 @@
 {
  "schema": "format-timeline/3",
- "generatedAt": "2026-12-01T13:05:15",
+ "generatedAt": "2026-12-01T19:22:28",
  "generatedBy": "decipher-map ru_formats.py",
  "description": "RULINGS / FORMATS: the format timeline. Every event that changed what a deck could legally be (a set or card\nbecoming legal, an X-list or R-list change, a rotation, a rules change counted as a boundary), the official formats'\nspans, Gemp's best-fit format for each era, and the micro-formats: each official format cut at every boundary that\naffects it, named <Family>-<YYYY-MM> ('Standard-2004-07-13' when two start in one month).",
  "cardData": {
-  "contentHash": "29a5ac0cbd7478128eadd125fb1080989d78ac9cc43497fcd3249b51cde9f191",
-  "builtAt": "2026-11-29T18:44:36Z"
+  "contentHash": "d0d2d23322c154f644c88ff7a560659ba9b2962379c3e4d7405c6640db115071",
+  "builtAt": "2026-11-30T21:39:49Z"
  },
  "gempFormatsSource": {
   "repo": "PlayersCouncil/gemp-lotr",
@@ -7182,6 +7182,62 @@
     "pc_fellowship",
     "pc_movie",
     "pc_expanded"
+   ]
+  },
+  {
+   "id": "pc-movie-weta",
+   "date": "2024-12-06",
+   "kind": "card",
+   "formats": [
+    "pc_movie"
+   ],
+   "cards": [
+    {
+     "card": "0_56",
+     "printing": "0_56",
+     "title": "Ghan-bûri-Ghan",
+     "set": "0"
+    },
+    {
+     "card": "0_57",
+     "printing": "0_57",
+     "title": "Radagast's Staff",
+     "set": "0"
+    },
+    {
+     "card": "0_58",
+     "printing": "0_58",
+     "title": "Anárion",
+     "set": "0"
+    },
+    {
+     "card": "0_59",
+     "printing": "0_59",
+     "title": "Erkenbrand",
+     "set": "0"
+    },
+    {
+     "card": "0_60",
+     "printing": "0_60",
+     "title": "Tom Bombadil's Hat",
+     "set": "0"
+    }
+   ],
+   "title": "The Weta Collection (0_56 to 0_60) legal in PC-Movie",
+   "detail": "Ghan-buri-Ghan, Radagast's Staff, Anarion, Erkenbrand and Tom Bombadil's Hat: promos printed in no other set, legal in PC-Expanded (sets 0-19) from its start and added to PC-Movie with the release that brought V2 and the 2024-12-06 errata. Never in PC-Fellowship. The date is Gemp's: the change was made on 2024-11-17 and merged into Gemp's master branch with V2 on 2024-12-06; no PC announcement of it has been found.",
+   "sources": [
+    {
+     "url": "https://github.com/PlayersCouncil/gemp-lotr/commit/eca4f9d9bd",
+     "note": "Gemp: Adding The Weta Collection to PC-Movie (2024-11-17): pc_movie valid 0_56-0_60"
+    },
+    {
+     "url": "https://github.com/PlayersCouncil/gemp-lotr/commit/0a0fa8d4f6",
+     "note": "Gemp: Merge pull request #174, Grand Card Rework, V2, 2024 Post-WC Errata, and Gemp UI Features (2024-12-06): the change reaches master"
+    }
+   ],
+   "boundary": true,
+   "affects": [
+    "pc_movie"
    ]
   },
   {
@@ -123946,7 +124002,8 @@
    "end": "2025-04-18",
    "startEvents": [
     "set-102",
-    "pc-errata-2024-12-06"
+    "pc-errata-2024-12-06",
+    "pc-movie-weta"
    ],
    "sets": [
     "1",
@@ -123962,7 +124019,28 @@
     "101",
     "102"
    ],
-   "extraCards": [],
+   "extraCards": [
+    {
+     "card": "0_56",
+     "title": "Ghan-bûri-Ghan, Chieftain of the Woses"
+    },
+    {
+     "card": "0_57",
+     "title": "Radagast's Staff"
+    },
+    {
+     "card": "0_58",
+     "title": "Anárion, Lord of Anorien"
+    },
+    {
+     "card": "0_59",
+     "title": "Erkenbrand, Master of Westfold"
+    },
+    {
+     "card": "0_60",
+     "title": "Tom Bombadil's Hat"
+    }
+   ],
    "lists": {
     "pc xlist": {
      "since": "2021-03-28",
@@ -126053,7 +126131,28 @@
     "101",
     "102"
    ],
-   "extraCards": [],
+   "extraCards": [
+    {
+     "card": "0_56",
+     "title": "Ghan-bûri-Ghan, Chieftain of the Woses"
+    },
+    {
+     "card": "0_57",
+     "title": "Radagast's Staff"
+    },
+    {
+     "card": "0_58",
+     "title": "Anárion, Lord of Anorien"
+    },
+    {
+     "card": "0_59",
+     "title": "Erkenbrand, Master of Westfold"
+    },
+    {
+     "card": "0_60",
+     "title": "Tom Bombadil's Hat"
+    }
+   ],
    "lists": {
     "pc xlist": {
      "since": "2021-03-28",
@@ -128048,7 +128147,28 @@
     "101",
     "102"
    ],
-   "extraCards": [],
+   "extraCards": [
+    {
+     "card": "0_56",
+     "title": "Ghan-bûri-Ghan, Chieftain of the Woses"
+    },
+    {
+     "card": "0_57",
+     "title": "Radagast's Staff"
+    },
+    {
+     "card": "0_58",
+     "title": "Anárion, Lord of Anorien"
+    },
+    {
+     "card": "0_59",
+     "title": "Erkenbrand, Master of Westfold"
+    },
+    {
+     "card": "0_60",
+     "title": "Tom Bombadil's Hat"
+    }
+   ],
    "lists": {
     "pc xlist": {
      "since": "2021-03-28",
@@ -129963,7 +130083,28 @@
     "102",
     "103"
    ],
-   "extraCards": [],
+   "extraCards": [
+    {
+     "card": "0_56",
+     "title": "Ghan-bûri-Ghan, Chieftain of the Woses"
+    },
+    {
+     "card": "0_57",
+     "title": "Radagast's Staff"
+    },
+    {
+     "card": "0_58",
+     "title": "Anárion, Lord of Anorien"
+    },
+    {
+     "card": "0_59",
+     "title": "Erkenbrand, Master of Westfold"
+    },
+    {
+     "card": "0_60",
+     "title": "Tom Bombadil's Hat"
+    }
+   ],
    "lists": {
     "pc xlist": {
      "since": "2021-03-28",
@@ -132077,7 +132218,28 @@
     "102",
     "103"
    ],
-   "extraCards": [],
+   "extraCards": [
+    {
+     "card": "0_56",
+     "title": "Ghan-bûri-Ghan, Chieftain of the Woses"
+    },
+    {
+     "card": "0_57",
+     "title": "Radagast's Staff"
+    },
+    {
+     "card": "0_58",
+     "title": "Anárion, Lord of Anorien"
+    },
+    {
+     "card": "0_59",
+     "title": "Erkenbrand, Master of Westfold"
+    },
+    {
+     "card": "0_60",
+     "title": "Tom Bombadil's Hat"
+    }
+   ],
    "lists": {
     "pc xlist": {
      "since": "2021-03-28",
@@ -133601,7 +133763,28 @@
     "102",
     "103"
    ],
-   "extraCards": [],
+   "extraCards": [
+    {
+     "card": "0_56",
+     "title": "Ghan-bûri-Ghan, Chieftain of the Woses"
+    },
+    {
+     "card": "0_57",
+     "title": "Radagast's Staff"
+    },
+    {
+     "card": "0_58",
+     "title": "Anárion, Lord of Anorien"
+    },
+    {
+     "card": "0_59",
+     "title": "Erkenbrand, Master of Westfold"
+    },
+    {
+     "card": "0_60",
+     "title": "Tom Bombadil's Hat"
+    }
+   ],
    "lists": {
     "pc xlist": {
      "since": "2021-03-28",
@@ -196314,9 +196497,10 @@
     "name": "Towers Block",
     "pattern": "\\b(towers?|tt|ttt|2t|2 towers|two towers|the two towers|twin towers)\\W?block\\b|\\bblock (tt|ttt)\\b|^(ttt|tt|two towers|ttt only|ttt closed)$|\\b(tt|ttt|t\\.t\\.|two towers?|towers?) ?format\\b|\\bbloc deux tours\\b",
     "prose": "\\b(two towers|towers?|ttt) block\\b",
-    "earlyMonths": 1,
+    "earlyMonths": 2,
     "title": true,
-    "family": "ttt_block"
+    "family": "ttt_block",
+    "note": "Decipher announced Tower Block with the gameplay formats on 2002-09-27 (event formats-announced), a month and a half before The Two Towers became constructed-legal (2002-11-13)."
    },
    {
     "id": "king-block",
@@ -196341,9 +196525,14 @@
     "name": "Hunters Block",
     "pattern": "\\bhunters?\\W?block\\b",
     "prose": "\\bhunters?\\W?block\\b",
-    "earlyMonths": 1,
+    "earlyMonths": 9,
     "title": true,
-    "family": "hunter_block"
+    "family": "hunter_block",
+    "note": "The Hunters was announced, and its cards previewed, long before its delayed release: Decipher's design article on the block is dated 2005-10-07, eight and a half months before The Hunters became constructed-legal (2006-06-16).",
+    "source": {
+     "url": "https://web.archive.org/web/20060529191638/http://decipher.fanhq.com:80/Articles/Article.aspx?ID=928",
+     "quote": "The fifth block in the Lord of the Rings TCG is upon us, it is the Hunters. ... With the first set in the Hunters block, the new loaded keyword, Hunter, makes its debut. (2005-10-07)"
+    }
    },
    {
     "id": "extended",
@@ -196357,8 +196546,15 @@
     "name": "Expanded",
     "pattern": "\\bexpanded\\b|\\bexpnaded\\b",
     "prose": "\\bexpanded\\b",
+    "earlyMonths": 4,
     "family": "expanded",
-    "pcTwin": "pc_expanded"
+    "pcTwin": "pc_expanded",
+    "beforeStart": "not-a-name",
+    "note": "Expanded began on 2005-03-25. DGMA announced it on 2004-11-25 (dgma 1116; fanHQ's Expanded Format board opened the same week), four months before. From then on the name is the format; earlier, \"expanded\" is an ordinary word (\"expanded to be full legal game decks\", 2003).",
+    "source": {
+     "url": "https://web.archive.org/web/20070621195254/http://www.dgma.com:80/content/default.asp?id=1116",
+     "quote": "March 2005 will be an exciting time for Lord of the Rings TCG players. The Black Rider expansion will be releasing, a new Standard Format will be emerging, and DGMA will be introducing a new tournament format called Expanded Format. (DGMA, 2004-11-25)"
+    }
    },
    {
     "id": "unlimited",
@@ -196383,7 +196579,14 @@
     "name": "Standard",
     "pattern": "\\bstandar[dt]\\b|\\bstanderd\\b|\\bstd\\b|\\btype ?(2|ii)\\b|\\bt2\\b",
     "prose": "\\b(standard|type ?(2|ii)|t2)\\b",
-    "family": "standard"
+    "family": "standard",
+    "beforeStart": "not-a-name",
+    "note": "Standard began on 2003-03-25, the day DGMA announced it (\"DGMA Announces New Tournament Format\", 3/25/2003), so it has no announcement window (Ketura). Written before that day, the word is an ordinary word, not a format: a \"standard Trust deck\" is a bog-standard Trust deck (Ketura). Such an item is read as if it named no format.",
+    "source": {
+     "url": "http://www.dgma.com:80/articles/default.asp",
+     "captured": "20030401104146",
+     "quote": "DGMA Announces New Tournament Format for The Lord of the Rings™ TCG - (3/25/2003) An important announcement from the DGMA and Decipher TCG Studio. ... Standard Format Exclusion List - (2/25/2003) The following cards may not be played in Standard format tournaments for The Lord of the Rings™ TCG."
+    }
    }
   ],
   "formatWords": {
