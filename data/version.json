@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
- "contentHash": "d0d2d23322c154f644c88ff7a560659ba9b2962379c3e4d7405c6640db115071",
- "builtAt": "2026-11-30T21:39:49Z",
+ "contentHash": "ef6286f5148662d3ddb99ffb7a00375642b35657204abc8f639ca05a9d1e37e1",
+ "builtAt": "2026-12-02T03:48:20Z",
  "sources": {
   "wiki": {
    "revid": 131567,
@@ -19,7 +19,7 @@
    "manifestHash": "a3b0598466c000364816693b08e2fe8dae7695f73d24ae71176a4da95c017863"
   },
   "timeline": {
-   "sha256": "eb6fde0e1687729c0491c6b66ed89996561a03434dda662f727194c7a0f30463"
+   "sha256": "d509603e3d013219d5a10fb5c92625fe42539cc20def099b0085aebf51206b2e"
   }
  },
  "counts": {
@@ -29,8 +29,8 @@
   "errataBatches": 33
  },
  "timeline": {
-  "schema": "format-timeline/2",
-  "generatedAt": "2026-11-12T02:39:11",
+  "schema": "format-timeline/3",
+  "generatedAt": "2026-12-01T19:22:28",
   "microformats": 175
  }
 }
