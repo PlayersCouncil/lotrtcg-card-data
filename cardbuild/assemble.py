@@ -17,6 +17,7 @@ import re
 import unicodedata
 import urllib.parse
 
+from . import text
 from .gemp import in_ranges, split_id
 
 ISSUER_PC = "PC"
@@ -295,6 +296,12 @@ class Build:
                 value = to_value(field, release.get(wiki_field))
                 if value is not None:
                     changes[field] = value
+            # The report reads the text as the wiki has it, so tidying here hides no fault from it
+            wiki_text, tagged = changes.get("gameText"), release.get("TaggedGameText")
+            if wiki_text:
+                changes["gameText"] = text.tidy(wiki_text)
+                if tagged and not text.same_words(wiki_text, tagged):
+                    self.report["gameTextFields"].append({"wiki": release["ID"], "GameText": wiki_text, "TaggedGameText": text.from_tagged(tagged)})
             revision = int(release["Revision"] or 0)
             issuer = issuer_of(release)
             if revision > 0 and not issuer:
@@ -306,6 +313,7 @@ class Build:
                 "releaseDate": release.get("ReleaseDate") or None,
                 "batch": self._batch(release) if revision > 0 else None,
                 "fields": changes,
+                "wikiText": wiki_text,
             }
             # The base version has no portrait to inherit; a later one shows only a portrait of its own
             images = self._images(release, base_portrait if revision > 0 else None)
@@ -368,8 +376,11 @@ class Build:
                                                    -int(r["Revision"] or 0), r["ID"])):
             entry = out.setdefault(release["LanguageCode"], {"fields": {}, "images": {}})
             for wiki_field in ("Title", "Subtitle", "GameText", "Lore", "PromoText"):
-                if release.get(wiki_field):
-                    entry["fields"].setdefault(VERSION_FIELDS[wiki_field], release[wiki_field])
+                value = release.get(wiki_field)
+                if wiki_field == "GameText":  # other languages have theirs in TaggedGameText
+                    value = text.from_tagged(release.get("TaggedGameText") or "") or text.tidy(value or "")
+                if value:
+                    entry["fields"].setdefault(VERSION_FIELDS[wiki_field], value)
             for kind, url in (self._images(release, base_portrait) or {}).items():
                 entry["images"].setdefault(kind, url)
         return {language: {key: value for key, value in out[language].items() if value} for language in sorted(out)}

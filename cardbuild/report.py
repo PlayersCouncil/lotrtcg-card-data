@@ -157,7 +157,7 @@ def compare(records, blueprints, acknowledged=()):
                 out[section].append(entry)
     for record in records.values():
         for version in record.get("versions", []):
-            text = version["fields"].get("gameText") or ""
+            text = version.get("wikiText") or ""
             if RUN_TOGETHER.search(text) or MARKUP.search(text):
                 out["textHygiene"].append({"wiki": version["wikiId"], "gameText": text})
     return out
@@ -175,6 +175,7 @@ SECTIONS = [
     ("keywordNotOnWiki", "Gemp race, item class, keywords or event phase the wiki shows nowhere"),
     ("gameTextNumbers", "Game text whose numbers differ between the wiki and Gemp (often only wording)"),
     ("textHygiene", "Wiki game text with paragraphs run together or markup left in"),
+    ("gameTextFields", "English cards whose GameText and TaggedGameText say different things on the wiki (the data has GameText)"),
     ("decipherErrataWithoutDate", "Decipher errata revisions without a release date"),
     ("revisionWithoutIssuer", "Revisions without an issuer"),
     ("noImage", "English cards, revisions and alternate printings with no image in the tree"),

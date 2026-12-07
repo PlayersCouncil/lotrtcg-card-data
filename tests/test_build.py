@@ -5,7 +5,7 @@ import pathlib
 
 import pytest
 
-from cardbuild import assemble, cdn, gemp, report
+from cardbuild import assemble, cdn, gemp, report, text
 
 FIXTURES = pathlib.Path(__file__).parent / "fixtures"
 WIKI = "https://wiki.lotrtcgpc.net/wiki/"
@@ -471,9 +471,33 @@ def test_report_acknowledged_differences_are_set_aside(built):
 def test_report_text_hygiene(built):
     build, _, _, blueprints = built
     played = copy.deepcopy(build.played)
-    played["1_50"]["versions"][0]["fields"]["gameText"] = "Ring-bound.Frodo is strength +1."
-    played["1_3"]["versions"][0]["fields"]["gameText"] = "Spell.\\Exert Gandalf."
+    played["1_50"]["versions"][0]["wikiText"] = "Ring-bound.Frodo is strength +1."
+    played["1_3"]["versions"][0]["wikiText"] = "Spell.\\Exert Gandalf."
     assert {e["wiki"] for e in report.compare(played, blueprints)["textHygiene"]} == {"LOTR-EN01S050.0", "LOTR-EN01S003.0"}
+
+
+def test_a_language_takes_its_game_text_from_the_tagged_field():
+    wiki = wiki_fixture()
+    german = next(r for r in wiki["releases"] if r["ID"] == "LOTR-DE01S050.0")
+    german["TaggedGameText"] = "<keyword>Bogenschütze.</keyword><br>Entferne <symbol>twilight2</symbol> für einen <symbol>urukhai</symbol> Diener."
+    _, records = build_from(wiki)
+    assert records[LEGOLAS]["lang"]["DE"]["fields"]["gameText"] == "Bogenschütze. Entferne (2) für einen [URUK-HAI] Diener."
+
+
+def test_english_text_is_tidied_and_stays_gametext():
+    wiki = wiki_fixture()
+    english = next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S050.0")
+    english["GameText"] = "Archer.Skirmish:  Spot a [gondor] ally ( to a minimum of 1 )."
+    english["TaggedGameText"] = "<keyword>Archer</keyword>. <br>Skirmish: Spot an ally (to a minimum of 1)."
+    build, records = build_from(wiki)
+    assert records[LEGOLAS]["revs"][0]["fields"]["gameText"] == "Archer. Skirmish: Spot a [GONDOR] ally (to a minimum of 1)."
+    assert [e["wiki"] for e in build.report["gameTextFields"]] == ["LOTR-EN01S050.0"]
+
+
+def test_texts_that_say_the_same():
+    assert text.same_words("Plays to your support area. Spot an Elf.", "Spot an Elf.")
+    assert text.same_words("Remove (2) to heal Eomer.", "Remove <symbol>twilight2</symbol> to heal Éomer.")
+    assert not text.same_words("Wound a minion.", "Wound 2 minions.")
 
 
 def test_set_file_names():
