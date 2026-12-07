@@ -34,6 +34,15 @@ def dump(path, data):
     return text
 
 
+def load_aka(path):
+    """aka.json's nicknames: {card ID: [nickname, ...]}. Anything else in the file's `aka` fails the build."""
+    aka = load_json(path, {}).get("aka", {})
+    for card_id, names in aka.items():
+        if not isinstance(names, list) or not names or not all(isinstance(name, str) and name.strip() for name in names):
+            raise RuntimeError(f"aka.json: {card_id} needs a list of nicknames, got {names!r}")
+    return aka
+
+
 def current_sources(config, wiki_client, manifest=None, gemp_sha=None):
     token = os.environ.get("GITHUB_TOKEN")
     if gemp_sha:
@@ -49,6 +58,7 @@ def current_sources(config, wiki_client, manifest=None, gemp_sha=None):
         "gemp": {"repo": config["gemp"]["repo"], "branch": config["gemp"]["branch"], "commits": commits},
         "cdn": {"manifestHash": manifest.get("hash")},
         "timeline": {"sha256": timeline.file_hash(ROOT / timeline.SOURCE)},
+        "aka": {"sha256": timeline.file_hash(ROOT / "aka.json")},
     }, manifest
 
 
@@ -58,6 +68,7 @@ def sources_key(sources):
         "gemp": [sources["gemp"]["repo"], sources["gemp"]["branch"], sorted(sources["gemp"]["commits"].items())],
         "cdn": sources["cdn"]["manifestHash"],
         "timeline": (sources.get("timeline") or {}).get("sha256"),
+        "aka": (sources.get("aka") or {}).get("sha256"),
     }
 
 
@@ -104,8 +115,10 @@ def cmd_build(args):
     mapping = gemp.load_mapping(gemp_root / config["gemp"]["mappingFile"])
 
     build = assemble.Build(config, pulled, blueprints, mapping, cdn_index,
-                           load_json(ROOT / "overrides.json", {}), load_json(ROOT / "errata-batches.json", {}).get("names", {}))
+                           load_json(ROOT / "overrides.json", {}), load_json(ROOT / "errata-batches.json", {}).get("names", {}),
+                           load_aka(ROOT / "aka.json"))
     records, batches = build.run()
+    build.report["akaWithoutRecord"] = [{"wiki": card_id} for card_id in sorted(build.aka) if card_id not in records]
     overrides = load_json(ROOT / "overrides.json", {})
     build.report.update(report.compare(build.played, blueprints, overrides.get("acknowledged", [])))
     format_timeline = load_json(ROOT / timeline.SOURCE)

@@ -6,7 +6,7 @@ blocks a build.
 import collections
 import re
 
-from .assemble import fold, letters
+from .assemble import dots, fold, letters
 
 CULTURE_ALIASES = {"ringwraith": "wraith"}
 CHARACTERS = {"companion", "minion", "ally"}
@@ -74,7 +74,7 @@ def field_checks(record, blueprint):
     checks = [
         ("title", letters(record.get("title")), letters(blueprint.get("title"))),  # letters only: Gemp's "Orc Pursuer(2)"
         ("subtitle", letters(record.get("subtitle")), letters(blueprint.get("subtitle"))),
-        ("unique", bool(record.get("unique")), bool(blueprint.get("unique"))),
+        ("unique", dots(record.get("unique")), dots(blueprint.get("unique"))),
         ("type", letters(record.get("type")), letters(blueprint.get("type"))),
         ("canBearRing", bool(record.get("canBearRing")), bool(blueprint.get("canStartWithRing"))),
         ("signet", letters(record.get("signet")), letters(blueprint.get("signet"))),
@@ -178,8 +178,9 @@ SECTIONS = [
     ("decipherErrataWithoutDate", "Decipher errata revisions without a release date"),
     ("revisionWithoutIssuer", "Revisions without an issuer"),
     ("noImage", "English cards, revisions and alternate printings with no image in the tree"),
-    ("langCollision", "Printings in another language that share a language and subset letter (the later revision is kept)"),
+    ("uniqueFromGemp", "Two- and three-dot cards: the number of dots is Gemp's, since the wiki records only unique or not"),
     ("oddDataPage", "Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any)"),
+    ("akaWithoutRecord", "Cards aka.json gives nicknames for that have no record in this build"),
     ("timeline", "Cards or revisions the format timeline names that this build doesn't have (or a timeline of a schema it doesn't read)"),
     ("unusableGempId", "Wiki Gemp IDs that aren't in set_number form"),
     ("acknowledged", "Known differences, acknowledged in overrides.json (not errors)"),

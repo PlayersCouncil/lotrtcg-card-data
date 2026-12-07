@@ -32,33 +32,42 @@ A card record is a wiki card:
  "gemp_id": "1_40",
  "set": "1", "number": 40,
  "wiki": "https://wiki.lotrtcgpc.net/wiki/Elrond,_Lord_of_Rivendell_(1R40)",
- "collInfo": "1R40", "title": "Elrond", "subtitle": "Lord of Rivendell", "gameText": "…",
- "images": {"1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/01/LOTR-EN01S040.0_card.jpg", "2x": "…", "4x": "…", "foil": "…", "portrait": "…"},
+ "aka": ["…"],
+ "collInfo": "1R40", "rarity": "R",
  "revs": [
+  {"revision": 0,
+   "fields": {"culture": "Elven", "side": "Free Peoples", "type": "Ally", "title": "Elrond", "subtitle": "Lord of Rivendell",
+              "unique": 1, "subtypes": "Elf", "twilight": 4, "strength": 8, "vitality": 4, "siteNumber": 3, "gameText": "…", "lore": "…"},
+   "images": {"1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/01/LOTR-EN01S040.0_card.jpg", "2x": "…", "4x": "…", "foil": "…", "portrait": "…"}},
   {"revision": 1, "issuer": "PC", "releaseDate": "2021-03-20", "batch": "pc-2021-03-20", "gemp_id": "51_40",
    "fields": {"gameText": "…"},
    "images": {"1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/01/LOTR-EN01S040.1_card.jpg", "2x": "…", "4x": "…"}}
  ],
  "lang": {
-  "DE": {"S": {"fields": {"subtitle": "Herrscher von Bruchtal", "lore": "…"}, "images": {"1x": "…"}}, "F": {}}
+  "DE": {"fields": {"subtitle": "Herrscher von Bruchtal", "lore": "…"}, "images": {"1x": "…"}},
+  "PL": {}
  }
 }
 ```
 
 - `id` is the card's wiki ID without its revision. A revision's own wiki ID is `id`, a dot and its `revision`: `LOTR-EN01S040.1`.
 - `gemp_id` is the Gemp blueprint the card is played under; `set` and `number` are that blueprint's.
-- **A field is there only when it has a value.** There are no nulls and no empty lists: a card with no signet has no `signet`, one with no later revision has no `revs`.
-- **The record's own fields are the card as first printed** (revision 0), and its `images` are that printing's.
-- `revs` lists the later revisions in order. A revision's `fields` are only what it changes; anything not listed stays as the revision before left it.
-  - `issuer` is `Decipher`, `PC` (the Player's Council) or `Gemp`. `Gemp` marks a correction Gemp plays the card with that is neither Decipher's errata nor a PC erratum (a clause the printed card left out, for instance); it has no `batch`.
+- **A field is there only when it has a value.** There are no nulls and no empty lists: a card with no signet has no `signet`, one with no reprints has no `reprints`.
+- `aka` lists nicknames players call the card by. They come from `aka.json` (by card `id`), kept by hand.
+- **The card itself is in `revs`**, revision by revision in order.
+  - Revision 0 is the card as first printed, with every field it has, and that printing's `images`. Every record has it, first.
+  - A later revision's `fields` are only what it changes; anything not listed stays as the revision before left it.
+  - `issuer` (on a later revision) is `Decipher`, `PC` (the Player's Council) or `Gemp`. `Gemp` marks a correction Gemp plays the card with that is neither Decipher's errata nor a PC erratum (a clause the printed card left out, for instance); it has no `batch`.
   - A revision that changes the card type carries `type`; allies and sites carry `homeSites` (`["2T", "8T"]`).
   - A revision that **removes** a printed value gives it explicitly as "none": `"0"` for a stat modifier (`strengthMod: "0"`), `"None"` for `signet`, `block` or `arrowDirection`.
-  - A revision carries its own `images`, with a `portrait` only where it differs from the card's.
+  - A later revision carries its own `images`, with a `portrait` only where it differs from revision 0's.
+- `unique` is how many copies of the card a player may have in play: `1` for a unique card (one dot before its title), `2` or `3` for a two- or three-dot card, `4` for a card with no dot.
+  - The wiki records only unique or not, so the dots of a two- or three-dot card are Gemp's; the report lists each one taken from there. A number of dots on the wiki itself stands over Gemp's.
 - **Which revision is "the card" depends on who is asking**, so the data doesn't pick one. What Gemp does:
   - Under the card's `gemp_id`, Gemp plays the card with Decipher's and Gemp's revisions applied. For a Decipher set that leaves the PC's revisions out. Any other set (the V-sets, the Hobbit Draft Game) has no errata blueprints, so there the PC's revisions apply too.
   - A PC erratum of a Decipher card is a blueprint of its own in Gemp (`51_40`, set + 50). That blueprint is the `gemp_id` of the revision it plays: the card with every revision up to that one applied.
 - Companions with no printed resistance have resistance 6 (how they're ruled in post-Shadows play); the wiki stores that 6.
-- `lang` holds printings in other languages: by language code, then by the subset letter in the printing's own wiki ID (`S` standard, `F` foil), so `lang.DE.F` is `LOTR-DE01F040.0`. A printing has `fields` (only what differs from English) and `images` where the wiki has them; `{}` is a printing known to exist and nothing more.
+- `lang` holds the card in other languages, by language code: `fields` (only what differs from English) and `images`, each where the wiki has it. `{}` is a language the card is known to be printed in and nothing more. A language's printings (standard, foil) are one entry.
 - `reprints` are the Gemp IDs mapped to this card (promos, alternate images, reprints); `alts` are the wiki's other English printings of it, each with its own `id`, `gemp_id`, `wiki` page and `images`.
 - `images` are image URLs on `cdn.lotrtcgpc.net`: `1x` (standard size), `2x` and `4x` (larger renders), `foil` (a scan of the foil printing) and `portrait`. Each is there only if the file is in the CDN's image tree (`wiki/1X/`, `wiki/2X/`, `wiki/4X/`), found by the file name the wiki gives; with none, `images` is left out.
   - `foil` is found by file name: a foil scan has the clean image's name with only the subset letter changed (`S` to `F`, `O` to `G`; `config.json` → `cdn.tree.foilOf`). Where the wiki's row names the scan itself, as for Masterworks, `1x` is the clean image and the scan is `foil`.
@@ -98,6 +107,8 @@ doesn't have, or any revision a card doesn't have. A timeline of a schema the bu
 the next scheduled check rebuild. Remove the file and the build removes the copy.
 
 ## Exceptions
+
+`aka.json` holds the cards' nicknames, by card `id`: `{"aka": {"LOTR-EN01S040": ["…"]}}`. An `id` that is no wiki card fails the build; a wiki card with no record in the data is listed in the report. Its hash is one of the sources in `data/version.json`, so committing a change makes the next scheduled check rebuild.
 
 `overrides.json` holds one-off Gemp ID fixes the wiki can't express. Each rule must match exactly one English wiki card or the build fails, so a rule never silently stops applying. Today there's one: Soldier's Cache, which the wiki records as 18_59 and Gemp keeps as 17_35.
 

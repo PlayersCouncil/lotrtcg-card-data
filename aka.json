@@ -1,0 +1,4 @@
+{
+  "_comment": "Nicknames players call a card by, by card ID (the wiki ID without its revision): each is a list of names, written as players write them. They come out as the card's `aka`. An ID that is no wiki card fails the build; one that is a wiki card with no record in the data is listed in the report.",
+  "aka": {}
+}

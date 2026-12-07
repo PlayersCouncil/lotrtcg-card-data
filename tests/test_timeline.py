@@ -2,9 +2,9 @@
 from cardbuild import timeline
 
 RECORDS = {
-    "LOTR-EN01S040": {"id": "LOTR-EN01S040", "revs": [{"revision": 1}], "alts": [{"id": "LOTR-EN00S099"}]},
-    "LOTR-EN01S055": {"id": "LOTR-EN01S055", "revs": [{"revision": 1}, {"revision": 2}]},
-    "LOTR-EN01S003": {"id": "LOTR-EN01S003"},
+    "LOTR-EN01S040": {"id": "LOTR-EN01S040", "revs": [{"revision": 0}, {"revision": 1}], "alts": [{"id": "LOTR-EN00S099"}]},
+    "LOTR-EN01S055": {"id": "LOTR-EN01S055", "revs": [{"revision": 0}, {"revision": 1}, {"revision": 2}]},
+    "LOTR-EN01S003": {"id": "LOTR-EN01S003", "revs": [{"revision": 0}]},
 }
 
 

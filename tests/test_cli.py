@@ -51,3 +51,14 @@ def test_a_saved_pull_is_reused_only_for_the_same_fields(tmp_path, monkeypatch):
     assert f"wiki_cache={name}\n" in output.read_text()
     monkeypatch.setattr(wiki, "CARD_FIELDS", wiki.CARD_FIELDS + ["Another"])
     assert wiki.cache_name(1) != name
+
+
+def test_aka_file_must_give_lists_of_names(tmp_path):
+    path = tmp_path / "aka.json"
+    assert cli.load_aka(path) == {}  # no file: no nicknames
+    path.write_text(json.dumps({"_comment": "x", "aka": {"LOTR-EN01S050": ["Greenleaf"]}}))
+    assert cli.load_aka(path) == {"LOTR-EN01S050": ["Greenleaf"]}
+    for bad in ("Greenleaf", [], [""], [1]):
+        path.write_text(json.dumps({"aka": {"LOTR-EN01S050": bad}}))
+        with pytest.raises(RuntimeError, match="LOTR-EN01S050 needs a list of nicknames"):
+            cli.load_aka(path)

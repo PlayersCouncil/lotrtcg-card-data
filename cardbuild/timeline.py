@@ -35,7 +35,7 @@ def check(timeline, records):
     # Every ID a card can be named by, with the revisions it has: its own, and those of its alternate printings
     revisions = {}
     for record in records.values():
-        known = {0} | {rev["revision"] for rev in record.get("revs") or []}
+        known = {rev["revision"] for rev in record.get("revs") or []}
         revisions[record["id"]] = known
         for alt in record.get("alts") or []:
             revisions.setdefault(alt["id"], known)
