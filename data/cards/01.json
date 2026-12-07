@@ -3378,19 +3378,6 @@
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/00/LOTR-EN00S034.0_card.jpg"
      }
-    },
-    {
-     "wikiId": "LOTR-EN00W034.0",
-     "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Gimli,_Sprinter_(0W34)",
-     "gempId": "0_34",
-     "subset": "W",
-     "collInfo": "0W34",
-     "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/00/LOTR-EN00W034.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/00/LOTR-EN00W034.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/00/LOTR-EN00W034.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/00/LOTR-EN00W034.0_portrait.jpg"
-     }
     }
    ],
    "errataId": "51_15"

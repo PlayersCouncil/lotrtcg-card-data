@@ -1,6 +1,6 @@
 # Card data report
 
-Wiki revision 131567, Gemp `master`, CDN manifest `a3b0598466c0`.
+Wiki revision 131935, Gemp `master`, CDN manifest `a3b0598466c0`.
 
 Where the wiki, Gemp and the CDN disagree. Fix the source (usually the wiki) and the next build picks it up.
 
