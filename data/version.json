@@ -4,19 +4,19 @@
  "builtAt": "2026-12-07T05:56:55Z",
  "sources": {
   "wiki": {
-   "revid": 131935,
-   "timestamp": "2026-12-07T02:22:17Z"
+   "revid": 131952,
+   "timestamp": "2026-12-07T06:42:10Z"
   },
   "gemp": {
    "repo": "PlayersCouncil/gemp-lotr",
    "branch": "feature/yuletide-2026",
    "commits": {
-    "gemp-lotr/gemp-lotr-cards/src/main/resources/cards": "46d9bce49facacc5e8261f728d8059124c4c2608",
-    "gemp-lotr/gemp-lotr-cards/src/main/resources/blueprintMapping.txt": "46d9bce49facacc5e8261f728d8059124c4c2608"
+    "gemp-lotr/gemp-lotr-cards/src/main/resources/cards": "a08f402299491edc7cc2d0e5bb207adf09e3a4ff",
+    "gemp-lotr/gemp-lotr-cards/src/main/resources/blueprintMapping.txt": "515d98f8bb64f3d25ae7f7e337a17ce1993ff127"
    }
   },
   "cdn": {
-   "manifestHash": "a3b0598466c000364816693b08e2fe8dae7695f73d24ae71176a4da95c017863"
+   "manifestHash": "4f6e96b8fba80f30ca030bdc5fe824e4467fc846502e20694a0c86ef6216db9e"
   },
   "timeline": {
    "sha256": "e240c78219a6718333159a86a5303a772d800d7d3c0f2da555e2f8a5653ba7cc"
