@@ -1,10 +1,14 @@
 """Turns the wiki pull and the Gemp checkout into the dataset.
 
-One record per Gemp blueprint in the configured sets: the Decipher, Hobbit Draft
-Game and V-set cards ("card") and the PC errata blueprints ("errata", errataOf the original).
-Card facts, version history and each card's wiki page come from the wiki; Gemp
-supplies which IDs exist and the alternate-ID mapping. Images are the CDN's
-files of the names the wiki gives (cardbuild.cdn).
+One record per card of the configured sets (Decipher's, the Hobbit Draft Game's and the V-sets'), under the
+card's wiki ID without its revision (LOTR-EN01S050). A record's own fields are the card as first printed
+(revision 0); `revs` lists the later revisions, each with only what it changes. A PC errata blueprint of Gemp's
+(51_50) is no record of its own: its ID is the `gemp_id` of the revision it plays.
+Card facts, revision history and each card's wiki page come from the wiki; Gemp supplies which IDs exist and
+the alternate-ID mapping. Images are the CDN's files of the names the wiki gives (cardbuild.cdn).
+
+Beside the records the build keeps `played`: each Gemp blueprint ID with the card as Gemp plays it under that
+ID, revisions applied. That is what the report compares with Gemp's own definitions; it is not published.
 """
 import collections
 import difflib
@@ -14,13 +18,21 @@ import urllib.parse
 
 from .gemp import in_ranges, split_id
 
-ISSUER_PC = "Player's Council"
+ISSUER_PC = "PC"
 ISSUER_DECIPHER = "Decipher"
 ISSUER_GEMP = "Gemp"
 # Whose revisions make up a card under its own Gemp ID: Decipher's errata, and the corrections Gemp plays the card
 # with that are neither Decipher's nor the PC's (a clause the print left out, say). The PC's errata are not among
 # them: on Gemp those are a blueprint of their own (set + 50).
 BASE_ISSUERS = frozenset({ISSUER_DECIPHER, ISSUER_GEMP})
+# The wiki's issuer names that the dataset writes otherwise
+ISSUER_NAMES = {"Player's Council": ISSUER_PC}
+
+
+def issuer_of(release):
+    """A release row's issuer as the dataset writes it, or None when the row names none."""
+    issuer = release.get("Issuer") or None
+    return ISSUER_NAMES.get(issuer, issuer)
 
 # Wiki CardReleases fields carried into a version, and their dataset names.
 # A blank field on a revision row means "unchanged from the previous revision".
@@ -200,14 +212,14 @@ class Build:
             self.wiki_for[base] = found[0][1]
             base_portrait = self._base_portrait(found[0][1])
             for gemp_id, card in found[1:]:
-                alt = {"wikiId": card["ID"], **self._wiki_url(card), "gempId": gemp_id, "subset": card["Subset"],
+                alt = {"id": stem(card["ID"]), **self._wiki_url(card), "gemp_id": gemp_id, "subset": card["Subset"],
                        "collInfo": card["CollInfo"]}
                 release = self._base_release(card) or {}
                 images = self._images(release, base_portrait)
                 if images:
                     alt["images"] = images
-                # Kept beside the alt for the report: the card image file the wiki gives for it
-                self.alts_for[base].append((alt, release.get("ImageFilename") or None))
+                # Kept beside the alt for the report: its wiki card and the card image file the wiki gives for it
+                self.alts_for[base].append((alt, card["ID"], release.get("ImageFilename") or None))
         for card in self.english:
             # Foil (F) and rare foil (RF) printings never get Gemp blueprints of their own (Ketura, 2026-11-01)
             if card.get("Subset") in IGNORED_SUBSETS:
@@ -216,14 +228,14 @@ class Build:
                 self.report["wikiWithoutGempId"].append({"wiki": card["ID"], "title": card["Title"]})
 
     def _wiki_url(self, card):
-        """{"wikiUrl": the card's wiki page}, from the page its row is stored on; {} when that isn't a Data
+        """{"wiki": the card's wiki page}, from the page its row is stored on; {} when that isn't a Data
         subpage. A row stored anywhere but Data:<card page>/Data is listed in the report."""
         if card["ID"] not in self._wiki_urls:
             match = DATA_PAGE.match(card.get("Page") or "")
             url = page_url(self.wiki_pages, match.group(2)) if match else None
             if not match or not match.group(1):
                 self.report["oddDataPage"].append({"wiki": card["ID"], "storedOn": card.get("Page") or None, "wikiUrl": url})
-            self._wiki_urls[card["ID"]] = {"wikiUrl": url} if url else {}
+            self._wiki_urls[card["ID"]] = {"wiki": url} if url else {}
         return self._wiki_urls[card["ID"]]
 
     def _has_errata_set(self, set_number):
@@ -251,7 +263,7 @@ class Build:
         return (release.get("PortraitFilename") or None) if release else None
 
     def _batch(self, release):
-        issuer, date = release.get("Issuer") or "", release.get("ReleaseDate") or ""
+        issuer, date = issuer_of(release) or "", release.get("ReleaseDate") or ""
         if not issuer or not date or issuer == ISSUER_GEMP:      # a Gemp correction is not part of an errata batch
             return None
         key = ("pc" if issuer == ISSUER_PC else "decipher" if issuer == ISSUER_DECIPHER else letters(issuer)) + "-" + date
@@ -269,7 +281,7 @@ class Build:
                 if value is not None:
                     changes[field] = value
             revision = int(release["Revision"] or 0)
-            issuer = release.get("Issuer") or None
+            issuer = issuer_of(release)
             if revision > 0 and not issuer:
                 self.report["revisionWithoutIssuer"].append({"wiki": release["ID"]})
             version = {
@@ -322,53 +334,50 @@ class Build:
                 images["portrait"] = url
         return images or None
 
-    @staticmethod
-    def _record_images(versions, last):
-        """The images of the version a record describes, with the portrait in effect for it: the version's
-        own portrait if it has one, otherwise the base version's."""
-        if last is None:
-            return None
-        images = {k: v for k, v in (last.get("images") or {}).items() if k != "portrait"}
-        own = (last.get("images") or {}).get("portrait")
-        base = (versions[0].get("images") or {}).get("portrait") if versions[0]["revision"] == 0 else None
-        if own or base:
-            images["portrait"] = own or base
-        return images or None
-
     def _no_image(self, what, gemp_id, wiki_id, file, images):
-        """Report a card, version or alt without a standard-size image; file is the name the wiki gives."""
+        """Report a card, revision or alt without a standard-size image; file is the name the wiki gives."""
         if not (images or {}).get("1x"):
             self.report["noImage"].append({"gempId": gemp_id, "wikiId": wiki_id, "file": file, "what": what})
 
     # ---- printings in other languages ----
 
-    def _translations(self, card):
-        out = []
+    def _lang(self, card):
+        """The card's printings in other languages: {language: {subset letter: printing}}. The subset letter is
+        the one in the printing's own wiki ID (LOTR-DE01F050.0 is the German foil, "F"). A printing carries
+        `fields` (what differs from English) and `images` only where the wiki has them: one with neither is a
+        printing known to exist and nothing more."""
+        out = {}
         base_portrait = self._base_portrait(card)
-        for release in self.releases_by_card.get(card["ID"], []):
-            if release["LanguageCode"] == "EN":
-                continue
+        rows = [r for r in self.releases_by_card.get(card["ID"], []) if r["LanguageCode"] != "EN"]
+        for release in sorted(rows, key=lambda r: (r["LanguageCode"], int(r["Revision"] or 0), r["ID"])):
             fields = {}
             for wiki_field in ("Title", "Subtitle", "GameText", "Lore", "PromoText"):
                 if release.get(wiki_field):
                     fields[VERSION_FIELDS[wiki_field]] = release[wiki_field]
-            translation = {
-                "wikiId": release["ID"], "language": release["LanguageCode"], "subset": release.get("Subset"),
-                "revision": int(release["Revision"] or 0), "fields": fields,
-                "physical": release.get("IsPhysical") == "1",
-            }
+            printing = {}
+            revision = int(release["Revision"] or 0)
+            if revision:
+                printing["revision"] = revision
+            if fields:
+                printing["fields"] = fields
             images = self._images(release, base_portrait)
             if images:
-                translation["images"] = images
-            out.append(translation)
-        return sorted(out, key=lambda p: (p["language"], p["wikiId"]))
+                printing["images"] = images
+            subset = id_subset(release["ID"]) or release.get("Subset") or "?"
+            printings = out.setdefault(release["LanguageCode"], {})
+            if subset in printings:
+                # Rows are taken in revision order, so the later revision is the one kept
+                self.report["langCollision"].append({"wiki": release["ID"], "language": release["LanguageCode"], "subset": subset})
+            printings[subset] = printing
+        # The standard printing first, then the others by letter
+        return {language: {subset: out[language][subset] for subset in sorted(out[language], key=lambda s: (s != "S", s))}
+                for language in sorted(out)}
 
     # ---- records ----
 
-    def _base_fields(self, card):
+    def _card_fields(self, card):
+        """What the wiki's Cards row says of the card whatever its revision."""
         return {
-            "wikiId": card["ID"],
-            **self._wiki_url(card),
             "collInfo": card.get("CollInfo") or None,
             "rarity": card.get("Rarity") or None,
             "culture": {"Site": None, "": None}.get(card.get("Culture"), card.get("Culture")),
@@ -376,98 +385,120 @@ class Build:
             "type": card.get("CardType") or None,
         }
 
-    def _from_gemp(self, blueprint_id):
-        """A record for a Gemp blueprint the wiki doesn't have: Gemp's own fields, flagged."""
-        blueprint = self.blueprints[blueprint_id]
-        return {
-            "title": blueprint.get("title"), "subtitle": blueprint.get("subtitle"), "unique": bool(blueprint.get("unique")),
-            "culture": blueprint.get("culture"), "side": blueprint.get("side"), "type": blueprint.get("type"),
-            "twilight": blueprint.get("twilight"), "strength": blueprint.get("strength"), "vitality": blueprint.get("vitality"),
-            "resistance": blueprint.get("resistance"), "siteNumber": blueprint.get("site"), "gameText": blueprint.get("gametext"),
-            "lore": blueprint.get("lore"),
-        }
-
     def run(self):
+        """(records, batches): the records by wiki ID, and the errata batches. Also sets self.played."""
         self._index_wiki()
         self._apply_overrides()
         self._assign_cards()
         self.batches = {}
+        self.played = {}
         reprints = collections.defaultdict(list)
         for alternate, base in self.mapping.items():
             reprints[base].append(alternate)
 
         records = {}
+        placed = set()
         for blueprint_id in sorted(self.blueprints, key=lambda b: split_id(b)):
             set_number, number = split_id(blueprint_id)
-            if in_ranges(set_number, self.card_ranges):
-                if blueprint_id in self.mapping:
-                    continue  # an alternate of another blueprint; listed on that one
-                records[blueprint_id] = self._card(blueprint_id, set_number, number, reprints)
-            elif in_ranges(set_number, self.errata_ranges):
-                records[blueprint_id] = self._errata(blueprint_id, set_number, number)
-
-        for blueprint_id, record in records.items():
-            original = record.get("errataOf")
-            if original and original in records:
-                records[original]["errataId"] = blueprint_id
+            if not in_ranges(set_number, self.card_ranges) or blueprint_id in self.mapping:
+                continue  # an alternate of another blueprint is listed on that one
+            card = self.wiki_for.get(blueprint_id)
+            if card is None:
+                self.report["gempOnly"].append({"gempId": blueprint_id, "title": self.blueprints[blueprint_id].get("title")})
+                continue
+            errata_id = f"{set_number + ERRATA_SET_OFFSET}_{number}"
+            if errata_id not in self.blueprints or not in_ranges(set_number + ERRATA_SET_OFFSET, self.errata_ranges):
+                errata_id = None
+            record = self._card(blueprint_id, set_number, number, card, errata_id, reprints)
+            if record["id"] in records:
+                raise RuntimeError(f"{record['id']} is the wiki card of both {records[record['id']]['gemp_id']} and {blueprint_id}")
+            records[record["id"]] = record
+            placed.add(errata_id)
+        for blueprint_id in sorted(self.blueprints, key=lambda b: split_id(b)):
+            # A PC errata blueprint whose card has no record has nowhere to go
+            if in_ranges(split_id(blueprint_id)[0], self.errata_ranges) and blueprint_id not in placed:
+                self.report["gempOnly"].append({"gempId": blueprint_id, "title": self.blueprints[blueprint_id].get("title")})
         return records, sorted(self.batches.values(), key=lambda b: (b["releaseDate"], b["id"]))
 
-    def _card(self, blueprint_id, set_number, number, reprints):
-        card = self.wiki_for.get(blueprint_id)
-        record = {"id": blueprint_id, "set": str(set_number), "number": number, "kind": "card"}
-        if card is None:
-            self.report["gempOnly"].append({"gempId": blueprint_id, "title": self.blueprints[blueprint_id].get("title")})
-            record.update({"source": "gemp", **self._from_gemp(blueprint_id), "versions": [], "translations": []})
-            self._no_image("card", blueprint_id, None, None, None)
-        else:
-            versions = self._versions(card)
-            # A set whose PC errata are blueprints of their own (set 1's are set 51) leaves them to those.
-            # Any other set (the V-sets, the Hobbit Draft Game) has its PC revisions in the card itself.
-            issuers = BASE_ISSUERS if self._has_errata_set(set_number) else BASE_ISSUERS | {ISSUER_PC}
-            current, last = self.layer(versions, issuers)
-            record.update({"source": "wiki", **self._base_fields(card), **current, "versions": versions, "translations": self._translations(card)})
-            self._set_record_images(record, versions, last)
-            for version in versions:
-                self._no_image("version", blueprint_id, version["wikiId"], self._file(version), version.get("images"))
-        record["reprints"] = sorted(reprints.get(blueprint_id, []), key=split_id)
-        record["alts"] = []
-        for alt, file in self.alts_for.get(blueprint_id, []):
-            record["alts"].append(alt)
-            self._no_image("alt", alt["gempId"], alt["wikiId"], file, alt.get("images"))
+    def _card(self, blueprint_id, set_number, number, card, errata_id, reprints):
+        """The record of one wiki card, and what Gemp plays under its blueprint IDs (self.played)."""
+        versions = self._versions(card)
+        base = versions[0] if versions and versions[0]["revision"] == 0 else None
+        printed, _ = self.layer([base] if base else [], ())
+        facts = self._card_fields(card)
+        record = {"id": stem(card["ID"]), "gemp_id": blueprint_id, "set": str(set_number), "number": number,
+                  **self._wiki_url(card), **facts, **printed}
+        record = {key: value for key, value in record.items() if value is not None}
+        if base and base.get("images"):
+            record["images"] = base["images"]
+        if base is None:
+            self._no_image("card", blueprint_id, card["ID"], None, None)
+
+        # The errata blueprint plays the card with every revision applied, so its ID goes on the last revision.
+        # Without a PC revision on the wiki there is no revision that is the erratum.
+        played_by_errata, errata_version = None, None
+        if errata_id and any(version["issuer"] == ISSUER_PC for version in versions):
+            played_by_errata, errata_version = self.layer(versions, BASE_ISSUERS | {ISSUER_PC})
+        elif errata_id:
+            self.report["pcErrataMissingOnWiki"].append({"gempId": errata_id, "wiki": card["ID"]})
+
+        revs = []
+        # The card as it stands before each revision, to tell what the revision changes
+        standing = {**facts, **printed}
+        for version in versions:
+            self._no_image("version" if version["revision"] else "card", blueprint_id, version["wikiId"],
+                           self._file(version), version.get("images"))
+            if version is base:
+                continue
+            rev = {key: version[key] for key in ("revision", "issuer", "releaseDate", "batch") if version[key] is not None}
+            if version is errata_version:
+                rev["gemp_id"] = errata_id
+            rev["fields"] = self._changes(standing, version["fields"])
+            if version.get("images"):
+                rev["images"] = version["images"]
+            revs.append(rev)
+
+        # A set whose PC errata are blueprints of their own (set 1's are set 51) leaves them to those.
+        # Any other set (the V-sets, the Hobbit Draft Game) has its PC revisions in the card itself.
+        issuers = BASE_ISSUERS if self._has_errata_set(set_number) else BASE_ISSUERS | {ISSUER_PC}
+        current, _ = self.layer(versions, issuers)
+        self.played[blueprint_id] = {"id": blueprint_id, "kind": "card", "wikiId": card["ID"], **facts, **current,
+                                     "versions": versions}
+        if errata_version:
+            self.played[errata_id] = {"id": errata_id, "kind": "errata", "wikiId": card["ID"],
+                                      "wikiVersion": errata_version["wikiId"], **facts, **played_by_errata}
+        if revs:
+            record["revs"] = revs
+
+        lang = self._lang(card)
+        if lang:
+            record["lang"] = lang
+        if reprints.get(blueprint_id):
+            record["reprints"] = sorted(reprints[blueprint_id], key=split_id)
+        alts = []
+        for alt, wiki_id, file in self.alts_for.get(blueprint_id, []):
+            alts.append({key: value for key, value in alt.items() if value is not None})
+            self._no_image("alt", alt["gemp_id"], wiki_id, file, alt.get("images"))
+        if alts:
+            record["alts"] = alts
         return record
 
-    def _set_record_images(self, record, versions, last):
-        """The record's images: those of `last`, the version its fields describe."""
-        images = self._record_images(versions, last)
-        if images:
-            record["images"] = images
-        self._no_image("card", record["id"], last["wikiId"] if last else record.get("wikiId"), self._file(last) if last else None, images)
+    @staticmethod
+    def _changes(standing, fields):
+        """The fields of a revision row that differ from the card as it stood, and `standing` brought up to the
+        revision. The wiki's rows repeat values that stay as they were; a value given as "none" (NONE_VALUES)
+        on a card that has none changes nothing either."""
+        changed = {}
+        for field, value in fields.items():
+            now = without_none_values({field: value})[field]
+            if standing.get(field) != now:
+                changed[field] = value
+            standing[field] = now
+        return changed
 
     def _file(self, version):
         """The card image file name the wiki gives for a version."""
         return self.releases_by_id[version["wikiId"]].get("ImageFilename") or None
-
-    def _errata(self, blueprint_id, set_number, number):
-        original = f"{set_number - ERRATA_SET_OFFSET}_{number}"
-        card = self.wiki_for.get(original)
-        record = {"id": blueprint_id, "set": str(set_number), "number": number, "kind": "errata", "errataOf": original}
-        if card is None:
-            self.report["gempOnly"].append({"gempId": blueprint_id, "title": self.blueprints[blueprint_id].get("title")})
-            record.update({"source": "gemp", **self._from_gemp(blueprint_id)})
-            self._no_image("card", blueprint_id, None, None, None)
-        else:
-            versions = self._versions(card)
-            current, last = self.layer(versions, BASE_ISSUERS | {ISSUER_PC})
-            has_pc = any(v["issuer"] == ISSUER_PC for v in versions)
-            if not has_pc:
-                self.report["pcErrataMissingOnWiki"].append({"gempId": blueprint_id, "wiki": card["ID"]})
-            record.update({"source": "wiki" if has_pc else "wiki+gemp", **self._base_fields(card), **current,
-                           "wikiVersion": last["wikiId"] if last and has_pc else None})
-            if not has_pc:
-                # Without the PC revision on the wiki, Gemp is the only record of the erratum's stats
-                record.update({k: v for k, v in self._from_gemp(blueprint_id).items() if v is not None and k not in ("gameText", "lore")})
-            self._set_record_images(record, versions, last)
-        return record
 
 
 def _wiki_field(name):
@@ -475,13 +506,11 @@ def _wiki_field(name):
 
 
 def set_file(set_number):
-    """The data file for a Gemp set: 01.json for Decipher sets, E01.json for PC errata of set 1 (Gemp set 51),
-    V01.json for V-set 1 (Gemp set 101)."""
+    """The data file for a Gemp set: 01.json for Decipher sets and the Hobbit Draft Game's, V01.json for V-set 1
+    (Gemp set 101)."""
     number = int(set_number)
     if number >= 100:
         return f"V{number - 100:02d}.json"
-    if 50 <= number <= 69:
-        return f"E{number - 50:02d}.json"
     return f"{number:02d}.json"
 
 
@@ -493,7 +522,7 @@ def _set_kind(number, wiki_set):
 
 
 def build_sets(wiki_sets, records):
-    """Sets in the dataset, named from the wiki; PC errata sets named after the set they errata."""
+    """Sets in the dataset, named from the wiki."""
     by_number = {}
     for row in wiki_sets:
         number = WIKI_SET_TO_GEMP.get(row["ID"])
@@ -511,11 +540,6 @@ def build_sets(wiki_sets, records):
     for number in present:
         if number in by_number:
             entry = dict(by_number[number], kind=_set_kind(number, by_number[number]))
-        elif 50 <= number <= 69 and (number - 50) in by_number:
-            source = by_number[number - 50]
-            entry = {"set": str(number), "wikiSet": None, "name": source["name"] + " (PC errata)",
-                     "abbreviation": None, "creator": ISSUER_PC, "releaseDate": None, "official": False,
-                     "kind": "pc-errata", "errataOfSet": source["set"]}
         else:
             entry = {"set": str(number), "wikiSet": None, "name": None, "kind": "unknown"}
         entry["cards"] = sum(1 for r in records.values() if r["set"] == str(number))

@@ -8,7 +8,7 @@
   },
   "gemp": {
     "repo": "PlayersCouncil/gemp-lotr",
-    "branch": "master",
+    "branch": "feature/yuletide-2026",
     "watchPaths": [
       "gemp-lotr/gemp-lotr-cards/src/main/resources/cards",
       "gemp-lotr/gemp-lotr-cards/src/main/resources/blueprintMapping.txt"

@@ -2,95 +2,428 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/PlayersCouncil/lotrtcg-card-data/schema/card-set.schema.json",
   "title": "LOTR TCG card data: one set (data/cards/<set>.json)",
+  "description": "A field is present only when it has a value: there are no nulls and no empty lists.",
   "type": "object",
-  "required": ["set", "cards"],
+  "required": [
+    "set",
+    "cards"
+  ],
   "additionalProperties": false,
   "properties": {
-    "set": { "type": "string", "pattern": "^[0-9]+$", "description": "Gemp set number" },
-    "cards": { "type": "array", "items": { "$ref": "#/$defs/card" } }
+    "set": {
+      "type": "string",
+      "pattern": "^[0-9]+$",
+      "description": "Gemp set number"
+    },
+    "cards": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/card"
+      }
+    }
   },
   "$defs": {
-    "gempId": { "type": "string", "pattern": "^[0-9]+_[0-9]+$" },
-    "text": { "type": ["string", "null"] },
-    "int": { "type": ["integer", "null"] },
+    "wikiId": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Z]{2}[0-9A-Z]{2}[A-Z][0-9]{3}$",
+      "description": "The wiki's ID of a card, without its revision: LOTR-EN01S050"
+    },
+    "gempId": {
+      "type": "string",
+      "pattern": "^[0-9]+_[0-9]+$"
+    },
     "images": {
       "type": "object",
       "description": "Image URLs on the CDN, each present only if the file is there. 1x: standard size, 2x and 4x: larger renders, foil: a scan of the foil printing, portrait: the character portrait",
       "additionalProperties": false,
       "minProperties": 1,
       "properties": {
-        "1x": { "type": "string" }, "2x": { "type": "string" }, "4x": { "type": "string" }, "foil": { "type": "string" }, "portrait": { "type": "string" } }
+        "1x": {
+          "type": "string"
+        },
+        "2x": {
+          "type": "string"
+        },
+        "4x": {
+          "type": "string"
+        },
+        "foil": {
+          "type": "string"
+        },
+        "portrait": {
+          "type": "string"
+        }
+      }
     },
     "card": {
       "type": "object",
-      "required": ["id", "set", "number", "kind", "source", "title"],
+      "required": [
+        "id",
+        "gemp_id",
+        "set",
+        "number",
+        "title"
+      ],
+      "additionalProperties": false,
       "properties": {
-        "id": { "$ref": "#/$defs/gempId", "description": "Gemp base blueprint ID" },
-        "set": { "type": "string" },
-        "number": { "type": "integer" },
-        "kind": { "enum": ["card", "errata"], "description": "card: a Decipher or V-set card. errata: a PC errata blueprint (errataOf the original)" },
-        "errataOf": { "$ref": "#/$defs/gempId" },
-        "errataId": { "$ref": "#/$defs/gempId", "description": "On a card: its PC errata blueprint, if any" },
-        "source": { "enum": ["wiki", "wiki+gemp", "gemp"], "description": "wiki: from the wiki. wiki+gemp: an erratum the wiki has no PC revision for, stats from Gemp. gemp: no wiki card, Gemp's own fields" },
-        "wikiId": { "type": "string", "description": "The wiki card (revision 0), e.g. LOTR-EN01S050.0" },
-        "wikiUrl": { "type": "string", "description": "The card's page on the wiki. On an erratum: the page of the card it errata. Absent without a wiki card" },
-        "wikiVersion": { "type": ["string", "null"], "description": "On an erratum: the wiki revision it reflects" },
-        "collInfo": { "$ref": "#/$defs/text" },
-        "rarity": { "$ref": "#/$defs/text" },
-        "title": { "type": ["string", "null"] },
-        "subtitle": { "$ref": "#/$defs/text" },
-        "unique": { "type": ["boolean", "null"] },
-        "culture": { "$ref": "#/$defs/text" },
-        "side": { "$ref": "#/$defs/text" },
-        "type": { "$ref": "#/$defs/text" },
-        "subtypes": { "$ref": "#/$defs/text" },
-        "twilight": { "type": ["integer", "string", "null"] },
-        "strength": { "type": ["integer", "string", "null"] },
-        "strengthMod": { "$ref": "#/$defs/text" },
-        "vitality": { "type": ["integer", "string", "null"] },
-        "vitalityMod": { "$ref": "#/$defs/text" },
-        "resistance": { "type": ["integer", "string", "null"] },
-        "resistanceMod": { "$ref": "#/$defs/text" },
-        "siteNumber": { "type": ["integer", "string", "null"] },
-        "siteNumberMod": { "$ref": "#/$defs/text" },
-        "homeSites": { "type": ["array", "null"], "items": { "type": "string" }, "description": "Allies and sites: every home site as printed, e.g. [\"2T\", \"8T\"]" },
-        "shadowNumber": { "type": ["integer", "string", "null"] },
-        "block": { "$ref": "#/$defs/text" },
-        "signet": { "$ref": "#/$defs/text" },
-        "canBearRing": { "type": ["boolean", "null"] },
-        "arrowDirection": { "$ref": "#/$defs/text" },
-        "gameText": { "$ref": "#/$defs/text" },
-        "lore": { "$ref": "#/$defs/text" },
-        "promoText": { "$ref": "#/$defs/text" },
-        "images": { "$ref": "#/$defs/images", "description": "Images of the version the record's fields describe, with the portrait in effect for it. Absent when none is known" },
-        "reprints": { "type": "array", "items": { "$ref": "#/$defs/gempId" }, "description": "Gemp IDs mapped to this card (promos, alternate images, reprints)" },
+        "id": {
+          "$ref": "#/$defs/wikiId"
+        },
+        "gemp_id": {
+          "$ref": "#/$defs/gempId",
+          "description": "The Gemp blueprint the card is played under"
+        },
+        "set": {
+          "type": "string",
+          "description": "Gemp set number"
+        },
+        "number": {
+          "type": "integer",
+          "description": "The card's number in its Gemp set"
+        },
+        "wiki": {
+          "type": "string",
+          "description": "The card's page on the wiki"
+        },
+        "collInfo": {
+          "type": "string"
+        },
+        "rarity": {
+          "type": "string"
+        },
+        "culture": {
+          "type": "string"
+        },
+        "side": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "unique": {
+          "type": "boolean"
+        },
+        "subtypes": {
+          "type": "string"
+        },
+        "twilight": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "strength": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "strengthMod": {
+          "type": "string"
+        },
+        "vitality": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "vitalityMod": {
+          "type": "string"
+        },
+        "resistance": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "resistanceMod": {
+          "type": "string"
+        },
+        "siteNumber": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "siteNumberMod": {
+          "type": "string"
+        },
+        "homeSites": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Allies and sites: every home site as printed, e.g. [\"2T\", \"8T\"]"
+        },
+        "shadowNumber": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "block": {
+          "type": "string"
+        },
+        "signet": {
+          "type": "string"
+        },
+        "canBearRing": {
+          "type": "boolean"
+        },
+        "arrowDirection": {
+          "type": "string"
+        },
+        "gameText": {
+          "type": "string"
+        },
+        "lore": {
+          "type": "string"
+        },
+        "promoText": {
+          "type": "string"
+        },
+        "images": {
+          "$ref": "#/$defs/images",
+          "description": "Images of the card as first printed (revision 0), with its portrait. Absent when none is known"
+        },
+        "revs": {
+          "type": "array",
+          "description": "The card's later revisions (errata), in order. The record's own fields are revision 0",
+          "items": {
+            "type": "object",
+            "required": [
+              "revision",
+              "fields"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "issuer": {
+                "enum": [
+                  "Decipher",
+                  "PC",
+                  "Gemp"
+                ],
+                "description": "PC: the Player's Council. Gemp: a correction Gemp plays the card with that is neither Decipher's errata nor the PC's"
+              },
+              "releaseDate": {
+                "type": "string"
+              },
+              "batch": {
+                "type": "string",
+                "description": "The errata batch (errata-batches.json) the revision came out in"
+              },
+              "gemp_id": {
+                "$ref": "#/$defs/gempId",
+                "description": "The PC errata blueprint of Gemp's that plays the card at this revision"
+              },
+              "fields": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "type": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "subtitle": {
+                    "type": "string"
+                  },
+                  "unique": {
+                    "type": "boolean"
+                  },
+                  "subtypes": {
+                    "type": "string"
+                  },
+                  "twilight": {
+                    "type": [
+                      "integer",
+                      "string"
+                    ]
+                  },
+                  "strength": {
+                    "type": [
+                      "integer",
+                      "string"
+                    ]
+                  },
+                  "strengthMod": {
+                    "type": "string"
+                  },
+                  "vitality": {
+                    "type": [
+                      "integer",
+                      "string"
+                    ]
+                  },
+                  "vitalityMod": {
+                    "type": "string"
+                  },
+                  "resistance": {
+                    "type": [
+                      "integer",
+                      "string"
+                    ]
+                  },
+                  "resistanceMod": {
+                    "type": "string"
+                  },
+                  "siteNumber": {
+                    "type": [
+                      "integer",
+                      "string"
+                    ]
+                  },
+                  "siteNumberMod": {
+                    "type": "string"
+                  },
+                  "homeSites": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Allies and sites: every home site as printed, e.g. [\"2T\", \"8T\"]"
+                  },
+                  "shadowNumber": {
+                    "type": [
+                      "integer",
+                      "string"
+                    ]
+                  },
+                  "block": {
+                    "type": "string"
+                  },
+                  "signet": {
+                    "type": "string"
+                  },
+                  "canBearRing": {
+                    "type": "boolean"
+                  },
+                  "arrowDirection": {
+                    "type": "string"
+                  },
+                  "gameText": {
+                    "type": "string"
+                  },
+                  "lore": {
+                    "type": "string"
+                  },
+                  "promoText": {
+                    "type": "string"
+                  }
+                },
+                "description": "What the revision changes; a field not listed stays as the revision before left it. A removed value is given as \"0\" (a stat modifier) or \"None\" (signet, block, arrowDirection)"
+              },
+              "images": {
+                "$ref": "#/$defs/images",
+                "description": "The revision's own images; portrait only where it differs from the card's"
+              }
+            }
+          }
+        },
+        "lang": {
+          "type": "object",
+          "description": "Printings in other languages: language code, then the subset letter in the printing's own wiki ID (S standard, F foil)",
+          "propertyNames": {
+            "pattern": "^[A-Z]{2}$"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[A-Z?]$"
+            },
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "A printing with neither fields nor images is one known to exist and nothing more",
+              "properties": {
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "fields": {
+                  "type": "object",
+                  "minProperties": 1,
+                  "additionalProperties": false,
+                  "description": "Only what differs from English",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "subtitle": {
+                      "type": "string"
+                    },
+                    "gameText": {
+                      "type": "string"
+                    },
+                    "lore": {
+                      "type": "string"
+                    },
+                    "promoText": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "images": {
+                  "$ref": "#/$defs/images",
+                  "description": "The printing's own images; portrait only where it differs from the English card's"
+                }
+              }
+            }
+          }
+        },
+        "reprints": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/gempId"
+          },
+          "description": "Gemp IDs mapped to this card (promos, alternate images, reprints)"
+        },
         "alts": {
           "type": "array",
+          "minItems": 1,
           "description": "Other English printings of this card on the wiki (alternate printings)",
-          "items": { "type": "object", "required": ["wikiId", "gempId"], "properties": {
-            "wikiId": { "type": "string" }, "gempId": { "$ref": "#/$defs/gempId" },
-            "wikiUrl": { "type": "string", "description": "The printing's own page on the wiki" },
-            "subset": { "$ref": "#/$defs/text" }, "collInfo": { "$ref": "#/$defs/text" },
-            "images": { "$ref": "#/$defs/images", "description": "The printing's own images; portrait only where it differs from the card's" } } }
-        },
-        "versions": {
-          "type": "array",
-          "description": "English revisions in order. fields: what the wiki records on that revision row; a field not listed is unchanged from the previous revision",
-          "items": { "type": "object", "required": ["wikiId", "revision", "fields"], "properties": {
-            "wikiId": { "type": "string" }, "revision": { "type": "integer" },
-            "issuer": { "enum": [null, "Decipher", "Player's Council", "Gemp"], "description": "Gemp: a correction Gemp plays the card with that is neither Decipher's errata nor the PC's" },
-            "releaseDate": { "$ref": "#/$defs/text" }, "batch": { "$ref": "#/$defs/text" },
-            "fields": { "type": "object" },
-            "images": { "$ref": "#/$defs/images", "description": "Revision 0: its images and portrait. Later revisions: portrait only where it differs from revision 0's" } } }
-        },
-        "translations": {
-          "type": "array",
-          "description": "Printings in other languages. fields: only what differs from English",
-          "items": { "type": "object", "required": ["wikiId", "language"], "properties": {
-            "wikiId": { "type": "string" }, "language": { "type": "string" }, "subset": { "$ref": "#/$defs/text" },
-            "revision": { "type": "integer" }, "fields": { "type": "object" },
-            "images": { "$ref": "#/$defs/images", "description": "The printing's own images; portrait only where it differs from the English card's" },
-            "physical": { "type": "boolean" } } }
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "gemp_id"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/wikiId"
+              },
+              "gemp_id": {
+                "$ref": "#/$defs/gempId"
+              },
+              "wiki": {
+                "type": "string",
+                "description": "The printing's own page on the wiki"
+              },
+              "subset": {
+                "type": "string"
+              },
+              "collInfo": {
+                "type": "string"
+              },
+              "images": {
+                "$ref": "#/$defs/images",
+                "description": "The printing's own images; portrait only where it differs from the card's"
+              }
+            }
+          }
         }
       }
     }

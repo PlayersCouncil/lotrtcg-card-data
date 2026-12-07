@@ -15,7 +15,7 @@ from . import assemble, cdn, gemp, report, timeline, wiki
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 
 def load_json(path, default=None):
@@ -107,10 +107,13 @@ def cmd_build(args):
                            load_json(ROOT / "overrides.json", {}), load_json(ROOT / "errata-batches.json", {}).get("names", {}))
     records, batches = build.run()
     overrides = load_json(ROOT / "overrides.json", {})
-    build.report.update(report.compare(records, blueprints, overrides.get("acknowledged", [])))
+    build.report.update(report.compare(build.played, blueprints, overrides.get("acknowledged", [])))
     format_timeline = load_json(ROOT / timeline.SOURCE)
     if format_timeline is not None:
         build.report["timeline"] = timeline.check(format_timeline, records)
+        if not timeline.readable(format_timeline):
+            # A timeline that names its cards another way is not published beside these cards
+            format_timeline = None
     final_report = report.finish(build.report)
 
     # Write the data, then work out whether it changed
@@ -143,8 +146,9 @@ def cmd_build(args):
         "contentHash": content_hash,
         "builtAt": previous.get("builtAt") if previous.get("contentHash") == content_hash else now,
         "sources": sources,
-        "counts": {"cards": sum(1 for r in records.values() if r["kind"] == "card"),
-                   "errata": sum(1 for r in records.values() if r["kind"] == "errata"),
+        # errata: the revisions a PC errata blueprint of Gemp's plays (those with a gemp_id of their own)
+        "counts": {"cards": len(records),
+                   "errata": sum(1 for r in records.values() for rev in r.get("revs", []) if "gemp_id" in rev),
                    "sets": len(by_set), "errataBatches": len(batches)},
     }
     if format_timeline is not None:

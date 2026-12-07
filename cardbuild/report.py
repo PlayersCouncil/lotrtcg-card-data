@@ -132,13 +132,14 @@ def _entry(record, field, ours, theirs):
 
 
 def compare(records, blueprints, acknowledged=()):
-    """Every value both sources describe. Returns {section: entries} for valueMismatch, erratumNotRecordedOnWiki,
+    """Every value both sources describe. `records` are the build's `played`: each Gemp blueprint ID with the card
+    as Gemp plays it under that ID. Returns {section: entries} for valueMismatch, erratumNotRecordedOnWiki,
     keywordNotOnWiki, gameTextNumbers, textHygiene and acknowledged (differences overrides.json says are known)."""
     known = {(a["gempId"], a["field"]) for a in acknowledged}
     out = collections.defaultdict(list)
     for blueprint_id, record in records.items():
         blueprint = blueprints.get(blueprint_id)
-        if record.get("source") == "gemp" or blueprint is None or fold(blueprint.get("type")) in SKIPPED_TYPES:
+        if blueprint is None or fold(blueprint.get("type")) in SKIPPED_TYPES:
             continue
         found = [("valueMismatch", _entry(record, field, ours, theirs))
                  for field, ours, theirs in field_checks(record, blueprint) if not _same(ours, theirs)]
@@ -166,7 +167,7 @@ SECTIONS = [
     ("overridesApplied", "One-off Gemp ID exceptions applied (overrides.json)"),
     ("wrongGempId", "Wiki cards whose Gemp ID points at a different card"),
     ("wikiOnly", "Wiki Gemp IDs with no Gemp blueprint"),
-    ("gempOnly", "Gemp blueprints with no wiki card (included from Gemp's data)"),
+    ("gempOnly", "Gemp blueprints with no wiki card (left out: a record is a wiki card)"),
     ("wikiWithoutGempId", "Playable wiki cards without a Gemp ID"),
     ("pcErrataMissingOnWiki", "PC errata in Gemp with no PC revision on the wiki"),
     ("erratumNotRecordedOnWiki", "PC errata whose wiki revision doesn't record a value Gemp has"),
@@ -176,9 +177,10 @@ SECTIONS = [
     ("textHygiene", "Wiki game text with paragraphs run together or markup left in"),
     ("decipherErrataWithoutDate", "Decipher errata revisions without a release date"),
     ("revisionWithoutIssuer", "Revisions without an issuer"),
-    ("noImage", "English cards, versions and alternate printings with no image in the tree"),
+    ("noImage", "English cards, revisions and alternate printings with no image in the tree"),
+    ("langCollision", "Printings in another language that share a language and subset letter (the later revision is kept)"),
     ("oddDataPage", "Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any)"),
-    ("timeline", "Cards or revisions the format timeline names that this build doesn't have"),
+    ("timeline", "Cards or revisions the format timeline names that this build doesn't have (or a timeline of a schema it doesn't read)"),
     ("unusableGempId", "Wiki Gemp IDs that aren't in set_number form"),
     ("acknowledged", "Known differences, acknowledged in overrides.json (not errors)"),
 ]
@@ -189,7 +191,7 @@ def finish(report):
     out = {}
     for key, _ in SECTIONS:
         entries = report.get(key, [])
-        out[key] = sorted(entries, key=lambda e: str(e) if not isinstance(e, dict) else (e.get("gempId") or e.get("wiki") or "", e.get("field", "")))
+        out[key] = sorted(entries, key=lambda e: str(e) if not isinstance(e, dict) else (e.get("gempId") or e.get("wiki") or e.get("card") or "", e.get("field", "")))
     out["counts"] = {key: len(out[key]) for key, _ in SECTIONS}
     return out
 

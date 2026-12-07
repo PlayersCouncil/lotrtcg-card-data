@@ -30,31 +30,91 @@ def built():
     return run()
 
 
-def test_decipher_card_is_the_original_with_decipher_errata_only(built):
-    _, records, _, _ = built
-    legolas = records["1_50"]
-    assert legolas["kind"] == "card"
-    assert legolas["gameText"] == "Archer."  # the PC revision belongs to 51_50, not here
-    assert legolas["errataId"] == "51_50"
-    axe = records["1_3"]
-    assert axe["gameText"] == "Decipher errata text."  # Decipher's own errata does apply
+def wiki_fixture():
+    return json.loads((FIXTURES / "wiki.json").read_text(encoding="utf-8"))
 
 
-def test_errata_blueprint_layers_the_pc_revision(built):
+def build_from(wiki, blueprints=None, overrides=OVERRIDES):
+    """A build of a changed wiki pull (and blueprints), with the fixtures' mapping and image tree."""
+    index = cdn.Cdn(json.loads((FIXTURES / "manifest.json").read_text()), CDN, TREE)
+    build = assemble.Build(CONFIG, wiki, blueprints or gemp.load_blueprints(FIXTURES / "gemp" / "cards"),
+                           gemp.load_mapping(FIXTURES / "gemp" / "blueprintMapping.txt"), index, overrides, {})
+    records, _ = build.run()
+    return build, records
+
+
+LEGOLAS, AXE, CACHE, BILBO = "LOTR-EN01S050", "LOTR-EN01S003", "LOTR-EN18S058", "HDG-EN30S043"
+
+
+def test_a_record_is_a_wiki_card_as_first_printed(built):
     _, records, _, _ = built
-    errata = records["51_50"]
-    assert errata["kind"] == "errata" and errata["errataOf"] == "1_50"
-    assert errata["gameText"] == "Archer. Errata."
+    assert set(records) == {LEGOLAS, AXE, CACHE, BILBO}
+    legolas = records[LEGOLAS]
+    assert legolas["id"] == LEGOLAS and legolas["gemp_id"] == "1_50"
+    assert legolas["gameText"] == "Archer."
+    axe = records[AXE]
+    assert axe["gameText"] == "Old text."  # Decipher's erratum is a revision, not the card's own text
+    assert axe["revs"][0]["issuer"] == "Decipher" and axe["revs"][0]["fields"] == {"gameText": "Decipher errata text."}
+    for record in records.values():
+        assert not {"kind", "source", "wikiId", "wikiUrl", "errataId", "errataOf", "wikiVersion", "versions", "translations"} & set(record)
+        assert None not in record.values() and [] not in record.values()
+
+
+def test_errata_blueprint_is_the_gemp_id_of_the_revision_it_plays(built):
+    build, records, _, _ = built
+    (revision,) = records[LEGOLAS]["revs"]
+    assert revision["gemp_id"] == "51_50"
+    assert not any(record["gemp_id"] == "51_50" for record in records.values())  # no record of its own
+    assert "gemp_id" not in records[AXE]["revs"][0]  # Decipher's erratum is played under the card's own ID
+
+
+def test_what_gemp_plays_under_each_id_has_the_revisions_applied(built):
+    build, _, _, _ = built
+    assert build.played["1_50"]["gameText"] == "Archer."  # the PC revision belongs to 51_50, not here
+    assert build.played["1_3"]["gameText"] == "Decipher errata text."  # Decipher's own errata does apply
+    errata = build.played["51_50"]
+    assert errata["kind"] == "errata" and errata["gameText"] == "Archer. Errata."
     assert errata["twilight"] == 2  # blank on the revision row: inherited from revision 0
     assert errata["wikiVersion"] == "LOTR-EN01S050.1"
 
 
-def test_versions_and_batches(built):
+def test_revs_and_batches(built):
     _, records, batches, _ = built
-    versions = records["1_50"]["versions"]
-    assert [v["revision"] for v in versions] == [0, 1]
-    assert versions[1]["issuer"] == "Player's Council" and versions[1]["batch"] == "pc-2024-12-06"
+    (revision,) = records[LEGOLAS]["revs"]  # revision 0 is the record itself
+    assert revision["revision"] == 1 and "wikiId" not in revision
+    assert revision["issuer"] == "PC" and revision["batch"] == "pc-2024-12-06"
+    assert revision["fields"] == {"gameText": "Archer. Errata."}
     assert {b["id"]: b["name"] for b in batches} == {"decipher-2001-11-20": None, "pc-2024-12-06": "2024 Yuletide"}
+    assert {b["id"]: b["issuer"] for b in batches} == {"decipher-2001-11-20": "Decipher", "pc-2024-12-06": "PC"}
+
+
+def test_a_revision_lists_only_what_it_changes():
+    wiki = wiki_fixture()
+    row = next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S050.1")
+    # The wiki's row repeats the cost and says "no signet" of a card that never had one
+    row.update(TwilightCost="2", Signet="None", Strength="7")
+    _, records = build_from(wiki)
+    assert records[LEGOLAS]["revs"][0]["fields"] == {"strength": 7, "gameText": "Archer. Errata."}
+    standing = {"signet": "Frodo", "twilight": 2}
+    assert assemble.Build._changes(standing, {"signet": "None", "twilight": 2}) == {"signet": "None"}  # a removal is a change
+    assert standing == {"signet": None, "twilight": 2}
+    assert assemble.Build._changes(standing, {"signet": "None"}) == {}
+
+
+def test_errata_blueprint_without_a_pc_revision_on_the_wiki_is_reported():
+    wiki = wiki_fixture()
+    wiki["releases"] = [r for r in wiki["releases"] if r["ID"] != "LOTR-EN01S050.1"]
+    build, records = build_from(wiki)
+    assert "revs" not in records[LEGOLAS] and "51_50" not in build.played
+    assert build.report["pcErrataMissingOnWiki"] == [{"gempId": "51_50", "wiki": "LOTR-EN01S050.0"}]
+
+
+def test_errata_blueprint_whose_card_has_no_record_is_reported():
+    blueprints = gemp.load_blueprints(FIXTURES / "gemp" / "cards")
+    blueprints["51_99"] = dict(blueprints["1_99"])
+    build, records = build_from(wiki_fixture(), blueprints)
+    assert {"gempId": "51_99", "title": "Gemp Only Card"} in build.report["gempOnly"]
+    assert {"gempId": "51_50", "title": "Legolas"} not in build.report["gempOnly"]
 
 
 EN01 = CDN + "wiki/{}/EN/01/LOTR-EN01S050.{}"
@@ -62,37 +122,56 @@ EN01 = CDN + "wiki/{}/EN/01/LOTR-EN01S050.{}"
 
 def test_images_in_every_size_the_tree_has(built):
     _, records, _, _ = built
-    base, revision = records["1_50"]["versions"]
-    assert base["images"] == {"1x": EN01.format("1X", "0_card.jpg"), "2x": EN01.format("2X", "0_card.jpg"),
-                              "4x": EN01.format("4X", "0_card.jpg"), "portrait": EN01.format("1X", "0_portrait.jpg")}
-    # 1x and 4x only; the portrait the revision repeats is the base's, so it isn't repeated here
-    assert revision["images"] == {"1x": EN01.format("1X", "1_card.jpg"), "4x": EN01.format("4X", "1_card.jpg")}
+    # The record's images are those of the card as printed
+    assert records[LEGOLAS]["images"] == {"1x": EN01.format("1X", "0_card.jpg"), "2x": EN01.format("2X", "0_card.jpg"),
+                                          "4x": EN01.format("4X", "0_card.jpg"), "portrait": EN01.format("1X", "0_portrait.jpg")}
+    # 1x and 4x only; the portrait the revision repeats is the card's, so it isn't repeated here
+    assert records[LEGOLAS]["revs"][0]["images"] == {"1x": EN01.format("1X", "1_card.jpg"), "4x": EN01.format("4X", "1_card.jpg")}
     # 1x only; the portrait the wiki names isn't in the tree
-    assert records["17_35"]["images"] == {"1x": CDN + "wiki/1X/EN/18/LOTR-EN18S058.0_card.jpg"}
-
-
-def test_a_record_shows_the_images_of_the_version_it_describes(built):
-    _, records, _, _ = built
-    # The card as Decipher left it: revision 0
-    assert records["1_50"]["images"] == records["1_50"]["versions"][0]["images"]
-    # The PC erratum: revision 1, with the base version's portrait in effect
-    assert records["51_50"]["images"] == {"1x": EN01.format("1X", "1_card.jpg"), "4x": EN01.format("4X", "1_card.jpg"),
-                                          "portrait": EN01.format("1X", "0_portrait.jpg")}
+    assert records[CACHE]["images"] == {"1x": CDN + "wiki/1X/EN/18/LOTR-EN18S058.0_card.jpg"}
 
 
 def test_images_left_out_when_the_tree_has_no_file(built):
     _, records, _, _ = built
-    assert "images" not in records["1_3"]
-    assert all("images" not in v for v in records["1_3"]["versions"])
-    assert "images" not in records["1_99"]  # from Gemp only
-    de, fr = records["1_50"]["translations"]
-    assert de["images"] == {"1x": CDN + "wiki/1X/DE/01/LOTR-DE01S050.0_card.jpg"}
-    assert fr["language"] == "FR" and "images" not in fr
+    assert "images" not in records[AXE]
+    assert all("images" not in rev for rev in records[AXE]["revs"])
+
+
+def test_lang_is_by_language_then_subset_letter(built):
+    _, records, _, _ = built
+    # The German printing has an image in the tree; the French one has none
+    assert records[LEGOLAS]["lang"] == {
+        "DE": {"S": {"fields": {"lore": "Und auch ich"}, "images": {"1x": CDN + "wiki/1X/DE/01/LOTR-DE01S050.0_card.jpg"}}},
+        "FR": {"S": {"fields": {"lore": "Et moi aussi"}}}}
+    assert "lang" not in records[AXE]
+
+
+def test_lang_printings_the_standard_one_first_and_fields_only_where_they_differ():
+    wiki = wiki_fixture()
+    german = next(r for r in wiki["releases"] if r["ID"] == "LOTR-DE01S050.0")
+    german["Subtitle"] = "Grünblatt"
+    # The foil printing: known to exist, with no text and no image of its own
+    wiki["releases"].append({**german, "ID": "LOTR-DE01F050.0", "Subset": "S", "Subtitle": "", "Lore": "", "ImageFilename": ""})
+    build, records = build_from(wiki)
+    german = records[LEGOLAS]["lang"]["DE"]
+    assert list(german) == ["S", "F"]  # by the letter in the printing's own ID, whatever its Subset field says
+    assert german["S"]["fields"] == {"subtitle": "Grünblatt", "lore": "Und auch ich"} and german["F"] == {}
+    assert not build.report["langCollision"]
+
+
+def test_two_printings_of_one_language_and_letter_the_later_revision_is_kept():
+    wiki = wiki_fixture()
+    german = next(r for r in wiki["releases"] if r["ID"] == "LOTR-DE01S050.0")
+    wiki["releases"].append({**german, "ID": "LOTR-DE01S050.1", "Revision": "1", "Lore": "Neu.", "ImageFilename": ""})
+    build, records = build_from(wiki)
+    assert records[LEGOLAS]["lang"]["DE"] == {"S": {"revision": 1, "fields": {"lore": "Neu."}}}
+    assert build.report["langCollision"] == [{"wiki": "LOTR-DE01S050.1", "language": "DE", "subset": "S"}]
+    assert "langCollision" in dict(report.SECTIONS)
 
 
 def test_alt_has_its_own_images_and_portrait_override(built):
     _, records, _, _ = built
-    alt = records["1_50"]["alts"][0]
+    alt = records[LEGOLAS]["alts"][0]
     assert alt["images"] == {"1x": CDN + "wiki/1X/EN/00/LOTR-EN00S013.0_card.jpg",
                              "portrait": CDN + "wiki/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"}
 
@@ -107,13 +186,12 @@ def test_only_an_overriding_portrait_gives_a_variant_images():
 def test_no_image_report(built):
     build, _, _, _ = built
     entries = build.report["noImage"]
-    assert {"gempId": "1_3", "wikiId": "LOTR-EN01S003.1", "file": "LOTR-EN01S003.1_card.jpg", "what": "card"} in entries
-    assert {"gempId": "1_3", "wikiId": "LOTR-EN01S003.0", "file": None, "what": "version"} in entries
+    assert {"gempId": "1_3", "wikiId": "LOTR-EN01S003.0", "file": None, "what": "card"} in entries
     assert {"gempId": "1_3", "wikiId": "LOTR-EN01S003.1", "file": "LOTR-EN01S003.1_card.jpg", "what": "version"} in entries
-    assert {"gempId": "1_99", "wikiId": None, "file": None, "what": "card"} in entries
     # English only: the French printing has no file in the tree but isn't listed
-    assert not any(e["wikiId"].startswith("LOTR-FR") for e in entries if e["wikiId"])
-    assert not any(e["gempId"] in ("1_50", "51_50", "17_35") for e in entries)
+    assert not any(e["wikiId"].startswith("LOTR-FR") for e in entries)
+    # A Gemp blueprint with no wiki card is in the report's gempOnly, not here
+    assert not any(e["gempId"] in ("1_50", "51_50", "17_35", "1_99") for e in entries)
     assert "noImage" in dict(report.SECTIONS)
 
 
@@ -167,38 +245,33 @@ def test_a_name_twice_in_one_size_folder_fails():
 
 def test_reprints_and_alts(built):
     _, records, _, _ = built
-    assert records["1_50"]["reprints"] == ["0_13"]
-    assert records["1_50"]["alts"][0]["wikiId"] == "LOTR-EN00S013.0"
-    assert records["1_50"]["alts"][0]["gempId"] == "0_13"
-    assert "0_13" not in records  # an alternate is listed on its base, not as its own record
-    assert records["1_50"]["translations"][0]["language"] == "DE"
+    assert records[LEGOLAS]["reprints"] == ["0_13"]
+    (alt,) = records[LEGOLAS]["alts"]
+    assert alt["id"] == "LOTR-EN00S013" and alt["gemp_id"] == "0_13"
+    assert "LOTR-EN00S013" not in records  # an alternate is listed on its base, not as its own record
+    assert "reprints" not in records[AXE] and "alts" not in records[AXE]  # left out when there are none
     for record in records.values():
         assert not {"image", "wikiImage", "alternates", "printings"} & set(record)
-        assert not any({"image", "wikiImage"} & set(v) for v in record.get("versions", []) + record.get("translations", []))
+        assert not any({"wikiId", "gempId", "wikiUrl"} & set(alt) for alt in record.get("alts", []))
 
 
-def test_wiki_url_is_the_page_the_card_is_stored_under(built):
+def test_wiki_is_the_page_the_card_is_stored_under(built):
     build, records, _, _ = built
-    assert records["1_50"]["wikiUrl"] == WIKI + "Legolas,_Greenleaf_(1R50)"
-    assert records["51_50"]["wikiUrl"] == records["1_50"]["wikiUrl"]  # an erratum has no page of its own
-    assert records["1_50"]["alts"][0]["wikiUrl"] == WIKI + "Legolas,_Greenleaf_(0P13)"  # a printing does
-    assert records["17_35"]["wikiUrl"] == WIKI + "Soldier%27s_Cache_(18U58)"  # written as the wiki writes it
-    assert "wikiUrl" not in records["1_99"]  # no wiki card
+    assert records[LEGOLAS]["wiki"] == WIKI + "Legolas,_Greenleaf_(1R50)"
+    assert records[LEGOLAS]["alts"][0]["wiki"] == WIKI + "Legolas,_Greenleaf_(0P13)"  # a printing has its own page
+    assert records[CACHE]["wiki"] == WIKI + "Soldier%27s_Cache_(18U58)"  # written as the wiki writes it
     assert not build.report["oddDataPage"]
 
 
 def test_wiki_card_stored_off_its_data_page_is_reported():
-    wiki = json.loads((FIXTURES / "wiki.json").read_text(encoding="utf-8"))
+    wiki = wiki_fixture()
     stored = {"LOTR-EN01S003.0": "Data:Scratch", "LOTR-EN01S050.0": "Legolas, Greenleaf (1R50)/Data"}
     for card in wiki["cards"]:
         card["Page"] = stored.get(card["ID"], card["Page"])
-    index = cdn.Cdn(json.loads((FIXTURES / "manifest.json").read_text()), CDN, TREE)
-    build = assemble.Build(CONFIG, wiki, gemp.load_blueprints(FIXTURES / "gemp" / "cards"),
-                           gemp.load_mapping(FIXTURES / "gemp" / "blueprintMapping.txt"), index, OVERRIDES, {})
-    records, _ = build.run()
-    assert "wikiUrl" not in records["1_3"]
+    build, records = build_from(wiki)
+    assert "wiki" not in records[AXE]
     # The Data subpage in the main namespace still names the card's page
-    assert records["1_50"]["wikiUrl"] == WIKI + "Legolas,_Greenleaf_(1R50)"
+    assert records[LEGOLAS]["wiki"] == WIKI + "Legolas,_Greenleaf_(1R50)"
     assert sorted(build.report["oddDataPage"], key=lambda e: e["wiki"]) == [
         {"wiki": "LOTR-EN01S003.0", "storedOn": "Data:Scratch", "wikiUrl": None},
         {"wiki": "LOTR-EN01S050.0", "storedOn": "Legolas, Greenleaf (1R50)/Data", "wikiUrl": WIKI + "Legolas,_Greenleaf_(1R50)"},
@@ -212,6 +285,11 @@ def test_page_addresses_keep_the_punctuation_the_wiki_keeps():
     assert assemble.page_url(WIKI, "What Are We Waiting For? (1C1)") == WIKI + "What_Are_We_Waiting_For%3F_(1C1)"
 
 
+def test_the_wiki_issuer_name_is_written_short():
+    assert assemble.issuer_of({"Issuer": "Player's Council"}) == "PC"
+    assert assemble.issuer_of({"Issuer": "Decipher"}) == "Decipher" and assemble.issuer_of({"Issuer": ""}) is None
+
+
 def test_built_records_match_the_schema(built):
     jsonschema = pytest.importorskip("jsonschema")
     _, records, _, _ = built
@@ -220,44 +298,42 @@ def test_built_records_match_the_schema(built):
         jsonschema.validate({"set": set_number, "cards": [r for r in records.values() if r["set"] == set_number]}, schema)
 
 
-def test_hobbit_draft_game_card_has_its_pc_revision_in_the_card(built):
-    _, records, _, _ = built
-    bilbo = records["30_43"]
-    assert bilbo["kind"] == "card" and bilbo["wikiId"] == "HDG-EN30S043.0"
-    # No errata blueprint for set 30 (there is no set 80), so the PC revision is the card
-    assert bilbo["gameText"] == "Burglar. Revised."
-    assert bilbo["images"] == {"1x": CDN + "wiki/1X/EN/30/HDG-EN30S043.1_card.jpg"}
-    assert bilbo["versions"][0]["images"] == {"1x": CDN + "wiki/1X/EN/30/HDG-EN30S043.0_card.jpg"}
-    assert bilbo["wikiUrl"] == WIKI + "Bilbo,_Expert_Burglar_(30HDG43)"
-    assert "errataId" not in bilbo
+def test_hobbit_draft_game_card_is_played_with_its_pc_revision(built):
+    build, records, _, _ = built
+    bilbo = records[BILBO]
+    assert bilbo["gemp_id"] == "30_43" and bilbo["gameText"] == "Burglar."
+    (revision,) = bilbo["revs"]
+    # No errata blueprint for set 30 (there is no set 80): the revision has no Gemp ID of its own,
+    # and Gemp plays 30_43 with it applied
+    assert revision == {"revision": 1, "issuer": "PC", "fields": {"gameText": "Burglar. Revised."},
+                        "images": {"1x": CDN + "wiki/1X/EN/30/HDG-EN30S043.1_card.jpg"}}
+    assert build.played["30_43"]["gameText"] == "Burglar. Revised."
+    assert bilbo["images"] == {"1x": CDN + "wiki/1X/EN/30/HDG-EN30S043.0_card.jpg"}
+    assert bilbo["wiki"] == WIKI + "Bilbo,_Expert_Burglar_(30HDG43)"
 
 
 def test_two_rows_marked_standard_the_one_named_standard_is_the_card():
-    wiki = json.loads((FIXTURES / "wiki.json").read_text(encoding="utf-8"))
+    wiki = wiki_fixture()
     bilbo = next(c for c in wiki["cards"] if c["ID"] == "HDG-EN30S043.0")
     # A promo printing whose row says subset S as the card's does (the wiki's Hobbit promos do)
     wiki["cards"].append({**bilbo, "ID": "HDG-EN30F043.0", "Page": "Data:Bilbo, Expert Burglar (30P43P)/Data"})
-    index = cdn.Cdn(json.loads((FIXTURES / "manifest.json").read_text()), CDN, TREE)
-    build = assemble.Build(CONFIG, wiki, gemp.load_blueprints(FIXTURES / "gemp" / "cards"),
-                           gemp.load_mapping(FIXTURES / "gemp" / "blueprintMapping.txt"), index, OVERRIDES, {})
-    records, _ = build.run()
-    assert records["30_43"]["wikiId"] == "HDG-EN30S043.0"
-    assert [a["wikiId"] for a in records["30_43"]["alts"]] == ["HDG-EN30F043.0"]
+    _, records = build_from(wiki)
+    assert BILBO in records
+    assert [a["id"] for a in records[BILBO]["alts"]] == ["HDG-EN30F043"]
     assert assemble.id_subset("LOTR-ENV1S001.0") == "S" and assemble.id_subset("HDG-EN30F043.0") == "F"
 
 
 def test_sets_say_what_kind_they_are(built):
     _, records, _, _ = built
-    wiki = json.loads((FIXTURES / "wiki.json").read_text(encoding="utf-8"))
-    kinds = {s["set"]: s["kind"] for s in assemble.build_sets(wiki["sets"], records)}
-    assert kinds["1"] == "decipher" and kinds["30"] == "fan" and kinds["51"] == "pc-errata"
+    kinds = {s["set"]: s["kind"] for s in assemble.build_sets(wiki_fixture()["sets"], records)}
+    assert kinds == {"1": "decipher", "17": "decipher", "30": "fan"}  # no set for the PC errata blueprints
     assert assemble.set_file("30") == "30.json"
 
 
 def test_title_exception_keeps_a_printing_under_another_title():
     rule = {"wiki": "LOTR-EN01A003.0", "gempId": "1_3"}
     build, records, _, _ = run({**OVERRIDES, "titles": [rule]})
-    assert [a["wikiId"] for a in records["1_3"]["alts"]] == ["LOTR-EN01A003.0"]
+    assert [a["id"] for a in records[AXE]["alts"]] == ["LOTR-EN01A003"]
     assert not build.report["wrongGempId"]
     assert {"wiki": "LOTR-EN01A003.0", "gempId": "1_3", "wikiTitle": "Wrong Card", "gempTitle": "Axe Strike"} in build.report["overridesApplied"]
 
@@ -269,21 +345,20 @@ def test_title_exception_for_a_card_without_that_gemp_id_fails_the_build():
 
 def test_wrong_gemp_id_is_reported_not_used(built):
     build, records, _, _ = built
-    assert records["1_3"]["wikiId"] == "LOTR-EN01S003.0"
+    assert records[AXE]["gemp_id"] == "1_3" and "alts" not in records[AXE]
     assert any(e["wiki"] == "LOTR-EN01A003.0" for e in build.report["wrongGempId"])
 
 
-def test_gemp_only_card_comes_from_gemp(built):
+def test_gemp_blueprint_without_a_wiki_card_is_reported_and_has_no_record(built):
     build, records, _, _ = built
-    assert records["1_99"]["source"] == "gemp"
-    assert records["1_99"]["title"] == "Gemp Only Card"
-    assert {"gempId": "1_99", "title": "Gemp Only Card"} in build.report["gempOnly"]
+    assert not any(record["gemp_id"] == "1_99" for record in records.values()) and "1_99" not in build.played
+    assert build.report["gempOnly"] == [{"gempId": "1_99", "title": "Gemp Only Card"}]
 
 
 def test_override_maps_soldiers_cache(built):
     build, records, _, _ = built
-    assert records["17_35"]["wikiId"] == "LOTR-EN18S058.0"
-    assert "18_58" not in records  # Gemp maps it to 17_35
+    assert records[CACHE]["gemp_id"] == "17_35" and records[CACHE]["set"] == "17"
+    assert not any(record["gemp_id"] == "18_58" for record in records.values())  # Gemp maps it to 17_35
     assert build.report["overridesApplied"] == [{"wiki": "LOTR-EN18S058.0", "wikiGempId": "18_59", "gempId": "17_35"}]
 
 
@@ -298,56 +373,56 @@ def test_wiki_card_without_gemp_id_is_reported(built):
 
 
 def test_report_compares_values(built):
-    _, records, _, blueprints = built
-    records = copy.deepcopy(records)
-    assert dict(report.compare(records, blueprints)) == {}
-    records["1_50"]["strength"] = 7
-    found = report.compare(records, blueprints)
+    build, _, _, blueprints = built
+    played = copy.deepcopy(build.played)
+    assert dict(report.compare(played, blueprints)) == {}
+    played["1_50"]["strength"] = 7
+    found = report.compare(played, blueprints)
     assert found["valueMismatch"] == [{"gempId": "1_50", "wiki": "LOTR-EN01S050.0", "title": "Legolas, Greenleaf",
                                        "field": "strength", "gemp": 6, "wiki_value": 7}]
 
 
 def test_report_compares_every_field_both_sources_have(built):
-    _, records, _, blueprints = built
-    records, blueprints = copy.deepcopy(records), copy.deepcopy(blueprints)
-    records["1_50"].update(unique=False, canBearRing=False, signet="None")
+    build, _, _, blueprints = built
+    played, blueprints = copy.deepcopy(build.played), copy.deepcopy(blueprints)
+    played["1_50"].update(unique=False, canBearRing=False, signet="None")
     blueprints["1_50"].update(canStartWithRing=True, resistance=7, signet="Aragorn", keywords=["Archer", "Ambush 2"])
-    records["1_50"]["gameText"] = "Archer. Ambush (2)."
-    fields = {e["field"] for e in report.compare(records, blueprints)["valueMismatch"]}
+    played["1_50"]["gameText"] = "Archer. Ambush (2)."
+    fields = {e["field"] for e in report.compare(played, blueprints)["valueMismatch"]}
     assert fields == {"unique", "canBearRing", "resistance", "signet"}
     # "None" and blank are the same; keywords match however the wiki spells their number
-    records["1_50"].update(unique=True, canBearRing=True, resistance=7, signet="Aragorn")
-    assert dict(report.compare(records, blueprints)) == {}
+    played["1_50"].update(unique=True, canBearRing=True, resistance=7, signet="Aragorn")
+    assert dict(report.compare(played, blueprints)) == {}
     blueprints["1_50"]["keywords"] = ["Fierce"]
-    assert [e["gemp"] for e in report.compare(records, blueprints)["keywordNotOnWiki"]] == ["Fierce"]
+    assert [e["gemp"] for e in report.compare(played, blueprints)["keywordNotOnWiki"]] == ["Fierce"]
 
 
 def test_report_errata_card_type_is_compared(built):
-    _, records, _, blueprints = built
-    records, blueprints = copy.deepcopy(records), copy.deepcopy(blueprints)
+    build, _, _, blueprints = built
+    blueprints = copy.deepcopy(blueprints)
     blueprints["51_50"]["type"] = "Ally"
-    assert [e["field"] for e in report.compare(records, blueprints)["erratumNotRecordedOnWiki"]] == ["type"]
+    assert [e["field"] for e in report.compare(build.played, blueprints)["erratumNotRecordedOnWiki"]] == ["type"]
 
 
 def test_report_acknowledged_differences_are_set_aside(built):
-    _, records, _, blueprints = built
-    records = copy.deepcopy(records)
-    records["1_50"]["strength"] = 7
-    found = report.compare(records, blueprints, [{"gempId": "1_50", "field": "strength", "note": "test"}])
+    build, _, _, blueprints = built
+    played = copy.deepcopy(build.played)
+    played["1_50"]["strength"] = 7
+    found = report.compare(played, blueprints, [{"gempId": "1_50", "field": "strength", "note": "test"}])
     assert "valueMismatch" not in found and found["acknowledged"][0]["field"] == "strength"
 
 
 def test_report_text_hygiene(built):
-    _, records, _, blueprints = built
-    records = copy.deepcopy(records)
-    records["1_50"]["versions"][0]["fields"]["gameText"] = "Ring-bound.Frodo is strength +1."
-    records["1_3"]["versions"][0]["fields"]["gameText"] = "Spell.\\Exert Gandalf."
-    assert {e["wiki"] for e in report.compare(records, blueprints)["textHygiene"]} == {"LOTR-EN01S050.0", "LOTR-EN01S003.0"}
+    build, _, _, blueprints = built
+    played = copy.deepcopy(build.played)
+    played["1_50"]["versions"][0]["fields"]["gameText"] = "Ring-bound.Frodo is strength +1."
+    played["1_3"]["versions"][0]["fields"]["gameText"] = "Spell.\\Exert Gandalf."
+    assert {e["wiki"] for e in report.compare(played, blueprints)["textHygiene"]} == {"LOTR-EN01S050.0", "LOTR-EN01S003.0"}
 
 
 def test_set_file_names():
-    assert [assemble.set_file(n) for n in (0, 1, 19, 51, 69, 100, 101, "103")] == [
-        "00.json", "01.json", "19.json", "E01.json", "E19.json", "V00.json", "V01.json", "V03.json"]
+    assert [assemble.set_file(n) for n in (0, 1, 19, 30, 100, 101, "103")] == [
+        "00.json", "01.json", "19.json", "30.json", "V00.json", "V01.json", "V03.json"]
 
 
 def test_report_home_sites():
@@ -358,9 +433,9 @@ def test_report_home_sites():
 def test_revision_changes_card_type_and_removes_values():
     versions = [
         {"revision": 0, "issuer": None, "fields": {"type": "Event", "strengthMod": "+2", "signet": "None", "homeSites": ["2T", "8T"]}},
-        {"revision": 1, "issuer": "Player's Council", "fields": {"type": "Condition", "strengthMod": "0"}},
+        {"revision": 1, "issuer": "PC", "fields": {"type": "Condition", "strengthMod": "0"}},
     ]
-    current, last = assemble.Build.layer(versions, {"Decipher", "Player's Council"})
+    current, last = assemble.Build.layer(versions, {"Decipher", "PC"})
     assert current == {"type": "Condition", "strengthMod": None, "signet": None, "homeSites": ["2T", "8T"]}
     assert last["revision"] == 1
     decipher_only, _ = assemble.Build.layer(versions, {"Decipher"})
@@ -372,7 +447,7 @@ def test_gemp_revisions_are_part_of_the_card_and_pc_errata_are_not(built):
     versions = [
         {"revision": 0, "issuer": None, "fields": {"gameText": "As printed."}},
         {"revision": 1, "issuer": "Gemp", "fields": {"gameText": "As Gemp plays it."}},
-        {"revision": 2, "issuer": "Player's Council", "fields": {"gameText": "PC errata."}},
+        {"revision": 2, "issuer": "PC", "fields": {"gameText": "PC errata."}},
     ]
     card, last = assemble.Build.layer(versions, assemble.BASE_ISSUERS)
     assert card["gameText"] == "As Gemp plays it." and last["revision"] == 1
