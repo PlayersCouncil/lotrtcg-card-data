@@ -9,25 +9,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Ghan-buri-Ghan,_Chieftain_of_the_Woses_(0P56)",
    "collInfo": "0P56",
    "rarity": "P",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Ghan-bûri-Ghan",
-   "subtitle": "Chieftain of the Woses",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "resistance": 5,
-   "canBearRing": false,
-   "gameText": "While you can spot 2 other Men, Ghan-buri-Ghan cannot be overwhelmed unless his strength is tripled. While at a forest site, Ghan-buri-Ghan is defender +1.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S056.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S056.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S056.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S056.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Ghan-bûri-Ghan",
+      "subtitle": "Chieftain of the Woses",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 5,
+      "canBearRing": false,
+      "gameText": "While you can spot 2 other Men, Ghan-buri-Ghan cannot be overwhelmed unless his strength is tripled. While at a forest site, Ghan-buri-Ghan is defender +1."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S056.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S056.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S056.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S056.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S057",
@@ -37,22 +44,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Radagast%27s_Staff_(0P57)",
    "collInfo": "0P57",
    "rarity": "P",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Artifact",
-   "title": "Radagast's Staff",
-   "unique": true,
-   "subtypes": "Staff",
-   "twilight": 1,
-   "strengthMod": "+1",
-   "vitalityMod": "+1",
-   "gameText": "Bearer must be Radagast. Each time the fellowship moves during the regroup phase, you may draw 2 cards.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S057.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S057.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S057.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S057.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Artifact",
+      "title": "Radagast's Staff",
+      "unique": 1,
+      "subtypes": "Staff",
+      "twilight": 1,
+      "strengthMod": "+1",
+      "vitalityMod": "+1",
+      "gameText": "Bearer must be Radagast. Each time the fellowship moves during the regroup phase, you may draw 2 cards."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S057.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S057.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S057.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S057.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S058",
@@ -62,26 +76,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Anarion,_Lord_of_Anorien_(0P58)",
    "collInfo": "0P58",
    "rarity": "P",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Anárion",
-   "subtitle": "Lord of Anorien",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 3,
-   "strength": 7,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "gameText": "Skirmish: Play a [GONDOR] skirmish event to make each minion skirmishing Anarion strength -X, where X is Anarion's vitality.",
-   "lore": "“...Elendil the Tall and his mighty sons, Isildur and Anárion, became great lords....”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S058.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S058.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S058.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S058.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Anárion",
+      "subtitle": "Lord of Anorien",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Skirmish: Play a [GONDOR] skirmish event to make each minion skirmishing Anarion strength -X, where X is Anarion's vitality.",
+      "lore": "“...Elendil the Tall and his mighty sons, Isildur and Anárion, became great lords....”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S058.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S058.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S058.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S058.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S059",
@@ -91,26 +112,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Erkenbrand,_Master_of_Westfold_(0P59)",
    "collInfo": "0P59",
    "rarity": "P",
-   "culture": "Rohan",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Erkenbrand",
-   "subtitle": "Master of Westfold",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 3,
-   "strength": 7,
-   "vitality": 3,
-   "resistance": 5,
-   "canBearRing": false,
-   "gameText": "If you can spot a [ROHAN] Man, you may play Erkenbrand any time you could play a skirmish event. When you play Erkenbrand, you may discard a Shadow possession.",
-   "lore": "“As he came to the valley's brink, he set to his lips a great black horn and blew a ringing blast.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S059.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S059.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S059.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S059.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Erkenbrand",
+      "subtitle": "Master of Westfold",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 5,
+      "canBearRing": false,
+      "gameText": "If you can spot a [ROHAN] Man, you may play Erkenbrand any time you could play a skirmish event. When you play Erkenbrand, you may discard a Shadow possession.",
+      "lore": "“As he came to the valley's brink, he set to his lips a great black horn and blew a ringing blast.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S059.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S059.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S059.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S059.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S060",
@@ -120,20 +148,27 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Tom_Bombadil%27s_Hat_(0P60)",
    "collInfo": "0P60",
    "rarity": "P",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Possession",
-   "title": "Tom Bombadil's Hat",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "To play, spot 2 [SHIRE] companions. Each time a Shadow card adds a burden or a threat, add a [SHIRE] token here. Fellowship: Remove 2 [SHIRE] tokens from here to remove a burden.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S060.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S060.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S060.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S060.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "Tom Bombadil's Hat",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "To play, spot 2 [SHIRE] companions. Each time a Shadow card adds a burden or a threat, add a [SHIRE] token here. Fellowship: Remove 2 [SHIRE] tokens from here to remove a burden."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S060.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S060.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S060.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S060.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S062",
@@ -143,26 +178,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gimli,_Dwarven_Delegate_(0P62)",
    "collInfo": "0P62",
    "rarity": "P",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Gimli",
-   "subtitle": "Dwarven Delegate",
-   "unique": true,
-   "subtypes": "Dwarf",
-   "twilight": 2,
-   "strength": 7,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "gameText": "Damage +1.",
-   "lore": "“‘The ring cannot be destroyed, Gimli, son of Gloin, by any craft that we here possess.'”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S062.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S062.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S062.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S062.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gimli",
+      "subtitle": "Dwarven Delegate",
+      "unique": 1,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Damage +1.",
+      "lore": "“‘The ring cannot be destroyed, Gimli, son of Gloin, by any craft that we here possess.'”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S062.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S062.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S062.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S062.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S063",
@@ -172,26 +214,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Arwen,_Maiden_of_Rivendell_(0P63)",
    "collInfo": "0P63",
    "rarity": "P",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Arwen",
-   "subtitle": "Maiden of Rivendell",
-   "unique": true,
-   "subtypes": "Elf",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "gameText": "Ranger. Skirmish: Exert Arwen to make a minion skirmishing an Elf strength -2.",
-   "lore": "“...and she was called Undómiel, for she was the Evenstar of her people.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S063.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S063.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S063.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S063.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Arwen",
+      "subtitle": "Maiden of Rivendell",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Ranger. Skirmish: Exert Arwen to make a minion skirmishing an Elf strength -2.",
+      "lore": "“...and she was called Undómiel, for she was the Evenstar of her people.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S063.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S063.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S063.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S063.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S064",
@@ -201,25 +250,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Stormcrow_(0P64)",
    "collInfo": "0P64",
    "rarity": "P",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Gandalf",
-   "subtitle": "Stormcrow",
-   "unique": true,
-   "subtypes": "Wizard",
-   "twilight": 4,
-   "strength": 8,
-   "vitality": 4,
-   "resistance": 6,
-   "canBearRing": false,
-   "lore": "“His real business was far more difficult and dangerous, but the Shire-folk knew nothing about it.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S064.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S064.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S064.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S064.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gandalf",
+      "subtitle": "Stormcrow",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "lore": "“His real business was far more difficult and dangerous, but the Shire-folk knew nothing about it.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S064.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S064.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S064.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S064.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S065",
@@ -229,26 +285,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Boromir,_Steward%27s_Heir_(0P65)",
    "collInfo": "0P65",
    "rarity": "P",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Boromir",
-   "subtitle": "Steward's Heir",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 3,
-   "strength": 7,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "gameText": "Knight. Ranger. Ring-bound.",
-   "lore": "“...but at once, Boromir stood up, tall and proud before them.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S065.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S065.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S065.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S065.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Boromir",
+      "subtitle": "Steward's Heir",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Knight. Ranger. Ring-bound.",
+      "lore": "“...but at once, Boromir stood up, tall and proud before them.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S065.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S065.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S065.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S065.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S066",
@@ -258,25 +321,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Eomer,_Forthwith_Banished_(0P66)",
    "collInfo": "0P66",
    "rarity": "P",
-   "culture": "Rohan",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Eomer",
-   "subtitle": "Forthwith Banished",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 2,
-   "strength": 7,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "gameText": "Damage +1. Valiant. While you can spot a [ROHAN] Man, Eomer's twilight cost is -1.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S066.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S066.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S066.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S066.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Eomer",
+      "subtitle": "Forthwith Banished",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 2,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Damage +1. Valiant. While you can spot a [ROHAN] Man, Eomer's twilight cost is -1."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S066.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S066.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S066.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S066.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN00S067",
@@ -286,27 +356,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Frodo,_Mr._Underhill_(0P67)",
    "collInfo": "0P67",
    "rarity": "P",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Frodo",
-   "subtitle": "Mr. Underhill",
-   "unique": true,
-   "subtypes": "Hobbit",
-   "twilight": 0,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 10,
-   "canBearRing": true,
-   "signet": "Gandalf",
-   "gameText": "Ring-bearer (resistance 10). The cost of each artifact, possession, and [SHIRE] tale played on Frodo is -1.",
-   "lore": "“‘...I nearly tried on Bilbo's ring. I longed to disappear.’”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S067.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S067.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S067.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S067.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Frodo",
+      "subtitle": "Mr. Underhill",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 10,
+      "canBearRing": true,
+      "signet": "Gandalf",
+      "gameText": "Ring-bearer (resistance 10). The cost of each artifact, possession, and [SHIRE] tale played on Frodo is -1.",
+      "lore": "“‘...I nearly tried on Bilbo's ring. I longed to disappear.’”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S067.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/00/LOTR-EN00S067.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/00/LOTR-EN00S067.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S067.0_portrait.jpg"
+     }
+    }
+   ]
   }
  ]
 }

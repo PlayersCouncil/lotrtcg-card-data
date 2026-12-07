@@ -9,20 +9,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_One_Ring,_The_Great_Ring_(19P1)",
    "collInfo": "19P1",
    "rarity": "P",
-   "culture": "The One Ring",
-   "type": "The One Ring",
-   "title": "The One Ring",
-   "subtitle": "The Great Ring",
-   "unique": true,
-   "gameText": "While wearing The One Ring, each time the bearer is about to take a wound, add a burden instead. Maneuver: Wear The One Ring until the regroup phase. Skirmish: Add a burden to make the Ring-bearer strength +3.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S001.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S001.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S001.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F001.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F001.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "The One Ring",
+      "type": "The One Ring",
+      "title": "The One Ring",
+      "subtitle": "The Great Ring",
+      "unique": 1,
+      "gameText": "While wearing The One Ring, each time the bearer is about to take a wound, add a burden instead. Maneuver: Wear The One Ring until the regroup phase. Skirmish: Add a burden to make the Ring-bearer strength +3."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S001.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S001.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S001.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F001.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F001.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -48,27 +53,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gimli,_Opinionated_Guide_(19P2)",
    "collInfo": "19P2",
    "rarity": "P",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Gimli",
-   "subtitle": "Opinionated Guide",
-   "unique": true,
-   "subtypes": "Dwarf",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "gameText": "Damage +1. Fellowship. Each time you play a [DWARVEN] possession, you may draw a card.",
-   "lore": "“If anyone was to ask for my opinion, which I note they're not, I'd say we were taking the long way round.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S002.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S002.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S002.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F002.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F002.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gimli",
+      "subtitle": "Opinionated Guide",
+      "unique": 1,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Damage +1. Fellowship. Each time you play a [DWARVEN] possession, you may draw a card.",
+      "lore": "“If anyone was to ask for my opinion, which I note they're not, I'd say we were taking the long way round.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S002.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S002.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S002.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F002.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F002.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S003",
@@ -78,20 +90,27 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Still_Twitching_(19P3)",
    "collInfo": "19P3",
    "rarity": "P",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Still Twitching",
-   "unique": false,
-   "twilight": 1,
-   "gameText": "Bearer must be a [DWARVEN] companion. Bearer gains Hunter 2. Each time bearer wins a skirmish, you may transfer this condition to another [DWARVEN] companion. At the end of each turn, if bearer did not win a skirmish this turn, discard this condition from play.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S003.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S003.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S003.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F003.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F003.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Still Twitching",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "Bearer must be a [DWARVEN] companion. Bearer gains Hunter 2. Each time bearer wins a skirmish, you may transfer this condition to another [DWARVEN] companion. At the end of each turn, if bearer did not win a skirmish this turn, discard this condition from play."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S003.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S003.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S003.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F003.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F003.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S004",
@@ -101,22 +120,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/That%27s_Two!_(19P4)",
    "collInfo": "19P4",
    "rarity": "P",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "That’s Two!",
-   "unique": false,
-   "subtypes": "Regroup",
-   "twilight": 2,
-   "gameText": "Spot Gimli and exert a fellowship companion to have each Shadow player discard one of his or her Shadow cards from play.",
-   "lore": "“Legolas, two already!”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S004.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S004.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S004.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F004.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F004.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "That’s Two!",
+      "unique": 4,
+      "subtypes": "Regroup",
+      "twilight": 2,
+      "gameText": "Spot Gimli and exert a fellowship companion to have each Shadow player discard one of his or her Shadow cards from play.",
+      "lore": "“Legolas, two already!”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S004.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S004.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S004.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F004.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F004.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S005",
@@ -126,21 +152,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Army_Long_Trained_(19P5)",
    "collInfo": "19P5",
    "rarity": "P",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Army Long Trained",
-   "unique": false,
-   "twilight": 0,
-   "strengthMod": "+1",
-   "gameText": "Bearer must be an [ELVEN] companion. Each time bearer wins a skirmish, you may transfer this condition to another [ELVEN] companion. At the start of the archery phase, you must exert bearer or return this condition to hand.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S005.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S005.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S005.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F005.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F005.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Army Long Trained",
+      "unique": 4,
+      "twilight": 0,
+      "strengthMod": "+1",
+      "gameText": "Bearer must be an [ELVEN] companion. Each time bearer wins a skirmish, you may transfer this condition to another [ELVEN] companion. At the start of the archery phase, you must exert bearer or return this condition to hand."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S005.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S005.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S005.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F005.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F005.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S006",
@@ -150,27 +183,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Arwen,_Royal_Maiden_(19P6)",
    "collInfo": "19P6",
    "rarity": "P",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Arwen",
-   "subtitle": "Royal Maiden",
-   "unique": true,
-   "subtypes": "Elf",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "gameText": "Ranger. While you can spot 2 [ELVEN] followers, each minion skirmishing Arwen is strength -2. Maneuver: Add 3 threats to reconcile your hand.",
-   "lore": "“I would rather share one lifetime with you than face all the ages of this world alone.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S006.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S006.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S006.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F006.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F006.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Arwen",
+      "subtitle": "Royal Maiden",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Ranger. While you can spot 2 [ELVEN] followers, each minion skirmishing Arwen is strength -2. Maneuver: Add 3 threats to reconcile your hand.",
+      "lore": "“I would rather share one lifetime with you than face all the ages of this world alone.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S006.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S006.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S006.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F006.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F006.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S007",
@@ -180,27 +220,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Legolas,_Skeptical_Guide_(19P7)",
    "collInfo": "19P7",
    "rarity": "P",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Legolas",
-   "subtitle": "Skeptical Guide",
-   "unique": true,
-   "subtypes": "Elf",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "resistance": 7,
-   "canBearRing": false,
-   "gameText": "Archer. Fellowship. Archery: Add two threats to wound a minion; Legolas does not add to the fellowship archery total.",
-   "lore": "“Have you heard nothing Lord Elrond has said? The Ring must be destroyed!”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S007.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S007.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S007.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F007.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F007.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Legolas",
+      "subtitle": "Skeptical Guide",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 7,
+      "canBearRing": false,
+      "gameText": "Archer. Fellowship. Archery: Add two threats to wound a minion; Legolas does not add to the fellowship archery total.",
+      "lore": "“Have you heard nothing Lord Elrond has said? The Ring must be destroyed!”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S007.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S007.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S007.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F007.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F007.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S008",
@@ -210,27 +257,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Wise_Guide_(19P8)",
    "collInfo": "19P8",
    "rarity": "P",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Gandalf",
-   "subtitle": "Wise Guide",
-   "unique": true,
-   "subtypes": "Wizard",
-   "twilight": 4,
-   "strength": 8,
-   "vitality": 4,
-   "resistance": 7,
-   "canBearRing": false,
-   "gameText": "Fellowship. Response: If an event is played, exert Gandalf twice to cancel that event.",
-   "lore": "“The Ring yearns above all else to return to the hand of its master. They are one, the Ring and the Dark Lord. Frodo, he must never find it.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S008.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S008.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S008.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F008.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F008.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gandalf",
+      "subtitle": "Wise Guide",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "resistance": 7,
+      "canBearRing": false,
+      "gameText": "Fellowship. Response: If an event is played, exert Gandalf twice to cancel that event.",
+      "lore": "“The Ring yearns above all else to return to the hand of its master. They are one, the Ring and the Dark Lord. Frodo, he must never find it.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S008.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S008.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S008.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F008.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F008.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S009",
@@ -240,21 +294,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Stern_Words_(19P9)",
    "collInfo": "19P9",
    "rarity": "P",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Stern Words",
-   "unique": false,
-   "twilight": 2,
-   "strengthMod": "+2",
-   "gameText": "To play, spot a [GANDALF] Wizard. Bearer must be a companion. Each time bearer wins a skirmish, you may transfer this condition to another companion. At the end of each turn, return this condition to hand.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S009.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S009.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S009.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F009.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F009.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Stern Words",
+      "unique": 4,
+      "twilight": 2,
+      "strengthMod": "+2",
+      "gameText": "To play, spot a [GANDALF] Wizard. Bearer must be a companion. Each time bearer wins a skirmish, you may transfer this condition to another companion. At the end of each turn, return this condition to hand."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S009.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S009.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S009.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F009.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F009.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S010",
@@ -264,25 +325,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gollum,_Threatening_Guide_(19P10)",
    "collInfo": "19P10",
    "rarity": "P",
-   "culture": "Gollum",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Gollum",
-   "subtitle": "Threatening Guide",
-   "unique": true,
-   "twilight": 2,
-   "strength": 5,
-   "vitality": 4,
-   "siteNumber": 3,
-   "gameText": "Gollum is strength +1 for each threat you can spot. Each time Gollum wins a skirmish, you may add a threat.",
-   "lore": "“‘But if we was master, then we could help ourselfs, yes...'”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S010.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S010.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S010.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F010.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F010.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gollum",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Gollum",
+      "subtitle": "Threatening Guide",
+      "unique": 1,
+      "twilight": 2,
+      "strength": 5,
+      "vitality": 4,
+      "siteNumber": 3,
+      "gameText": "Gollum is strength +1 for each threat you can spot. Each time Gollum wins a skirmish, you may add a threat.",
+      "lore": "“‘But if we was master, then we could help ourselfs, yes...'”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S010.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S010.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S010.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F010.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F010.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S011",
@@ -292,26 +360,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Smeagol,_Pitiable_Guide_(19P11)",
    "collInfo": "19P11",
    "rarity": "P",
-   "culture": "Gollum",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Sméagol",
-   "subtitle": "Pitiable Guide",
-   "unique": true,
-   "twilight": 0,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 5,
-   "canBearRing": false,
-   "gameText": "Ring-bound. To play, add a burden. Each time Smeagol wins a skirmish, you may shuffle up to 2 [GOLLUM] cards from your discard pile into your draw deck. Skirmish: Exert a Ring-bound companion to make Smeagol strength +2.",
-   "lore": "“...now that I see him, I do pity him.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S011.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S011.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S011.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F011.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F011.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gollum",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Sméagol",
+      "subtitle": "Pitiable Guide",
+      "unique": 1,
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 5,
+      "canBearRing": false,
+      "gameText": "Ring-bound. To play, add a burden. Each time Smeagol wins a skirmish, you may shuffle up to 2 [GOLLUM] cards from your discard pile into your draw deck. Skirmish: Exert a Ring-bound companion to make Smeagol strength +2.",
+      "lore": "“...now that I see him, I do pity him.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S011.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S011.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S011.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F011.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F011.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S012",
@@ -321,27 +396,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Aragorn,_Well-traveled_Guide_(19P12)",
    "collInfo": "19P12",
    "rarity": "P",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Aragorn",
-   "subtitle": "Well-traveled Guide",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 4,
-   "strength": 8,
-   "vitality": 4,
-   "resistance": 8,
-   "canBearRing": false,
-   "gameText": "Fellowship. Ranger. While the Ring-bearer is the only other companion you can spot, Aragorn is an archer, defender +1, and can take no more than 1 wound each skirmish.",
-   "lore": "“The skill of the Elves can reforge the sword of Kings, but only you have the power to wield it.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S012.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S012.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S012.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F012.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F012.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Aragorn",
+      "subtitle": "Well-traveled Guide",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "resistance": 8,
+      "canBearRing": false,
+      "gameText": "Fellowship. Ranger. While the Ring-bearer is the only other companion you can spot, Aragorn is an archer, defender +1, and can take no more than 1 wound each skirmish.",
+      "lore": "“The skill of the Elves can reforge the sword of Kings, but only you have the power to wield it.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S012.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S012.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S012.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F012.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F012.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S013",
@@ -351,27 +433,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Boromir,_Destined_Guide_(19P13)",
    "collInfo": "19P13",
    "rarity": "P",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Boromir",
-   "subtitle": "Destined Guide",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 3,
-   "strength": 7,
-   "vitality": 3,
-   "resistance": 5,
-   "canBearRing": false,
-   "gameText": "Fellowship. Ranger. While you can spot two unbound Hobbits, Boromir's twilight cost is -1. Each time Boromir wins a skirmish, you may exert an unbound Hobbit to discard each minion he is skirmishing from play.",
-   "lore": "“In a dream, I saw the eastern sky grow dark.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S013.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S013.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S013.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F013.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F013.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Boromir",
+      "subtitle": "Destined Guide",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 5,
+      "canBearRing": false,
+      "gameText": "Fellowship. Ranger. While you can spot two unbound Hobbits, Boromir's twilight cost is -1. Each time Boromir wins a skirmish, you may exert an unbound Hobbit to discard each minion he is skirmishing from play.",
+      "lore": "“In a dream, I saw the eastern sky grow dark.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S013.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S013.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S013.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F013.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F013.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S014",
@@ -381,22 +470,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Not_Bound_To_His_Fate_(19P14)",
    "collInfo": "19P14",
    "rarity": "P",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Not Bound to His Fate",
-   "unique": false,
-   "twilight": 2,
-   "strengthMod": "+1",
-   "gameText": "Bearer must be a [GONDOR] Man. Each time bearer wins a skirmish, you may transfer this condition to another [GONDOR] Man. At the end of each turn, if bearer is not Aragorn, return this condition to hand.",
-   "lore": "“Your time will come. You will face the same evil...”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S014.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S014.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S014.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F014.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F014.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Not Bound to His Fate",
+      "unique": 4,
+      "twilight": 2,
+      "strengthMod": "+1",
+      "gameText": "Bearer must be a [GONDOR] Man. Each time bearer wins a skirmish, you may transfer this condition to another [GONDOR] Man. At the end of each turn, if bearer is not Aragorn, return this condition to hand.",
+      "lore": "“Your time will come. You will face the same evil...”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S014.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S014.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S014.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F014.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F014.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S015",
@@ -406,22 +502,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Strength_In_My_Blood_(19P15)",
    "collInfo": "19P15",
    "rarity": "P",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Strength in My Blood",
-   "unique": false,
-   "twilight": 1,
-   "strengthMod": "+1",
-   "gameText": "Bearer must be a fellowship companion. While bearer is a [GONDOR] companion, he or she is damage +1.",
-   "lore": "“I would have followed you my Brother... my Captain... my King!”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S015.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S015.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S015.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F015.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F015.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Strength in My Blood",
+      "unique": 4,
+      "twilight": 1,
+      "strengthMod": "+1",
+      "gameText": "Bearer must be a fellowship companion. While bearer is a [GONDOR] companion, he or she is damage +1.",
+      "lore": "“I would have followed you my Brother... my Captain... my King!”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S015.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S015.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S015.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F015.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F015.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S016",
@@ -431,25 +534,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Grima,_Servant_of_Another_Master_(19P16)",
    "collInfo": "19P16",
    "rarity": "P",
-   "culture": "Isengard",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Gríma",
-   "subtitle": "Servant of Another Master",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 2,
-   "strength": 4,
-   "vitality": 3,
-   "siteNumber": 3,
-   "gameText": "When you play Grima, you may remove (4) to exert an unbound companion. That companion cannot use special abilities until the regroup phase. Assignment: Exert Grima to assign him to an unbound companion. That companion may exert to prevent this.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S016.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S016.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S016.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F016.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F016.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Gríma",
+      "subtitle": "Servant of Another Master",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 2,
+      "strength": 4,
+      "vitality": 3,
+      "siteNumber": 3,
+      "gameText": "When you play Grima, you may remove (4) to exert an unbound companion. That companion cannot use special abilities until the regroup phase. Assignment: Exert Grima to assign him to an unbound companion. That companion may exert to prevent this."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S016.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S016.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S016.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F016.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F016.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S017",
@@ -459,22 +569,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Urgency_(19P17)",
    "collInfo": "19P17",
    "rarity": "P",
-   "culture": "Isengard",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Urgency",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "Weather. Each time the fellowship moves, add (2) for each Ent you can spot. Skirmish: Discard this condition from play to make a non-[WRAITH] minion strength +1.",
-   "lore": "“If the mountain defeats you, will you risk a more dangerous road?”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S017.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S017.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S017.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F017.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F017.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Urgency",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "Weather. Each time the fellowship moves, add (2) for each Ent you can spot. Skirmish: Discard this condition from play to make a non-[WRAITH] minion strength +1.",
+      "lore": "“If the mountain defeats you, will you risk a more dangerous road?”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S017.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S017.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S017.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F017.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F017.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S018",
@@ -484,26 +601,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Balrog,_Demon_of_Might_(19P18)",
    "collInfo": "19P18",
    "rarity": "P",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "The Balrog",
-   "subtitle": "Demon of Might",
-   "unique": true,
-   "subtypes": "Balrog",
-   "twilight": 14,
-   "strength": 17,
-   "vitality": 5,
-   "siteNumber": 4,
-   "gameText": "Damage +2. Fierce. While at an underground site, skip the archery phase, the maneuver phase, and The Balrog cannot be assigned to skirmish companions of strength 6 or less.",
-   "lore": "“The flames roared up to greet it, and wreathed about it...”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S018.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S018.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S018.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F018.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F018.0_portrait.jpg"
-   },
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "The Balrog",
+      "subtitle": "Demon of Might",
+      "unique": 1,
+      "subtypes": "Balrog",
+      "twilight": 14,
+      "strength": 17,
+      "vitality": 5,
+      "siteNumber": 4,
+      "gameText": "Damage +2. Fierce. While at an underground site, skip the archery phase, the maneuver phase, and The Balrog cannot be assigned to skirmish companions of strength 6 or less.",
+      "lore": "“The flames roared up to greet it, and wreathed about it...”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S018.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S018.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S018.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F018.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F018.0_portrait.jpg"
+     }
+    }
+   ],
    "reprints": [
     "19_41"
    ]
@@ -516,25 +640,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Reaching_Tentacle_(19P19)",
    "collInfo": "19P19",
    "rarity": "P",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Reaching Tentacle",
-   "unique": false,
-   "subtypes": "Creature",
-   "twilight": 2,
-   "strength": 4,
-   "vitality": 2,
-   "siteNumber": 4,
-   "gameText": "Tentacle. This minion cannot bear possessions. Discard this minion from play if not at a marsh. This minion is strength +1 for each tentacle you spot.",
-   "lore": "“Frodo felt something seize him by the ankle...”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S019.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S019.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S019.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F019.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F019.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Reaching Tentacle",
+      "unique": 4,
+      "subtypes": "Creature",
+      "twilight": 2,
+      "strength": 4,
+      "vitality": 2,
+      "siteNumber": 4,
+      "gameText": "Tentacle. This minion cannot bear possessions. Discard this minion from play if not at a marsh. This minion is strength +1 for each tentacle you spot.",
+      "lore": "“Frodo felt something seize him by the ankle...”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S019.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S019.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S019.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F019.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F019.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S020",
@@ -544,25 +675,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Strong_Tentacle_(19P20)",
    "collInfo": "19P20",
    "rarity": "P",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Strong Tentacle",
-   "unique": false,
-   "subtypes": "Creature",
-   "twilight": 3,
-   "strength": 7,
-   "vitality": 2,
-   "siteNumber": 4,
-   "gameText": "Tentacle. This minion cannot bear possessions. Discard this minion from play if not at a marsh. This minion is strength +1 for each tentacle you spot.",
-   "lore": "“One came wriggling over the threshold...”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S020.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S020.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S020.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F020.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F020.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Strong Tentacle",
+      "unique": 4,
+      "subtypes": "Creature",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 2,
+      "siteNumber": 4,
+      "gameText": "Tentacle. This minion cannot bear possessions. Discard this minion from play if not at a marsh. This minion is strength +1 for each tentacle you spot.",
+      "lore": "“One came wriggling over the threshold...”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S020.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S020.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S020.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F020.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F020.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S021",
@@ -572,26 +710,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Watcher_in_the_Water,_Many-Tentacled_Creature_(19P21)",
    "collInfo": "19P21",
    "rarity": "P",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Watcher in the Water",
-   "subtitle": "Many-tentacled Creature",
-   "unique": true,
-   "subtypes": "Creature",
-   "twilight": 4,
-   "strength": 11,
-   "vitality": 4,
-   "siteNumber": 4,
-   "gameText": "Discard all other minions (except tentacles). Watcher in the Water cannot bear possessions. The fellowship's current site gains marsh. Shadow: Play a tentacle from your discard pile.",
-   "lore": "“...as if a host of snakes were swimming up...”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S021.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S021.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S021.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F021.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F021.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Watcher in the Water",
+      "subtitle": "Many-tentacled Creature",
+      "unique": 1,
+      "subtypes": "Creature",
+      "twilight": 4,
+      "strength": 11,
+      "vitality": 4,
+      "siteNumber": 4,
+      "gameText": "Discard all other minions (except tentacles). Watcher in the Water cannot bear possessions. The fellowship's current site gains marsh. Shadow: Play a tentacle from your discard pile.",
+      "lore": "“...as if a host of snakes were swimming up...”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S021.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S021.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S021.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F021.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F021.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S022",
@@ -601,25 +746,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Pit_Troll_(19P22)",
    "collInfo": "19P22",
    "rarity": "P",
-   "culture": "Orc",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Pit Troll",
-   "unique": false,
-   "subtypes": "Troll",
-   "twilight": 7,
-   "strength": 13,
-   "vitality": 4,
-   "siteNumber": 4,
-   "gameText": "Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) To play, spot an [ORC] Orc. When you play this minion, add 2 threats. The Free Peoples player may exert the Ring-bearer to prevent this.",
-   "lore": "Black blood. Flat feet. Scaly skin",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S022.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S022.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S022.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F022.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F022.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Orc",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Pit Troll",
+      "unique": 4,
+      "subtypes": "Troll",
+      "twilight": 7,
+      "strength": 13,
+      "vitality": 4,
+      "siteNumber": 4,
+      "gameText": "Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) To play, spot an [ORC] Orc. When you play this minion, add 2 threats. The Free Peoples player may exert the Ring-bearer to prevent this.",
+      "lore": "Black blood. Flat feet. Scaly skin"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S022.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S022.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S022.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F022.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F022.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S023",
@@ -629,26 +781,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Troll_of_the_Deep,_Cave_Troll_(19P23)",
    "collInfo": "19P23",
    "rarity": "P",
-   "culture": "Orc",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Troll of the Deep",
-   "subtitle": "Cave Troll",
-   "unique": true,
-   "subtypes": "Troll",
-   "twilight": 6,
-   "strength": 13,
-   "vitality": 3,
-   "siteNumber": 4,
-   "gameText": "To play, spot an [ORC] Orc. Skirmish: Remove a threat to make an [ORC] minion strength +2.",
-   "lore": "Stones to move. Bridges to be rebuilt.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S023.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S023.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S023.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F023.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F023.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Orc",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Troll of the Deep",
+      "subtitle": "Cave Troll",
+      "unique": 1,
+      "subtypes": "Troll",
+      "twilight": 6,
+      "strength": 13,
+      "vitality": 3,
+      "siteNumber": 4,
+      "gameText": "To play, spot an [ORC] Orc. Skirmish: Remove a threat to make an [ORC] minion strength +2.",
+      "lore": "Stones to move. Bridges to be rebuilt."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S023.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S023.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S023.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F023.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F023.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S024",
@@ -658,23 +817,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Brought_Down_From_Inside_(19P24)",
    "collInfo": "19P24",
    "rarity": "P",
-   "culture": "Rohan",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Brought Down from Inside",
-   "unique": false,
-   "twilight": 2,
-   "strengthMod": "+1",
-   "gameText": "Bearer must be a [ROHAN] Man. At the start of each skirmish you may transfer this condition to a [ROHAN] Man. At the end of each turn, if bearer did not win a skirmish this turn, return this condition to hand.",
-   "lore": "“Bring it down! Bring it down! Bring it down!”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S024.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S024.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S024.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F024.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F024.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Brought Down from Inside",
+      "unique": 4,
+      "twilight": 2,
+      "strengthMod": "+1",
+      "gameText": "Bearer must be a [ROHAN] Man. At the start of each skirmish you may transfer this condition to a [ROHAN] Man. At the end of each turn, if bearer did not win a skirmish this turn, return this condition to hand.",
+      "lore": "“Bring it down! Bring it down! Bring it down!”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S024.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S024.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S024.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F024.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F024.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -682,7 +846,7 @@
      "batch": "pc-2023-01-11",
      "gemp_id": "69_24",
      "fields": {
-      "unique": true
+      "unique": 1
      },
      "images": {
       "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S024.1_card.jpg",
@@ -700,27 +864,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Eomer,_Eored_Captain_(19P25)",
    "collInfo": "19P25",
    "rarity": "P",
-   "culture": "Rohan",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Éomer",
-   "subtitle": "Eored Captain",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 3,
-   "strength": 7,
-   "vitality": 3,
-   "resistance": 7,
-   "canBearRing": false,
-   "gameText": "Valiant. Eomer is strength +2 for each wound on each minion he is skirmishing.",
-   "lore": "“Now is the hour, Riders of Rohan, oaths you have taken! Now, fulfill them all! To Lord and Land!”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S025.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S025.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S025.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F025.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F025.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Éomer",
+      "subtitle": "Eored Captain",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 7,
+      "canBearRing": false,
+      "gameText": "Valiant. Eomer is strength +2 for each wound on each minion he is skirmishing.",
+      "lore": "“Now is the hour, Riders of Rohan, oaths you have taken! Now, fulfill them all! To Lord and Land!”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S025.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S025.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S025.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F025.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F025.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S026",
@@ -730,27 +901,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Eowyn,_Lady_of_the_Mark_(19P26)",
    "collInfo": "19P26",
    "rarity": "P",
-   "culture": "Rohan",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Éowyn",
-   "subtitle": "Lady of the Mark",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "resistance": 7,
-   "canBearRing": false,
-   "gameText": "Valiant. Fellowship: Play a [ROHAN] companion with a twilight cost of 3 or more; his or her twilight cost is -1.",
-   "lore": "“It's tradition for the women of the court to farewell the men.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S026.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S026.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S026.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F026.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F026.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Éowyn",
+      "subtitle": "Lady of the Mark",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 7,
+      "canBearRing": false,
+      "gameText": "Valiant. Fellowship: Play a [ROHAN] companion with a twilight cost of 3 or more; his or her twilight cost is -1.",
+      "lore": "“It's tradition for the women of the court to farewell the men.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S026.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S026.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S026.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F026.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F026.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S027",
@@ -760,22 +938,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Sauron%27s_Might_(19P27)",
    "collInfo": "19P27",
    "rarity": "P",
-   "culture": "Sauron",
-   "side": "Shadow",
-   "type": "Event",
-   "title": "Sauron’s Might",
-   "unique": false,
-   "subtypes": "Shadow",
-   "twilight": 0,
-   "gameText": "Remove a Free Peoples culture token to add a threat. When you play this event, you may remove (1) to place this on the bottom of your draw deck instead of in your discard pile.",
-   "lore": "“One by one, the free lands of Middle-earth fell to the power of the Ring.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S027.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S027.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S027.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F027.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F027.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Event",
+      "title": "Sauron’s Might",
+      "unique": 4,
+      "subtypes": "Shadow",
+      "twilight": 0,
+      "gameText": "Remove a Free Peoples culture token to add a threat. When you play this event, you may remove (1) to place this on the bottom of your draw deck instead of in your discard pile.",
+      "lore": "“One by one, the free lands of Middle-earth fell to the power of the Ring.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S027.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S027.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S027.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F027.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F027.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S028",
@@ -785,27 +970,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Frodo,_Little_Master_(19P28)",
    "collInfo": "19P28",
    "rarity": "P",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Frodo",
-   "subtitle": "Little Master",
-   "unique": true,
-   "subtypes": "Hobbit",
-   "twilight": 0,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 10,
-   "canBearRing": true,
-   "gameText": "Fellowship. Ring-bearer. Ring-bound. While you cannot spot 4 threats, Shadow cards cannot discard cards from your hand or from the top of your draw deck.",
-   "lore": "“We're friends of Gandalf the Grey.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S028.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S028.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S028.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F028.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F028.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Frodo",
+      "subtitle": "Little Master",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 10,
+      "canBearRing": true,
+      "gameText": "Fellowship. Ring-bearer. Ring-bound. While you cannot spot 4 threats, Shadow cards cannot discard cards from your hand or from the top of your draw deck.",
+      "lore": "“We're friends of Gandalf the Grey.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S028.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S028.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S028.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F028.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F028.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S029",
@@ -815,27 +1007,34 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Merry,_Resolute_Friend_(19P29)",
    "collInfo": "19P29",
    "rarity": "P",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Merry",
-   "subtitle": "Resolute Friend",
-   "unique": true,
-   "subtypes": "Hobbit",
-   "twilight": 1,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 8,
-   "canBearRing": false,
-   "gameText": "Fellowship. Skirmish: If Merry is not assigned to a skirmish, take 2 [SHIRE] cards from your discard pile and remove them from the game to make a companion strength +2.",
-   "lore": "“You can trust us to stick to you through thick and thin - to the bitter end.'”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S029.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S029.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S029.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F029.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F029.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Merry",
+      "subtitle": "Resolute Friend",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 1,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "canBearRing": false,
+      "gameText": "Fellowship. Skirmish: If Merry is not assigned to a skirmish, take 2 [SHIRE] cards from your discard pile and remove them from the game to make a companion strength +2.",
+      "lore": "“You can trust us to stick to you through thick and thin - to the bitter end.'”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S029.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S029.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S029.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F029.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F029.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S030",
@@ -845,28 +1044,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Pippin,_Steadfast_Friend_(19P30)",
    "collInfo": "19P30",
    "rarity": "P",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Pippin",
-   "subtitle": "Steadfast Friend",
-   "unique": true,
-   "subtypes": "Hobbit",
-   "twilight": 1,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 8,
-   "canBearRing": false,
-   "gameText": "Fellowship. Pippin is strength +1 for each tale you can spot.",
-   "lore": "“‘You must go - and therefore we must, too. Merry and I are coming with you.'”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S030.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S030.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S030.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F030.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F030.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Pippin",
+      "subtitle": "Steadfast Friend",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 1,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 8,
+      "canBearRing": false,
+      "gameText": "Fellowship. Pippin is strength +1 for each tale you can spot.",
+      "lore": "“‘You must go - and therefore we must, too. Merry and I are coming with you.'”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S030.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S030.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S030.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F030.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F030.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -892,20 +1096,27 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Rabbit_Stew_(19P31)",
    "collInfo": "19P31",
    "rarity": "P",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Rabbit Stew",
-   "unique": false,
-   "twilight": 1,
-   "gameText": "Bearer must be a [SHIRE] companion. Each time bearer wins a skirmish, you may transfer this condition to a fellowship companion. Each time this condition is transferred to a companion, heal that companion.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S031.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S031.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S031.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F031.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F031.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Rabbit Stew",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "Bearer must be a [SHIRE] companion. Each time bearer wins a skirmish, you may transfer this condition to a fellowship companion. Each time this condition is transferred to a companion, heal that companion."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S031.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S031.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S031.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F031.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F031.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S032",
@@ -915,26 +1126,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Sam,_Loyal_Friend_(19P32)",
    "collInfo": "19P32",
    "rarity": "P",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Sam",
-   "subtitle": "Loyal Friend",
-   "unique": true,
-   "subtypes": "Hobbit",
-   "twilight": 2,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 9,
-   "canBearRing": false,
-   "gameText": "Fellowship. Ring-bound. While Sam bears The One Ring, he is resistance -4. While you can spot 3 [SHIRE] companions, Sam is strength +2. Response: If Frodo dies, make Sam the Ring-bearer.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S032.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S032.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S032.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F032.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F032.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Sam",
+      "subtitle": "Loyal Friend",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 2,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 9,
+      "canBearRing": false,
+      "gameText": "Fellowship. Ring-bound. While Sam bears The One Ring, he is resistance -4. While you can spot 3 [SHIRE] companions, Sam is strength +2. Response: If Frodo dies, make Sam the Ring-bearer."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S032.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S032.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S032.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F032.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F032.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S033",
@@ -944,26 +1162,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Lurtz,_Resilient_Captain_(19P33)",
    "collInfo": "19P33",
    "rarity": "P",
-   "culture": "Uruk-hai",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Lurtz",
-   "subtitle": "Resilient Captain",
-   "unique": true,
-   "subtypes": "Uruk-hai",
-   "twilight": 7,
-   "strength": 13,
-   "vitality": 3,
-   "siteNumber": 5,
-   "gameText": "Archer. Damage +1. Response: If Lurtz is about to take a wound or be exerted, remove (2) (or exert another Uruk-hai) to prevent that wound or exertion.",
-   "lore": "The Uruk-hai leader walked into view on the misty hilltop beneath the dark trees. Hungry for blood.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S033.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S033.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S033.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F033.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F033.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Uruk-hai",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Lurtz",
+      "subtitle": "Resilient Captain",
+      "unique": 1,
+      "subtypes": "Uruk-hai",
+      "twilight": 7,
+      "strength": 13,
+      "vitality": 3,
+      "siteNumber": 5,
+      "gameText": "Archer. Damage +1. Response: If Lurtz is about to take a wound or be exerted, remove (2) (or exert another Uruk-hai) to prevent that wound or exertion.",
+      "lore": "The Uruk-hai leader walked into view on the misty hilltop beneath the dark trees. Hungry for blood."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S033.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S033.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S033.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F033.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F033.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S034",
@@ -973,22 +1198,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/In_Twilight_(19P34)",
    "collInfo": "19P34",
    "rarity": "P",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "In Twilight",
-   "unique": false,
-   "twilight": 2,
-   "strengthMod": "+2",
-   "gameText": "Bearer must be a [WRAITH] minion. When you play this, you may draw a card. Each time bearer wins a skirmish, you may transfer this condition to another [WRAITH] minion.",
-   "lore": "The Nazgûl's true forms were revealed to him, shining like ghostly Kings.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S034.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S034.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S034.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F034.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F034.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "In Twilight",
+      "unique": 4,
+      "twilight": 2,
+      "strengthMod": "+2",
+      "gameText": "Bearer must be a [WRAITH] minion. When you play this, you may draw a card. Each time bearer wins a skirmish, you may transfer this condition to another [WRAITH] minion.",
+      "lore": "The Nazgûl's true forms were revealed to him, shining like ghostly Kings."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S034.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S034.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S034.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F034.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F034.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S035",
@@ -998,26 +1230,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Attea,_Dark_Predator_(19P35)",
    "collInfo": "19P35",
    "rarity": "P",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Úlairë Attëa",
-   "subtitle": "Dark Predator",
-   "unique": true,
-   "subtypes": "Nazgul",
-   "twilight": 6,
-   "strength": 12,
-   "vitality": 3,
-   "siteNumber": 3,
-   "gameText": "Fierce. While you can spot 5 twilight tokens in the twilight pool and another [WRAITH] card, Ulaire Attea is strength +3.",
-   "lore": "Those that knew the most power as kings were placed in particular ways for the will of Sauron.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S035.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S035.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S035.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F035.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F035.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Úlairë Attëa",
+      "subtitle": "Dark Predator",
+      "unique": 1,
+      "subtypes": "Nazgul",
+      "twilight": 6,
+      "strength": 12,
+      "vitality": 3,
+      "siteNumber": 3,
+      "gameText": "Fierce. While you can spot 5 twilight tokens in the twilight pool and another [WRAITH] card, Ulaire Attea is strength +3.",
+      "lore": "Those that knew the most power as kings were placed in particular ways for the will of Sauron."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S035.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S035.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S035.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F035.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F035.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S036",
@@ -1027,26 +1266,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Enquea,_Dark_Threat_(19P36)",
    "collInfo": "19P36",
    "rarity": "P",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Úlairë Enquëa",
-   "subtitle": "Dark Threat",
-   "unique": true,
-   "subtypes": "Nazgul",
-   "twilight": 6,
-   "strength": 11,
-   "vitality": 4,
-   "siteNumber": 3,
-   "gameText": "Fierce. Maneuver: Spot 6 companions and discard a Nazgul from hand to wound an unbound companion.",
-   "lore": "The Nine Riders were embodiments of Sauron's will, searching all of Middle-earth for his prize.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S036.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S036.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S036.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F036.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F036.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Úlairë Enquëa",
+      "subtitle": "Dark Threat",
+      "unique": 1,
+      "subtypes": "Nazgul",
+      "twilight": 6,
+      "strength": 11,
+      "vitality": 4,
+      "siteNumber": 3,
+      "gameText": "Fierce. Maneuver: Spot 6 companions and discard a Nazgul from hand to wound an unbound companion.",
+      "lore": "The Nine Riders were embodiments of Sauron's will, searching all of Middle-earth for his prize."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S036.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S036.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S036.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F036.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F036.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S037",
@@ -1056,27 +1302,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Lemenya,_Dark_Enemy_(19P37)",
    "collInfo": "19P37",
    "rarity": "P",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Úlairë Lemenya",
-   "subtitle": "Dark Enemy",
-   "unique": true,
-   "subtypes": "Nazgul",
-   "twilight": 4,
-   "strength": 9,
-   "vitality": 2,
-   "siteNumber": 3,
-   "gameText": "Fierce. Ulaire Lemenya is strength +1 for each [WRAITH] possession in your discard pile.",
-   "lore": "“‘Do you wish them to find you? They are terrible!'”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S037.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S037.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S037.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F037.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F037.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Úlairë Lemenya",
+      "subtitle": "Dark Enemy",
+      "unique": 1,
+      "subtypes": "Nazgul",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 2,
+      "siteNumber": 3,
+      "gameText": "Fierce. Ulaire Lemenya is strength +1 for each [WRAITH] possession in your discard pile.",
+      "lore": "“‘Do you wish them to find you? They are terrible!'”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S037.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S037.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S037.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F037.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F037.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -1102,27 +1353,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Nertea,_Dark_Horseman_(19P38)",
    "collInfo": "19P38",
    "rarity": "P",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Úlairë Nertëa",
-   "subtitle": "Dark Horseman",
-   "unique": true,
-   "subtypes": "Nazgul",
-   "twilight": 4,
-   "strength": 9,
-   "vitality": 2,
-   "siteNumber": 3,
-   "gameText": "Fierce. When you play Ulaire Nertea, name a race. The Free Peoples player cannot assign Ulaire Nertea to skirmish a companion of the named race.",
-   "lore": "Some accepted Sauron's gift for glory and a notion of great deeds.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S038.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S038.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S038.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F038.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F038.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Úlairë Nertëa",
+      "subtitle": "Dark Horseman",
+      "unique": 1,
+      "subtypes": "Nazgul",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 2,
+      "siteNumber": 3,
+      "gameText": "Fierce. When you play Ulaire Nertea, name a race. The Free Peoples player cannot assign Ulaire Nertea to skirmish a companion of the named race.",
+      "lore": "Some accepted Sauron's gift for glory and a notion of great deeds."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S038.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S038.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S038.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F038.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F038.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -1148,26 +1404,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Toldea,_Dark_Shadow_(19P39)",
    "collInfo": "19P39",
    "rarity": "P",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Úlairë Toldëa",
-   "subtitle": "Dark Shadow",
-   "unique": true,
-   "subtypes": "Nazgul",
-   "twilight": 6,
-   "strength": 12,
-   "vitality": 3,
-   "siteNumber": 3,
-   "gameText": "Fierce. Ulaire Toldea cannot be assigned to skirmish the same companion in a fierce skirmish that he has already been assigned to this turn.",
-   "lore": "“‘Open, in the name of Mordor!' said a voice thin and menacing.”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S039.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S039.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S039.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F039.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F039.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Úlairë Toldëa",
+      "subtitle": "Dark Shadow",
+      "unique": 1,
+      "subtypes": "Nazgul",
+      "twilight": 6,
+      "strength": 12,
+      "vitality": 3,
+      "siteNumber": 3,
+      "gameText": "Fierce. Ulaire Toldea cannot be assigned to skirmish the same companion in a fierce skirmish that he has already been assigned to this turn.",
+      "lore": "“‘Open, in the name of Mordor!' said a voice thin and menacing.”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S039.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S039.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S039.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F039.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F039.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN19S040",
@@ -1177,26 +1440,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Witch-king,_Dark_Lord_(19P40)",
    "collInfo": "19P40",
    "rarity": "P",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "The Witch-king",
-   "subtitle": "Dark Lord",
-   "unique": true,
-   "subtypes": "Nazgul",
-   "twilight": 8,
-   "strength": 14,
-   "vitality": 4,
-   "siteNumber": 3,
-   "gameText": "Fierce. Skirmish: Discard a Nazgul from hand to make The Witch-king strength +1 (or strength +2 if you can spot that discarded Nazgul).",
-   "lore": "“‘A great king and sorcerer he was of old, and now he wields a deadly fear.'”",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S040.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S040.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S040.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F040.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F040.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "The Witch-king",
+      "subtitle": "Dark Lord",
+      "unique": 1,
+      "subtypes": "Nazgul",
+      "twilight": 8,
+      "strength": 14,
+      "vitality": 4,
+      "siteNumber": 3,
+      "gameText": "Fierce. Skirmish: Discard a Nazgul from hand to make The Witch-king strength +1 (or strength +2 if you can spot that discarded Nazgul).",
+      "lore": "“‘A great king and sorcerer he was of old, and now he wields a deadly fear.'”"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19S040.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/19/LOTR-EN19S040.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/19/LOTR-EN19S040.0_card.jpg",
+      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F040.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/19/LOTR-EN19F040.0_portrait.jpg"
+     }
+    }
+   ]
   }
  ]
 }

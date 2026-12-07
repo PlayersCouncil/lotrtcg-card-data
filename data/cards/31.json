@@ -9,19 +9,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Dwarven_Axe_(31HDG1)",
    "collInfo": "31HDG1",
    "rarity": "HE",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Possession",
-   "title": "Dwarven Axe",
-   "unique": false,
-   "subtypes": "Hand Weapon",
-   "twilight": 1,
-   "strengthMod": "+2",
-   "gameText": "Bearer must be a [Dwarven] character. While bearer is at a mountain site, he is damage +1.",
-   "lore": "'Buckler and corslet, axe and sword / And shining spears were laid in hoard.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S001.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "Dwarven Axe",
+      "unique": 4,
+      "subtypes": "Hand Weapon",
+      "twilight": 1,
+      "strengthMod": "+2",
+      "gameText": "Bearer must be a [Dwarven] character. While bearer is at a mountain site, he is damage +1.",
+      "lore": "'Buckler and corslet, axe and sword / And shining spears were laid in hoard.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S001.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S002",
@@ -31,18 +38,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Dwarven_Song_(31HDG2)",
    "collInfo": "31HDG2",
    "rarity": "HE",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "Dwarven Song",
-   "unique": false,
-   "subtypes": "Fellowship",
-   "twilight": 3,
-   "gameText": "At sites 1 to 5, discard a [Dwarven] follower with a twilight cost of X to play X [Dwarven] cards (except events) from your draw deck. At any other site, heal Thorin twice.",
-   "lore": "'Far over the misty mountains cold. To dungeons deep and caverns old...'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S002.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "Dwarven Song",
+      "unique": 4,
+      "subtypes": "Fellowship",
+      "twilight": 3,
+      "gameText": "At sites 1 to 5, discard a [Dwarven] follower with a twilight cost of X to play X [Dwarven] cards (except events) from your draw deck. At any other site, heal Thorin twice.",
+      "lore": "'Far over the misty mountains cold. To dungeons deep and caverns old...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S002.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S003",
@@ -52,18 +66,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Emeralds_of_Girion_(31HDG3)",
    "collInfo": "31HDG3",
    "rarity": "HD",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Artifact",
-   "title": "Emeralds of Girion",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "Fellowship: Add (1) to take a card stacked here into hand. Regroup: Exert an [Elven] ally to stack an [Elven] event (or Lore of Imladris) from your discard pile on Emeralds of Girion.",
-   "lore": "'The Necklace of Girion, Lord of Dale, made of five hundred emeralds green as grass...'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S003.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Artifact",
+      "title": "Emeralds of Girion",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Fellowship: Add (1) to take a card stacked here into hand. Regroup: Exert an [Elven] ally to stack an [Elven] event (or Lore of Imladris) from your discard pile on Emeralds of Girion.",
+      "lore": "'The Necklace of Girion, Lord of Dale, made of five hundred emeralds green as grass...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S003.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S004",
@@ -73,18 +94,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Great_Barricade_(31HDG4)",
    "collInfo": "31HDG4",
    "rarity": "HE",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Possession",
-   "title": "Great Barricade",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "Fortification. To play, exert a [Dwarven] companion. If the fellowship moves during the regroup phase, discard this possession. At sites 7 and 8, each minion skirmishing a [Dwarven] companion is strength -3.",
-   "lore": "Thorin barricades himself in the mountain.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S004.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "Great Barricade",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Fortification. To play, exert a [Dwarven] companion. If the fellowship moves during the regroup phase, discard this possession. At sites 7 and 8, each minion skirmishing a [Dwarven] companion is strength -3.",
+      "lore": "Thorin barricades himself in the mountain."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S004.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S005",
@@ -94,19 +122,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Mithril_Coat_(31HDG5)",
    "collInfo": "31HDG5",
    "rarity": "HE",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Artifact",
-   "title": "Mithril Coat",
-   "unique": true,
-   "subtypes": "Armor",
-   "twilight": 2,
-   "vitalityMod": "+1",
-   "gameText": "Bearer must be Bilbo. The minion archery total is -1. While Bilbo is skirmishing, the twilight cost of each Shadow event is +2.",
-   "lore": "'...its worth was greater than the value of the whole Shire and everything in it.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S005.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Artifact",
+      "title": "Mithril Coat",
+      "unique": 1,
+      "subtypes": "Armor",
+      "twilight": 2,
+      "vitalityMod": "+1",
+      "gameText": "Bearer must be Bilbo. The minion archery total is -1. While Bilbo is skirmishing, the twilight cost of each Shadow event is +2.",
+      "lore": "'...its worth was greater than the value of the whole Shire and everything in it.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S005.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S006",
@@ -116,19 +151,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Oakenshield_(31HDG6)",
    "collInfo": "31HDG6",
    "rarity": "HE",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Possession",
-   "title": "Oakenshield",
-   "unique": true,
-   "subtypes": "Shield",
-   "twilight": 1,
-   "strengthMod": "+1",
-   "gameText": "Bearer must be Thorin. The twilight cost of each [Dwarven] event is -1. Response: If Thorin is about to take a wound, discard this possession to prevent that wound.",
-   "lore": "'...his armour rent, wielding nothing but an oaken branch as a shield...'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S006.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "Oakenshield",
+      "unique": 1,
+      "subtypes": "Shield",
+      "twilight": 1,
+      "strengthMod": "+1",
+      "gameText": "Bearer must be Thorin. The twilight cost of each [Dwarven] event is -1. Response: If Thorin is about to take a wound, discard this possession to prevent that wound.",
+      "lore": "'...his armour rent, wielding nothing but an oaken branch as a shield...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S006.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S007",
@@ -138,18 +180,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Arkenstone_(31HDG7)",
    "collInfo": "31HDG7",
    "rarity": "HE",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Artifact",
-   "title": "The Arkenstone",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "Fellowship: Add (1) to take a card stacked here into hand. Regroup: Exert a [Dwarven] companion to stack a [Dwarven] event from your draw deck on the Arkenstone (limit once per phase).",
-   "lore": "'It was a globe with a thousand facets; it shone like silver in the firelight... like rain upon the Moon!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S007.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Artifact",
+      "title": "The Arkenstone",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Fellowship: Add (1) to take a card stacked here into hand. Regroup: Exert a [Dwarven] companion to stack a [Dwarven] event from your draw deck on the Arkenstone (limit once per phase).",
+      "lore": "'It was a globe with a thousand facets; it shone like silver in the firelight... like rain upon the Moon!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S007.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S008",
@@ -159,25 +208,32 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Elf_Army_(31HDG8)",
    "collInfo": "31HDG8",
    "rarity": "HD",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Ally",
-   "title": "Elf Army",
-   "unique": true,
-   "subtypes": "Elf",
-   "twilight": 3,
-   "strength": 7,
-   "vitality": 4,
-   "siteNumber": 5,
-   "block": "Hobbit",
-   "gameText": "Archer. Maneuver: If you can spot more minions than companions, exert Elf Army to allow it to participate in archery fire and skirmishes until the regroup phase.",
-   "lore": "'I have spent enough Elvish blood... No more!'",
-   "homeSites": [
-    "5"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S008.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Ally",
+      "title": "Elf Army",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 4,
+      "siteNumber": 5,
+      "block": "Hobbit",
+      "gameText": "Archer. Maneuver: If you can spot more minions than companions, exert Elf Army to allow it to participate in archery fire and skirmishes until the regroup phase.",
+      "lore": "'I have spent enough Elvish blood... No more!'",
+      "homeSites": [
+       "5"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S008.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S009",
@@ -187,26 +243,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Legolas,_Prince_of_Mirkwood_(31HDG9)",
    "collInfo": "31HDG9",
    "rarity": "HD",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Ally",
-   "title": "Legolas",
-   "subtitle": "Prince of Mirkwood",
-   "unique": true,
-   "subtypes": "Elf",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "siteNumber": 5,
-   "block": "Hobbit",
-   "gameText": "Archer. Archery: Spot an Orc and exert Legolas to make the fellowship archery total +1 (or +2 if at a river or forest).",
-   "lore": "'These bats are bred for one purpose... for war!'",
-   "homeSites": [
-    "5"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S009.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Ally",
+      "title": "Legolas",
+      "subtitle": "Prince of Mirkwood",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "siteNumber": 5,
+      "block": "Hobbit",
+      "gameText": "Archer. Archery: Spot an Orc and exert Legolas to make the fellowship archery total +1 (or +2 if at a river or forest).",
+      "lore": "'These bats are bred for one purpose... for war!'",
+      "homeSites": [
+       "5"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S009.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S010",
@@ -216,26 +279,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Tauriel,_Staunch_Defender_(31HDG10)",
    "collInfo": "31HDG10",
    "rarity": "HD",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Ally",
-   "title": "Tauriel",
-   "subtitle": "Staunch Defender",
-   "unique": true,
-   "subtypes": "Elf",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "siteNumber": 5,
-   "block": "Hobbit",
-   "gameText": "Archer. Maneuver: Exert Tauriel to return an Orc with strength 7 or less to its owner's hand.",
-   "lore": "'It is our fight. It will not end here. With every victory this evil will grow.'",
-   "homeSites": [
-    "5"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S010.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Ally",
+      "title": "Tauriel",
+      "subtitle": "Staunch Defender",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "siteNumber": 5,
+      "block": "Hobbit",
+      "gameText": "Archer. Maneuver: Exert Tauriel to return an Orc with strength 7 or less to its owner's hand.",
+      "lore": "'It is our fight. It will not end here. With every victory this evil will grow.'",
+      "homeSites": [
+       "5"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S010.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S011",
@@ -245,18 +315,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Evil_Becomes_Stronger_(31HDG11)",
    "collInfo": "31HDG11",
    "rarity": "HD",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "The Evil Becomes Stronger",
-   "unique": false,
-   "subtypes": "Archery",
-   "twilight": 2,
-   "gameText": "Spot an [Elven] archer ally to exert a minion. Until the regroup phase, that ally is strength +2 and participates in archery fire and skirmishes.",
-   "lore": "'Are we are not part of this world? Tell me, mellon, when did we let evil become stronger than us?'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S011.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "The Evil Becomes Stronger",
+      "unique": 4,
+      "subtypes": "Archery",
+      "twilight": 2,
+      "gameText": "Spot an [Elven] archer ally to exert a minion. Until the regroup phase, that ally is strength +2 and participates in archery fire and skirmishes.",
+      "lore": "'Are we are not part of this world? Tell me, mellon, when did we let evil become stronger than us?'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S011.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S012",
@@ -266,26 +343,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Thranduil,_Elven_King_(31HDG12)",
    "collInfo": "31HDG12",
    "rarity": "HD",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Ally",
-   "title": "Thranduil",
-   "subtitle": "Elven King",
-   "unique": true,
-   "subtypes": "Elf",
-   "twilight": 4,
-   "strength": 9,
-   "vitality": 4,
-   "siteNumber": 5,
-   "block": "Hobbit",
-   "gameText": "Maneuver: Exert Thorin twice or discard a [Dwarven] artifact to allow Thranduil to participate in skirmishes until the regroup phase.",
-   "lore": "'I came to reclaim something of mine.'",
-   "homeSites": [
-    "5"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S012.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Ally",
+      "title": "Thranduil",
+      "subtitle": "Elven King",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 4,
+      "siteNumber": 5,
+      "block": "Hobbit",
+      "gameText": "Maneuver: Exert Thorin twice or discard a [Dwarven] artifact to allow Thranduil to participate in skirmishes until the regroup phase.",
+      "lore": "'I came to reclaim something of mine.'",
+      "homeSites": [
+       "5"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S012.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S013",
@@ -295,19 +379,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Beorn,_Skin-Changer_(31HDG13)",
    "collInfo": "31HDG13",
    "rarity": "HH",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Follower",
-   "title": "Beorn",
-   "subtitle": "Skin-Changer",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 3,
-   "gameText": "Aid – Exert Gandalf. While Beorn is attached, he cannot be discarded by Shadow cards. Each time bearer wins a skirmish, you may take a [Gandalf] card from your discard pile into hand.",
-   "lore": "'My people were the first to live in the mountains.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S013.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Follower",
+      "title": "Beorn",
+      "subtitle": "Skin-Changer",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 3,
+      "gameText": "Aid – Exert Gandalf. While Beorn is attached, he cannot be discarded by Shadow cards. Each time bearer wins a skirmish, you may take a [Gandalf] card from your discard pile into hand.",
+      "lore": "'My people were the first to live in the mountains.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S013.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S014",
@@ -317,18 +408,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Eagles_Are_Coming_(31HDG14)",
    "collInfo": "31HDG14",
    "rarity": "HH",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "The Eagles Are Coming",
-   "unique": false,
-   "subtypes": "Skirmish",
-   "twilight": 3,
-   "gameText": "Spell. Exert Gandalf to play a [Gandalf] follower from your draw deck or discard pile. You may attach a [Gandalf] follower from your support area to a companion (without paying the aid cost).",
-   "lore": "'...the rush of their wide wings was like a gale...'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S014.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "The Eagles Are Coming",
+      "unique": 4,
+      "subtypes": "Skirmish",
+      "twilight": 3,
+      "gameText": "Spell. Exert Gandalf to play a [Gandalf] follower from your draw deck or discard pile. You may attach a [Gandalf] follower from your support area to a companion (without paying the aid cost).",
+      "lore": "'...the rush of their wide wings was like a gale...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S014.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S015",
@@ -338,19 +436,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gwaihir,_Lord_of_the_Eagles_(31HDG15)",
    "collInfo": "31HDG15",
    "rarity": "HH",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Follower",
-   "title": "Gwaihir",
-   "subtitle": "Lord of the Eagles",
-   "unique": true,
-   "subtypes": "Eagle",
-   "twilight": 1,
-   "gameText": "Aid – Discard a [Gandalf] card from hand. Skirmish: Transfer Gwaihir to your support area to cancel a skirmish involving bearer and a mounted Orc.",
-   "lore": "'The Lord of the Eagles hears this as he looks down from the mountains.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S015.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Follower",
+      "title": "Gwaihir",
+      "subtitle": "Lord of the Eagles",
+      "unique": 1,
+      "subtypes": "Eagle",
+      "twilight": 1,
+      "gameText": "Aid – Discard a [Gandalf] card from hand. Skirmish: Transfer Gwaihir to your support area to cancel a skirmish involving bearer and a mounted Orc.",
+      "lore": "'The Lord of the Eagles hears this as he looks down from the mountains.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S015.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S016",
@@ -360,18 +465,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/His_Wrath_Was_Redoubled_(31HDG16)",
    "collInfo": "31HDG16",
    "rarity": "HH",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "His Wrath Was Redoubled",
-   "unique": false,
-   "subtypes": "Assignment",
-   "twilight": 3,
-   "gameText": "Spell. Each [Dwarven] companion bearing a follower is strength +2 (and defender +1 if it is a [Gandalf] follower) until the regroup phase.",
-   "lore": "'The roar of his voice was like drums... he tossed wolves and goblins from his path like straws and feathers.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S016.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "His Wrath Was Redoubled",
+      "unique": 4,
+      "subtypes": "Assignment",
+      "twilight": 3,
+      "gameText": "Spell. Each [Dwarven] companion bearing a follower is strength +2 (and defender +1 if it is a [Gandalf] follower) until the regroup phase.",
+      "lore": "'The roar of his voice was like drums... he tossed wolves and goblins from his path like straws and feathers.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S016.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S017",
@@ -381,26 +493,33 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Radagast,_The_Brown_(31HDG17)",
    "collInfo": "31HDG17",
    "rarity": "HH",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Ally",
-   "title": "Radagast",
-   "subtitle": "The Brown",
-   "unique": true,
-   "subtypes": "Wizard",
-   "twilight": 4,
-   "strength": 8,
-   "vitality": 4,
-   "siteNumber": 5,
-   "block": "Hobbit",
-   "gameText": "Wise. Fellowship: Play Gandalf from your discard pile to make the move limit for this turn +1. Choose an opponent who may draw 2 cards.",
-   "lore": "'The Greenwood is sick, Gandalf. Nothing grows anymore, at least nothing good.'",
-   "homeSites": [
-    "5"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S017.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Ally",
+      "title": "Radagast",
+      "subtitle": "The Brown",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "siteNumber": 5,
+      "block": "Hobbit",
+      "gameText": "Wise. Fellowship: Play Gandalf from your discard pile to make the move limit for this turn +1. Choose an opponent who may draw 2 cards.",
+      "lore": "'The Greenwood is sick, Gandalf. Nothing grows anymore, at least nothing good.'",
+      "homeSites": [
+       "5"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S017.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S018",
@@ -410,19 +529,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Wizard_Staff_(31HDG18)",
    "collInfo": "31HDG18",
    "rarity": "HH",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Artifact",
-   "title": "Wizard Staff",
-   "unique": true,
-   "subtypes": "Staff",
-   "twilight": 2,
-   "vitalityMod": "+1",
-   "gameText": "Bearer must be a Wizard. At the start of each of your turns, you may exert bearer to take a [Gandalf] spell from your draw deck into your hand.",
-   "lore": "'The staff in the hand of a Wizard may be more than a prop for age...'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S018.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Artifact",
+      "title": "Wizard Staff",
+      "unique": 1,
+      "subtypes": "Staff",
+      "twilight": 2,
+      "vitalityMod": "+1",
+      "gameText": "Bearer must be a Wizard. At the start of each of your turns, you may exert bearer to take a [Gandalf] spell from your draw deck into your hand.",
+      "lore": "'The staff in the hand of a Wizard may be more than a prop for age...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S018.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S019",
@@ -432,18 +558,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Better_Than_Nothing_(31HDG19)",
    "collInfo": "31HDG19",
    "rarity": "B1",
-   "culture": "Gollum",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Better Than Nothing",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "While you can spot Gollum, each [Gandalf] event gains this cost: \"add a doubt.\" At the end of your Shadow phase, you may discard an Orc from play to play Gollum from your draw deck or discard pile.",
-   "lore": "'Nasty goblinses are better than old bones, precious. Better than nothing!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S019.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gollum",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Better Than Nothing",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "While you can spot Gollum, each [Gandalf] event gains this cost: \"add a doubt.\" At the end of your Shadow phase, you may discard an Orc from play to play Gollum from your draw deck or discard pile.",
+      "lore": "'Nasty goblinses are better than old bones, precious. Better than nothing!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S019.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S020",
@@ -453,21 +586,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gollum,_Small_Slimy_Creature_(31HDG20)",
    "collInfo": "31HDG20",
    "rarity": "B1",
-   "culture": "Gollum",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Gollum",
-   "subtitle": "Small Slimy Creature",
-   "unique": true,
-   "twilight": 2,
-   "strength": 5,
-   "vitality": 4,
-   "siteNumber": 4,
-   "gameText": "Each time Gollum wins a skirmish, you may add a doubt. Assignment: If Gollum is not roaming, exert Gollum and assign him to Bilbo to make Gollum strength +1 (or +3 at an underground site) until the regroup phase.",
-   "lore": "'Games?! Oh, we love games, doesn't we, precious?'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S020.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gollum",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Gollum",
+      "subtitle": "Small Slimy Creature",
+      "unique": 1,
+      "twilight": 2,
+      "strength": 5,
+      "vitality": 4,
+      "siteNumber": 4,
+      "gameText": "Each time Gollum wins a skirmish, you may add a doubt. Assignment: If Gollum is not roaming, exert Gollum and assign him to Bilbo to make Gollum strength +1 (or +3 at an underground site) until the regroup phase.",
+      "lore": "'Games?! Oh, we love games, doesn't we, precious?'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S020.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S021",
@@ -477,18 +617,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/If_He_Loses_(31HDG21)",
    "collInfo": "31HDG21",
    "rarity": "B1",
-   "culture": "Gollum",
-   "side": "Shadow",
-   "type": "Event",
-   "title": "If He Loses",
-   "unique": false,
-   "subtypes": "Skirmish",
-   "twilight": 2,
-   "gameText": "You may exert Gollum twice to play this event from your discard pile. Make a minion strength +2. If this minion wins this skirmish, you may add a doubt.",
-   "lore": "'And if it loses, what then? Well, if it loses, precious, then we eats it!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S021.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gollum",
+      "side": "Shadow",
+      "type": "Event",
+      "title": "If He Loses",
+      "unique": 4,
+      "subtypes": "Skirmish",
+      "twilight": 2,
+      "gameText": "You may exert Gollum twice to play this event from your discard pile. Make a minion strength +2. If this minion wins this skirmish, you may add a doubt.",
+      "lore": "'And if it loses, what then? Well, if it loses, precious, then we eats it!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S021.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S022",
@@ -498,18 +645,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Riddles_in_the_Dark_(31HDG22)",
    "collInfo": "31HDG22",
    "rarity": "HA",
-   "culture": "Gollum",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Riddles in the Dark",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "Each time the fellowship moves, add (2). Response: If Bilbo exerts or takes a wound, exert a minion and discard a card from hand to discard a [Shire] card (except Bilbo). The Free Peoples player may discard 2 cards from hand to prevent this.",
-   "lore": "'It like riddles, praps it does, does it?'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S022.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gollum",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Riddles in the Dark",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Each time the fellowship moves, add (2). Response: If Bilbo exerts or takes a wound, exert a minion and discard a card from hand to discard a [Shire] card (except Bilbo). The Free Peoples player may discard 2 cards from hand to prevent this.",
+      "lore": "'It like riddles, praps it does, does it?'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S022.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S023",
@@ -519,22 +673,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Azog,_The_Defiler_(31HDG23)",
    "collInfo": "31HDG23",
    "rarity": "B1",
-   "culture": "Gundabad",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Azog",
-   "subtitle": "The Defiler",
-   "unique": true,
-   "subtypes": "Orc",
-   "twilight": 4,
-   "strength": 9,
-   "vitality": 3,
-   "siteNumber": 3,
-   "gameText": "Damage +1. Each time you play a mount, you may make the Free Peoples player exert a [Dwarven] companion.",
-   "lore": "'Do you smell it? The scent of fear? I remember your father reeked of it... Thorin, son of Thrain.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S023.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gundabad",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Azog",
+      "subtitle": "The Defiler",
+      "unique": 1,
+      "subtypes": "Orc",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 3,
+      "siteNumber": 3,
+      "gameText": "Damage +1. Each time you play a mount, you may make the Free Peoples player exert a [Dwarven] companion.",
+      "lore": "'Do you smell it? The scent of fear? I remember your father reeked of it... Thorin, son of Thrain.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S023.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S024",
@@ -544,22 +705,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Bolg,_Son_of_Azog_(31HDG24)",
    "collInfo": "31HDG24",
    "rarity": "B1",
-   "culture": "Gundabad",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Bolg",
-   "subtitle": "Son of Azog",
-   "unique": true,
-   "subtypes": "Orc",
-   "twilight": 4,
-   "strength": 9,
-   "vitality": 3,
-   "siteNumber": 3,
-   "gameText": "Damage +1. Each time Bolg wins a skirmish, you may exert him twice to add a doubt.",
-   "lore": "Hardly any different from Azog, Bolg is a callous, idealistic, merciless and cruel warrior.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S024.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gundabad",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Bolg",
+      "subtitle": "Son of Azog",
+      "unique": 1,
+      "subtypes": "Orc",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 3,
+      "siteNumber": 3,
+      "gameText": "Damage +1. Each time Bolg wins a skirmish, you may exert him twice to add a doubt.",
+      "lore": "Hardly any different from Azog, Bolg is a callous, idealistic, merciless and cruel warrior."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S024.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S025",
@@ -569,20 +737,27 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Savage_Warg_(31HDG25)",
    "collInfo": "31HDG25",
    "rarity": "HH",
-   "culture": "Gundabad",
-   "side": "Shadow",
-   "type": "Possession",
-   "title": "Savage Warg",
-   "unique": false,
-   "subtypes": "Mount",
-   "twilight": 3,
-   "strengthMod": "+2",
-   "vitalityMod": "+1",
-   "gameText": "Bearer must be an Orc. Bearer is fierce. Each time bearer wins a skirmish, the Free Peoples player must exert a [Dwarven] companion for each 2 [Gandalf] cards you spot.",
-   "lore": "'The Dwarf-scum are over there! After them!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S025.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gundabad",
+      "side": "Shadow",
+      "type": "Possession",
+      "title": "Savage Warg",
+      "unique": 4,
+      "subtypes": "Mount",
+      "twilight": 3,
+      "strengthMod": "+2",
+      "vitalityMod": "+1",
+      "gameText": "Bearer must be an Orc. Bearer is fierce. Each time bearer wins a skirmish, the Free Peoples player must exert a [Dwarven] companion for each 2 [Gandalf] cards you spot.",
+      "lore": "'The Dwarf-scum are over there! After them!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S025.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S026",
@@ -592,20 +767,27 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Threatening_Warg_(31HDG26)",
    "collInfo": "31HDG26",
    "rarity": "B1",
-   "culture": "Gundabad",
-   "side": "Shadow",
-   "type": "Possession",
-   "title": "Threatening Warg",
-   "unique": false,
-   "subtypes": "Mount",
-   "twilight": 4,
-   "strengthMod": "+4",
-   "vitalityMod": "+2",
-   "gameText": "Bearer must be a [Gundabad] Orc. Bearer is fierce. Assignment: Exert bearer twice or remove 2 doubts to assign bearer to Thorin.",
-   "lore": "'Bring me the Dwarf's head.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S026.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gundabad",
+      "side": "Shadow",
+      "type": "Possession",
+      "title": "Threatening Warg",
+      "unique": 4,
+      "subtypes": "Mount",
+      "twilight": 4,
+      "strengthMod": "+4",
+      "vitalityMod": "+2",
+      "gameText": "Bearer must be a [Gundabad] Orc. Bearer is fierce. Assignment: Exert bearer twice or remove 2 doubts to assign bearer to Thorin.",
+      "lore": "'Bring me the Dwarf's head.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S026.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S027",
@@ -615,20 +797,27 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Warg_(31HDG27)",
    "collInfo": "31HDG27",
    "rarity": "B1",
-   "culture": "Gundabad",
-   "side": "Shadow",
-   "type": "Possession",
-   "title": "Warg",
-   "unique": false,
-   "subtypes": "Mount",
-   "twilight": 2,
-   "strengthMod": "+2",
-   "vitalityMod": "+1",
-   "gameText": "Bearer must be a [Gundabad] Orc. Bearer is fierce. Regroup: If you cannot spot Thorin, exert bearer to wound an ally.",
-   "lore": "'These are Gundabad wargs. They will outrun you!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S027.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gundabad",
+      "side": "Shadow",
+      "type": "Possession",
+      "title": "Warg",
+      "unique": 4,
+      "subtypes": "Mount",
+      "twilight": 2,
+      "strengthMod": "+2",
+      "vitalityMod": "+1",
+      "gameText": "Bearer must be a [Gundabad] Orc. Bearer is fierce. Regroup: If you cannot spot Thorin, exert bearer to wound an ally.",
+      "lore": "'These are Gundabad wargs. They will outrun you!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S027.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S028",
@@ -638,20 +827,27 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/War-Warg_(31HDG28)",
    "collInfo": "31HDG28",
    "rarity": "B1",
-   "culture": "Gundabad",
-   "side": "Shadow",
-   "type": "Possession",
-   "title": "War-Warg",
-   "unique": false,
-   "subtypes": "Mount",
-   "twilight": 3,
-   "strengthMod": "+3",
-   "vitalityMod": "+2",
-   "gameText": "Bearer must be a [Gundabad] Orc. Bearer is fierce. Regroup: If you cannot spot Thorin, exert bearer to make the Free Peoples player wound a companion.",
-   "lore": "'Warg scouts! Which means an orc pack is not far behind!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S028.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gundabad",
+      "side": "Shadow",
+      "type": "Possession",
+      "title": "War-Warg",
+      "unique": 4,
+      "subtypes": "Mount",
+      "twilight": 3,
+      "strengthMod": "+3",
+      "vitalityMod": "+2",
+      "gameText": "Bearer must be a [Gundabad] Orc. Bearer is fierce. Regroup: If you cannot spot Thorin, exert bearer to make the Free Peoples player wound a companion.",
+      "lore": "'Warg scouts! Which means an orc pack is not far behind!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S028.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S029",
@@ -661,18 +857,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Ancestral_Feuds_(31HDG29)",
    "collInfo": "31HDG29",
    "rarity": "HD",
-   "culture": "Mirkwood",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Ancestral Feuds",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "Each time the fellowship moves to site 5, discard each weapon borne by a [Dwarven] companion. Skirmish: Remove (3) to make a [Dwarven] character strength -X (limit -3), where X is the number of [Elven] allies you spot.",
-   "lore": "'Stay here if you will, and rot.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S029.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Mirkwood",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Ancestral Feuds",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Each time the fellowship moves to site 5, discard each weapon borne by a [Dwarven] companion. Skirmish: Remove (3) to make a [Dwarven] character strength -X (limit -3), where X is the number of [Elven] allies you spot.",
+      "lore": "'Stay here if you will, and rot.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S029.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S030",
@@ -682,21 +885,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Goblin_Runner_(31HDG30)",
    "collInfo": "31HDG30",
    "rarity": "S1",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Goblin Runner",
-   "unique": false,
-   "subtypes": "Orc",
-   "twilight": 1,
-   "strength": 5,
-   "vitality": 1,
-   "siteNumber": 4,
-   "gameText": "When you play this minion, you may spot another [Moria] card to add (2).",
-   "lore": "'Dwarves, your Malevolence. We found them on the front porch.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S030.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Goblin Runner",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 1,
+      "strength": 5,
+      "vitality": 1,
+      "siteNumber": 4,
+      "gameText": "When you play this minion, you may spot another [Moria] card to add (2).",
+      "lore": "'Dwarves, your Malevolence. We found them on the front porch.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S030.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S031",
@@ -706,19 +916,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Goblin_Scimitar_(31HDG31)",
    "collInfo": "31HDG31",
    "rarity": "S1",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Possession",
-   "title": "Goblin Scimitar",
-   "unique": false,
-   "subtypes": "Hand Weapon",
-   "twilight": 0,
-   "strengthMod": "+2",
-   "gameText": "To play, spot a [Moria] card. Bearer must be an Orc. When you play this possession, you may draw a card.",
-   "lore": "'You'll be beaten and battered, from racks you'll be hung!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S031.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Possession",
+      "title": "Goblin Scimitar",
+      "unique": 4,
+      "subtypes": "Hand Weapon",
+      "twilight": 0,
+      "strengthMod": "+2",
+      "gameText": "To play, spot a [Moria] card. Bearer must be an Orc. When you play this possession, you may draw a card.",
+      "lore": "'You'll be beaten and battered, from racks you'll be hung!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S031.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S032",
@@ -728,21 +945,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Goblin_Sneak_(31HDG32)",
    "collInfo": "31HDG32",
    "rarity": "S1",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Goblin Sneak",
-   "unique": false,
-   "subtypes": "Orc",
-   "twilight": 1,
-   "strength": 5,
-   "vitality": 1,
-   "siteNumber": 4,
-   "gameText": "When you play this minion, you may place an Orc (or 2 Orcs at an underground site) from your discard pile beneath your draw deck.",
-   "lore": "'Dwarves are set upon by goblins and taken prisoner.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S032.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Goblin Sneak",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 1,
+      "strength": 5,
+      "vitality": 1,
+      "siteNumber": 4,
+      "gameText": "When you play this minion, you may place an Orc (or 2 Orcs at an underground site) from your discard pile beneath your draw deck.",
+      "lore": "'Dwarves are set upon by goblins and taken prisoner."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S032.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S033",
@@ -752,18 +976,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Goblin_Song_(31HDG33)",
    "collInfo": "31HDG33",
    "rarity": "HE",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Event",
-   "title": "Goblin Song",
-   "unique": false,
-   "subtypes": "Maneuver",
-   "twilight": 1,
-   "gameText": "You may exert The Great Goblin twice to play this event from your discard pile. Exert 2 Orcs to discard a [Dwarven] possession or [Dwarven] artifact borne by a companion.",
-   "lore": "'That's not a song. It's an abomination!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S033.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Event",
+      "title": "Goblin Song",
+      "unique": 4,
+      "subtypes": "Maneuver",
+      "twilight": 1,
+      "gameText": "You may exert The Great Goblin twice to play this event from your discard pile. Exert 2 Orcs to discard a [Dwarven] possession or [Dwarven] artifact borne by a companion.",
+      "lore": "'That's not a song. It's an abomination!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S033.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S034",
@@ -773,18 +1004,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Goblin_Swarms_(31HDG34)",
    "collInfo": "31HDG34",
    "rarity": "S1",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Goblin Swarms",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "To play, spot a [Moria] card. Response: If your Orc wins a skirmish, discard cards and wounds on that Orc and stack that Orc on this condition. Shadow: Play an Orc stacked here as if played from hand.",
-   "lore": "'Bones will be shattered, necks will be wrung!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S034.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Goblin Swarms",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "To play, spot a [Moria] card. Response: If your Orc wins a skirmish, discard cards and wounds on that Orc and stack that Orc on this condition. Shadow: Play an Orc stacked here as if played from hand.",
+      "lore": "'Bones will be shattered, necks will be wrung!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S034.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S035",
@@ -794,18 +1032,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Great_Goblin%27s_Power_(31HDG35)",
    "collInfo": "31HDG35",
    "rarity": "S1",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Great Goblin's Power",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "To play, spot a [Moria] card. Each time you play a weapon, add (1). Response: If an Orc is about to take a wound, discard this condition or remove (3) to prevent that wound.",
-   "lore": "'You will die down here and never be found, down in the deep of Goblin town.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S035.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Great Goblin's Power",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "To play, spot a [Moria] card. Each time you play a weapon, add (1). Response: If an Orc is about to take a wound, discard this condition or remove (3) to prevent that wound.",
+      "lore": "'You will die down here and never be found, down in the deep of Goblin town.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S035.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S036",
@@ -815,22 +1060,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Great_Goblin,_Chieftain_of_the_Misty_Mountains_(31HDG36)",
    "collInfo": "31HDG36",
    "rarity": "S1",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "The Great Goblin",
-   "subtitle": "Chieftain of the Misty Mountains",
-   "unique": true,
-   "subtypes": "Orc",
-   "twilight": 4,
-   "strength": 10,
-   "vitality": 3,
-   "siteNumber": 4,
-   "gameText": "Fierce. Maneuver: Exert The Great Goblin twice to reveal the Free Peoples player's hand. Choose and discard a revealed [Dwarven] event.",
-   "lore": "'Well, well, well! Look who it is! Thorin, son of Thrain, son of Thror, king under the mountain.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S036.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "The Great Goblin",
+      "subtitle": "Chieftain of the Misty Mountains",
+      "unique": 1,
+      "subtypes": "Orc",
+      "twilight": 4,
+      "strength": 10,
+      "vitality": 3,
+      "siteNumber": 4,
+      "gameText": "Fierce. Maneuver: Exert The Great Goblin twice to reveal the Free Peoples player's hand. Choose and discard a revealed [Dwarven] event.",
+      "lore": "'Well, well, well! Look who it is! Thorin, son of Thrain, son of Thror, king under the mountain.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S036.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S037",
@@ -840,22 +1092,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Bolg,_Servant_of_Sauron_(31HDG37)",
    "collInfo": "31HDG37",
    "rarity": "HD",
-   "culture": "Sauron",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Bolg",
-   "subtitle": "Servant of Sauron",
-   "unique": true,
-   "subtypes": "Orc",
-   "twilight": 4,
-   "strength": 9,
-   "vitality": 3,
-   "siteNumber": 5,
-   "gameText": "Damage +1. When you play Bolg, you may play an Orc from your discard pile for each [Dwarven] companion over 3. Maneuver: Spot an [Elven] archer to make Bolg fierce until the regroup phase.",
-   "lore": "'Woodland Elves! The King's son and a She-elf.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S037.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Bolg",
+      "subtitle": "Servant of Sauron",
+      "unique": 1,
+      "subtypes": "Orc",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 3,
+      "siteNumber": 5,
+      "gameText": "Damage +1. When you play Bolg, you may play an Orc from your discard pile for each [Dwarven] companion over 3. Maneuver: Spot an [Elven] archer to make Bolg fierce until the regroup phase.",
+      "lore": "'Woodland Elves! The King's son and a She-elf.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S037.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S038",
@@ -865,17 +1124,24 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/An_Acorn_from_Beorn%27s_house_(31HDG38)",
    "collInfo": "31HDG38",
    "rarity": "HA",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Possession",
-   "title": "An Acorn from Beorn's house",
-   "unique": false,
-   "twilight": 1,
-   "gameText": "Bearer must be Bilbo. Regroup: Discard this possession to remove a doubt and discard a Shadow condition.",
-   "lore": "'One day I'll remember everything: the good, the bad, those who survived... and those that did not.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S038.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "An Acorn from Beorn's house",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "Bearer must be Bilbo. Regroup: Discard this possession to remove a doubt and discard a Shadow condition.",
+      "lore": "'One day I'll remember everything: the good, the bad, those who survived... and those that did not.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S038.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S039",
@@ -885,18 +1151,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/An_Invisible_Ring_(31HDG39)",
    "collInfo": "31HDG39",
    "rarity": "HA",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "An Invisible Ring",
-   "unique": false,
-   "subtypes": "Skirmish",
-   "twilight": 1,
-   "gameText": "If Bilbo wears the One Ring, wound each minion he is skirmishing. Then remove this event from the game.",
-   "lore": "'...not a fair fight. He was invisible now.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S039.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "An Invisible Ring",
+      "unique": 4,
+      "subtypes": "Skirmish",
+      "twilight": 1,
+      "gameText": "If Bilbo wears the One Ring, wound each minion he is skirmishing. Then remove this event from the game.",
+      "lore": "'...not a fair fight. He was invisible now.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S039.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S040",
@@ -906,18 +1179,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Barrels_(31HDG40)",
    "collInfo": "31HDG40",
    "rarity": "HA",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "Barrels",
-   "unique": false,
-   "subtypes": "Regroup",
-   "twilight": 1,
-   "gameText": "Exert 2 [Dwarven] companions to discard up to 2 minions (except Smaug) and draw 3 cards. If the fellowship is at a river, make the move limit +1 for this turn.",
-   "lore": "'I am the friend of bears and the guest of eagles. I am Ringwinner and Luckwearer; and I am Barrel-rider.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S040.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "Barrels",
+      "unique": 4,
+      "subtypes": "Regroup",
+      "twilight": 1,
+      "gameText": "Exert 2 [Dwarven] companions to discard up to 2 minions (except Smaug) and draw 3 cards. If the fellowship is at a river, make the move limit +1 for this turn.",
+      "lore": "'I am the friend of bears and the guest of eagles. I am Ringwinner and Luckwearer; and I am Barrel-rider.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S040.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S041",
@@ -927,18 +1207,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Burglar%27s_Contract_(31HDG41)",
    "collInfo": "31HDG41",
    "rarity": "HA",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Possession",
-   "title": "Burglar's Contract",
-   "unique": true,
-   "twilight": 1,
-   "resistanceMod": "+1",
-   "gameText": "Bearer must be Bilbo. Skirmish: Add a doubt and exert Bilbo to make another companion strength +2 (limit +4).",
-   "lore": "'Thorin and Company to Burglar Bilbo greeting! For your hospitality our sincerest thanks...'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S041.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "Burglar's Contract",
+      "unique": 1,
+      "twilight": 1,
+      "resistanceMod": "+1",
+      "gameText": "Bearer must be Bilbo. Skirmish: Add a doubt and exert Bilbo to make another companion strength +2 (limit +4).",
+      "lore": "'Thorin and Company to Burglar Bilbo greeting! For your hospitality our sincerest thanks...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S041.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S042",
@@ -948,19 +1235,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Old_Thrush,_Messenger_Bird_(31HDG42)",
    "collInfo": "31HDG42",
    "rarity": "HA",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Follower",
-   "title": "Old Thrush",
-   "subtitle": "Messenger Bird",
-   "unique": true,
-   "subtypes": "Bird",
-   "twilight": 1,
-   "gameText": "Aid – Exert Bilbo. Maneuver: If Old Thrush is attached, discard him to take into hand a Free Peoples card (except [Gandalf] or [Elven]) from your draw deck or discard pile.",
-   "lore": "The Men of Dale understand the language of birds.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S042.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Follower",
+      "title": "Old Thrush",
+      "subtitle": "Messenger Bird",
+      "unique": 1,
+      "subtypes": "Bird",
+      "twilight": 1,
+      "gameText": "Aid – Exert Bilbo. Maneuver: If Old Thrush is attached, discard him to take into hand a Free Peoples card (except [Gandalf] or [Elven]) from your draw deck or discard pile.",
+      "lore": "The Men of Dale understand the language of birds."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S042.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S043",
@@ -970,18 +1264,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Skillful_Negotiator_(31HDG43)",
    "collInfo": "31HDG43",
    "rarity": "HA",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "Skillful Negotiator",
-   "unique": false,
-   "subtypes": "Maneuver",
-   "twilight": 1,
-   "gameText": "Spot an ally and exert Bilbo to allow that ally to participate in archery fire and skirmishes until the regroup phase.",
-   "lore": "'If I am not mistaken, this is the Halfing who stole the keys right from under the nose of my guards.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S043.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "Skillful Negotiator",
+      "unique": 4,
+      "subtypes": "Maneuver",
+      "twilight": 1,
+      "gameText": "Spot an ally and exert Bilbo to allow that ally to participate in archery fire and skirmishes until the regroup phase.",
+      "lore": "'If I am not mistaken, this is the Halfing who stole the keys right from under the nose of my guards.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S043.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S044",
@@ -991,21 +1292,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Beorn%27s_House_(31HDG44)",
    "collInfo": "31HDG44",
    "rarity": "HH",
-   "type": "Site",
-   "title": "Beorn's House",
-   "unique": false,
-   "subtypes": "Standard",
-   "siteNumber": 4,
-   "block": "Hobbit",
-   "shadowNumber": 4,
-   "arrowDirection": "Right",
-   "gameText": "Fellowship: Spot a [Gandalf] staff or play it from your draw deck to prevent Gandalf from being discarded until the end of turn.",
-   "homeSites": [
-    "4"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S044.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Beorn's House",
+      "unique": 4,
+      "subtypes": "Standard",
+      "siteNumber": 4,
+      "block": "Hobbit",
+      "shadowNumber": 4,
+      "arrowDirection": "Right",
+      "gameText": "Fellowship: Spot a [Gandalf] staff or play it from your draw deck to prevent Gandalf from being discarded until the end of turn.",
+      "homeSites": [
+       "4"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S044.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S045",
@@ -1015,21 +1323,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Underground_Lake_(31HDG45)",
    "collInfo": "31HDG45",
    "rarity": "HA",
-   "type": "Site",
-   "title": "Underground Lake",
-   "unique": false,
-   "subtypes": "Standard",
-   "siteNumber": 4,
-   "block": "Hobbit",
-   "shadowNumber": 2,
-   "arrowDirection": "Right",
-   "gameText": "Underground. River. Maneuver: Play a Shadow condition or the One Ring from your draw deck (limit once per player).",
-   "homeSites": [
-    "4"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S045.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Underground Lake",
+      "unique": 4,
+      "subtypes": "Standard",
+      "siteNumber": 4,
+      "block": "Hobbit",
+      "shadowNumber": 2,
+      "arrowDirection": "Right",
+      "gameText": "Underground. River. Maneuver: Play a Shadow condition or the One Ring from your draw deck (limit once per player).",
+      "homeSites": [
+       "4"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S045.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S046",
@@ -1039,21 +1354,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Forest_River_(31HDG46)",
    "collInfo": "31HDG46",
    "rarity": "HD",
-   "type": "Site",
-   "title": "Forest River",
-   "unique": false,
-   "subtypes": "Standard",
-   "siteNumber": 5,
-   "block": "Hobbit",
-   "shadowNumber": 7,
-   "arrowDirection": "Right",
-   "gameText": "Forest. River. Assignment: Exert your Orc to prevent Gandalf or an [Elven] ally from being assigned to a skirmish.",
-   "homeSites": [
-    "5"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S046.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Forest River",
+      "unique": 4,
+      "subtypes": "Standard",
+      "siteNumber": 5,
+      "block": "Hobbit",
+      "shadowNumber": 7,
+      "arrowDirection": "Right",
+      "gameText": "Forest. River. Assignment: Exert your Orc to prevent Gandalf or an [Elven] ally from being assigned to a skirmish.",
+      "homeSites": [
+       "5"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S046.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S047",
@@ -1063,21 +1385,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Thror%27s_Throne_(31HDG47)",
    "collInfo": "31HDG47",
    "rarity": "HE",
-   "type": "Site",
-   "title": "Thrór's Throne",
-   "unique": false,
-   "subtypes": "Standard",
-   "siteNumber": 9,
-   "block": "Hobbit",
-   "shadowNumber": 9,
-   "arrowDirection": "Right",
-   "gameText": "Mountain. Underground. If you cannot spot the [Dwarven] Arkenstone, the twilight cost of each minion is -1.",
-   "homeSites": [
-    "9"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S047.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Thrór's Throne",
+      "unique": 4,
+      "subtypes": "Standard",
+      "siteNumber": 9,
+      "block": "Hobbit",
+      "shadowNumber": 9,
+      "arrowDirection": "Right",
+      "gameText": "Mountain. Underground. If you cannot spot the [Dwarven] Arkenstone, the twilight cost of each minion is -1.",
+      "homeSites": [
+       "9"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S047.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S048",
@@ -1087,18 +1416,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Arkenstone,_King%27s_Jewel_(31HDG48)",
    "collInfo": "31HDG48",
    "rarity": "HE",
-   "culture": "Smaug",
-   "side": "Shadow",
-   "type": "Artifact",
-   "title": "The Arkenstone",
-   "subtitle": "King's Jewel",
-   "unique": true,
-   "twilight": 2,
-   "strengthMod": "-2",
-   "gameText": "Plays on Bilbo. At sites 7 to 9, wound bearer at the end of the maneuver phase. (If bearer is Bilbo, add a doubt instead.) Thorin gains this ability: \"Maneuver: Add a doubt to transfer the Arkenstone to Thorin (or add 3 doubts to discard it).\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S048.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Smaug",
+      "side": "Shadow",
+      "type": "Artifact",
+      "title": "The Arkenstone",
+      "subtitle": "King's Jewel",
+      "unique": 1,
+      "twilight": 2,
+      "strengthMod": "-2",
+      "gameText": "Plays on Bilbo. At sites 7 to 9, wound bearer at the end of the maneuver phase. (If bearer is Bilbo, add a doubt instead.) Thorin gains this ability: \"Maneuver: Add a doubt to transfer the Arkenstone to Thorin (or add 3 doubts to discard it).\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S048.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S049",
@@ -1108,21 +1444,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Crazy_Cob_(31HDG49)",
    "collInfo": "31HDG49",
    "rarity": "S1",
-   "culture": "Spider",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Crazy Cob",
-   "unique": true,
-   "subtypes": "Spider",
-   "twilight": 3,
-   "strength": 9,
-   "vitality": 3,
-   "siteNumber": 5,
-   "gameText": "Fierce. Each time an Orc is killed or discarded from play (except during the regroup phase), you may play a Spider. Its twilight cost is -2 and strength +2 until the regroup phase.",
-   "lore": "'I'll wager there is good juice inside.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S049.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Spider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Crazy Cob",
+      "unique": 1,
+      "subtypes": "Spider",
+      "twilight": 3,
+      "strength": 9,
+      "vitality": 3,
+      "siteNumber": 5,
+      "gameText": "Fierce. Each time an Orc is killed or discarded from play (except during the regroup phase), you may play a Spider. Its twilight cost is -2 and strength +2 until the regroup phase.",
+      "lore": "'I'll wager there is good juice inside.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S049.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S050",
@@ -1132,18 +1475,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Enchanted_River_(31HDG50)",
    "collInfo": "31HDG50",
    "rarity": "HH",
-   "culture": "Spider",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Enchanted River",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "Each time a companion or a follower is played at site 5, the Free Peoples player must exert 2 [Dwarven] companions. Shadow: Discard this condition or exert 3 Spiders to draw 3 cards.",
-   "lore": "'Bombur has fallen in! Bombur is drowning!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S050.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Spider",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Enchanted River",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Each time a companion or a follower is played at site 5, the Free Peoples player must exert 2 [Dwarven] companions. Shadow: Discard this condition or exert 3 Spiders to draw 3 cards.",
+      "lore": "'Bombur has fallen in! Bombur is drowning!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S050.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S051",
@@ -1153,21 +1503,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Fat_Spider_(31HDG51)",
    "collInfo": "31HDG51",
    "rarity": "S1",
-   "culture": "Spider",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Fat Spider",
-   "unique": false,
-   "subtypes": "Spider",
-   "twilight": 3,
-   "strength": 8,
-   "vitality": 2,
-   "siteNumber": 5,
-   "gameText": "Fierce. The twilight cost of this minion is -1 for each doubt. Regroup: Discard this minion to add a doubt.",
-   "lore": "'Bilbo was horrified, now that he noticed them for the first time dangling in the shadows.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S051.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Spider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Fat Spider",
+      "unique": 4,
+      "subtypes": "Spider",
+      "twilight": 3,
+      "strength": 8,
+      "vitality": 2,
+      "siteNumber": 5,
+      "gameText": "Fierce. The twilight cost of this minion is -1 for each doubt. Regroup: Discard this minion to add a doubt.",
+      "lore": "'Bilbo was horrified, now that he noticed them for the first time dangling in the shadows.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S051.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S052",
@@ -1177,21 +1534,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Lazy_Lob_(31HDG52)",
    "collInfo": "31HDG52",
    "rarity": "S1",
-   "culture": "Spider",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Lazy Lob",
-   "unique": true,
-   "subtypes": "Spider",
-   "twilight": 4,
-   "strength": 9,
-   "vitality": 2,
-   "siteNumber": 5,
-   "gameText": "Fierce. The twilight cost of this minion is -1 for each Orc you spot. Skirmish: Discard an Orc to make a Spider damage +1.",
-   "lore": "'...there were dozens of spiders sleeping in the branches higher above, and some of them were beginning to stir.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S052.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Spider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Lazy Lob",
+      "unique": 1,
+      "subtypes": "Spider",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 2,
+      "siteNumber": 5,
+      "gameText": "Fierce. The twilight cost of this minion is -1 for each Orc you spot. Skirmish: Discard an Orc to make a Spider damage +1.",
+      "lore": "'...there were dozens of spiders sleeping in the branches higher above, and some of them were beginning to stir.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S052.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S053",
@@ -1201,21 +1565,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Old_Tomnoddy_(31HDG53)",
    "collInfo": "31HDG53",
    "rarity": "S1",
-   "culture": "Spider",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Old Tomnoddy",
-   "unique": false,
-   "subtypes": "Spider",
-   "twilight": 4,
-   "strength": 8,
-   "vitality": 3,
-   "siteNumber": 5,
-   "gameText": "Fierce. When you play this minion, you may remove (1) to play a Spider or an Orc from your discard pile.",
-   "lore": "'Again and again the spiders were beaten off... But it could not go on for long.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S053.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Spider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Old Tomnoddy",
+      "unique": 4,
+      "subtypes": "Spider",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 3,
+      "siteNumber": 5,
+      "gameText": "Fierce. When you play this minion, you may remove (1) to play a Spider or an Orc from your discard pile.",
+      "lore": "'Again and again the spiders were beaten off... But it could not go on for long.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S053.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S054",
@@ -1225,18 +1596,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Spider_Nest_(31HDG54)",
    "collInfo": "31HDG54",
    "rarity": "S1",
-   "culture": "Spider",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Spider Nest",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "To play, spot a Spider. Assignment: Discard an Orc from play to play a Spider from your draw deck or discard pile. Its twilight cost is -2 (or -4 at a forest).",
-   "lore": "'... the cries of the others got steadily further and fainter...'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S054.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Spider",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Spider Nest",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "To play, spot a Spider. Assignment: Discard an Orc from play to play a Spider from your draw deck or discard pile. Its twilight cost is -2 (or -4 at a forest).",
+      "lore": "'... the cries of the others got steadily further and fainter...'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S054.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S055",
@@ -1246,21 +1624,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Wicked_Spider_(31HDG55)",
    "collInfo": "31HDG55",
    "rarity": "S1",
-   "culture": "Spider",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Wicked Spider",
-   "unique": false,
-   "subtypes": "Spider",
-   "twilight": 2,
-   "strength": 7,
-   "vitality": 2,
-   "siteNumber": 5,
-   "gameText": "Fierce. Skirmish: Discard an Orc to make a Spider strength +3 (or +5 if you spot 6 companions) until the regroup phase.",
-   "lore": "'...hairy legs waving, nippers an dspinners snapping, eyes popping, full of froth and rage.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S055.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Spider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Wicked Spider",
+      "unique": 4,
+      "subtypes": "Spider",
+      "twilight": 2,
+      "strength": 7,
+      "vitality": 2,
+      "siteNumber": 5,
+      "gameText": "Fierce. Skirmish: Discard an Orc to make a Spider strength +3 (or +5 if you spot 6 companions) until the regroup phase.",
+      "lore": "'...hairy legs waving, nippers an dspinners snapping, eyes popping, full of froth and rage.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S055.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S056",
@@ -1270,22 +1655,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Bert,_Troll_of_Ettenmoors_(31HDG56)",
    "collInfo": "31HDG56",
    "rarity": "B1",
-   "culture": "Troll",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Bert",
-   "subtitle": "Troll of Ettenmoors",
-   "unique": true,
-   "subtypes": "Troll",
-   "twilight": 5,
-   "strength": 11,
-   "vitality": 4,
-   "siteNumber": 2,
-   "gameText": "Fierce. To play, discard an Orc. The twilight cost of each Troll is -2. Each time the Free Peoples player discards a condition, you may discard an ally.",
-   "lore": "'I'm just saying, a little appreciation would be nice. Thank you very much, Bert. How hard is that?'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S056.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Troll",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Bert",
+      "subtitle": "Troll of Ettenmoors",
+      "unique": 1,
+      "subtypes": "Troll",
+      "twilight": 5,
+      "strength": 11,
+      "vitality": 4,
+      "siteNumber": 2,
+      "gameText": "Fierce. To play, discard an Orc. The twilight cost of each Troll is -2. Each time the Free Peoples player discards a condition, you may discard an ally.",
+      "lore": "'I'm just saying, a little appreciation would be nice. Thank you very much, Bert. How hard is that?'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S056.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S057",
@@ -1295,18 +1687,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Caught_In_A_Sack_(31HDG57)",
    "collInfo": "31HDG57",
    "rarity": "HA",
-   "culture": "Troll",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Caught In A Sack",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "Discard this condition if Bilbo wins a skirmish. Regroup: Discard a minion (or exert a Troll) to transfer this condition to a [Dwarven] companion. Bearer cannot be assigned to a skirmish by any player.",
-   "lore": "'...a nasty smelly sack over his head.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S057.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Troll",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Caught In A Sack",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "Discard this condition if Bilbo wins a skirmish. Regroup: Discard a minion (or exert a Troll) to transfer this condition to a [Dwarven] companion. Bearer cannot be assigned to a skirmish by any player.",
+      "lore": "'...a nasty smelly sack over his head.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S057.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S058",
@@ -1316,22 +1715,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Tom,_Troll_of_Ettenmoors_(31HDG58)",
    "collInfo": "31HDG58",
    "rarity": "B1",
-   "culture": "Troll",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Tom",
-   "subtitle": "Troll of Ettenmoors",
-   "unique": true,
-   "subtypes": "Troll",
-   "twilight": 5,
-   "strength": 11,
-   "vitality": 4,
-   "siteNumber": 2,
-   "gameText": "Fierce. To play, discard an Orc. The twilight cost of each Troll is -2. Each time a companion loses a skirmish, each Troll is strength +1 until the regroup phase.",
-   "lore": "'Don't bother cooking 'em! Let's just sit on 'em and squash 'em into jelly!'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S058.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Troll",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Tom",
+      "subtitle": "Troll of Ettenmoors",
+      "unique": 1,
+      "subtypes": "Troll",
+      "twilight": 5,
+      "strength": 11,
+      "vitality": 4,
+      "siteNumber": 2,
+      "gameText": "Fierce. To play, discard an Orc. The twilight cost of each Troll is -2. Each time a companion loses a skirmish, each Troll is strength +1 until the regroup phase.",
+      "lore": "'Don't bother cooking 'em! Let's just sit on 'em and squash 'em into jelly!'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S058.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S059",
@@ -1341,18 +1747,25 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Troll_Campfire_(31HDG59)",
    "collInfo": "31HDG59",
    "rarity": "B1",
-   "culture": "Troll",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Troll Campfire",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "To play, spot a Troll. Shadow: Discard 2 cards from hand to play a minion from your discard pile.",
-   "lore": "'Mutton yesterday, mutton today. And blimey, if it don't look like mutton again tomorrow.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S059.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Troll",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Troll Campfire",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "To play, spot a Troll. Shadow: Discard 2 cards from hand to play a minion from your discard pile.",
+      "lore": "'Mutton yesterday, mutton today. And blimey, if it don't look like mutton again tomorrow.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S059.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S060",
@@ -1362,19 +1775,26 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Troll_Knife_(31HDG60)",
    "collInfo": "31HDG60",
    "rarity": "B1",
-   "culture": "Troll",
-   "side": "Shadow",
-   "type": "Possession",
-   "title": "Troll Knife",
-   "unique": false,
-   "subtypes": "Hand Weapon",
-   "twilight": 2,
-   "strengthMod": "+3",
-   "gameText": "Bearer must be a Troll. Bearer is damage +1.",
-   "lore": "'He drops Bilbo to the ground and William pulls out his knife, threatening Bilbo.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S060.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Troll",
+      "side": "Shadow",
+      "type": "Possession",
+      "title": "Troll Knife",
+      "unique": 4,
+      "subtypes": "Hand Weapon",
+      "twilight": 2,
+      "strengthMod": "+3",
+      "gameText": "Bearer must be a Troll. Bearer is damage +1.",
+      "lore": "'He drops Bilbo to the ground and William pulls out his knife, threatening Bilbo.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S060.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "HDG-EN31S061",
@@ -1384,22 +1804,29 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/William,_Troll_of_Ettenmoors_(31HDG61)",
    "collInfo": "31HDG61",
    "rarity": "B1",
-   "culture": "Troll",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "William",
-   "subtitle": "Troll of Ettenmoors",
-   "unique": true,
-   "subtypes": "Troll",
-   "twilight": 5,
-   "strength": 11,
-   "vitality": 4,
-   "siteNumber": 2,
-   "gameText": "Fierce. To play, discard an Orc. The twilight cost of each Troll is -2. Each time the Free Peoples player transfers a follower, you may discard a hand weapon.",
-   "lore": "'Never mind the seasoning, we ain't got all night! I don't fancy been turned to stone.'",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S061.0_card.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Troll",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "William",
+      "subtitle": "Troll of Ettenmoors",
+      "unique": 1,
+      "subtypes": "Troll",
+      "twilight": 5,
+      "strength": 11,
+      "vitality": 4,
+      "siteNumber": 2,
+      "gameText": "Fierce. To play, discard an Orc. The twilight cost of each Troll is -2. Each time the Free Peoples player transfers a follower, you may discard a hand weapon.",
+      "lore": "'Never mind the seasoning, we ain't got all night! I don't fancy been turned to stone.'"
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/31/HDG-EN31S061.0_card.jpg"
+     }
+    }
+   ]
   }
  ]
 }

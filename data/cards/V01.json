@@ -8,22 +8,27 @@
    "number": 1,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Hospitality_of_the_Dwarves_(V1_1)",
    "collInfo": "V1_1",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Hospitality of the Dwarves",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "Maneuver: If the fellowship is at any sites 4 to 8, make each Dwarf lose all damage bonuses until the regroup phase, and each Dwarf bearing 2 or more items takes no more than 1 wound per phase until the regroup phase.",
-   "lore": "\"'Roaring fires, malt beer, red meat off the bone...'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S001.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S001.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S001.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S001.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Hospitality of the Dwarves",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "Maneuver: If the fellowship is at any sites 4 to 8, make each Dwarf lose all damage bonuses until the regroup phase, and each Dwarf bearing 2 or more items takes no more than 1 wound per phase until the regroup phase.",
+      "lore": "\"'Roaring fires, malt beer, red meat off the bone...'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S001.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S001.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S001.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S001.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -47,21 +52,28 @@
    "number": 2,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Deepest_Delvings_(V1_2)",
    "collInfo": "V1_2",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Deepest Delvings",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "Each time a [dwarven] card is discarded from the top of your draw deck, you may add (1) to stack that card here. Maneuver: Exert a Dwarf to take a card stacked here into hand.",
-   "lore": "\"'Far, far below the deepest delvings of the Dwarves, the world is gnawed by nameless things.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S002.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S002.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S002.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S002.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Deepest Delvings",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "Each time a [dwarven] card is discarded from the top of your draw deck, you may add (1) to stack that card here. Maneuver: Exert a Dwarf to take a card stacked here into hand.",
+      "lore": "\"'Far, far below the deepest delvings of the Dwarves, the world is gnawed by nameless things.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S002.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S002.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S002.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S002.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S003",
@@ -70,26 +82,31 @@
    "number": 3,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gimli,_Vengeful_Naugrim_(V1_3)",
    "collInfo": "V1_3",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Gimli",
-   "subtitle": "Vengeful Naugrim",
-   "unique": false,
-   "subtypes": "Dwarf",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "signet": "Frodo",
-   "gameText": "Damage +1. While Gimli bears 2 items, he is strength +2.While Gimli bears 3 items, he is damage +1.",
-   "lore": "\"'...there is one dwarf in Moria who still draws breath!'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S003.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S003.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gimli",
+      "subtitle": "Vengeful Naugrim",
+      "unique": 4,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "Frodo",
+      "gameText": "Damage +1. While Gimli bears 2 items, he is strength +2.While Gimli bears 3 items, he is damage +1.",
+      "lore": "\"'...there is one dwarf in Moria who still draws breath!'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S003.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S003.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -97,7 +114,7 @@
      "batch": "pc-2024-12-06",
      "fields": {
       "subtitle": "Vengeful Longbeard",
-      "unique": true,
+      "unique": 1,
       "gameText": "Damage +1. While Gimli bears 2 items, he is strength +2. While Gimli bears 3 items, he is damage +1."
      },
      "images": {
@@ -132,21 +149,28 @@
    "number": 4,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/I_Name_You_Elf-Friend_(V1_4)",
    "collInfo": "V1_4",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "I Name You Elf-Friend",
-   "unique": false,
-   "subtypes": "Maneuver",
-   "twilight": 1,
-   "gameText": "Exert an Elf to make a Dwarf strength +3 and damage +1 until the regroup phase.",
-   "lore": "\"'...and may the stars shine upon the end of your road.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S004.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S004.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S004.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S004.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "I Name You Elf-Friend",
+      "unique": 4,
+      "subtypes": "Maneuver",
+      "twilight": 1,
+      "gameText": "Exert an Elf to make a Dwarf strength +3 and damage +1 until the regroup phase.",
+      "lore": "\"'...and may the stars shine upon the end of your road.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S004.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S004.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S004.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S004.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S005",
@@ -155,21 +179,28 @@
    "number": 5,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/One_Dwarf_in_Moria_(V1_5)",
    "collInfo": "V1_5",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "One Dwarf in Moria",
-   "unique": false,
-   "subtypes": "Maneuver",
-   "twilight": 1,
-   "gameText": "Spot a Dwarf bearing 2 or more items to heal that Dwarf.  Return X items on that Dwarf to their owners' hands to wound X minions.",
-   "lore": "\"'Let them come...!'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S005.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S005.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S005.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S005.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "One Dwarf in Moria",
+      "unique": 4,
+      "subtypes": "Maneuver",
+      "twilight": 1,
+      "gameText": "Spot a Dwarf bearing 2 or more items to heal that Dwarf.  Return X items on that Dwarf to their owners' hands to wound X minions.",
+      "lore": "\"'Let them come...!'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S005.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S005.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S005.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S005.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S006",
@@ -178,21 +209,28 @@
    "number": 6,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/So_Bold_and_So_Courteous_(V1_6)",
    "collInfo": "V1_6",
-   "culture": "Dwarven",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "So Bold and So Courteous",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "Each time the fellowship moves, you may exert an Elf to make a Dwarf defender +1 until the regroup phase.",
-   "lore": "\"'Let none say again that Dwarves are grasping and ungracious.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S006.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S006.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S006.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S006.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "So Bold and So Courteous",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "Each time the fellowship moves, you may exert an Elf to make a Dwarf defender +1 until the regroup phase.",
+      "lore": "\"'Let none say again that Dwarves are grasping and ungracious.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S006.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S006.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S006.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S006.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S007",
@@ -201,21 +239,28 @@
    "number": 7,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/I_Was_There_(V1_7)",
    "collInfo": "V1_7",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "I Was There",
-   "unique": false,
-   "subtypes": "Skirmish",
-   "twilight": 1,
-   "gameText": "Tale. Spot a minion skirmishing an Elf and discard your [elven] tale to wound that minion.",
-   "lore": "\"'...the day the strength of men failed.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S007.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S007.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S007.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S007.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "I Was There",
+      "unique": 4,
+      "subtypes": "Skirmish",
+      "twilight": 1,
+      "gameText": "Tale. Spot a minion skirmishing an Elf and discard your [elven] tale to wound that minion.",
+      "lore": "\"'...the day the strength of men failed.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S007.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S007.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S007.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S007.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S008",
@@ -224,19 +269,26 @@
    "number": 8,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Lament_for_the_Fallen_(V1_8)",
    "collInfo": "V1_8",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Lament for the Fallen",
-   "unique": false,
-   "twilight": 1,
-   "gameText": "To play, exert an Elf and spot a unique companion in the dead pile.  Bearer must be an unbound companion. Bearer cannot be exerted, wounded, or assigned to a skirmish. At the start of the regroup phase, discard a condition on bearer (and heal bearer if Gandalf is in the dead pile).",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S008.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S008.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S008.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S008.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Lament for the Fallen",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "To play, exert an Elf and spot a unique companion in the dead pile.  Bearer must be an unbound companion. Bearer cannot be exerted, wounded, or assigned to a skirmish. At the start of the regroup phase, discard a condition on bearer (and heal bearer if Gandalf is in the dead pile)."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S008.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S008.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S008.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S008.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S009",
@@ -245,35 +297,40 @@
    "number": 9,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Legolas,_Keen-eyed_(V1_9)",
    "collInfo": "V1_9",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Legolas",
-   "subtitle": "Keen-eyed",
-   "unique": false,
-   "subtypes": "Elf",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "signet": "Aragorn",
-   "gameText": "Archer. Archery: Make the fellowship archery total -X (to a minimum of 0) to make Legolas strength +X until the regroup phase.  You cannot use archery special abilities.",
-   "lore": "\"He saw not a shadow, nor a blur, but the small figures of horsemen.\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S009.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S009.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S009.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S009.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Legolas",
+      "subtitle": "Keen-eyed",
+      "unique": 4,
+      "subtypes": "Elf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "Aragorn",
+      "gameText": "Archer. Archery: Make the fellowship archery total -X (to a minimum of 0) to make Legolas strength +X until the regroup phase.  You cannot use archery special abilities.",
+      "lore": "\"He saw not a shadow, nor a blur, but the small figures of horsemen.\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S009.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S009.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S009.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S009.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
      "releaseDate": "2024-04-21",
      "batch": "pc-2024-04-21",
      "fields": {
-      "unique": true,
+      "unique": 1,
       "signet": "Gandalf",
       "gameText": "Archer. Each time a minion takes a wound during the archery phase, make Legolas strength +1 until the regroup phase."
      },
@@ -292,20 +349,27 @@
    "number": 10,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Let_Fly_the_Darts_of_Lindon_(V1_10)",
    "collInfo": "V1_10",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Let Fly the Darts of Lindon",
-   "unique": false,
-   "twilight": 1,
-   "gameText": "Tale. Bearer must be a unique [elven] companion. Archery: Exert bearer to make all Free Peoples archers lose archer and gain damage +1 until the regroup phase.",
-   "lore": "\"'It recalled to me the glory of the Elder Days and the hosts of Beleriand, so many great princes and captains were assembled.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S010.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S010.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S010.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S010.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Let Fly the Darts of Lindon",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "Tale. Bearer must be a unique [elven] companion. Archery: Exert bearer to make all Free Peoples archers lose archer and gain damage +1 until the regroup phase.",
+      "lore": "\"'It recalled to me the glory of the Elder Days and the hosts of Beleriand, so many great princes and captains were assembled.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S010.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S010.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S010.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S010.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S011",
@@ -314,20 +378,27 @@
    "number": 11,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Library_of_Rivendell_(V1_11)",
    "collInfo": "V1_11",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Artifact",
-   "title": "Library of Rivendell",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 3,
-   "gameText": "Fellowship: Stack your tale or artifact from play or from hand here to draw a card. Regroup: Exert an [elven] ally to draw X cards, exert X minions, and remove up to X wounds from companions, where X is the number of Free Peoples cultures on cards stacked here. Discard this artifact.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S011.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S011.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S011.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S011.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Artifact",
+      "title": "Library of Rivendell",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 3,
+      "gameText": "Fellowship: Stack your tale or artifact from play or from hand here to draw a card. Regroup: Exert an [elven] ally to draw X cards, exert X minions, and remove up to X wounds from companions, where X is the number of Free Peoples cultures on cards stacked here. Discard this artifact."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S011.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S011.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S011.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S011.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S012",
@@ -336,21 +407,28 @@
    "number": 12,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Three_for_the_Elven-Kings_(V1_12)",
    "collInfo": "V1_12",
-   "culture": "Elven",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "Three for the Elven-Kings",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "Tale. Each time the fellowship moves, you may spot an [elven] or [gandalf] ring to place a card from hand beneath your draw deck and draw a card (and heal a companion if you can spot 3 [elven] or [gandalf] rings).",
-   "lore": "\"'The Three, fairest of all, the Elf-lords hid from him, and his hand never touched them or sullied them.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S012.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S012.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S012.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S012.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Three for the Elven-Kings",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "Tale. Each time the fellowship moves, you may spot an [elven] or [gandalf] ring to place a card from hand beneath your draw deck and draw a card (and heal a companion if you can spot 3 [elven] or [gandalf] rings).",
+      "lore": "\"'The Three, fairest of all, the Elf-lords hid from him, and his hand never touched them or sullied them.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S012.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S012.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S012.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S012.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S013",
@@ -359,21 +437,28 @@
    "number": 13,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Counsel_of_the_Wise_(V1_13)",
    "collInfo": "V1_13",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "Counsel of the Wise",
-   "unique": false,
-   "subtypes": "Fellowship",
-   "twilight": 0,
-   "gameText": "Spot Gandalf to reveal an [elven] ally from your draw deck.  You may add (X) to take that ally into hand, where X is that ally's twilight cost.",
-   "lore": "\"Beside Glorfindel there were several other counsellors of Elrond's household, of whom Erestor was the chief; and with him was Galdor, an Elf from the Grey Havens...\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S013.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S013.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S013.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S013.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "Counsel of the Wise",
+      "unique": 4,
+      "subtypes": "Fellowship",
+      "twilight": 0,
+      "gameText": "Spot Gandalf to reveal an [elven] ally from your draw deck.  You may add (X) to take that ally into hand, where X is that ally's twilight cost.",
+      "lore": "\"Beside Glorfindel there were several other counsellors of Elrond's household, of whom Erestor was the chief; and with him was Galdor, an Elf from the Grey Havens...\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S013.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S013.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S013.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S013.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S014",
@@ -382,34 +467,39 @@
    "number": 14,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Olorin_(V1_14)",
    "collInfo": "V1_14",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Gandalf",
-   "subtitle": "Olorin",
-   "unique": false,
-   "subtypes": "Wizard",
-   "twilight": 4,
-   "strength": 6,
-   "vitality": 4,
-   "resistance": 6,
-   "canBearRing": false,
-   "signet": "Gandalf",
-   "gameText": "At the start of your fellowship phase, you may spot 2 [elven] allies and exert Gandalf to shuffle a [Gandalf] or [elven] card from your discard pile into your draw deck. While you can spot 3 [elven] allies, Gandalf is strength +2. While you can spot Elrond, Galadriel, and Celeborn, Gandalf is strength +2.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S014.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S014.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S014.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S014.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gandalf",
+      "subtitle": "Olorin",
+      "unique": 4,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 6,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "Gandalf",
+      "gameText": "At the start of your fellowship phase, you may spot 2 [elven] allies and exert Gandalf to shuffle a [Gandalf] or [elven] card from your discard pile into your draw deck. While you can spot 3 [elven] allies, Gandalf is strength +2. While you can spot Elrond, Galadriel, and Celeborn, Gandalf is strength +2."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S014.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S014.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S014.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S014.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
      "releaseDate": "2024-04-21",
      "batch": "pc-2024-04-21",
      "fields": {
-      "unique": true,
+      "unique": 1,
       "strength": 7,
       "gameText": "At the start of your fellowship phase, you may spot 3 [ELVEN] allies and exert Gandalf to take a [GANDALF] or [ELVEN] event from your discard pile into your hand. Gandalf is strength +1 for each of these characters you can spot: Celeborn, Elrond, Galadriel, Saruman."
      },
@@ -428,28 +518,35 @@
    "number": 15,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gwaihir,_Lord_of_Eagles_(V1_15)",
    "collInfo": "V1_15",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Ally",
-   "title": "Gwaihir",
-   "subtitle": "Lord of Eagles",
-   "unique": true,
-   "subtypes": "Eagle",
-   "twilight": 4,
-   "strength": 8,
-   "vitality": 2,
-   "siteNumber": 4,
-   "block": "Fellowship",
-   "gameText": "To play, spot Gandalf. Each time the fellowship moves to an opponent's site, you may heal a companion with the Gandalf signet. Regroup: Discard Gwaihir to make the move limit for this turn +1; the Shadow player may take up to 2 Shadow cards into hand from their discard pile.",
-   "homeSites": [
-    "4"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S015.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S015.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S015.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S015.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Ally",
+      "title": "Gwaihir",
+      "subtitle": "Lord of Eagles",
+      "unique": 1,
+      "subtypes": "Eagle",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 2,
+      "siteNumber": 4,
+      "block": "Fellowship",
+      "gameText": "To play, spot Gandalf. Each time the fellowship moves to an opponent's site, you may heal a companion with the Gandalf signet. Regroup: Discard Gwaihir to make the move limit for this turn +1; the Shadow player may take up to 2 Shadow cards into hand from their discard pile.",
+      "homeSites": [
+       "4"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S015.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S015.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S015.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S015.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S016",
@@ -458,21 +555,28 @@
    "number": 16,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/My_Heart_Tells_Me_(V1_16)",
    "collInfo": "V1_16",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "My Heart Tells Me",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "Each time a minion is about to take a wound, you may spot Gandalf to prevent that wound and heal a companion (limit once per turn).",
-   "lore": "\"'Then do not be too eager to deal out death in judgement.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S016.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S016.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S016.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S016.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "My Heart Tells Me",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "Each time a minion is about to take a wound, you may spot Gandalf to prevent that wound and heal a companion (limit once per turn).",
+      "lore": "\"'Then do not be too eager to deal out death in judgement.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S016.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S016.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S016.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S016.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S017",
@@ -481,21 +585,28 @@
    "number": 17,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Two_Eyes,_as_Often_as_I_Can_Spare_Them_(V1_17)",
    "collInfo": "V1_17",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "Two Eyes, as Often as I Can Spare Them",
-   "unique": false,
-   "subtypes": "Fellowship",
-   "twilight": 3,
-   "gameText": "Spot Gandalf and Frodo to draw X cards, where X is Frodo's vitality.",
-   "lore": "\"'You'll keep an eye on Frodo, won't you?'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S017.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S017.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S017.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S017.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "Two Eyes, as Often as I Can Spare Them",
+      "unique": 4,
+      "subtypes": "Fellowship",
+      "twilight": 3,
+      "gameText": "Spot Gandalf and Frodo to draw X cards, where X is Frodo's vitality.",
+      "lore": "\"'You'll keep an eye on Frodo, won't you?'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S017.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S017.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S017.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S017.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S018",
@@ -504,21 +615,28 @@
    "number": 18,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_White_Council_(V1_18)",
    "collInfo": "V1_18",
-   "culture": "Gandalf",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "The White Council",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "While you can spot Gandalf and 2 [elven] allies, the first sentence of Saruman's game text does not apply. Regroup: Exert 2 [elven] allies to heal Gandalf or a companion with the Gandalf signet (limit 2 per phase).",
-   "lore": "\"'For even the very wise cannot see all ends.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S018.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S018.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S018.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S018.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "The White Council",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "While you can spot Gandalf and 2 [elven] allies, the first sentence of Saruman's game text does not apply. Regroup: Exert 2 [elven] allies to heal Gandalf or a companion with the Gandalf signet (limit 2 per phase).",
+      "lore": "\"'For even the very wise cannot see all ends.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S018.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S018.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S018.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S018.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S019",
@@ -527,35 +645,40 @@
    "number": 19,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Aragorn,_Estel_(V1_19)",
    "collInfo": "V1_19",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Aragorn",
-   "subtitle": "Estel",
-   "unique": false,
-   "subtypes": "Man",
-   "twilight": 4,
-   "strength": 8,
-   "vitality": 4,
-   "resistance": 6,
-   "canBearRing": false,
-   "signet": "Gandalf",
-   "gameText": "When you play Aragorn, you may take an [elven] ally with a twilight cost of 2 or less into hand from your draw deck. Skirmish: Discard an [elven] skirmish event from hand to make Aragorn strength +2.",
-   "lore": "\"'I gave Hope to the Dúnedain, I have kept no hope for myself.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S019.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S019.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S019.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S019.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Aragorn",
+      "subtitle": "Estel",
+      "unique": 4,
+      "subtypes": "Man",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "Gandalf",
+      "gameText": "When you play Aragorn, you may take an [elven] ally with a twilight cost of 2 or less into hand from your draw deck. Skirmish: Discard an [elven] skirmish event from hand to make Aragorn strength +2.",
+      "lore": "\"'I gave Hope to the Dúnedain, I have kept no hope for myself.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S019.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S019.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S019.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S019.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
      "releaseDate": "2024-04-21",
      "batch": "pc-2024-04-21",
      "fields": {
-      "unique": true,
+      "unique": 1,
       "gameText": "When you play Aragorn, you may take an Elf with a twilight cost of 2 or less into hand from your draw deck. Maneuver: Discard an [ELVEN] card from hand to make Aragorn damage +1, archer, or strength +2 until the regroup phase."
      },
      "images": {
@@ -587,35 +710,40 @@
    "number": 20,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Boromir,_Redeemed_(V1_20)",
    "collInfo": "V1_20",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Boromir",
-   "subtitle": "Redeemed",
-   "unique": false,
-   "subtypes": "Man",
-   "twilight": 3,
-   "strength": 5,
-   "vitality": 3,
-   "resistance": 6,
-   "canBearRing": false,
-   "signet": "Aragorn",
-   "gameText": "Boromir is strength +2 for each minion he is skirmishing. At the start of each assignment phase, you may exert another companion with the Aragorn signet to make Boromir defender +1 until the regroup phase.",
-   "lore": "\"'Few have gained such a victory. Be at peace!'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S020.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S020.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S020.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S020.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Boromir",
+      "subtitle": "Redeemed",
+      "unique": 4,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 5,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "Aragorn",
+      "gameText": "Boromir is strength +2 for each minion he is skirmishing. At the start of each assignment phase, you may exert another companion with the Aragorn signet to make Boromir defender +1 until the regroup phase.",
+      "lore": "\"'Few have gained such a victory. Be at peace!'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S020.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S020.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S020.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S020.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
      "releaseDate": "2024-12-06",
      "batch": "pc-2024-12-06",
      "fields": {
-      "unique": true,
+      "unique": 1,
       "gameText": "Boromir is strength +2 for each minion he is skirmishing. At the start of each assignment phase, make Boromir defender +1 if you can spot an unbound Hobbit or another companion with the Aragorn signet."
      },
      "images": {
@@ -636,21 +764,28 @@
    "number": 21,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Sons_of_Gondor_Have_Returned_(V1_21)",
    "collInfo": "V1_21",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "The Sons of Gondor Have Returned",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "While Boromir is assigned to skirmish more than 1 minion, Aragorn is strength +3. While Aragorn is assigned to skirmish more than 1 minion, Boromir is strength +3.",
-   "lore": "\"They blew a great fanfare, and the heralds cried aloud:...\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S021.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S021.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S021.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S021.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "The Sons of Gondor Have Returned",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "While Boromir is assigned to skirmish more than 1 minion, Aragorn is strength +3. While Aragorn is assigned to skirmish more than 1 minion, Boromir is strength +3.",
+      "lore": "\"They blew a great fanfare, and the heralds cried aloud:...\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S021.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S021.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S021.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S021.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S022",
@@ -659,21 +794,28 @@
    "number": 22,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gilraen%27s_Memorial_(V1_22)",
    "collInfo": "V1_22",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Artifact",
-   "title": "Gilraen's Memorial",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "To play, exert Aragorn. When Aragorn is killed, discard this artifact. Fellowship: Exert a companion with the Aragorn signet to remove a burden.  Then exert Aragorn or discard this artifact.",
-   "lore": "\"'Ónen i-estel edain, ú-chebin estel anim.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S022.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S022.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S022.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S022.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Artifact",
+      "title": "Gilraen's Memorial",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "To play, exert Aragorn. When Aragorn is killed, discard this artifact. Fellowship: Exert a companion with the Aragorn signet to remove a burden.  Then exert Aragorn or discard this artifact.",
+      "lore": "\"'Ónen i-estel edain, ú-chebin estel anim.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S022.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S022.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S022.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S022.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S023",
@@ -682,20 +824,27 @@
    "number": 23,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/I_Would_Have_Gone_With_You_to_the_End_(V1_23)",
    "collInfo": "V1_23",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "I Would Have Gone With You to the End",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "Each time you play a skirmish event during a skirmish involving a companion with the Aragorn signet, you may spot Aragorn to stack that event here. Skirmish: Spot Aragorn and discard X cards here to make a skirmishing companion with the Aragorn signet strength +X (limit +3).",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S023.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S023.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S023.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S023.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "I Would Have Gone With You to the End",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Each time you play a skirmish event during a skirmish involving a companion with the Aragorn signet, you may spot Aragorn to stack that event here. Skirmish: Spot Aragorn and discard X cards here to make a skirmishing companion with the Aragorn signet strength +X (limit +3)."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S023.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S023.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S023.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S023.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S024",
@@ -704,21 +853,28 @@
    "number": 24,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/You_Have_My_Sword_(V1_24)",
    "collInfo": "V1_24",
-   "culture": "Gondor",
-   "side": "Free Peoples",
-   "type": "Condition",
-   "title": "You Have My Sword",
-   "unique": true,
-   "twilight": 1,
-   "strengthMod": "+2",
-   "gameText": "To play, spot Aragorn. Plays on a companion with the Aragorn signet (except Aragorn). Each time bearer wins a skirmish, exert Aragorn or discard this condition.",
-   "lore": "\"'I am Aragorn son of Arathorn; and if by life or death I can save you, I will.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S024.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S024.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S024.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S024.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "You Have My Sword",
+      "unique": 1,
+      "twilight": 1,
+      "strengthMod": "+2",
+      "gameText": "To play, spot Aragorn. Plays on a companion with the Aragorn signet (except Aragorn). Each time bearer wins a skirmish, exert Aragorn or discard this condition.",
+      "lore": "\"'I am Aragorn son of Arathorn; and if by life or death I can save you, I will.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S024.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S024.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S024.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S024.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S025",
@@ -727,25 +883,30 @@
    "number": 25,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Crebain_Flock_(V1_25)",
    "collInfo": "V1_25",
-   "culture": "Isengard",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Crebain Flock",
-   "unique": false,
-   "subtypes": "Crow",
-   "twilight": 2,
-   "strength": 2,
-   "vitality": 3,
-   "siteNumber": 4,
-   "gameText": "This minion is twilight cost -1 for each companion you can spot over 3.Maneuver: Spot 2 wounded companions (or spot Saruman) and discard this minion to place an [isengard] weather from your draw deck or discard pile on top of your draw deck.",
-   "lore": "\"'...one harsh croak was heard.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S025.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S025.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S025.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S025.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Crebain Flock",
+      "unique": 4,
+      "subtypes": "Crow",
+      "twilight": 2,
+      "strength": 2,
+      "vitality": 3,
+      "siteNumber": 4,
+      "gameText": "This minion is twilight cost -1 for each companion you can spot over 3.Maneuver: Spot 2 wounded companions (or spot Saruman) and discard this minion to place an [isengard] weather from your draw deck or discard pile on top of your draw deck.",
+      "lore": "\"'...one harsh croak was heard.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S025.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S025.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S025.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S025.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -772,24 +933,29 @@
    "number": 26,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Crows_of_Isengard_(V1_26)",
    "collInfo": "V1_26",
-   "culture": "Isengard",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Crows of Isengard",
-   "unique": false,
-   "subtypes": "Crow",
-   "twilight": 3,
-   "strength": 3,
-   "vitality": 3,
-   "siteNumber": 4,
-   "gameText": "When you play this minion, spot a companion to add (1) for each Free Peoples card borne by that companion (limit (3)). Maneuver: Spot 2 Free Peoples items (or spot Saruman) and discard this minion to place an [isengard] item from your draw deck or discard pile on top of your draw deck.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S026.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S026.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S026.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S026.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Crows of Isengard",
+      "unique": 4,
+      "subtypes": "Crow",
+      "twilight": 3,
+      "strength": 3,
+      "vitality": 3,
+      "siteNumber": 4,
+      "gameText": "When you play this minion, spot a companion to add (1) for each Free Peoples card borne by that companion (limit (3)). Maneuver: Spot 2 Free Peoples items (or spot Saruman) and discard this minion to place an [isengard] item from your draw deck or discard pile on top of your draw deck."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S026.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S026.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S026.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S026.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -816,20 +982,27 @@
    "number": 27,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Frostbite_(V1_27)",
    "collInfo": "V1_27",
-   "culture": "Isengard",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Frostbite",
-   "unique": false,
-   "twilight": 1,
-   "gameText": "To play, spot a weather condition.  Plays on a companion. Limit 1 per bearer. Each time a weather card is played, add (2). When this condition is discarded by a Free Peoples card, wound bearer.",
-   "lore": "\"'Gandalf, we must turn back!'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S027.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S027.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S027.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S027.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Frostbite",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "To play, spot a weather condition.  Plays on a companion. Limit 1 per bearer. Each time a weather card is played, add (2). When this condition is discarded by a Free Peoples card, wound bearer.",
+      "lore": "\"'Gandalf, we must turn back!'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S027.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S027.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S027.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S027.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S028",
@@ -838,22 +1011,27 @@
    "number": 28,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Just_a_Wisp_of_Cloud_(V1_28)",
    "collInfo": "V1_28",
-   "culture": "Isengard",
-   "side": "Shadow",
-   "type": "Event",
-   "title": "Just a Wisp of Cloud",
-   "unique": false,
-   "subtypes": "Maneuver",
-   "twilight": 1,
-   "gameText": "Spell. Weather. Place Saruman from your draw deck or discard pile on top of your draw deck.  You may discard up to X cards from hand, where X is the number of Crows you can spot.",
-   "lore": "\"'It is moving fast...and against the wind.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S028.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S028.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S028.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S028.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Event",
+      "title": "Just a Wisp of Cloud",
+      "unique": 4,
+      "subtypes": "Maneuver",
+      "twilight": 1,
+      "gameText": "Spell. Weather. Place Saruman from your draw deck or discard pile on top of your draw deck.  You may discard up to X cards from hand, where X is the number of Crows you can spot.",
+      "lore": "\"'It is moving fast...and against the wind.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S028.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S028.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S028.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S028.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -879,32 +1057,37 @@
    "number": 29,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Murder_of_Crows_(V1_29)",
    "collInfo": "V1_29",
-   "culture": "Isengard",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Murder of Crows",
-   "unique": false,
-   "subtypes": "Crow",
-   "twilight": 4,
-   "strength": 4,
-   "vitality": 3,
-   "siteNumber": 4,
-   "gameText": "While you can spot 3 Free Peoples conditions, this minion is twilight cost -3. Maneuver: Spot 3 Free Peoples conditions (or spot Saruman) and discard this minion to place an [isengard] condition from your draw deck or discard pile on top of your draw deck.",
-   "lore": "\"...a whole regiment of birds had broken away...\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S029.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S029.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S029.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S029.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Murder of Crows",
+      "unique": 4,
+      "subtypes": "Crow",
+      "twilight": 4,
+      "strength": 4,
+      "vitality": 3,
+      "siteNumber": 4,
+      "gameText": "While you can spot 3 Free Peoples conditions, this minion is twilight cost -3. Maneuver: Spot 3 Free Peoples conditions (or spot Saruman) and discard this minion to place an [isengard] condition from your draw deck or discard pile on top of your draw deck.",
+      "lore": "\"...a whole regiment of birds had broken away...\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S029.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S029.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S029.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S029.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
      "releaseDate": "2024-04-21",
      "batch": "pc-2024-04-21",
      "fields": {
-      "unique": true,
+      "unique": 1,
       "gameText": "While you can spot 3 Free Peoples conditions, this minion is twilight cost -3. Shadow: Spot 3 Free Peoples conditions (or spot Saruman) to take an [ISENGARD] condition into hand from your draw deck or discard pile (limit once per phase).",
       "homeSites": [
        "4"
@@ -925,24 +1108,31 @@
    "number": 30,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Saruman,_Fell_Voice_(V1_30)",
    "collInfo": "V1_30",
-   "culture": "Isengard",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Saruman",
-   "subtitle": "Fell Voice",
-   "unique": true,
-   "subtypes": "Wizard",
-   "twilight": 4,
-   "strength": 6,
-   "vitality": 4,
-   "siteNumber": 4,
-   "gameText": "While you cannot spot a weather, Saruman may not take wounds in the archery phase and may not be assigned to a skirmish. While at a site bearing a weather, each [isengard] minion is strength +2.Response: If the fellowship moves from a site bearing a weather, discard this minion to exert each companion.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S030.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S030.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S030.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S030.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Saruman",
+      "subtitle": "Fell Voice",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 6,
+      "vitality": 4,
+      "siteNumber": 4,
+      "gameText": "While you cannot spot a weather, Saruman may not take wounds in the archery phase and may not be assigned to a skirmish. While at a site bearing a weather, each [isengard] minion is strength +2.Response: If the fellowship moves from a site bearing a weather, discard this minion to exert each companion."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S030.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S030.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S030.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S030.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S031",
@@ -951,21 +1141,26 @@
    "number": 31,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Guided_by_One_Purpose_(V1_31)",
    "collInfo": "V1_31",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Guided by One Purpose",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "Each time a tentacle wins a skirmish, you may stack it here. Assignment: Spot 4 tentacles stacked here and discard this condition to assign a [moria] creature to the Ring-bearer. The Free Peoples player may exert the Ring-bearer twice to prevent this.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S031.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S031.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S031.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S031.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Guided by One Purpose",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "Each time a tentacle wins a skirmish, you may stack it here. Assignment: Spot 4 tentacles stacked here and discard this condition to assign a [moria] creature to the Ring-bearer. The Free Peoples player may exert the Ring-bearer twice to prevent this."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S031.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S031.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S031.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S031.0_portrait.jpg"
+     }
+    },
     {
      "revision": 2,
      "issuer": "PC",
@@ -992,21 +1187,28 @@
    "number": 32,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Terror_at_Its_Coming_(V1_32)",
    "collInfo": "V1_32",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Terror at Its Coming",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "Each time the fellowship moves, you may reveal The Balrog from your hand to add (2).",
-   "lore": "\"The orcs stood still, and a dead silence fell.\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S032.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S032.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S032.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S032.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Terror at Its Coming",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "Each time the fellowship moves, you may reveal The Balrog from your hand to add (2).",
+      "lore": "\"The orcs stood still, and a dead silence fell.\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S032.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S032.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S032.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S032.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S033",
@@ -1015,25 +1217,30 @@
    "number": 33,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Thrashing_Tentacle_(V1_33)",
    "collInfo": "V1_33",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Thrashing Tentacle",
-   "unique": false,
-   "subtypes": "Creature",
-   "twilight": 2,
-   "strength": 5,
-   "vitality": 2,
-   "siteNumber": 4,
-   "gameText": "Tentacle. This minion may not bear possessions and is discarded if not at a marsh. Shadow: Spot 3 [moria] creatures to play this minion from your discard pile.",
-   "lore": "\"The others swung round and saw the waters of the lake seething...\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S033.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S033.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S033.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S033.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Thrashing Tentacle",
+      "unique": 4,
+      "subtypes": "Creature",
+      "twilight": 2,
+      "strength": 5,
+      "vitality": 2,
+      "siteNumber": 4,
+      "gameText": "Tentacle. This minion may not bear possessions and is discarded if not at a marsh. Shadow: Spot 3 [moria] creatures to play this minion from your discard pile.",
+      "lore": "\"The others swung round and saw the waters of the lake seething...\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S033.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S033.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S033.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S033.0_portrait.jpg"
+     }
+    },
     {
      "revision": 2,
      "issuer": "PC",
@@ -1061,21 +1268,26 @@
    "number": 34,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Out_of_Dark_Waters_(V1_34)",
    "collInfo": "V1_34",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Out of Dark Waters",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "Shadow: Remove (1) to stack a tentacle from hand here. Shadow: Remove (1) to play a tentacle stacked here as if from hand. Response: If this condition is about to be discarded, discard a tentacle stacked here to prevent that.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S034.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S034.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S034.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S034.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Out of Dark Waters",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "Shadow: Remove (1) to stack a tentacle from hand here. Shadow: Remove (1) to play a tentacle stacked here as if from hand. Response: If this condition is about to be discarded, discard a tentacle stacked here to prevent that."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S034.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S034.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S034.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S034.0_portrait.jpg"
+     }
+    },
     {
      "revision": 2,
      "issuer": "PC",
@@ -1100,21 +1312,28 @@
    "number": 35,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Darkness_Grew_(V1_35)",
    "collInfo": "V1_35",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "The Darkness Grew",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "Shadow: Stack a [moria] item from hand here. Shadow: Spot The Balrog to take a [moria] card stacked here into hand.",
-   "lore": "\"... he seemed small, and altogether alone: grey and bent, like a wizened tree before the onset of a storm.\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S035.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S035.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S035.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S035.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "The Darkness Grew",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "Shadow: Stack a [moria] item from hand here. Shadow: Spot The Balrog to take a [moria] card stacked here into hand.",
+      "lore": "\"... he seemed small, and altogether alone: grey and bent, like a wizened tree before the onset of a storm.\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S035.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S035.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S035.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S035.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S036",
@@ -1123,24 +1342,31 @@
    "number": 36,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Vile_Tentacle_(V1_36)",
    "collInfo": "V1_36",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Vile Tentacle",
-   "unique": false,
-   "subtypes": "Creature",
-   "twilight": 2,
-   "strength": 7,
-   "vitality": 2,
-   "siteNumber": 4,
-   "gameText": "Tentacle. This minion may not bear possessions and is strength -4 while not at a marsh. Shadow: Discard a [moria] card from hand to make the fellowship's current site gain marsh until the end of the turn.",
-   "lore": "\"...it was pale-green and luminous and wet.\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S036.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S036.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S036.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S036.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Vile Tentacle",
+      "unique": 4,
+      "subtypes": "Creature",
+      "twilight": 2,
+      "strength": 7,
+      "vitality": 2,
+      "siteNumber": 4,
+      "gameText": "Tentacle. This minion may not bear possessions and is strength -4 while not at a marsh. Shadow: Discard a [moria] card from hand to make the fellowship's current site gain marsh until the end of the turn.",
+      "lore": "\"...it was pale-green and luminous and wet.\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S036.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S036.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S036.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S036.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S037",
@@ -1149,21 +1375,28 @@
    "number": 37,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Fell_Voices_Call_(V1_37)",
    "collInfo": "V1_37",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Event",
-   "title": "Fell Voices Call",
-   "unique": false,
-   "subtypes": "Shadow",
-   "twilight": 0,
-   "gameText": "Play a [ringwraith] item from your draw deck or discard pile.",
-   "lore": "\"A breath of deadly cold pierced him like a spear...\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S037.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S037.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S037.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S037.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Event",
+      "title": "Fell Voices Call",
+      "unique": 4,
+      "subtypes": "Shadow",
+      "twilight": 0,
+      "gameText": "Play a [ringwraith] item from your draw deck or discard pile.",
+      "lore": "\"A breath of deadly cold pierced him like a spear...\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S037.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S037.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S037.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S037.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S038",
@@ -1172,25 +1405,32 @@
    "number": 38,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Harry_Goatleaf,_In_Thrall_to_the_Nine_(V1_38)",
    "collInfo": "V1_38",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Harry Goatleaf",
-   "subtitle": "In Thrall to the Nine",
-   "unique": true,
-   "subtypes": "Man",
-   "twilight": 1,
-   "strength": 3,
-   "vitality": 1,
-   "siteNumber": 2,
-   "gameText": "Nazgul are twilight cost -1.Assignment: Make the Free Peoples player assign a companion with 5 strength or more to skirmish this minion.",
-   "lore": "\"'But you'll find maybe that more folk than old Harry at the gate will be asking you questions.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S038.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S038.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S038.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S038.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Harry Goatleaf",
+      "subtitle": "In Thrall to the Nine",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 1,
+      "strength": 3,
+      "vitality": 1,
+      "siteNumber": 2,
+      "gameText": "Nazgul are twilight cost -1.Assignment: Make the Free Peoples player assign a companion with 5 strength or more to skirmish this minion.",
+      "lore": "\"'But you'll find maybe that more folk than old Harry at the gate will be asking you questions.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S038.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S038.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S038.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S038.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S039",
@@ -1199,22 +1439,29 @@
    "number": 39,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Pale_Crown_(V1_39)",
    "collInfo": "V1_39",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Artifact",
-   "title": "Pale Crown",
-   "unique": false,
-   "subtypes": "Helm",
-   "twilight": 1,
-   "vitalityMod": "+1",
-   "gameText": "Plays to your support area. While bearer is twilight, characters skirmishing bearer do not receive strength or damage bonuses from cards they bear. Skirmish: Remove (1) to transfer this artifact from your support area to a Nazgul.",
-   "lore": "\"'They were once men.  Great kings of men.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S039.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S039.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S039.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S039.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Artifact",
+      "title": "Pale Crown",
+      "unique": 4,
+      "subtypes": "Helm",
+      "twilight": 1,
+      "vitalityMod": "+1",
+      "gameText": "Plays to your support area. While bearer is twilight, characters skirmishing bearer do not receive strength or damage bonuses from cards they bear. Skirmish: Remove (1) to transfer this artifact from your support area to a Nazgul.",
+      "lore": "\"'They were once men.  Great kings of men.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S039.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S039.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S039.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S039.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S040",
@@ -1223,23 +1470,30 @@
    "number": 40,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Ringwraith_in_Twilight_(V1_40)",
    "collInfo": "V1_40",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Ringwraith in Twilight",
-   "unique": false,
-   "subtypes": "Nazgul",
-   "twilight": 4,
-   "strength": 9,
-   "vitality": 3,
-   "siteNumber": 3,
-   "gameText": "Twilight. This minion is strength +1 for each wound on the Ring-bearer. At the start of the maneuver phase, you may exert this minion to make it fierce until the regroup phase. The Free Peoples player may exert the Ring-bearer to prevent this.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S040.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S040.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S040.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S040.0_portrait.jpg"
-   },
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Ringwraith in Twilight",
+      "unique": 4,
+      "subtypes": "Nazgul",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 3,
+      "siteNumber": 3,
+      "gameText": "Twilight. This minion is strength +1 for each wound on the Ring-bearer. At the start of the maneuver phase, you may exert this minion to make it fierce until the regroup phase. The Free Peoples player may exert the Ring-bearer to prevent this."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S040.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S040.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S040.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S040.0_portrait.jpg"
+     }
+    }
+   ],
    "reprints": [
     "101_104"
    ]
@@ -1251,21 +1505,28 @@
    "number": 41,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Their_Eyes_Fell_Upon_Him_(V1_41)",
    "collInfo": "V1_41",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Their Eyes Fell Upon Him",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "To play, spot a twilight Nazgul. Each time the fellowship moves, you may spot a wound on the Ring-bearer to draw a card (or 2 cards if the Ring-bearer is exhausted).",
-   "lore": "\"'...you had become visible to them, being already on the threshold of their world.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S041.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S041.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S041.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S041.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Their Eyes Fell Upon Him",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "To play, spot a twilight Nazgul. Each time the fellowship moves, you may spot a wound on the Ring-bearer to draw a card (or 2 cards if the Ring-bearer is exhausted).",
+      "lore": "\"'...you had become visible to them, being already on the threshold of their world.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S041.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S041.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S041.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S041.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S042",
@@ -1274,21 +1535,28 @@
    "number": 42,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Walks_in_Twilight_(V1_42)",
    "collInfo": "V1_42",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Walks in Twilight",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 2,
-   "gameText": "Each time a twilight Nazgul wins a skirmish, you may exert a twilight Nazgul to shuffle a [ringwraith] card from your discard pile into your draw deck.",
-   "lore": "\"The Riders made straight for you, as soon as you fled.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S042.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S042.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S042.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S042.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Walks in Twilight",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Each time a twilight Nazgul wins a skirmish, you may exert a twilight Nazgul to shuffle a [ringwraith] card from your discard pile into your draw deck.",
+      "lore": "\"The Riders made straight for you, as soon as you fled.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S042.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S042.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S042.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S042.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S043",
@@ -1297,21 +1565,28 @@
    "number": 43,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Faces_Burned_(V1_43)",
    "collInfo": "V1_43",
-   "culture": "Ringwraith",
-   "side": "Shadow",
-   "type": "Event",
-   "title": "White Faces Burned",
-   "unique": false,
-   "subtypes": "Skirmish",
-   "twilight": 1,
-   "gameText": "Make a skirmishing twilight Nazgul strength +1 for each wound on the Ring- bearer (and damage +1 if that Nazgul is The Witch-king).",
-   "lore": "\"Immediately, though everything else remained as before, dim and dark, the shapes became terribly clear.\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S043.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S043.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S043.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S043.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Event",
+      "title": "White Faces Burned",
+      "unique": 4,
+      "subtypes": "Skirmish",
+      "twilight": 1,
+      "gameText": "Make a skirmishing twilight Nazgul strength +1 for each wound on the Ring- bearer (and damage +1 if that Nazgul is The Witch-king).",
+      "lore": "\"Immediately, though everything else remained as before, dim and dark, the shapes became terribly clear.\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S043.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S043.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S043.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S043.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S044",
@@ -1320,21 +1595,28 @@
    "number": 44,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Fell_to_Its_Power_(V1_44)",
    "collInfo": "V1_44",
-   "culture": "Sauron",
-   "side": "Shadow",
-   "type": "Event",
-   "title": "Fell to Its Power",
-   "unique": false,
-   "subtypes": "Regroup",
-   "twilight": 1,
-   "gameText": "Discard a [Sauron] Orc to add a burden. The Free Peoples player may discard a Free Peoples condition to prevent this.",
-   "lore": "\"'If the Dark Lord knows so much as you say, Mithrandir, will he not rather smile than fear, and with his little finger crush us like a fly that tries to sting him?'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S044.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S044.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S044.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S044.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Event",
+      "title": "Fell to Its Power",
+      "unique": 4,
+      "subtypes": "Regroup",
+      "twilight": 1,
+      "gameText": "Discard a [Sauron] Orc to add a burden. The Free Peoples player may discard a Free Peoples condition to prevent this.",
+      "lore": "\"'If the Dark Lord knows so much as you say, Mithrandir, will he not rather smile than fear, and with his little finger crush us like a fly that tries to sting him?'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S044.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S044.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S044.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S044.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S045",
@@ -1343,21 +1625,28 @@
    "number": 45,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Gaze_of_the_Eye_(V1_45)",
    "collInfo": "V1_45",
-   "culture": "Sauron",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "Gaze of the Eye",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "Response: If your [Sauron] condition is about to be discarded, remove a burden to prevent this.",
-   "lore": "\"Then the Eye began to rove, searching this way and that; and Frodo knew with certainty and horror that among the many things that it sought he himself was one.\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S045.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S045.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S045.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S045.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "Gaze of the Eye",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "Response: If your [Sauron] condition is about to be discarded, remove a burden to prevent this.",
+      "lore": "\"Then the Eye began to rove, searching this way and that; and Frodo knew with certainty and horror that among the many things that it sought he himself was one.\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S045.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S045.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S045.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S045.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S046",
@@ -1366,21 +1655,28 @@
    "number": 46,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/I_See_You_(V1_46)",
    "collInfo": "V1_46",
-   "culture": "Sauron",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "I See You",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "The site number of each [Sauron] minion is -1 for each burden you can spot. Each [sauron] minion with site number of 1 or less is strength +1. When the Ring-bearer takes off The One Ring, discard this condition.",
-   "lore": "\"...to pin you under its deadly gaze, naked, immovable.\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S046.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S046.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S046.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S046.0_portrait.jpg"
-   },
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "I See You",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "The site number of each [Sauron] minion is -1 for each burden you can spot. Each [sauron] minion with site number of 1 or less is strength +1. When the Ring-bearer takes off The One Ring, discard this condition.",
+      "lore": "\"...to pin you under its deadly gaze, naked, immovable.\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S046.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S046.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S046.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S046.0_portrait.jpg"
+     }
+    }
+   ],
    "reprints": [
     "101_102"
    ]
@@ -1392,21 +1688,28 @@
    "number": 47,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/It_Betrayed_Isildur_(V1_47)",
    "collInfo": "V1_47",
-   "culture": "Sauron",
-   "side": "Shadow",
-   "type": "Event",
-   "title": "It Betrayed Isildur",
-   "unique": false,
-   "subtypes": "Regroup",
-   "twilight": 1,
-   "gameText": "Spot 5 burdens and discard a [Sauron] Orc to choose one: make the move limit for this turn -1; or make the Free Peoples player choose to move again (if the move limit allows).",
-   "lore": "\"'He leaped into the waters, but the Ring slipped from his finger as he swam, and then the Orcs saw him and killed him with arrows.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S047.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S047.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S047.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S047.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Event",
+      "title": "It Betrayed Isildur",
+      "unique": 4,
+      "subtypes": "Regroup",
+      "twilight": 1,
+      "gameText": "Spot 5 burdens and discard a [Sauron] Orc to choose one: make the move limit for this turn -1; or make the Free Peoples player choose to move again (if the move limit allows).",
+      "lore": "\"'He leaped into the waters, but the Ring slipped from his finger as he swam, and then the Orcs saw him and killed him with arrows.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S047.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S047.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S047.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S047.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S048",
@@ -1415,24 +1718,31 @@
    "number": 48,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Orc_Ambush_Troop_(V1_48)",
    "collInfo": "V1_48",
-   "culture": "Sauron",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Orc Ambush Troop",
-   "unique": false,
-   "subtypes": "Orc",
-   "twilight": 3,
-   "strength": 8,
-   "vitality": 2,
-   "siteNumber": 6,
-   "gameText": "Tracker. While you can spot an exhausted companion, this minion is an archer. While you can spot 3 exhausted companions, this minion is strength +3.",
-   "lore": "\"'...he was waylaid by the Orcs of the Mountains, and almost all his folk were slain.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S048.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S048.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S048.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S048.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Orc Ambush Troop",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 3,
+      "strength": 8,
+      "vitality": 2,
+      "siteNumber": 6,
+      "gameText": "Tracker. While you can spot an exhausted companion, this minion is an archer. While you can spot 3 exhausted companions, this minion is strength +3.",
+      "lore": "\"'...he was waylaid by the Orcs of the Mountains, and almost all his folk were slain.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S048.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S048.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S048.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S048.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S049",
@@ -1441,29 +1751,34 @@
    "number": 49,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/A_Shadow_of_the_Past_(V1_49)",
    "collInfo": "V1_49",
-   "culture": "Sauron",
-   "side": "Shadow",
-   "type": "Condition",
-   "title": "A Shadow of the Past",
-   "unique": false,
-   "subtypes": "Support Area",
-   "twilight": 1,
-   "gameText": "While you can spot 4 burdens, each [sauron] Orc is fierce. While you can spot 6 burdens, each [Sauron] Orc is damage +1.Discard this condition at the start of the regroup phase.",
-   "lore": "\"'He has indeed arisen again... and returned to his ancient fastness in the Dark Tower of Mordor.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S049.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S049.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S049.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S049.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "A Shadow of the Past",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 1,
+      "gameText": "While you can spot 4 burdens, each [sauron] Orc is fierce. While you can spot 6 burdens, each [Sauron] Orc is damage +1.Discard this condition at the start of the regroup phase.",
+      "lore": "\"'He has indeed arisen again... and returned to his ancient fastness in the Dark Tower of Mordor.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S049.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S049.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S049.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S049.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
      "releaseDate": "2025-12-13",
      "batch": "pc-2025-12-13",
      "fields": {
-      "unique": true,
+      "unique": 1,
       "gameText": "While you can spot 4 burdens, each [sauron] Orc is damage +1. While you can spot 6 burdens, each [Sauron] Orc is fierce. At the end of each Shadow phase, exert 2 [sauron] Orcs or hinder this condition."
      },
      "images": {
@@ -1481,29 +1796,36 @@
    "number": 50,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Bilbo,_Of_Bag_End_(V1_50)",
    "collInfo": "V1_50",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Ally",
-   "title": "Bilbo",
-   "subtitle": "Of Bag End",
-   "unique": true,
-   "subtypes": "Hobbit",
-   "twilight": 2,
-   "strength": 2,
-   "vitality": 3,
-   "siteNumber": 3,
-   "block": "Fellowship",
-   "gameText": "To play, spot 2 companions with the Frodo signet. Fellowship: If the fellowship is at a sanctuary, exert Bilbo twice to play 2 items from your draw deck on [shire] companions.",
-   "lore": "\"'There has always been a Baggins in Bag End, and there always will be.'\"",
-   "homeSites": [
-    "3"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S050.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S050.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S050.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S050.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Ally",
+      "title": "Bilbo",
+      "subtitle": "Of Bag End",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 2,
+      "strength": 2,
+      "vitality": 3,
+      "siteNumber": 3,
+      "block": "Fellowship",
+      "gameText": "To play, spot 2 companions with the Frodo signet. Fellowship: If the fellowship is at a sanctuary, exert Bilbo twice to play 2 items from your draw deck on [shire] companions.",
+      "lore": "\"'There has always been a Baggins in Bag End, and there always will be.'\"",
+      "homeSites": [
+       "3"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S050.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S050.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S050.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S050.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S051",
@@ -1512,29 +1834,36 @@
    "number": 51,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Griffo_Boffin,_Uncouth_Fellow_(V1_51)",
    "collInfo": "V1_51",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Ally",
-   "title": "Griffo Boffin",
-   "subtitle": "Uncouth Fellow",
-   "unique": true,
-   "subtypes": "Hobbit",
-   "twilight": 1,
-   "strength": 3,
-   "vitality": 2,
-   "siteNumber": 1,
-   "block": "Fellowship",
-   "gameText": "Each time you play a [shire] ally, you may add (1) to draw a card.",
-   "lore": "\"'Neither are they counted amongst the very wise...'\"",
-   "homeSites": [
-    "1"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S051.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S051.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S051.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S051.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Ally",
+      "title": "Griffo Boffin",
+      "subtitle": "Uncouth Fellow",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 1,
+      "strength": 3,
+      "vitality": 2,
+      "siteNumber": 1,
+      "block": "Fellowship",
+      "gameText": "Each time you play a [shire] ally, you may add (1) to draw a card.",
+      "lore": "\"'Neither are they counted amongst the very wise...'\"",
+      "homeSites": [
+       "1"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S051.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S051.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S051.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S051.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S052",
@@ -1543,35 +1872,40 @@
    "number": 52,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Merry,_Of_Buckland_(V1_52)",
    "collInfo": "V1_52",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Merry",
-   "subtitle": "Of Buckland",
-   "unique": false,
-   "subtypes": "Hobbit",
-   "twilight": 1,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 6,
-   "canBearRing": false,
-   "signet": "Frodo",
-   "gameText": "Assignment: Exert Merry 3 times to prevent a minion from being assigned to a skirmish until the regroup phase.  The Shadow player may exhaust that minion to prevent this.",
-   "lore": "\"'...we are going to do our best to help you against the Enemy.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S052.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S052.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S052.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S052.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Merry",
+      "subtitle": "Of Buckland",
+      "unique": 4,
+      "subtypes": "Hobbit",
+      "twilight": 1,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "Frodo",
+      "gameText": "Assignment: Exert Merry 3 times to prevent a minion from being assigned to a skirmish until the regroup phase.  The Shadow player may exhaust that minion to prevent this.",
+      "lore": "\"'...we are going to do our best to help you against the Enemy.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S052.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S052.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S052.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S052.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
      "releaseDate": "2024-12-06",
      "batch": "pc-2024-12-06",
      "fields": {
-      "unique": true,
+      "unique": 1,
       "gameText": "Assignment: Exert Merry twice to prevent a minion from being assigned to a skirmish until the regroup phase. The Shadow player may exhaust that minion to prevent this."
      },
      "images": {
@@ -1589,27 +1923,34 @@
    "number": 53,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Pippin,_Of_Tuckborough_(V1_53)",
    "collInfo": "V1_53",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Pippin",
-   "subtitle": "Of Tuckborough",
-   "unique": true,
-   "subtypes": "Hobbit",
-   "twilight": 1,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 6,
-   "canBearRing": false,
-   "signet": "Frodo",
-   "gameText": "Skirmish: Exert Pippin to prevent a skirmishing [shire] companion from being overwhelmed unless their strength is tripled (and make them strength +1 if you can spot 3 companions with the Frodo signet).",
-   "lore": "\"'You must go - and therefore we must, too. Merry and I are coming with you.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S053.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S053.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S053.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S053.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Pippin",
+      "subtitle": "Of Tuckborough",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 1,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "Frodo",
+      "gameText": "Skirmish: Exert Pippin to prevent a skirmishing [shire] companion from being overwhelmed unless their strength is tripled (and make them strength +1 if you can spot 3 companions with the Frodo signet).",
+      "lore": "\"'You must go - and therefore we must, too. Merry and I are coming with you.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S053.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S053.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S053.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S053.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S054",
@@ -1618,35 +1959,40 @@
    "number": 54,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Sam,_Of_Bagshot_Row_(V1_54)",
    "collInfo": "V1_54",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Companion",
-   "title": "Sam",
-   "subtitle": "Of Bagshot Row",
-   "unique": false,
-   "subtypes": "Hobbit",
-   "twilight": 2,
-   "strength": 3,
-   "vitality": 4,
-   "resistance": 6,
-   "canBearRing": false,
-   "signet": "Frodo",
-   "gameText": "Each time a companion with the Frodo signet wins a skirmish, you may exert Sam or add a burden to heal that companion. Response: If Frodo is killed, make Sam the Ring-bearer (resistance 5).",
-   "lore": "\"'Don't turn me into anything... unnatural.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S054.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S054.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S054.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S054.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Sam",
+      "subtitle": "Of Bagshot Row",
+      "unique": 4,
+      "subtypes": "Hobbit",
+      "twilight": 2,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "signet": "Frodo",
+      "gameText": "Each time a companion with the Frodo signet wins a skirmish, you may exert Sam or add a burden to heal that companion. Response: If Frodo is killed, make Sam the Ring-bearer (resistance 5).",
+      "lore": "\"'Don't turn me into anything... unnatural.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S054.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S054.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S054.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S054.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
      "releaseDate": "2024-12-06",
      "batch": "pc-2024-12-06",
      "fields": {
-      "unique": true,
+      "unique": 1,
       "resistance": 5,
       "gameText": "Each time a companion with the Frodo signet wins a skirmish, heal that companion. Response: If Frodo is killed, make Sam the Ring-bearer (resistance 5)."
      },
@@ -1679,21 +2025,28 @@
    "number": 55,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/We_May_Yet_(V1_55)",
    "collInfo": "V1_55",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "We May Yet",
-   "unique": false,
-   "subtypes": "Skirmish",
-   "twilight": 1,
-   "gameText": "Exert a skirmishing companion with the Frodo signet to make that companion strength +1 for each companion with the Frodo signet you can spot (limit +4).",
-   "lore": "\"'I don't suppose we'll ever see them again.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S055.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S055.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S055.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S055.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "We May Yet",
+      "unique": 4,
+      "subtypes": "Skirmish",
+      "twilight": 1,
+      "gameText": "Exert a skirmishing companion with the Frodo signet to make that companion strength +1 for each companion with the Frodo signet you can spot (limit +4).",
+      "lore": "\"'I don't suppose we'll ever see them again.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S055.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S055.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S055.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S055.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S056",
@@ -1702,21 +2055,28 @@
    "number": 56,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/We%27re_Coming,_Too!_(V1_56)",
    "collInfo": "V1_56",
-   "culture": "Shire",
-   "side": "Free Peoples",
-   "type": "Event",
-   "title": "We're Coming, Too!",
-   "unique": false,
-   "subtypes": "Fellowship",
-   "twilight": 2,
-   "gameText": "Spot Merry and Pippin to heal two companions with the Frodo signet.",
-   "lore": "\"'We hobbits ought to stick together, and we will. I shall go, unless they chain me up.'\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S056.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S056.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S056.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S056.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Event",
+      "title": "We're Coming, Too!",
+      "unique": 4,
+      "subtypes": "Fellowship",
+      "twilight": 2,
+      "gameText": "Spot Merry and Pippin to heal two companions with the Frodo signet.",
+      "lore": "\"'We hobbits ought to stick together, and we will. I shall go, unless they chain me up.'\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S056.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S056.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S056.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S056.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S057",
@@ -1725,23 +2085,30 @@
    "number": 57,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Bag_End_Study_(V1_57)",
    "collInfo": "V1_57",
-   "type": "Site",
-   "title": "Bag End Study",
-   "unique": false,
-   "siteNumber": 1,
-   "block": "Fellowship",
-   "shadowNumber": 0,
-   "arrowDirection": "Left",
-   "gameText": "When the fellowship moves from here, you may exert a [shire] companion to play a [shire] condition from your draw deck.",
-   "homeSites": [
-    "1"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S057.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S057.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S057.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S057.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Bag End Study",
+      "unique": 4,
+      "siteNumber": 1,
+      "block": "Fellowship",
+      "shadowNumber": 0,
+      "arrowDirection": "Left",
+      "gameText": "When the fellowship moves from here, you may exert a [shire] companion to play a [shire] condition from your draw deck.",
+      "homeSites": [
+       "1"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S057.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S057.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S057.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S057.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S058",
@@ -1750,23 +2117,30 @@
    "number": 58,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Prancing_Pony_Spare_Room_(V1_58)",
    "collInfo": "V1_58",
-   "type": "Site",
-   "title": "Prancing Pony Spare Room",
-   "unique": false,
-   "siteNumber": 2,
-   "block": "Fellowship",
-   "shadowNumber": 2,
-   "arrowDirection": "Left",
-   "gameText": "Each time a minion of strength 6 or less is played, make it strength +3 until the regroup phase (unless you can spot a [gandalf] card).",
-   "homeSites": [
-    "2"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S058.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S058.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S058.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S058.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Prancing Pony Spare Room",
+      "unique": 4,
+      "siteNumber": 2,
+      "block": "Fellowship",
+      "shadowNumber": 2,
+      "arrowDirection": "Left",
+      "gameText": "Each time a minion of strength 6 or less is played, make it strength +3 until the regroup phase (unless you can spot a [gandalf] card).",
+      "homeSites": [
+       "2"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S058.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S058.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S058.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S058.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S059",
@@ -1775,24 +2149,29 @@
    "number": 59,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Rivendell_Gateway_(V1_59)",
    "collInfo": "V1_59",
-   "type": "Site",
-   "title": "Rivendell Gateway",
-   "unique": false,
-   "siteNumber": 3,
-   "block": "Fellowship",
-   "shadowNumber": 0,
-   "arrowDirection": "Right",
-   "gameText": "Forest. Sanctuary. Fellowship: Exert a companion to make one of another culture strength +1 until the end of the turn (limit +6).",
-   "homeSites": [
-    "3"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S059.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S059.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S059.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S059.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Rivendell Gateway",
+      "unique": 4,
+      "siteNumber": 3,
+      "block": "Fellowship",
+      "shadowNumber": 0,
+      "arrowDirection": "Right",
+      "gameText": "Forest. Sanctuary. Fellowship: Exert a companion to make one of another culture strength +1 until the end of the turn (limit +6).",
+      "homeSites": [
+       "3"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S059.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S059.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S059.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S059.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -1817,23 +2196,30 @@
    "number": 60,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Moria_Crossroads_(V1_60)",
    "collInfo": "V1_60",
-   "type": "Site",
-   "title": "Moria Crossroads",
-   "unique": false,
-   "siteNumber": 4,
-   "block": "Fellowship",
-   "shadowNumber": 3,
-   "arrowDirection": "Right",
-   "gameText": "Underground. While you can spot a unique [moria] minion, skirmishes involving [moria] minions may not be canceled.",
-   "homeSites": [
-    "4"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S060.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S060.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S060.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S060.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Moria Crossroads",
+      "unique": 4,
+      "siteNumber": 4,
+      "block": "Fellowship",
+      "shadowNumber": 3,
+      "arrowDirection": "Right",
+      "gameText": "Underground. While you can spot a unique [moria] minion, skirmishes involving [moria] minions may not be canceled.",
+      "homeSites": [
+       "4"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S060.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S060.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S060.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S060.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S061",
@@ -1842,24 +2228,29 @@
    "number": 61,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Lorien_Throne_Room_(V1_61)",
    "collInfo": "V1_61",
-   "type": "Site",
-   "title": "Lorien Throne Room",
-   "unique": false,
-   "siteNumber": 6,
-   "block": "Fellowship",
-   "shadowNumber": 3,
-   "arrowDirection": "Left",
-   "gameText": "Forest. Sanctuary. Each time a companion exerts here, you may exert an [elven] ally to heal that companion.",
-   "homeSites": [
-    "6"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S061.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S061.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S061.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S061.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Lorien Throne Room",
+      "unique": 4,
+      "siteNumber": 6,
+      "block": "Fellowship",
+      "shadowNumber": 3,
+      "arrowDirection": "Left",
+      "gameText": "Forest. Sanctuary. Each time a companion exerts here, you may exert an [elven] ally to heal that companion.",
+      "homeSites": [
+       "6"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S061.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S061.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S061.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S061.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",
@@ -1884,23 +2275,30 @@
    "number": 62,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Valley_of_the_Anduin_(V1_62)",
    "collInfo": "V1_62",
-   "type": "Site",
-   "title": "Valley of the Anduin",
-   "unique": false,
-   "siteNumber": 7,
-   "block": "Fellowship",
-   "shadowNumber": 6,
-   "arrowDirection": "Right",
-   "gameText": "River. At the start of each skirmish phase, wound each unwounded character in that skirmish.",
-   "homeSites": [
-    "7"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S062.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S062.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S062.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S062.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Valley of the Anduin",
+      "unique": 4,
+      "siteNumber": 7,
+      "block": "Fellowship",
+      "shadowNumber": 6,
+      "arrowDirection": "Right",
+      "gameText": "River. At the start of each skirmish phase, wound each unwounded character in that skirmish.",
+      "homeSites": [
+       "7"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S062.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S062.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S062.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S062.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S063",
@@ -1909,23 +2307,30 @@
    "number": 63,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Nen_Hithoel_(V1_63)",
    "collInfo": "V1_63",
-   "type": "Site",
-   "title": "Nen Hithoel",
-   "unique": false,
-   "siteNumber": 8,
-   "block": "Fellowship",
-   "shadowNumber": 7,
-   "arrowDirection": "Right",
-   "gameText": "River. When the fellowship moves to Nen Hithoel, each Shadow player may draw a card for each companion over 4.",
-   "homeSites": [
-    "8"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S063.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S063.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S063.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S063.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Nen Hithoel",
+      "unique": 4,
+      "siteNumber": 8,
+      "block": "Fellowship",
+      "shadowNumber": 7,
+      "arrowDirection": "Right",
+      "gameText": "River. When the fellowship moves to Nen Hithoel, each Shadow player may draw a card for each companion over 4.",
+      "homeSites": [
+       "8"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S063.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S063.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S063.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S063.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S064",
@@ -1934,23 +2339,30 @@
    "number": 64,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Amon_Hen_Ruins_(V1_64)",
    "collInfo": "V1_64",
-   "type": "Site",
-   "title": "Amon Hen Ruins",
-   "unique": false,
-   "siteNumber": 9,
-   "block": "Fellowship",
-   "shadowNumber": 9,
-   "arrowDirection": "Left",
-   "gameText": "Forest. Each minion is damage +1 for each wound on that minion.",
-   "homeSites": [
-    "9"
-   ],
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S064.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S064.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S064.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S064.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Amon Hen Ruins",
+      "unique": 4,
+      "siteNumber": 9,
+      "block": "Fellowship",
+      "shadowNumber": 9,
+      "arrowDirection": "Left",
+      "gameText": "Forest. Each minion is damage +1 for each wound on that minion.",
+      "homeSites": [
+       "9"
+      ]
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S064.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S064.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S064.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S064.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S065",
@@ -1959,21 +2371,28 @@
    "number": 65,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Sirannon_Dam_(V1_65)",
    "collInfo": "V1_65",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Artifact",
-   "title": "Sirannon Dam",
-   "unique": true,
-   "subtypes": "Support Area",
-   "twilight": 0,
-   "gameText": "Rivers and sites with no other terrain keywords gain marsh. Companions are defender +1.Skirmish: Remove 2 burdens to have Watcher in the Water replace a tentacle skirmishing an unbound companion.",
-   "lore": "\"But either Gandalf was astray, or else the land had changed in recent years...\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S065.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S065.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S065.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S065.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Artifact",
+      "title": "Sirannon Dam",
+      "unique": 1,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "Rivers and sites with no other terrain keywords gain marsh. Companions are defender +1.Skirmish: Remove 2 burdens to have Watcher in the Water replace a tentacle skirmishing an unbound companion.",
+      "lore": "\"But either Gandalf was astray, or else the land had changed in recent years...\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S065.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S065.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S065.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S065.0_portrait.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-ENV1S066",
@@ -1982,25 +2401,30 @@
    "number": 66,
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Writhing_Tentacle_(V1_66)",
    "collInfo": "V1_66",
-   "culture": "Moria",
-   "side": "Shadow",
-   "type": "Minion",
-   "title": "Writhing Tentacle",
-   "unique": false,
-   "subtypes": "Creature",
-   "twilight": 2,
-   "strength": 6,
-   "vitality": 1,
-   "siteNumber": 4,
-   "gameText": "Tentacle. This minion may not bear possessions and is discarded if not at a marsh. Shadow: If this minion is stacked on a Shadow card, play it to stack 2 tentacles from your discard pile on that card.",
-   "lore": "\"Many coiling arms seized the doors on either side, and with horrible strength, swung them round.\"",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S066.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S066.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S066.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S066.0_portrait.jpg"
-   },
    "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Writhing Tentacle",
+      "unique": 4,
+      "subtypes": "Creature",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 1,
+      "siteNumber": 4,
+      "gameText": "Tentacle. This minion may not bear possessions and is discarded if not at a marsh. Shadow: If this minion is stacked on a Shadow card, play it to stack 2 tentacles from your discard pile on that card.",
+      "lore": "\"Many coiling arms seized the doors on either side, and with horrible strength, swung them round.\""
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S066.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S066.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S066.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S066.0_portrait.jpg"
+     }
+    },
     {
      "revision": 1,
      "issuer": "PC",

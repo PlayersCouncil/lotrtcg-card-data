@@ -263,11 +263,37 @@ None.
 
 None.
 
-## Printings in another language that share a language and subset letter (the later revision is kept) (0)
+## Two- and three-dot cards: the number of dots is Gemp's, since the wiki records only unique or not (23)
+
+- gempId: `103_112`, wiki: `LOTR-ENV3S112.0`, unique: `2`
+- gempId: `103_25`, wiki: `LOTR-ENV3S025.0`, unique: `2`
+- gempId: `103_28`, wiki: `LOTR-ENV3S028.0`, unique: `2`
+- gempId: `103_29`, wiki: `LOTR-ENV3S029.0`, unique: `2`
+- gempId: `103_30`, wiki: `LOTR-ENV3S030.0`, unique: `2`
+- gempId: `103_35`, wiki: `LOTR-ENV3S035.0`, unique: `3`
+- gempId: `103_39`, wiki: `LOTR-ENV3S039.0`, unique: `2`
+- gempId: `103_4`, wiki: `LOTR-ENV3S004.0`, unique: `2`
+- gempId: `103_49`, wiki: `LOTR-ENV3S049.0`, unique: `2`
+- gempId: `103_51`, wiki: `LOTR-ENV3S051.0`, unique: `2`
+- gempId: `103_55`, wiki: `LOTR-ENV3S055.0`, unique: `2`
+- gempId: `103_57`, wiki: `LOTR-ENV3S057.0`, unique: `2`
+- gempId: `103_63`, wiki: `LOTR-ENV3S063.0`, unique: `2`
+- gempId: `103_64`, wiki: `LOTR-ENV3S064.0`, unique: `2`
+- gempId: `103_65`, wiki: `LOTR-ENV3S065.0`, unique: `2`
+- gempId: `103_81`, wiki: `LOTR-ENV3S081.0`, unique: `2`
+- gempId: `103_86`, wiki: `LOTR-ENV3S086.0`, unique: `2`
+- gempId: `103_87`, wiki: `LOTR-ENV3S087.0`, unique: `2`
+- gempId: `103_92`, wiki: `LOTR-ENV3S092.0`, unique: `2`
+- gempId: `103_93`, wiki: `LOTR-ENV3S093.0`, unique: `2`
+- gempId: `103_94`, wiki: `LOTR-ENV3S094.0`, unique: `2`
+- gempId: `103_95`, wiki: `LOTR-ENV3S095.0`, unique: `2`
+- gempId: `103_97`, wiki: `LOTR-ENV3S097.0`, unique: `3`
+
+## Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any) (0)
 
 None.
 
-## Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any) (0)
+## Cards aka.json gives nicknames for that have no record in this build (0)
 
 None.
 

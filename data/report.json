@@ -1232,8 +1232,125 @@
  ],
  "revisionWithoutIssuer": [],
  "noImage": [],
- "langCollision": [],
+ "uniqueFromGemp": [
+  {
+   "gempId": "103_112",
+   "wiki": "LOTR-ENV3S112.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_25",
+   "wiki": "LOTR-ENV3S025.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_28",
+   "wiki": "LOTR-ENV3S028.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_29",
+   "wiki": "LOTR-ENV3S029.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_30",
+   "wiki": "LOTR-ENV3S030.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_35",
+   "wiki": "LOTR-ENV3S035.0",
+   "unique": 3
+  },
+  {
+   "gempId": "103_39",
+   "wiki": "LOTR-ENV3S039.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_4",
+   "wiki": "LOTR-ENV3S004.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_49",
+   "wiki": "LOTR-ENV3S049.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_51",
+   "wiki": "LOTR-ENV3S051.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_55",
+   "wiki": "LOTR-ENV3S055.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_57",
+   "wiki": "LOTR-ENV3S057.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_63",
+   "wiki": "LOTR-ENV3S063.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_64",
+   "wiki": "LOTR-ENV3S064.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_65",
+   "wiki": "LOTR-ENV3S065.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_81",
+   "wiki": "LOTR-ENV3S081.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_86",
+   "wiki": "LOTR-ENV3S086.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_87",
+   "wiki": "LOTR-ENV3S087.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_92",
+   "wiki": "LOTR-ENV3S092.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_93",
+   "wiki": "LOTR-ENV3S093.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_94",
+   "wiki": "LOTR-ENV3S094.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_95",
+   "wiki": "LOTR-ENV3S095.0",
+   "unique": 2
+  },
+  {
+   "gempId": "103_97",
+   "wiki": "LOTR-ENV3S097.0",
+   "unique": 3
+  }
+ ],
  "oddDataPage": [],
+ "akaWithoutRecord": [],
  "timeline": [],
  "unusableGempId": [],
  "acknowledged": [
@@ -1325,8 +1442,9 @@
   "decipherErrataWithoutDate": 3,
   "revisionWithoutIssuer": 0,
   "noImage": 0,
-  "langCollision": 0,
+  "uniqueFromGemp": 23,
   "oddDataPage": 0,
+  "akaWithoutRecord": 0,
   "timeline": 0,
   "unusableGempId": 0,
   "acknowledged": 9

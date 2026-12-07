@@ -9,21 +9,28 @@
    "wiki": "https://wiki.lotrtcgpc.net/wiki/Rath_Dinen_(V0_1)",
    "collInfo": "V0_1",
    "rarity": "N",
-   "type": "Site",
-   "title": "Rath Dínen",
-   "unique": false,
-   "subtypes": "Standard",
-   "siteNumber": 0,
-   "block": "Shadows",
-   "shadowNumber": 0,
-   "arrowDirection": "Left",
-   "gameText": "When sanctuary healing at this site, the Free Peoples player heals only 3 wounds instead of 5.",
-   "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V0/LOTR-ENV0S001.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V0/LOTR-ENV0S001.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V0/LOTR-ENV0S001.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V0/LOTR-ENV0S001.0_portrait.jpg"
-   }
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "type": "Site",
+      "title": "Rath Dínen",
+      "unique": 4,
+      "subtypes": "Standard",
+      "siteNumber": 0,
+      "block": "Shadows",
+      "shadowNumber": 0,
+      "arrowDirection": "Left",
+      "gameText": "When sanctuary healing at this site, the Free Peoples player heals only 3 wounds instead of 5."
+     },
+     "images": {
+      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V0/LOTR-ENV0S001.0_card.jpg",
+      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V0/LOTR-ENV0S001.0_card.jpg",
+      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V0/LOTR-ENV0S001.0_card.jpg",
+      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V0/LOTR-ENV0S001.0_portrait.jpg"
+     }
+    }
+   ]
   }
  ]
 }
