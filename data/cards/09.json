@@ -6,7 +6,7 @@
    "gemp_id": "9_1",
    "set": "9",
    "number": 1,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_One_Ring,_The_Binding_Ring_(9R%2B1)",
+   "wiki": "/The_One_Ring,_The_Binding_Ring_(9R%2B1)",
    "collInfo": "9R+1",
    "rarity": "R+",
    "revs": [
@@ -22,11 +22,11 @@
       "lore": "“One Ring to bring them all....”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S001.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S001.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S001.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F001.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F001.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S001.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S001.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S001.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F001.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F001.0_portrait.jpg"
      }
     }
    ],
@@ -47,12 +47,12 @@
    "alts": [
     {
      "id": "LOTR-EN00S068",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/The_One_Ring,_The_Binding_Ring_(0P68)",
+     "wiki": "/The_One_Ring,_The_Binding_Ring_(0P68)",
      "gemp_id": "0_68",
      "subset": "S",
      "collInfo": "0P68",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S068.0_card.jpg"
+      "1x": "/1X/EN/00/LOTR-EN00S068.0_card.jpg"
      }
     }
    ]
@@ -62,7 +62,7 @@
    "gemp_id": "9_2",
    "set": "9",
    "number": 2,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Freca,_Hungry_Savage_(9R%2B2)",
+   "wiki": "/Freca,_Hungry_Savage_(9R%2B2)",
    "collInfo": "9R+2",
    "rarity": "R+",
    "revs": [
@@ -84,11 +84,11 @@
       "lore": "“‘We will die for Saruman.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S002.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S002.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S002.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F002.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F002.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S002.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S002.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S002.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F002.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F002.0_portrait.jpg"
      }
     }
    ],
@@ -111,7 +111,7 @@
    "gemp_id": "9_3",
    "set": "9",
    "number": 3,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Durin_III,_Dwarven_Lord_(9R%2B3)",
+   "wiki": "/Durin_III,_Dwarven_Lord_(9R%2B3)",
    "collInfo": "9R+3",
    "rarity": "R+",
    "revs": [
@@ -134,11 +134,11 @@
       "lore": "“Durin is the name that the Dwarves used for the eldest of the Seven Fathers of their race....”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S003.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S003.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S003.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F003.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F003.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S003.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S003.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S003.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F003.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F003.0_portrait.jpg"
      }
     }
    ],
@@ -162,7 +162,7 @@
    "gemp_id": "9_4",
    "set": "9",
    "number": 4,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gimli,_Bearer_of_Grudges_(9R%2B4)",
+   "wiki": "/Gimli,_Bearer_of_Grudges_(9R%2B4)",
    "collInfo": "9R+4",
    "rarity": "R+",
    "revs": [
@@ -185,11 +185,11 @@
       "lore": "“‘Never trust an Elf.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S004.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S004.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S004.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F004.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F004.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S004.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S004.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S004.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F004.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F004.0_portrait.jpg"
      }
     },
     {
@@ -202,9 +202,9 @@
       "resistance": 5
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S004.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S004.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S004.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S004.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S004.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S004.1_card.jpg"
      }
     }
    ],
@@ -227,7 +227,7 @@
    "gemp_id": "9_5",
    "set": "9",
    "number": 5,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Linnar,_Dwarven_Lord_(9R5)",
+   "wiki": "/Linnar,_Dwarven_Lord_(9R5)",
    "collInfo": "9R5",
    "rarity": "R",
    "revs": [
@@ -250,11 +250,11 @@
       "lore": "“...they were joined by great forces sent from the Houses of the other Fathers....”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S005.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S005.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S005.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F005.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F005.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S005.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S005.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S005.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F005.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F005.0_portrait.jpg"
      }
     }
    ],
@@ -275,7 +275,7 @@
    "gemp_id": "9_6",
    "set": "9",
    "number": 6,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Accretion_(9R6)",
+   "wiki": "/Ring_of_Accretion_(9R6)",
    "collInfo": "9R6",
    "rarity": "R",
    "revs": [
@@ -293,11 +293,11 @@
       "gameText": "Bearer must be a Dwarf. Bearer is damage +1. Maneuver: For each Dwarf you spot, reveal a card from the top of your draw deck. Take all Free Peoples cards revealed into hand and discard the rest. Discard this artifact."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S006.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S006.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S006.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F006.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F006.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S006.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S006.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S006.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F006.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F006.0_portrait.jpg"
      }
     }
    ],
@@ -316,7 +316,7 @@
    "gemp_id": "9_7",
    "set": "9",
    "number": 7,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Fury_(9R%2B7)",
+   "wiki": "/Ring_of_Fury_(9R%2B7)",
    "collInfo": "9R+7",
    "rarity": "R+",
    "revs": [
@@ -335,11 +335,11 @@
       "lore": "“‘Azog! If you are in come out! Or is the play in the valley too rough?'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S007.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S007.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S007.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F007.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F007.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S007.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S007.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S007.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F007.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F007.0_portrait.jpg"
      }
     }
    ],
@@ -359,7 +359,7 @@
    "gemp_id": "9_8",
    "set": "9",
    "number": 8,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Guile_(9R8)",
+   "wiki": "/Ring_of_Guile_(9R8)",
    "collInfo": "9R8",
    "rarity": "R",
    "revs": [
@@ -378,11 +378,11 @@
       "lore": "“But, as Thrór had said, the Ring needed gold to breed gold....”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S008.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S008.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S008.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F008.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F008.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S008.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S008.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S008.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F008.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F008.0_portrait.jpg"
      }
     }
    ],
@@ -402,7 +402,7 @@
    "gemp_id": "9_9",
    "set": "9",
    "number": 9,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Retribution_(9R9)",
+   "wiki": "/Ring_of_Retribution_(9R9)",
    "collInfo": "9R9",
    "rarity": "R",
    "revs": [
@@ -422,11 +422,11 @@
       "lore": "“‘We fought this war for vengeance, and vengeance we have taken. But it is not sweet.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S009.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S009.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S009.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F009.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F009.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S009.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S009.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S009.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F009.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F009.0_portrait.jpg"
      }
     }
    ],
@@ -446,7 +446,7 @@
    "gemp_id": "9_10",
    "set": "9",
    "number": 10,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sindri,_Dwarven_Lord_(9R10)",
+   "wiki": "/Sindri,_Dwarven_Lord_(9R10)",
    "collInfo": "9R10",
    "rarity": "R",
    "revs": [
@@ -469,11 +469,11 @@
       "lore": "“Concerning the beginning of the Dwarves strange tales are told both by the Eldar and by the Dwarves themselves....”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S010.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S010.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S010.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F010.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F010.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S010.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S010.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S010.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F010.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F010.0_portrait.jpg"
      }
     }
    ],
@@ -494,7 +494,7 @@
    "gemp_id": "9_11",
    "set": "9",
    "number": 11,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Uri,_Dwarven_Lord_(9R11)",
+   "wiki": "/Uri,_Dwarven_Lord_(9R11)",
    "collInfo": "9R11",
    "rarity": "R",
    "revs": [
@@ -517,11 +517,11 @@
       "lore": "“...the Dwarves had the victory through their strength, and their matchless weapons, and the fire of their anger, as they hunted for Azog in every den under mountain.”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S011.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S011.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S011.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F011.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F011.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S011.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S011.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S011.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F011.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F011.0_portrait.jpg"
      }
     }
    ],
@@ -542,7 +542,7 @@
    "gemp_id": "9_12",
    "set": "9",
    "number": 12,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Aiglos_(9R%2B12)",
+   "wiki": "/Aiglos_(9R%2B12)",
    "collInfo": "9R+12",
    "rarity": "R+",
    "revs": [
@@ -561,11 +561,11 @@
       "lore": "“‘...for the Spear of Gil-galad... none could withstand.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S012.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S012.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S012.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F012.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F012.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S012.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S012.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S012.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F012.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F012.0_portrait.jpg"
      }
     }
    ],
@@ -584,7 +584,7 @@
    "gemp_id": "9_13",
    "set": "9",
    "number": 13,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Elven_Rope_(9R13)",
+   "wiki": "/Elven_Rope_(9R13)",
    "collInfo": "9R13",
    "rarity": "R",
    "revs": [
@@ -601,11 +601,11 @@
       "lore": "“‘It freezes, it bites! Elves twisted it, curse them!'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S013.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S013.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S013.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F013.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F013.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S013.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S013.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S013.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F013.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F013.0_portrait.jpg"
      }
     }
    ],
@@ -625,7 +625,7 @@
    "gemp_id": "9_14",
    "set": "9",
    "number": 14,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Galadriel,_Bearer_of_Wisdom_(9R%2B14)",
+   "wiki": "/Galadriel,_Bearer_of_Wisdom_(9R%2B14)",
    "collInfo": "9R+14",
    "rarity": "R+",
    "revs": [
@@ -648,11 +648,11 @@
       "lore": "“‘...I shall not be dark, but beautiful and terrible as the Morning and the Night!...Dreadful as the Storm and the Lightning!'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S014.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S014.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S014.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F014.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F014.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S014.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S014.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S014.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F014.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F014.0_portrait.jpg"
      }
     },
     {
@@ -665,9 +665,9 @@
       "resistance": 4
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S014.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S014.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S014.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S014.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S014.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S014.1_card.jpg"
      }
     }
    ],
@@ -690,7 +690,7 @@
    "gemp_id": "9_15",
    "set": "9",
    "number": 15,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gil-galad,_Elven_High_King_(9R%2B15)",
+   "wiki": "/Gil-galad,_Elven_High_King_(9R%2B15)",
    "collInfo": "9R+15",
    "rarity": "R+",
    "revs": [
@@ -713,11 +713,11 @@
       "lore": "“‘Gil-galad was an Elven-king. / Of him the harpers sadly sing: / the last whose realm was fair and free / between the Mountains and the Sea.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S015.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S015.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S015.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F015.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F015.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S015.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S015.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S015.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F015.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F015.0_portrait.jpg"
      }
     }
    ],
@@ -737,7 +737,7 @@
    "gemp_id": "9_16",
    "set": "9",
    "number": 16,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Glorfindel,_Revealed_in_Wrath_(9R%2B16)",
+   "wiki": "/Glorfindel,_Revealed_in_Wrath_(9R%2B16)",
    "collInfo": "9R+16",
    "rarity": "R+",
    "revs": [
@@ -759,11 +759,11 @@
       "gameText": "When Glorfindel is in your starting fellowship, his twilight cost is -2. Skirmish: Reveal the top card of your draw deck. You may exert Glorfindel to make a Nazgul he is skirmishing strength -X, where X is the twilight cost of the card revealed."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S016.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S016.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S016.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F016.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F016.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S016.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S016.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S016.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F016.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F016.0_portrait.jpg"
      }
     },
     {
@@ -776,9 +776,9 @@
       "gameText": "Skirmish: Reveal the top card of your draw deck. You may exert Glorfindel to make a Nazgul he is skirmishing strength -X, where X is the twilight cost of the card revealed."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S016.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S016.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S016.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S016.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S016.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S016.1_card.jpg"
      }
     }
    ],
@@ -797,13 +797,13 @@
    "alts": [
     {
      "id": "LOTR-EN00S050",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Glorfindel,_Revealed_in_Wrath_(0P50)",
+     "wiki": "/Glorfindel,_Revealed_in_Wrath_(0P50)",
      "gemp_id": "0_50",
      "subset": "S",
      "collInfo": "0P50",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S050.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S050.0_portrait.jpg"
+      "1x": "/1X/EN/00/LOTR-EN00S050.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S050.0_portrait.jpg"
      }
     }
    ]
@@ -813,7 +813,7 @@
    "gemp_id": "9_17",
    "set": "9",
    "number": 17,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Knife_of_the_Galadhrim_(9R%2B17)",
+   "wiki": "/Knife_of_the_Galadhrim_(9R%2B17)",
    "collInfo": "9R+17",
    "rarity": "R+",
    "revs": [
@@ -832,11 +832,11 @@
       "lore": "“It was overlaid with a tracery of flowers and leaves wrought of silver and gold....”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S017.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S017.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S017.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F017.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F017.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S017.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S017.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S017.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F017.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F017.0_portrait.jpg"
      }
     }
    ],
@@ -856,7 +856,7 @@
    "gemp_id": "9_18",
    "set": "9",
    "number": 18,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Merry%27s_Dagger_(9R18)",
+   "wiki": "/Merry%27s_Dagger_(9R18)",
    "collInfo": "9R18",
    "rarity": "R",
    "revs": [
@@ -875,11 +875,11 @@
       "lore": "“‘They have already seen service in war.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S018.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S018.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S018.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F018.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F018.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S018.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S018.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S018.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F018.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F018.0_portrait.jpg"
      }
     }
    ],
@@ -899,7 +899,7 @@
    "gemp_id": "9_19",
    "set": "9",
    "number": 19,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Narya,_Ring_of_Fire_(9R19)",
+   "wiki": "/Narya,_Ring_of_Fire_(9R19)",
    "collInfo": "9R19",
    "rarity": "R",
    "revs": [
@@ -919,11 +919,11 @@
       "lore": "“...the Third Ring, Narya the Great, and the stone upon it was red as fire.”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S019.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S019.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S019.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F019.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F019.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S019.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S019.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S019.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F019.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F019.0_portrait.jpg"
      }
     }
    ],
@@ -943,7 +943,7 @@
    "gemp_id": "9_20",
    "set": "9",
    "number": 20,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Nenya,_Ring_of_Adamant_(9R20)",
+   "wiki": "/Nenya,_Ring_of_Adamant_(9R20)",
    "collInfo": "9R20",
    "rarity": "R",
    "revs": [
@@ -963,11 +963,11 @@
       "lore": "“...Nenya, the ring wrought of mithril, that bore a single white stone flickering like a frosty star.”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S020.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S020.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S020.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F020.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F020.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S020.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S020.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S020.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F020.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F020.0_portrait.jpg"
      }
     }
    ],
@@ -987,7 +987,7 @@
    "gemp_id": "9_21",
    "set": "9",
    "number": 21,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Pippin%27s_Dagger_(9R21)",
+   "wiki": "/Pippin%27s_Dagger_(9R21)",
    "collInfo": "9R21",
    "rarity": "R",
    "revs": [
@@ -1006,11 +1006,11 @@
       "lore": "“‘These are the daggers of the Noldorin.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S021.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S021.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S021.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F021.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F021.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S021.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S021.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S021.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F021.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F021.0_portrait.jpg"
      }
     }
    ],
@@ -1030,7 +1030,7 @@
    "gemp_id": "9_22",
    "set": "9",
    "number": 22,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Strands_of_Elven_Hair_(9R22)",
+   "wiki": "/Strands_of_Elven_Hair_(9R22)",
    "collInfo": "9R22",
    "rarity": "R",
    "revs": [
@@ -1047,11 +1047,11 @@
       "gameText": "To play, spot a Dwarf. When you play this possession, add 2 [ELVEN] tokens here. Fellowship: Discard this possession or remove an [ELVEN] token from here to reveal the top card of your draw deck. If it is a [DWARVEN] or [ELVEN] card, you may take it into hand."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S022.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S022.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S022.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F022.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F022.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S022.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S022.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S022.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F022.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F022.0_portrait.jpg"
      }
     }
    ],
@@ -1070,7 +1070,7 @@
    "gemp_id": "9_23",
    "set": "9",
    "number": 23,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Vilya,_Ring_of_Air_(9R23)",
+   "wiki": "/Vilya,_Ring_of_Air_(9R23)",
    "collInfo": "9R23",
    "rarity": "R",
    "revs": [
@@ -1090,11 +1090,11 @@
       "lore": "“Gil-galad before he died gave his ring to Elrond....”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S023.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S023.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S023.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F023.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F023.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S023.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S023.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S023.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F023.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F023.0_portrait.jpg"
      }
     }
    ],
@@ -1114,7 +1114,7 @@
    "gemp_id": "9_24",
    "set": "9",
    "number": 24,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ent_Draught_(9R24)",
+   "wiki": "/Ent_Draught_(9R24)",
    "collInfo": "9R24",
    "rarity": "R",
    "revs": [
@@ -1132,11 +1132,11 @@
       "lore": "“Indeed the hobbits felt that the hair on their heads was actually standing up, waving and curling and growing.”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S024.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S024.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S024.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F024.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F024.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S024.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S024.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S024.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F024.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F024.0_portrait.jpg"
      }
     }
    ],
@@ -1156,7 +1156,7 @@
    "gemp_id": "9_25",
    "set": "9",
    "number": 25,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Huorn_(9R25)",
+   "wiki": "/Huorn_(9R25)",
    "collInfo": "9R25",
    "rarity": "R",
    "revs": [
@@ -1178,11 +1178,11 @@
       "lore": "“‘...the Forest itself was moving behind us.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S025.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S025.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S025.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F025.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F025.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S025.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S025.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S025.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F025.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F025.0_portrait.jpg"
      }
     }
    ],
@@ -1201,7 +1201,7 @@
    "gemp_id": "9_26",
    "set": "9",
    "number": 26,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Radagast,_The_Brown_(9R%2B26)",
+   "wiki": "/Radagast,_The_Brown_(9R%2B26)",
    "collInfo": "9R+26",
    "rarity": "R+",
    "revs": [
@@ -1225,11 +1225,11 @@
       "lore": "“‘...a master of shapes and changes of hue; and he has much lore of herbs and beasts....'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S026.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S026.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S026.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F026.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F026.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S026.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S026.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S026.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F026.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F026.0_portrait.jpg"
      }
     },
     {
@@ -1243,9 +1243,9 @@
       "gameText": "The move limit is +1. When Radagast leaves play, this bonus is immediately lost. Each time the fellowship moves, each opponent may discard 2 cards from hand to draw 2 cards."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S026.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S026.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S026.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S026.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S026.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S026.1_card.jpg"
      }
     }
    ],
@@ -1264,13 +1264,13 @@
    "alts": [
     {
      "id": "LOTR-EN00S051",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Radagast,_The_Brown_(0P51)",
+     "wiki": "/Radagast,_The_Brown_(0P51)",
      "gemp_id": "0_51",
      "subset": "S",
      "collInfo": "0P51",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S051.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S051.0_portrait.jpg"
+      "1x": "/1X/EN/00/LOTR-EN00S051.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S051.0_portrait.jpg"
      }
     }
    ]
@@ -1280,7 +1280,7 @@
    "gemp_id": "9_27",
    "set": "9",
    "number": 27,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sent_Back_(9R27)",
+   "wiki": "/Sent_Back_(9R27)",
    "collInfo": "9R27",
    "rarity": "R",
    "revs": [
@@ -1298,11 +1298,11 @@
       "lore": "“‘The Sun shines through you.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S027.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S027.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S027.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F027.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F027.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S027.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S027.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S027.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F027.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F027.0_portrait.jpg"
      }
     },
     {
@@ -1315,9 +1315,9 @@
       "gameText": "Skirmish: Discard this condition to discard each minion skirmishing your Wizard. Place that Wizard in your dead pile. Fellowship: Play a Wizard (even if another copy of that Wizard is in your dead pile)."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S027.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S027.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S027.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S027.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S027.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S027.1_card.jpg"
      }
     }
    ],
@@ -1337,7 +1337,7 @@
    "gemp_id": "9_28",
    "set": "9",
    "number": 28,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gollum,_Dark_as_Darkness_(9R%2B28)",
+   "wiki": "/Gollum,_Dark_as_Darkness_(9R%2B28)",
    "collInfo": "9R+28",
    "rarity": "R+",
    "revs": [
@@ -1357,11 +1357,11 @@
       "gameText": "Shadow: Exert Gollum twice to exert the Ring-bearer. Shadow: Remove a burden to add (1). Skirmish: Remove a burden to add (2). Regroup: Remove a burden to add (3). Regroup: Exert Gollum twice to wound the Ring-bearer."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S028.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S028.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S028.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F028.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F028.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S028.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S028.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S028.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F028.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F028.0_portrait.jpg"
      }
     }
    ],
@@ -1383,7 +1383,7 @@
    "gemp_id": "9_29",
    "set": "9",
    "number": 29,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Slippery_as_Fishes_(9R%2B29)",
+   "wiki": "/Slippery_as_Fishes_(9R%2B29)",
    "collInfo": "9R+29",
    "rarity": "R+",
    "revs": [
@@ -1401,11 +1401,11 @@
       "lore": "“‘I hoped the river-voyage would beat him, but he is too clever a waterman.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S029.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S029.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S029.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F029.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F029.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S029.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S029.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S029.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F029.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F029.0_portrait.jpg"
      }
     }
    ],
@@ -1425,7 +1425,7 @@
    "gemp_id": "9_30",
    "set": "9",
    "number": 30,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Smeagol,_Bearer_of_Great_Secrets_(9R%2B30)",
+   "wiki": "/Smeagol,_Bearer_of_Great_Secrets_(9R%2B30)",
    "collInfo": "9R+30",
    "rarity": "R+",
    "revs": [
@@ -1447,11 +1447,11 @@
       "lore": "“‘...he used it to find out secrets, and he put his knowledge to crooked and malicious uses.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S030.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S030.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S030.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F030.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F030.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S030.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S030.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S030.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F030.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F030.0_portrait.jpg"
      }
     },
     {
@@ -1465,9 +1465,9 @@
       "resistance": 8
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S030.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S030.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S030.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S030.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S030.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S030.1_card.jpg"
      }
     }
    ],
@@ -1487,7 +1487,7 @@
    "gemp_id": "9_31",
    "set": "9",
    "number": 31,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Boromir,_Bearer_of_Council_(9R%2B31)",
+   "wiki": "/Boromir,_Bearer_of_Council_(9R%2B31)",
    "collInfo": "9R+31",
    "rarity": "R+",
    "revs": [
@@ -1510,11 +1510,11 @@
       "lore": "“‘True-hearted Men, they will not be corrupted. We of Minas Tirith have been staunch....’”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S031.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S031.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S031.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F031.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F031.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S031.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S031.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S031.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F031.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F031.0_portrait.jpg"
      }
     },
     {
@@ -1528,9 +1528,9 @@
       "gameText": "While Boromir is the Ring-bearer, at the start of each skirmish involving him, add 2 burdens or wound him twice. Each time Boromir wins a skirmish, discard each minion he is skirmishing."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S031.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S031.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S031.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S031.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S031.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S031.1_card.jpg"
      }
     }
    ],
@@ -1550,7 +1550,7 @@
    "gemp_id": "9_32",
    "set": "9",
    "number": 32,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Elendil,_The_Tall_(9R%2B32)",
+   "wiki": "/Elendil,_The_Tall_(9R%2B32)",
    "collInfo": "9R+32",
    "rarity": "R+",
    "revs": [
@@ -1573,11 +1573,11 @@
       "lore": "“...and the North-realm they made in Arnor, and the South-realm in Gondor....”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S032.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S032.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S032.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F032.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F032.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S032.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S032.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S032.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F032.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F032.0_portrait.jpg"
      }
     },
     {
@@ -1590,9 +1590,9 @@
       "gameText": "To play, spot 2 [GONDOR] Men. Fellowship: Play an artifact on Elendil to make the move limit +1 for this turn. Regroup: Discard a [GONDOR] artifact borne by a companion to liberate a site."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S032.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S032.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S032.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S032.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S032.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S032.1_card.jpg"
      }
     }
    ],
@@ -1612,7 +1612,7 @@
    "gemp_id": "9_33",
    "set": "9",
    "number": 33,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Isildur,_Bearer_of_Heirlooms_(9R%2B33)",
+   "wiki": "/Isildur,_Bearer_of_Heirlooms_(9R%2B33)",
    "collInfo": "9R+33",
    "rarity": "R+",
    "revs": [
@@ -1635,11 +1635,11 @@
       "lore": "“‘“But for my part I will risk no hurt to this thing: of all the works of Sauron the only fair.”'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S033.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S033.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S033.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F033.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F033.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S033.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S033.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S033.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F033.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F033.0_portrait.jpg"
      }
     },
     {
@@ -1652,9 +1652,9 @@
       "resistance": 7
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S033.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S033.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S033.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S033.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S033.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S033.1_card.jpg"
      }
     }
    ],
@@ -1677,7 +1677,7 @@
    "gemp_id": "9_34",
    "set": "9",
    "number": 34,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Narsil,_Blade_of_the_Faithful_(9R%2B34)",
+   "wiki": "/Narsil,_Blade_of_the_Faithful_(9R%2B34)",
    "collInfo": "9R+34",
    "rarity": "R+",
    "revs": [
@@ -1697,11 +1697,11 @@
       "lore": "“‘...Isildur cut the Ring from his hand....'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S034.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S034.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S034.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F034.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F034.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S034.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S034.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S034.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F034.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F034.0_portrait.jpg"
      }
     }
    ],
@@ -1721,7 +1721,7 @@
    "gemp_id": "9_35",
    "set": "9",
    "number": 35,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sapling_of_the_White_Tree_(9R35)",
+   "wiki": "/Sapling_of_the_White_Tree_(9R35)",
    "collInfo": "9R35",
    "rarity": "R",
    "revs": [
@@ -1739,11 +1739,11 @@
       "lore": "“‘Verily this is a sapling of the line of Nimloth the fair; and that was a seedling of Galathilion, and that a fruit of Telperion of many names, Eldest of Trees.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S035.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S035.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S035.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F035.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F035.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S035.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S035.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S035.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F035.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F035.0_portrait.jpg"
      }
     },
     {
@@ -1757,9 +1757,9 @@
       "gameText": "To play, spot an unbound [GONDOR] Man. Response: If a [GONDOR] Man is about to take a wound, discard this artifact to prevent that wound and heal that Man."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S035.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S035.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S035.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S035.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S035.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S035.1_card.jpg"
      }
     }
    ],
@@ -1782,7 +1782,7 @@
    "gemp_id": "9_36",
    "set": "9",
    "number": 36,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Scroll_of_Isildur_(9R36)",
+   "wiki": "/Scroll_of_Isildur_(9R36)",
    "collInfo": "9R36",
    "rarity": "R",
    "revs": [
@@ -1800,11 +1800,11 @@
       "lore": "“What evil it saith I do not know; but I trace here a copy of it, lest it fade beyond recall.”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S036.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S036.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S036.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F036.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F036.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S036.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S036.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S036.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F036.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F036.0_portrait.jpg"
      }
     }
    ],
@@ -1824,7 +1824,7 @@
    "gemp_id": "9_37",
    "set": "9",
    "number": 37,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Seeing_Stone_of_Minas_Anor_(9R37)",
+   "wiki": "/Seeing_Stone_of_Minas_Anor_(9R37)",
    "collInfo": "9R37",
    "rarity": "R",
    "revs": [
@@ -1842,11 +1842,11 @@
       "lore": "“‘Didst thou think that the eyes of the White Tower were blind?'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S037.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S037.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S037.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F037.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F037.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S037.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S037.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S037.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F037.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F037.0_portrait.jpg"
      }
     }
    ],
@@ -1866,7 +1866,7 @@
    "gemp_id": "9_38",
    "set": "9",
    "number": 38,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Seeing_Stone_of_Orthanc_(9R38)",
+   "wiki": "/Seeing_Stone_of_Orthanc_(9R38)",
    "collInfo": "9R38",
    "rarity": "R",
    "revs": [
@@ -1884,11 +1884,11 @@
       "lore": "“‘I am the lawful master of the Stone, and I had both the right and the strength to use it, or so I judged.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S038.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S038.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S038.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F038.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F038.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S038.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S038.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S038.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F038.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F038.0_portrait.jpg"
      }
     }
    ],
@@ -1908,7 +1908,7 @@
    "gemp_id": "9_39",
    "set": "9",
    "number": 39,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Library_of_Orthanc_(9R%2B39)",
+   "wiki": "/Library_of_Orthanc_(9R%2B39)",
    "collInfo": "9R+39",
    "rarity": "R+",
    "revs": [
@@ -1925,11 +1925,11 @@
       "gameText": "Shadow: Play an [ISENGARD] minion to stack the top card of your draw deck on this card. Skirmish: Remove(1) and discard a Free Peoples card stacked here to make an [ISENGARD] minion strength +1. Regroup: Remove (1) to take an [ISENGARD] card stacked here into hand."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S039.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S039.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S039.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F039.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F039.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S039.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S039.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S039.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F039.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F039.0_portrait.jpg"
      }
     }
    ],
@@ -1948,7 +1948,7 @@
    "gemp_id": "9_40",
    "set": "9",
    "number": 40,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sack_of_the_Shire_(9R40)",
+   "wiki": "/Sack_of_the_Shire_(9R40)",
    "collInfo": "9R40",
    "rarity": "R",
    "revs": [
@@ -1966,11 +1966,11 @@
       "lore": "“‘There's some devilry at work in the Shire....'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S040.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S040.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S040.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F040.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F040.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S040.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S040.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S040.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F040.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F040.0_portrait.jpg"
      }
     }
    ],
@@ -1990,7 +1990,7 @@
    "gemp_id": "9_41",
    "set": "9",
    "number": 41,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Host_of_Moria,_Legion_of_the_Underdeeps_(9R%2B41)",
+   "wiki": "/Host_of_Moria,_Legion_of_the_Underdeeps_(9R%2B41)",
    "collInfo": "9R+41",
    "rarity": "R+",
    "revs": [
@@ -2012,11 +2012,11 @@
       "lore": "“There was a horn-blast and a rush of feet, and orcs one after another leaped into the chamber.”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S041.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S041.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S041.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F041.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F041.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S041.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S041.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S041.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F041.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F041.0_portrait.jpg"
      }
     }
    ],
@@ -2040,7 +2040,7 @@
    "gemp_id": "9_42",
    "set": "9",
    "number": 42,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Asperity_(9R42)",
+   "wiki": "/Ring_of_Asperity_(9R42)",
    "collInfo": "9R42",
    "rarity": "R",
    "revs": [
@@ -2059,11 +2059,11 @@
       "lore": "“‘The Nine, the Seven, and the Three... had each their proper gem.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S042.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S042.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S042.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F042.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F042.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S042.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S042.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S042.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F042.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F042.0_portrait.jpg"
      }
     }
    ],
@@ -2083,7 +2083,7 @@
    "gemp_id": "9_43",
    "set": "9",
    "number": 43,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Ire_(9R%2B43)",
+   "wiki": "/Ring_of_Ire_(9R%2B43)",
    "collInfo": "9R+43",
    "rarity": "R+",
    "revs": [
@@ -2102,11 +2102,11 @@
       "lore": "“‘Nine he gave to Mortal Men, proud and great, and so ensnared them.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S043.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S043.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S043.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F043.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F043.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S043.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S043.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S043.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F043.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F043.0_portrait.jpg"
      }
     }
    ],
@@ -2126,7 +2126,7 @@
    "gemp_id": "9_44",
    "set": "9",
    "number": 44,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Rancor_(9R44)",
+   "wiki": "/Ring_of_Rancor_(9R44)",
    "collInfo": "9R44",
    "rarity": "R",
    "revs": [
@@ -2145,11 +2145,11 @@
       "lore": "“‘So it is now: the Nine he has gathered to himself....'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S044.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S044.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S044.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F044.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F044.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S044.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S044.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S044.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F044.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F044.0_portrait.jpg"
      }
     }
    ],
@@ -2169,7 +2169,7 @@
    "gemp_id": "9_45",
    "set": "9",
    "number": 45,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Horn_of_the_Mark_(9R45)",
+   "wiki": "/Horn_of_the_Mark_(9R45)",
    "collInfo": "9R45",
    "rarity": "R",
    "revs": [
@@ -2187,11 +2187,11 @@
       "lore": "“‘He that blows it at need shall set fear in the hearts of his enemies and joy in the hearts of his friends....'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S045.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S045.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S045.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F045.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F045.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S045.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S045.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S045.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F045.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F045.0_portrait.jpg"
      }
     }
    ],
@@ -2211,7 +2211,7 @@
    "gemp_id": "9_46",
    "set": "9",
    "number": 46,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Red_Arrow_(9R46)",
+   "wiki": "/The_Red_Arrow_(9R46)",
    "collInfo": "9R46",
    "rarity": "R",
    "revs": [
@@ -2229,11 +2229,11 @@
       "lore": "“‘The Red Arrow has not been seen in the Mark in all my years! Has it indeed come to that?'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S046.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S046.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S046.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F046.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F046.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S046.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S046.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S046.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F046.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F046.0_portrait.jpg"
      }
     },
     {
@@ -2247,9 +2247,9 @@
       "gameText": "Fellowship: Discard this and exert a Man to take a Free Peoples Man of a different culture into hand from your draw deck. Regroup: Exert 2 of your Men to discard a Man from your dead pile. Remove this artifact from the game."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S046.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S046.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S046.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S046.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S046.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S046.1_card.jpg"
      }
     }
    ],
@@ -2269,7 +2269,7 @@
    "gemp_id": "9_47",
    "set": "9",
    "number": 47,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ithil_Stone_(9R%2B47)",
+   "wiki": "/Ithil_Stone_(9R%2B47)",
    "collInfo": "9R+47",
    "rarity": "R+",
    "revs": [
@@ -2287,11 +2287,11 @@
       "lore": "“‘...and in it there was a stone like the Moon....'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S047.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S047.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S047.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F047.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F047.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S047.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S047.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S047.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F047.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F047.0_portrait.jpg"
      }
     }
    ],
@@ -2314,7 +2314,7 @@
    "gemp_id": "9_48",
    "set": "9",
    "number": 48,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sauron,_The_Lord_of_the_Rings_(9R%2B48)",
+   "wiki": "/Sauron,_The_Lord_of_the_Rings_(9R%2B48)",
    "collInfo": "9R+48",
    "rarity": "R+",
    "revs": [
@@ -2336,11 +2336,11 @@
       "lore": "“One for the Dark Lord on his dark throne / In the Land of Mordor where the Shadows lie.”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S048.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S048.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S048.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F048.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F048.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S048.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S048.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S048.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F048.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F048.0_portrait.jpg"
      }
     }
    ],
@@ -2360,13 +2360,13 @@
    "alts": [
     {
      "id": "LOTR-EN00S054",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Sauron,_The_Lord_of_the_Rings_(0P54)",
+     "wiki": "/Sauron,_The_Lord_of_the_Rings_(0P54)",
      "gemp_id": "0_54",
      "subset": "S",
      "collInfo": "0P54",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S054.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S054.0_portrait.jpg"
+      "1x": "/1X/EN/00/LOTR-EN00S054.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S054.0_portrait.jpg"
      }
     }
    ]
@@ -2376,7 +2376,7 @@
    "gemp_id": "9_49",
    "set": "9",
    "number": 49,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Bilbo,_Bearer_of_Things_Burgled_(9R%2B49)",
+   "wiki": "/Bilbo,_Bearer_of_Things_Burgled_(9R%2B49)",
    "collInfo": "9R+49",
    "rarity": "R+",
    "revs": [
@@ -2399,11 +2399,11 @@
       "lore": "“‘But what has it got in its pocketses, eh?'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S049.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S049.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S049.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F049.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F049.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S049.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S049.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S049.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F049.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F049.0_portrait.jpg"
      }
     },
     {
@@ -2416,9 +2416,9 @@
       "resistance": 9
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S049.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S049.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S049.1_card.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S049.1_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S049.1_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S049.1_card.jpg"
      }
     }
    ],
@@ -2438,7 +2438,7 @@
    "gemp_id": "9_50",
    "set": "9",
    "number": 50,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Everyone_Knows_(9R50)",
+   "wiki": "/Everyone_Knows_(9R50)",
    "collInfo": "9R50",
    "rarity": "R",
    "revs": [
@@ -2456,11 +2456,11 @@
       "lore": "“‘...I'm the tall one, you're the short one.'”"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S050.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S050.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S050.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F050.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F050.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S050.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S050.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S050.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F050.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F050.0_portrait.jpg"
      }
     }
    ],
@@ -2480,7 +2480,7 @@
    "gemp_id": "9_51",
    "set": "9",
    "number": 51,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Goldberry,_River-daughter_(9R%2B51)",
+   "wiki": "/Goldberry,_River-daughter_(9R%2B51)",
    "collInfo": "9R+51",
    "rarity": "R+",
    "revs": [
@@ -2505,11 +2505,11 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S051.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S051.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S051.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F051.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F051.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S051.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S051.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S051.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F051.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F051.0_portrait.jpg"
      }
     }
    ],
@@ -2529,13 +2529,13 @@
    "alts": [
     {
      "id": "LOTR-EN00S052",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Goldberry,_River-daughter_(0P52)",
+     "wiki": "/Goldberry,_River-daughter_(0P52)",
      "gemp_id": "0_52",
      "subset": "S",
      "collInfo": "0P52",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S052.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S052.0_portrait.jpg"
+      "1x": "/1X/EN/00/LOTR-EN00S052.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S052.0_portrait.jpg"
      }
     }
    ]
@@ -2545,7 +2545,7 @@
    "gemp_id": "9_52",
    "set": "9",
    "number": 52,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Tom_Bombadil,_The_Master_(9R%2B52)",
+   "wiki": "/Tom_Bombadil,_The_Master_(9R%2B52)",
    "collInfo": "9R+52",
    "rarity": "R+",
    "revs": [
@@ -2570,11 +2570,11 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09S052.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/09/LOTR-EN09S052.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/09/LOTR-EN09S052.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F052.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/09/LOTR-EN09F052.0_portrait.jpg"
+      "1x": "/1X/EN/09/LOTR-EN09S052.0_card.jpg",
+      "2x": "/2X/EN/09/LOTR-EN09S052.0_card.jpg",
+      "4x": "/4X/EN/09/LOTR-EN09S052.0_card.jpg",
+      "foil": "/1X/EN/09/LOTR-EN09F052.0_card.jpg",
+      "portrait": "/1X/EN/09/LOTR-EN09F052.0_portrait.jpg"
      }
     }
    ],
@@ -2593,13 +2593,13 @@
    "alts": [
     {
      "id": "LOTR-EN00S053",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Tom_Bombadil,_The_Master_(0P53)",
+     "wiki": "/Tom_Bombadil,_The_Master_(0P53)",
      "gemp_id": "0_53",
      "subset": "S",
      "collInfo": "0P53",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S053.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S053.0_portrait.jpg"
+      "1x": "/1X/EN/00/LOTR-EN00S053.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S053.0_portrait.jpg"
      }
     }
    ]

@@ -6,7 +6,7 @@
    "gemp_id": "17_1",
    "set": "17",
    "number": 1,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Armor_of_Khazad_(17U1)",
+   "wiki": "/Armor_of_Khazad_(17U1)",
    "collInfo": "17U1",
    "rarity": "U",
    "revs": [
@@ -23,10 +23,10 @@
       "gameText": "Bearer must be a Dwarf. Each time bearer is about to take a wound, you may add a threat to prevent that. Regroup: Discard this possession to take up to 2 other [DWARVEN] possessions into hand from your discard pile."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S001.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S001.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S001.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S001.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S001.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S001.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S001.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S001.0_portrait.jpg"
      }
     }
    ]
@@ -36,7 +36,7 @@
    "gemp_id": "17_2",
    "set": "17",
    "number": 2,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Balin_Avenged_(17R2)",
+   "wiki": "/Balin_Avenged_(17R2)",
    "collInfo": "17R2",
    "rarity": "R",
    "revs": [
@@ -53,10 +53,10 @@
       "gameText": "When you play this condition, you may add a [DWARVEN] token here. While you can spot 4 [DWARVEN] tokens and 2 Dwarves, each [ORC] Orc gains this text 'To play, remove an [ORC] card from your discard pile from the game.' Skirmish: Discard this condition to exert a minion for each Dwarf you can spot."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S002.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S002.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S002.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S002.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S002.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S002.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S002.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S002.0_portrait.jpg"
      }
     }
    ]
@@ -66,7 +66,7 @@
    "gemp_id": "17_3",
    "set": "17",
    "number": 3,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Dwarven_Stratagem_(17U3)",
+   "wiki": "/Dwarven_Stratagem_(17U3)",
    "collInfo": "17U3",
    "rarity": "U",
    "revs": [
@@ -84,10 +84,10 @@
       "lore": "Always well armed, a Dwarf has many options in battle."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S003.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S003.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S003.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S003.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S003.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S003.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S003.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S003.0_portrait.jpg"
      }
     }
    ]
@@ -97,7 +97,7 @@
    "gemp_id": "17_4",
    "set": "17",
    "number": 4,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Artifice_(17R4)",
+   "wiki": "/Ring_of_Artifice_(17R4)",
    "collInfo": "17R4",
    "rarity": "R",
    "revs": [
@@ -115,11 +115,11 @@
       "lore": "\"'Beyond the Shadow it waits for you still...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S004.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S004.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S004.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F004.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S004.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S004.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S004.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S004.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F004.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S004.0_portrait.jpg"
      }
     }
    ]
@@ -129,7 +129,7 @@
    "gemp_id": "17_5",
    "set": "17",
    "number": 5,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Axe-work_(17U5)",
+   "wiki": "/Axe-work_(17U5)",
    "collInfo": "17U5",
    "rarity": "U",
    "revs": [
@@ -147,10 +147,10 @@
       "lore": "Brave in battle, Dwarven pride and will cannot be broken."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S005.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S005.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S005.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S005.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S005.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S005.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S005.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S005.0_portrait.jpg"
      }
     }
    ]
@@ -160,7 +160,7 @@
    "gemp_id": "17_6",
    "set": "17",
    "number": 6,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Thorin_III,_Stonehelm_(17R6)",
+   "wiki": "/Thorin_III,_Stonehelm_(17R6)",
    "collInfo": "17R6",
    "rarity": "R",
    "revs": [
@@ -183,10 +183,10 @@
       "lore": "Veteran warrior and keen leader, Stonehelm drove the enemy from Dale."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S006.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S006.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S006.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S006.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S006.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S006.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S006.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S006.0_portrait.jpg"
      }
     }
    ]
@@ -196,7 +196,7 @@
    "gemp_id": "17_7",
    "set": "17",
    "number": 7,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Elven_Guardian_(17S7)",
+   "wiki": "/Elven_Guardian_(17S7)",
    "collInfo": "17S7",
    "rarity": "S",
    "revs": [
@@ -218,10 +218,10 @@
       "lore": "\"We are proud to fight alongside Men, once more\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S007.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S007.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S007.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S007.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S007.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S007.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S007.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S007.0_portrait.jpg"
      }
     },
     {
@@ -234,9 +234,9 @@
       "gameText": "Valiant. Hunter 1. While this companion is skirmishing a wounded minion, he is strength +2. Maneuver: Exert this companion to heal another hunter."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S007.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S007.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S007.1_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S007.1_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S007.1_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S007.1_card.jpg"
      }
     }
    ]
@@ -246,7 +246,7 @@
    "gemp_id": "17_8",
    "set": "17",
    "number": 8,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Hearth_and_Hall_(17U8)",
+   "wiki": "/Hearth_and_Hall_(17U8)",
    "collInfo": "17U8",
    "rarity": "U",
    "revs": [
@@ -264,10 +264,10 @@
       "lore": "\"Until at last our toil be past/ our journey done, our errand sped.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S008.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S008.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S008.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S008.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S008.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S008.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S008.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S008.0_portrait.jpg"
      }
     }
    ]
@@ -277,7 +277,7 @@
    "gemp_id": "17_9",
    "set": "17",
    "number": 9,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Lothlorien_Guides_(17U9)",
+   "wiki": "/Lothlorien_Guides_(17U9)",
    "collInfo": "17U9",
    "rarity": "U",
    "revs": [
@@ -295,10 +295,10 @@
       "lore": "\"The road is very dangerous\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S009.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S009.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S009.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S009.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S009.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S009.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S009.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S009.0_portrait.jpg"
      }
     }
    ]
@@ -308,7 +308,7 @@
    "gemp_id": "17_10",
    "set": "17",
    "number": 10,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Namarie_(17U10)",
+   "wiki": "/Namarie_(17U10)",
    "collInfo": "17U10",
    "rarity": "U",
    "revs": [
@@ -326,10 +326,10 @@
       "lore": "\"We shall not meet again, Elessar.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S010.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S010.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S010.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S010.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S010.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S010.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S010.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S010.0_portrait.jpg"
      }
     },
     {
@@ -343,9 +343,9 @@
       "gameText": "When you play this, add an [ELVEN] token here for each hunter you can spot (limit 3). Maneuver: Discard this condition (or remove a token from here) and discard a card from hand to discard a condition."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S010.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S010.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S010.1_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S010.1_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S010.1_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S010.1_card.jpg"
      }
     }
    ]
@@ -355,7 +355,7 @@
    "gemp_id": "17_11",
    "set": "17",
    "number": 11,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orophin,_Silvan_Elf_(17S11)",
+   "wiki": "/Orophin,_Silvan_Elf_(17S11)",
    "collInfo": "17S11",
    "rarity": "S",
    "revs": [
@@ -378,10 +378,10 @@
       "lore": "Guardian of the Golden Wood."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S011.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S011.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S011.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S011.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S011.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S011.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S011.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S011.0_portrait.jpg"
      }
     }
    ]
@@ -391,7 +391,7 @@
    "gemp_id": "17_12",
    "set": "17",
    "number": 12,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Rumil,_Silvan_Elf_(17S12)",
+   "wiki": "/Rumil,_Silvan_Elf_(17S12)",
    "collInfo": "17S12",
    "rarity": "S",
    "revs": [
@@ -414,10 +414,10 @@
       "lore": "Guardian of Nimrodel."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S012.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S012.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S012.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S012.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S012.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S012.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S012.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S012.0_portrait.jpg"
      }
     }
    ]
@@ -427,7 +427,7 @@
    "gemp_id": "17_13",
    "set": "17",
    "number": 13,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_World_Ahead_(17R13)",
+   "wiki": "/The_World_Ahead_(17R13)",
    "collInfo": "17R13",
    "rarity": "R",
    "revs": [
@@ -444,10 +444,10 @@
       "gameText": "To play, spot an Elf. Each time the fellowship moves to a region one site, add a threat. Each time the fellowship moves to a region two site, heal an Elf. Each time the fellowship moves to a region three site, draw a card."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S013.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S013.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S013.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S013.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S013.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S013.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S013.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S013.0_portrait.jpg"
      }
     }
    ]
@@ -457,7 +457,7 @@
    "gemp_id": "17_14",
    "set": "17",
    "number": 14,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Weapons_of_Lothlorien_(17U14)",
+   "wiki": "/Weapons_of_Lothlorien_(17U14)",
    "collInfo": "17U14",
    "rarity": "U",
    "revs": [
@@ -475,10 +475,10 @@
       "lore": "\"Leithio i philinn!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S014.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S014.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S014.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S014.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S014.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S014.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S014.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S014.0_portrait.jpg"
      }
     }
    ]
@@ -488,7 +488,7 @@
    "gemp_id": "17_15",
    "set": "17",
    "number": 15,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/A_New_Light_(17U15)",
+   "wiki": "/A_New_Light_(17U15)",
    "collInfo": "17U15",
    "rarity": "U",
    "revs": [
@@ -506,10 +506,10 @@
       "lore": "\"'I once knew every spell in all the tongues of Men or Elves or Orcs...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S015.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S015.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S015.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S015.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S015.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S015.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S015.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S015.0_portrait.jpg"
      }
     },
     {
@@ -521,7 +521,7 @@
       "gameText": "Spell. Spot a [GANDALF] Wizard to search a Shadow player's discard pile and choose a minion, then return that minion to its owner's hand. If you do, you may reveal that Shadow player's hand and discard a minion found there."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S015.1_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S015.1_card.jpg"
      }
     },
     {
@@ -534,9 +534,9 @@
       "gameText": "Spell. Spot a [gandalf] Wizard to search a Shadow player's discard pile and choose 2 minions, then return those minions to their owner's hand. If you do, reveal that hand and discard a revealed minion."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S015.2_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S015.2_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S015.2_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S015.2_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S015.2_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S015.2_card.jpg"
      }
     }
    ]
@@ -546,7 +546,7 @@
    "gemp_id": "17_16",
    "set": "17",
    "number": 16,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Barliman_Butterbur,_Red-Faced_Landlord_(17U16)",
+   "wiki": "/Barliman_Butterbur,_Red-Faced_Landlord_(17U16)",
    "collInfo": "17U16",
    "rarity": "U",
    "revs": [
@@ -569,10 +569,10 @@
       "lore": "\"'Barliman Butterbur at your service!'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S016.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S016.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S016.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S016.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S016.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S016.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S016.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S016.0_portrait.jpg"
      }
     }
    ]
@@ -582,7 +582,7 @@
    "gemp_id": "17_17",
    "set": "17",
    "number": 17,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Returned_(17R17)",
+   "wiki": "/Gandalf,_Returned_(17R17)",
    "collInfo": "17R17",
    "rarity": "R",
    "revs": [
@@ -604,10 +604,10 @@
       "gameText": "When you play Gandalf (except in your starting fellowship), you may play a [GANDALF] possession on him from your draw deck or discard pile. Each time Gandalf wins a skirmish, you may reinforce a Free Peoples token."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S017.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S017.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S017.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S017.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S017.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S017.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S017.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S017.0_portrait.jpg"
      }
     }
    ]
@@ -617,7 +617,7 @@
    "gemp_id": "17_18",
    "set": "17",
    "number": 18,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Glamdring,_Orc_Beater_(17R18)",
+   "wiki": "/Glamdring,_Orc_Beater_(17R18)",
    "collInfo": "17R18",
    "rarity": "R",
    "revs": [
@@ -637,11 +637,11 @@
       "lore": "\"...in his other hand Glamdring gleamed, cold and white.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S018.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S018.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S018.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F018.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S018.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S018.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S018.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S018.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F018.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S018.0_portrait.jpg"
      }
     }
    ]
@@ -651,7 +651,7 @@
    "gemp_id": "17_19",
    "set": "17",
    "number": 19,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Guidance_of_the_Istari_(17U19)",
+   "wiki": "/Guidance_of_the_Istari_(17U19)",
    "collInfo": "17U19",
    "rarity": "U",
    "revs": [
@@ -669,10 +669,10 @@
       "lore": "\"Hold them back. Do not give in to fear! Stand your posts! Fight!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S019.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S019.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S019.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S019.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S019.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S019.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S019.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S019.0_portrait.jpg"
      }
     }
    ]
@@ -682,7 +682,7 @@
    "gemp_id": "17_20",
    "set": "17",
    "number": 20,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gwaihir,_The_Windlord_(17R20)",
+   "wiki": "/Gwaihir,_The_Windlord_(17R20)",
    "collInfo": "17R20",
    "rarity": "R",
    "revs": [
@@ -702,11 +702,11 @@
       "lore": "\"'...swiftest of the Great Eagles...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S020.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S020.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S020.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F020.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S020.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S020.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S020.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S020.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F020.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S020.0_portrait.jpg"
      }
     }
    ],
@@ -716,13 +716,13 @@
    "alts": [
     {
      "id": "LOTR-EN17O002",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Gwaihir,_The_Windlord_(17O2)",
+     "wiki": "/Gwaihir,_The_Windlord_(17O2)",
      "gemp_id": "17_150",
      "subset": "O",
      "collInfo": "17O2",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O020.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G020.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O020.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G020.0_card.jpg"
      }
     }
    ]
@@ -732,7 +732,7 @@
    "gemp_id": "17_21",
    "set": "17",
    "number": 21,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Long-stemmed_Pipe_(17U21)",
+   "wiki": "/Long-stemmed_Pipe_(17U21)",
    "collInfo": "17U21",
    "rarity": "U",
    "revs": [
@@ -750,10 +750,10 @@
       "lore": "The smoke from his pipe drifted up, obscuring his face."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S021.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S021.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S021.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S021.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S021.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S021.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S021.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S021.0_portrait.jpg"
      }
     }
    ]
@@ -763,7 +763,7 @@
    "gemp_id": "17_22",
    "set": "17",
    "number": 22,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Meneldor,_Misty_Mountain_Eagle_(17U22)",
+   "wiki": "/Meneldor,_Misty_Mountain_Eagle_(17U22)",
    "collInfo": "17U22",
    "rarity": "U",
    "revs": [
@@ -781,10 +781,10 @@
       "lore": "To many he was known as the swift."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S022.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S022.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S022.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S022.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S022.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S022.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S022.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S022.0_portrait.jpg"
      }
     }
    ]
@@ -794,7 +794,7 @@
    "gemp_id": "17_23",
    "set": "17",
    "number": 23,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Scintillating_Bird_(17R23)",
+   "wiki": "/Scintillating_Bird_(17R23)",
    "collInfo": "17R23",
    "rarity": "R",
    "revs": [
@@ -811,10 +811,10 @@
       "gameText": "Spell. Fellowship: Exert your Wizard and choose an opponent to name either Free Peoples or Shadow. Reveal the top three cards of your deck. If you revealed at least two of the chosen card type, take those cards into hand, otherwise, discard those cards."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S023.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S023.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S023.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S023.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S023.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S023.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S023.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S023.0_portrait.jpg"
      }
     }
    ]
@@ -824,7 +824,7 @@
    "gemp_id": "17_24",
    "set": "17",
    "number": 24,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Shadowfax,_Greatest_of_the_Mearas_(17R24)",
+   "wiki": "/Shadowfax,_Greatest_of_the_Mearas_(17R24)",
    "collInfo": "17R24",
    "rarity": "R",
    "revs": [
@@ -846,11 +846,11 @@
       "lore": "\"There are no horses like those that are bred in that great vale between the Misty Mountains and the White.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S024.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S024.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S024.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F024.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S024.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S024.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S024.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S024.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F024.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S024.0_portrait.jpg"
      }
     },
     {
@@ -862,9 +862,9 @@
       "gameText": "Bearer must be a [GANDALF] Wizard. When you play this, discard all other possessions and weapons on bearer. Bearer may not bear a hand weapon. Each time the fellowship moves, you may exert bearer and add a threat to remove a burden."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S024.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S024.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S024.1_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S024.1_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S024.1_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S024.1_card.jpg"
      }
     },
     {
@@ -877,9 +877,9 @@
       "gameText": "Bearer must be a [gandalf] Wizard. Discard all other possessions and weapons on bearer. Each time the fellowship moves, you may exert bearer and add a threat to remove a burden."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S024.2_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S024.2_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S024.2_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S024.2_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S024.2_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S024.2_card.jpg"
      }
     }
    ],
@@ -889,13 +889,13 @@
    "alts": [
     {
      "id": "LOTR-EN17O001",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Shadowfax,_Greatest_of_the_Mearas_(17O1)",
+     "wiki": "/Shadowfax,_Greatest_of_the_Mearas_(17O1)",
      "gemp_id": "17_149",
      "subset": "O",
      "collInfo": "17O1",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O024.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G024.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O024.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G024.0_card.jpg"
      }
     }
    ]
@@ -905,7 +905,7 @@
    "gemp_id": "17_25",
    "set": "17",
    "number": 25,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Sap_is_in_the_Bough_(17U25)",
+   "wiki": "/The_Sap_is_in_the_Bough_(17U25)",
    "collInfo": "17U25",
    "rarity": "U",
    "revs": [
@@ -923,10 +923,10 @@
       "lore": "\"'Together we will take the road that leads into the west/ and far away, we'll find a land where both our hearts may rest.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S025.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S025.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S025.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S025.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S025.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S025.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S025.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S025.0_portrait.jpg"
      }
     }
    ]
@@ -936,7 +936,7 @@
    "gemp_id": "17_26",
    "set": "17",
    "number": 26,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Woodland_Onod_(17U26)",
+   "wiki": "/Woodland_Onod_(17U26)",
    "collInfo": "17U26",
    "rarity": "U",
    "revs": [
@@ -958,10 +958,10 @@
       "lore": "\"'Ents are earthborn, old as mountains...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S026.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S026.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S026.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S026.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S026.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S026.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S026.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S026.0_portrait.jpg"
      }
     }
    ]
@@ -971,7 +971,7 @@
    "gemp_id": "17_27",
    "set": "17",
    "number": 27,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Anduril,_Sword_That_Was_Broken_(17R27)",
+   "wiki": "/Anduril,_Sword_That_Was_Broken_(17R27)",
    "collInfo": "17R27",
    "rarity": "R",
    "revs": [
@@ -992,11 +992,11 @@
       "lore": "\"It has been Remade.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S027.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S027.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S027.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F027.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S027.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S027.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S027.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S027.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F027.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S027.0_portrait.jpg"
      }
     }
    ]
@@ -1006,7 +1006,7 @@
    "gemp_id": "17_28",
    "set": "17",
    "number": 28,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Faramir,_Bearer_of_Quality_(17R28)",
+   "wiki": "/Faramir,_Bearer_of_Quality_(17R28)",
    "collInfo": "17R28",
    "rarity": "R",
    "revs": [
@@ -1028,11 +1028,11 @@
       "gameText": "While Faramir is the Ring-bearer, at the start of each skirmish involving him, add 2 burdens or 2 threats. Skirmish: While Faramir is the Ring-bearer, you may wound Faramir to make a minion skirmishing a [GONDOR] Man roaming until the end of turn."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S028.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S028.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S028.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F028.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S028.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S028.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S028.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S028.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F028.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S028.0_portrait.jpg"
      }
     }
    ]
@@ -1042,7 +1042,7 @@
    "gemp_id": "17_29",
    "set": "17",
    "number": 29,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Faramir%27s_Bow,_Ithilien_Longbow_(17R29)",
+   "wiki": "/Faramir%27s_Bow,_Ithilien_Longbow_(17R29)",
    "collInfo": "17R29",
    "rarity": "R",
    "revs": [
@@ -1061,10 +1061,10 @@
       "lore": "\"...great bows. Almost their own height...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S029.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S029.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S029.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S029.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S029.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S029.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S029.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S029.0_portrait.jpg"
      }
     }
    ]
@@ -1074,7 +1074,7 @@
    "gemp_id": "17_30",
    "set": "17",
    "number": 30,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Madril,_Loyal_Lieutenant_(17S30)",
+   "wiki": "/Madril,_Loyal_Lieutenant_(17S30)",
    "collInfo": "17S30",
    "rarity": "S",
    "revs": [
@@ -1096,10 +1096,10 @@
       "gameText": "Ranger. Hunter 1. While you can spot a roaming minion, your [GONDOR] conditions cannot be discarded from play by Shadow cards. Maneuver: Exert 2 rangers to make a minion site number +2 until the regroup phase."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S030.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S030.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S030.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S030.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S030.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S030.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S030.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S030.0_portrait.jpg"
      }
     }
    ]
@@ -1109,7 +1109,7 @@
    "gemp_id": "17_31",
    "set": "17",
    "number": 31,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Narsil,_Forged_by_Telchar_(17R31)",
+   "wiki": "/Narsil,_Forged_by_Telchar_(17R31)",
    "collInfo": "17R31",
    "rarity": "R",
    "revs": [
@@ -1129,11 +1129,11 @@
       "lore": "\"...and the sword of Elendil filled Orcs and Men with fear....\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S031.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S031.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S031.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F031.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S031.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S031.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S031.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S031.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F031.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S031.0_portrait.jpg"
      }
     }
    ]
@@ -1143,7 +1143,7 @@
    "gemp_id": "17_32",
    "set": "17",
    "number": 32,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Nimble_Attack_(17U32)",
+   "wiki": "/Nimble_Attack_(17U32)",
    "collInfo": "17U32",
    "rarity": "U",
    "revs": [
@@ -1161,10 +1161,10 @@
       "lore": "\"'We shall be pursued as soon as news of our deed reaches the Enemy...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S032.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S032.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S032.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S032.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S032.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S032.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S032.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S032.0_portrait.jpg"
      }
     }
    ]
@@ -1174,7 +1174,7 @@
    "gemp_id": "17_33",
    "set": "17",
    "number": 33,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ranger_of_the_White_Tree_(17S33)",
+   "wiki": "/Ranger_of_the_White_Tree_(17S33)",
    "collInfo": "17S33",
    "rarity": "S",
    "revs": [
@@ -1195,10 +1195,10 @@
       "gameText": "Ranger. Hunter 1. When this is in your starting fellowship and you can spot an unbound [GONDOR] companion with cost 3 or more, his twilight cost is -2. Maneuver: Exert this companion and spot a roaming minion to make him defender +1 until the start of the regroup phase."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S033.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S033.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S033.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S033.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S033.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S033.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S033.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S033.0_portrait.jpg"
      }
     }
    ]
@@ -1208,7 +1208,7 @@
    "gemp_id": "17_34",
    "set": "17",
    "number": 34,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Spirit_of_the_White_Tree_(17U34)",
+   "wiki": "/Spirit_of_the_White_Tree_(17U34)",
    "collInfo": "17U34",
    "rarity": "U",
    "revs": [
@@ -1225,10 +1225,10 @@
       "lore": "A blossom of hope."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S034.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S034.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S034.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S034.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S034.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S034.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S034.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S034.0_portrait.jpg"
      }
     }
    ]
@@ -1238,7 +1238,7 @@
    "gemp_id": "17_35",
    "set": "17",
    "number": 35,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Soldier%27s_Cache_(18U58)",
+   "wiki": "/Soldier%27s_Cache_(18U58)",
    "collInfo": "18U58",
    "rarity": "U",
    "revs": [
@@ -1256,10 +1256,10 @@
       "gameText": "Fortification. At the start of your maneuver phase, you may spot 3 rangers or exert a [GONDOR] Man to transfer this condition to a minion. Wound that minion. Regroup: Exert a ranger to reinforce a [GONDOR] token."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/18/LOTR-EN18S058.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/18/LOTR-EN18S058.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/18/LOTR-EN18S058.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/18/LOTR-EN18S058.0_portrait.jpg"
+      "1x": "/1X/EN/18/LOTR-EN18S058.0_card.jpg",
+      "2x": "/2X/EN/18/LOTR-EN18S058.0_card.jpg",
+      "4x": "/4X/EN/18/LOTR-EN18S058.0_card.jpg",
+      "portrait": "/1X/EN/18/LOTR-EN18S058.0_portrait.jpg"
      }
     }
    ],
@@ -1272,7 +1272,7 @@
    "gemp_id": "17_36",
    "set": "17",
    "number": 36,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Throne_of_Minas_Tirith_(17R36)",
+   "wiki": "/Throne_of_Minas_Tirith_(17R36)",
    "collInfo": "17R36",
    "rarity": "R",
    "revs": [
@@ -1289,11 +1289,11 @@
       "gameText": "To play, spot Denethor (or 2 [GONDOR] companions). Each time a minion is killed or discarded from play during a skirmish, you may reinforce a [GONDOR] token. Skirmish: Remove 3 [GONDOR] tokens to discard a possession."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S036.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S036.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S036.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F036.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S036.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S036.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S036.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S036.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F036.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S036.0_portrait.jpg"
      }
     }
    ],
@@ -1303,13 +1303,13 @@
    "alts": [
     {
      "id": "LOTR-EN17O003",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Throne_of_Minas_Tirith_(17O3)",
+     "wiki": "/Throne_of_Minas_Tirith_(17O3)",
      "gemp_id": "17_151",
      "subset": "O",
      "collInfo": "17O3",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O036.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G036.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O036.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G036.0_card.jpg"
      }
     }
    ]
@@ -1319,7 +1319,7 @@
    "gemp_id": "17_37",
    "set": "17",
    "number": 37,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Saruman,_Instigator_of_Insurrection_(17R37)",
+   "wiki": "/Saruman,_Instigator_of_Insurrection_(17R37)",
    "collInfo": "17R37",
    "rarity": "R",
    "revs": [
@@ -1340,10 +1340,10 @@
       "gameText": "Saruman cannot be assigned to a skirmish. While you can spot 6 companions, each minion gains hunter 2. Response: If a hunter minion is about to take a wound, exert Saruman to prevent that."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S037.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S037.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S037.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S037.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S037.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S037.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S037.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S037.0_portrait.jpg"
      }
     }
    ]
@@ -1353,7 +1353,7 @@
    "gemp_id": "17_38",
    "set": "17",
    "number": 38,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Saruman,_Servant_of_Sauron_(17R38)",
+   "wiki": "/Saruman,_Servant_of_Sauron_(17R38)",
    "collInfo": "17R38",
    "rarity": "R",
    "revs": [
@@ -1372,10 +1372,10 @@
       "lore": "\"'I gave you the chance of aiding me willingly, but you have elected the way of pain.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S038.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S038.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S038.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S038.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S038.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S038.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S038.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S038.0_portrait.jpg"
      }
     }
    ],
@@ -1388,7 +1388,7 @@
    "gemp_id": "17_39",
    "set": "17",
    "number": 39,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Throne_of_Isengard_(17R39)",
+   "wiki": "/Throne_of_Isengard_(17R39)",
    "collInfo": "17R39",
    "rarity": "R",
    "revs": [
@@ -1406,11 +1406,11 @@
       "lore": "From the heights of Orthanc, Saruman spied on Middle-earth and plotted his rise to power."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S039.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S039.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S039.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F039.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S039.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S039.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S039.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S039.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F039.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S039.0_portrait.jpg"
      }
     }
    ]
@@ -1420,7 +1420,7 @@
    "gemp_id": "17_40",
    "set": "17",
    "number": 40,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Beast_of_War_(17U40)",
+   "wiki": "/Beast_of_War_(17U40)",
    "collInfo": "17U40",
    "rarity": "U",
    "revs": [
@@ -1439,10 +1439,10 @@
       "lore": "\"...mûmakil were bellowing as they were goaded to war.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S040.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S040.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S040.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S040.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S040.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S040.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S040.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S040.0_portrait.jpg"
      }
     }
    ]
@@ -1452,7 +1452,7 @@
    "gemp_id": "17_41",
    "set": "17",
    "number": 41,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ceremonial_Armor_(17R41)",
+   "wiki": "/Ceremonial_Armor_(17R41)",
    "collInfo": "17R41",
    "rarity": "R",
    "revs": [
@@ -1470,10 +1470,10 @@
       "lore": "Scarlet cloaks and bronze armor adorned the marching forces"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S041.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S041.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S041.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S041.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S041.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S041.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S041.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S041.0_portrait.jpg"
      }
     }
    ]
@@ -1483,7 +1483,7 @@
    "gemp_id": "17_42",
    "set": "17",
    "number": 42,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Easterling_Dispatcher_(17U42)",
+   "wiki": "/Easterling_Dispatcher_(17U42)",
    "collInfo": "17U42",
    "rarity": "U",
    "revs": [
@@ -1504,10 +1504,10 @@
       "lore": "The men of Rhûn's preparation for battle was second to none."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S042.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S042.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S042.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S042.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S042.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S042.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S042.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S042.0_portrait.jpg"
      }
     }
    ]
@@ -1517,7 +1517,7 @@
    "gemp_id": "17_43",
    "set": "17",
    "number": 43,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Easterling_Sneak_(17R43)",
+   "wiki": "/Easterling_Sneak_(17R43)",
    "collInfo": "17R43",
    "rarity": "R",
    "revs": [
@@ -1538,10 +1538,10 @@
       "lore": "\"The dark is gathering all armies to him.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S043.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S043.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S043.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S043.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S043.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S043.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S043.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S043.0_portrait.jpg"
      }
     }
    ]
@@ -1551,7 +1551,7 @@
    "gemp_id": "17_44",
    "set": "17",
    "number": 44,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Grima%27s_Dagger_(17R44)",
+   "wiki": "/Grima%27s_Dagger_(17R44)",
    "collInfo": "17R44",
    "rarity": "R",
    "revs": [
@@ -1570,10 +1570,10 @@
       "lore": "The blade of a pathetic creature."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S044.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S044.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S044.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S044.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S044.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S044.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S044.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S044.0_portrait.jpg"
      }
     }
    ]
@@ -1583,7 +1583,7 @@
    "gemp_id": "17_45",
    "set": "17",
    "number": 45,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/In_the_Wild_Men%27s_Wake_(17R45)",
+   "wiki": "/In_the_Wild_Men%27s_Wake_(17R45)",
    "collInfo": "17R45",
    "rarity": "R",
    "revs": [
@@ -1601,10 +1601,10 @@
       "lore": "\"Too long have these peasants stood against you.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S045.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S045.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S045.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S045.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S045.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S045.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S045.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S045.0_portrait.jpg"
      }
     }
    ]
@@ -1614,7 +1614,7 @@
    "gemp_id": "17_46",
    "set": "17",
    "number": 46,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Pandemonium_(17C46)",
+   "wiki": "/Pandemonium_(17C46)",
    "collInfo": "17C46",
    "rarity": "C",
    "revs": [
@@ -1632,10 +1632,10 @@
       "lore": "Few could escape the oncoming pillage of the Dunlending's savage stampede."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S046.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S046.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S046.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S046.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S046.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S046.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S046.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S046.0_portrait.jpg"
      }
     }
    ]
@@ -1645,7 +1645,7 @@
    "gemp_id": "17_47",
    "set": "17",
    "number": 47,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Primitive_Brand_(17C47)",
+   "wiki": "/Primitive_Brand_(17C47)",
    "collInfo": "17C47",
    "rarity": "C",
    "revs": [
@@ -1664,10 +1664,10 @@
       "lore": "The men of Dunland took even the most basic of tools to be weapons against Rohan."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S047.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S047.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S047.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S047.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S047.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S047.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S047.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S047.0_portrait.jpg"
      }
     }
    ],
@@ -1677,13 +1677,13 @@
    "alts": [
     {
      "id": "LOTR-EN00S128",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Primitive_Brand_(0P128)",
+     "wiki": "/Primitive_Brand_(0P128)",
      "gemp_id": "0_128",
      "subset": "F",
      "collInfo": "0P128",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S128.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00F128.0_card.jpg"
+      "1x": "/1X/EN/00/LOTR-EN00S128.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F128.0_card.jpg"
      }
     }
    ]
@@ -1693,7 +1693,7 @@
    "gemp_id": "17_48",
    "set": "17",
    "number": 48,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Saruman,_Coldly_Still_(17S48)",
+   "wiki": "/Saruman,_Coldly_Still_(17S48)",
    "collInfo": "17S48",
    "rarity": "S",
    "revs": [
@@ -1715,10 +1715,10 @@
       "lore": "\"Take back what they stole from you!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S048.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S048.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S048.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S048.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S048.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S048.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S048.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S048.0_portrait.jpg"
      }
     }
    ]
@@ -1728,7 +1728,7 @@
    "gemp_id": "17_49",
    "set": "17",
    "number": 49,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Stampeding_Chief_(17R49)",
+   "wiki": "/Stampeding_Chief_(17R49)",
    "collInfo": "17R49",
    "rarity": "R",
    "revs": [
@@ -1749,11 +1749,11 @@
       "lore": "But no more would Rohan stand against his kind."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S049.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S049.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S049.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F049.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S049.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S049.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S049.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S049.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F049.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S049.0_portrait.jpg"
      }
     }
    ]
@@ -1763,7 +1763,7 @@
    "gemp_id": "17_50",
    "set": "17",
    "number": 50,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Stampeding_Hillsman_(17C50)",
+   "wiki": "/Stampeding_Hillsman_(17C50)",
    "collInfo": "17C50",
    "rarity": "C",
    "revs": [
@@ -1784,10 +1784,10 @@
       "lore": "\"Argh!!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S050.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S050.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S050.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S050.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S050.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S050.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S050.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S050.0_portrait.jpg"
      }
     }
    ]
@@ -1797,7 +1797,7 @@
    "gemp_id": "17_51",
    "set": "17",
    "number": 51,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Stampeding_Madman_(17C51)",
+   "wiki": "/Stampeding_Madman_(17C51)",
    "collInfo": "17C51",
    "rarity": "C",
    "revs": [
@@ -1818,10 +1818,10 @@
       "lore": "\"'\"Death to the robbers of the North!\"'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S051.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S051.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S051.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S051.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S051.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S051.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S051.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S051.0_portrait.jpg"
      }
     }
    ]
@@ -1831,7 +1831,7 @@
    "gemp_id": "17_52",
    "set": "17",
    "number": 52,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Stampeding_Ransacker_(17R52)",
+   "wiki": "/Stampeding_Ransacker_(17R52)",
    "collInfo": "17R52",
    "rarity": "R",
    "revs": [
@@ -1852,10 +1852,10 @@
       "lore": "\"'\"Death to the Forgoil!\"'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S052.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S052.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S052.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S052.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S052.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S052.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S052.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S052.0_portrait.jpg"
      }
     }
    ]
@@ -1865,7 +1865,7 @@
    "gemp_id": "17_53",
    "set": "17",
    "number": 53,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Stampeding_Savage_(17C53)",
+   "wiki": "/Stampeding_Savage_(17C53)",
    "collInfo": "17C53",
    "rarity": "C",
    "revs": [
@@ -1886,10 +1886,10 @@
       "lore": "\"We will fight for you!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S053.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S053.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S053.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S053.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S053.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S053.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S053.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S053.0_portrait.jpg"
      }
     }
    ]
@@ -1899,7 +1899,7 @@
    "gemp_id": "17_54",
    "set": "17",
    "number": 54,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Stampeding_Shepherd_(17C54)",
+   "wiki": "/Stampeding_Shepherd_(17C54)",
    "collInfo": "17C54",
    "rarity": "C",
    "revs": [
@@ -1920,10 +1920,10 @@
       "lore": "\"We will die... for Saruman!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S054.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S054.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S054.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S054.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S054.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S054.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S054.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S054.0_portrait.jpg"
      }
     }
    ]
@@ -1933,7 +1933,7 @@
    "gemp_id": "17_55",
    "set": "17",
    "number": 55,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sunland_Guard_(17C55)",
+   "wiki": "/Sunland_Guard_(17C55)",
    "collInfo": "17C55",
    "rarity": "C",
    "revs": [
@@ -1954,10 +1954,10 @@
       "lore": "They prepare for the last war."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S055.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S055.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S055.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S055.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S055.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S055.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S055.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S055.0_portrait.jpg"
      }
     }
    ]
@@ -1967,7 +1967,7 @@
    "gemp_id": "17_56",
    "set": "17",
    "number": 56,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sunland_Scout_(17R56)",
+   "wiki": "/Sunland_Scout_(17R56)",
    "collInfo": "17R56",
    "rarity": "R",
    "revs": [
@@ -1988,10 +1988,10 @@
       "lore": "The Southrons did not march into war blindly."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S056.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S056.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S056.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S056.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S056.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S056.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S056.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S056.0_portrait.jpg"
      }
     }
    ]
@@ -2001,7 +2001,7 @@
    "gemp_id": "17_57",
    "set": "17",
    "number": 57,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sunland_Skirmisher_(17C57)",
+   "wiki": "/Sunland_Skirmisher_(17C57)",
    "collInfo": "17C57",
    "rarity": "C",
    "revs": [
@@ -2022,10 +2022,10 @@
       "lore": "Vile servants of Sauron marched to their master."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S057.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S057.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S057.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S057.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S057.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S057.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S057.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S057.0_portrait.jpg"
      }
     }
    ]
@@ -2035,7 +2035,7 @@
    "gemp_id": "17_58",
    "set": "17",
    "number": 58,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sunland_Sneak_(17R58)",
+   "wiki": "/Sunland_Sneak_(17R58)",
    "collInfo": "17R58",
    "rarity": "R",
    "revs": [
@@ -2056,10 +2056,10 @@
       "lore": "Southron men were always ready for war."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S058.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S058.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S058.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S058.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S058.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S058.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S058.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S058.0_portrait.jpg"
      }
     }
    ]
@@ -2069,7 +2069,7 @@
    "gemp_id": "17_59",
    "set": "17",
    "number": 59,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sunland_Trooper_(17C59)",
+   "wiki": "/Sunland_Trooper_(17C59)",
    "collInfo": "17C59",
    "rarity": "C",
    "revs": [
@@ -2090,10 +2090,10 @@
       "lore": "\"...legions of Haradrim from the South...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S059.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S059.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S059.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S059.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S059.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S059.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S059.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S059.0_portrait.jpg"
      }
     }
    ]
@@ -2103,7 +2103,7 @@
    "gemp_id": "17_60",
    "set": "17",
    "number": 60,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sunland_Warrior_(17C60)",
+   "wiki": "/Sunland_Warrior_(17C60)",
    "collInfo": "17C60",
    "rarity": "C",
    "revs": [
@@ -2124,10 +2124,10 @@
       "lore": "They were wicked men."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S060.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S060.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S060.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S060.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S060.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S060.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S060.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S060.0_portrait.jpg"
      }
     }
    ]
@@ -2137,7 +2137,7 @@
    "gemp_id": "17_61",
    "set": "17",
    "number": 61,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sunland_Weaponmaster_(17R61)",
+   "wiki": "/Sunland_Weaponmaster_(17R61)",
    "collInfo": "17R61",
    "rarity": "R",
    "revs": [
@@ -2158,10 +2158,10 @@
       "lore": "\"War will make corpses of us all.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S061.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S061.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S061.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S061.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S061.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S061.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S061.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S061.0_portrait.jpg"
      }
     }
    ]
@@ -2171,7 +2171,7 @@
    "gemp_id": "17_62",
    "set": "17",
    "number": 62,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Vengeful_Savage_(17C62)",
+   "wiki": "/Vengeful_Savage_(17C62)",
    "collInfo": "17C62",
    "rarity": "C",
    "revs": [
@@ -2192,10 +2192,10 @@
       "lore": "\"'\"We will take their king.\"'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S062.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S062.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S062.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S062.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S062.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S062.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S062.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S062.0_portrait.jpg"
      }
     }
    ]
@@ -2205,7 +2205,7 @@
    "gemp_id": "17_63",
    "set": "17",
    "number": 63,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Vengeful_Wild_Man_(17C63)",
+   "wiki": "/Vengeful_Wild_Man_(17C63)",
    "collInfo": "17C63",
    "rarity": "C",
    "revs": [
@@ -2226,10 +2226,10 @@
       "lore": "The pawns of Saruman are relentless in their tasks."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S063.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S063.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S063.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S063.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S063.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S063.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S063.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S063.0_portrait.jpg"
      }
     }
    ]
@@ -2239,7 +2239,7 @@
    "gemp_id": "17_64",
    "set": "17",
    "number": 64,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Vengeful_Pillager_(17C64)",
+   "wiki": "/Vengeful_Pillager_(17C64)",
    "collInfo": "17C64",
    "rarity": "C",
    "revs": [
@@ -2260,10 +2260,10 @@
       "lore": "\"Murderers!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S064.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S064.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S064.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S064.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S064.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S064.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S064.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S064.0_portrait.jpg"
      }
     }
    ]
@@ -2273,7 +2273,7 @@
    "gemp_id": "17_65",
    "set": "17",
    "number": 65,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Vengeful_Primitive_(17R65)",
+   "wiki": "/Vengeful_Primitive_(17R65)",
    "collInfo": "17R65",
    "rarity": "R",
    "revs": [
@@ -2294,10 +2294,10 @@
       "lore": "Incited by Saruman, they created pandemonium in the land of Rohan."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S065.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S065.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S065.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S065.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S065.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S065.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S065.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S065.0_portrait.jpg"
      }
     }
    ]
@@ -2307,7 +2307,7 @@
    "gemp_id": "17_66",
    "set": "17",
    "number": 66,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Wildman%27s_Oath_(17C66)",
+   "wiki": "/Wildman%27s_Oath_(17C66)",
    "collInfo": "17C66",
    "rarity": "C",
    "revs": [
@@ -2325,10 +2325,10 @@
       "lore": "\"Take back the lands they stole from you!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S066.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S066.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S066.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S066.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S066.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S066.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S066.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S066.0_portrait.jpg"
      }
     }
    ]
@@ -2338,7 +2338,7 @@
    "gemp_id": "17_67",
    "set": "17",
    "number": 67,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/A_Defiled_Charge_(17R67)",
+   "wiki": "/A_Defiled_Charge_(17R67)",
    "collInfo": "17R67",
    "rarity": "R",
    "revs": [
@@ -2356,10 +2356,10 @@
       "lore": "\"The wolf snarled and sprang towards them with a great leap.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S067.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S067.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S067.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S067.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S067.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S067.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S067.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S067.0_portrait.jpg"
      }
     }
    ]
@@ -2369,7 +2369,7 @@
    "gemp_id": "17_68",
    "set": "17",
    "number": 68,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Chaotic_Clash_(17C68)",
+   "wiki": "/Chaotic_Clash_(17C68)",
    "collInfo": "17C68",
    "rarity": "C",
    "revs": [
@@ -2387,10 +2387,10 @@
       "lore": "An Orc often was spurred into battle as if death was preferable to the torment of its orkish life."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S068.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S068.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S068.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S068.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S068.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S068.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S068.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S068.0_portrait.jpg"
      }
     }
    ]
@@ -2400,7 +2400,7 @@
    "gemp_id": "17_69",
    "set": "17",
    "number": 69,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Cry_and_Panic_(17C69)",
+   "wiki": "/Cry_and_Panic_(17C69)",
    "collInfo": "17C69",
    "rarity": "C",
    "revs": [
@@ -2418,10 +2418,10 @@
       "lore": "\"Wargs! We are under attack!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S069.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S069.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S069.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S069.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S069.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S069.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S069.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S069.0_portrait.jpg"
      }
     }
    ]
@@ -2431,7 +2431,7 @@
    "gemp_id": "17_70",
    "set": "17",
    "number": 70,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Feral_Ride_(17C70)",
+   "wiki": "/Feral_Ride_(17C70)",
    "collInfo": "17C70",
    "rarity": "C",
    "revs": [
@@ -2449,10 +2449,10 @@
       "lore": "It was hard at times to tell who was truly the master, the warg or the Orc."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S070.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S070.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S070.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S070.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S070.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S070.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S070.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S070.0_portrait.jpg"
      }
     }
    ]
@@ -2462,7 +2462,7 @@
    "gemp_id": "17_71",
    "set": "17",
    "number": 71,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Grishnakh,_Treacherous_Captain_(17R71)",
+   "wiki": "/Grishnakh,_Treacherous_Captain_(17R71)",
    "collInfo": "17R71",
    "rarity": "R",
    "revs": [
@@ -2483,10 +2483,10 @@
       "gameText": "Hunter 2. While you can spot an [URUK-HAI] minion, each [ORC] Orc gains hunter 1 (if that [URUK-HAI] minion is Ugluk, each [ORC] Orc gains an additional hunter 1). Shadow: Exert Grishnakh twice to play an [URUK-HAI] hunter minion from your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S071.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S071.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S071.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S071.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S071.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S071.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S071.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S071.0_portrait.jpg"
      }
     }
    ]
@@ -2496,7 +2496,7 @@
    "gemp_id": "17_72",
    "set": "17",
    "number": 72,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Assassin_(17C72)",
+   "wiki": "/Orkish_Assassin_(17C72)",
    "collInfo": "17C72",
    "rarity": "C",
    "revs": [
@@ -2517,10 +2517,10 @@
       "lore": "Vile villain of all that opposed his master."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S072.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S072.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S072.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S072.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S072.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S072.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S072.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S072.0_portrait.jpg"
      }
     }
    ]
@@ -2530,7 +2530,7 @@
    "gemp_id": "17_73",
    "set": "17",
    "number": 73,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Berserker_(17R73)",
+   "wiki": "/Orkish_Berserker_(17R73)",
    "collInfo": "17R73",
    "rarity": "R",
    "revs": [
@@ -2551,10 +2551,10 @@
       "lore": "These Orcs were fearsome warriors."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S073.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S073.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S073.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S073.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S073.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S073.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S073.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S073.0_portrait.jpg"
      }
     }
    ]
@@ -2564,7 +2564,7 @@
    "gemp_id": "17_74",
    "set": "17",
    "number": 74,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Cavalry_(17R74)",
+   "wiki": "/Orkish_Cavalry_(17R74)",
    "collInfo": "17R74",
    "rarity": "R",
    "revs": [
@@ -2585,10 +2585,10 @@
       "lore": "With speed and numbers, these feared riders were not easily avoided."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S074.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S074.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S074.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S074.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S074.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S074.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S074.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S074.0_portrait.jpg"
      }
     }
    ]
@@ -2598,7 +2598,7 @@
    "gemp_id": "17_75",
    "set": "17",
    "number": 75,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Dreg_(17C75)",
+   "wiki": "/Orkish_Dreg_(17C75)",
    "collInfo": "17C75",
    "rarity": "C",
    "revs": [
@@ -2619,10 +2619,10 @@
       "lore": "Under the cover of darkness the Orcs came."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S075.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S075.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S075.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S075.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S075.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S075.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S075.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S075.0_portrait.jpg"
      }
     }
    ]
@@ -2632,7 +2632,7 @@
    "gemp_id": "17_76",
    "set": "17",
    "number": 76,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Fiend_(17R76)",
+   "wiki": "/Orkish_Fiend_(17R76)",
    "collInfo": "17R76",
    "rarity": "R",
    "revs": [
@@ -2653,10 +2653,10 @@
       "lore": "Dwellers of foul pits and tunnels."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S076.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S076.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S076.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S076.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S076.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S076.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S076.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S076.0_portrait.jpg"
      }
     }
    ]
@@ -2666,7 +2666,7 @@
    "gemp_id": "17_77",
    "set": "17",
    "number": 77,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Flanker_(17C77)",
+   "wiki": "/Orkish_Flanker_(17C77)",
    "collInfo": "17C77",
    "rarity": "C",
    "revs": [
@@ -2687,10 +2687,10 @@
       "lore": "Quick to contain their fleeing victims, the Orkish riders were always feared."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S077.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S077.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S077.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S077.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S077.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S077.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S077.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S077.0_portrait.jpg"
      }
     }
    ]
@@ -2700,7 +2700,7 @@
    "gemp_id": "17_78",
    "set": "17",
    "number": 78,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Footman_(17C78)",
+   "wiki": "/Orkish_Footman_(17C78)",
    "collInfo": "17C78",
    "rarity": "C",
    "revs": [
@@ -2721,10 +2721,10 @@
       "lore": "They feared their master more than any enemy."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S078.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S078.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S078.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S078.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S078.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S078.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S078.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S078.0_portrait.jpg"
      }
     }
    ]
@@ -2734,7 +2734,7 @@
    "gemp_id": "17_79",
    "set": "17",
    "number": 79,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Invader_(17R79)",
+   "wiki": "/Orkish_Invader_(17R79)",
    "collInfo": "17R79",
    "rarity": "R",
    "revs": [
@@ -2755,11 +2755,11 @@
       "lore": "Spawned from terrible acts, the Orcs emerged as ruined and terrible forms of life."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S079.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S079.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S079.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F079.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S079.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S079.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S079.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S079.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F079.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S079.0_portrait.jpg"
      }
     }
    ]
@@ -2769,7 +2769,7 @@
    "gemp_id": "17_80",
    "set": "17",
    "number": 80,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Lackey_(17C80)",
+   "wiki": "/Orkish_Lackey_(17C80)",
    "collInfo": "17C80",
    "rarity": "C",
    "revs": [
@@ -2790,10 +2790,10 @@
       "lore": "They came from dark and evil places."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S080.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S080.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S080.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S080.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S080.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S080.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S080.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S080.0_portrait.jpg"
      }
     }
    ]
@@ -2803,7 +2803,7 @@
    "gemp_id": "17_81",
    "set": "17",
    "number": 81,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Maurader_(17C81)",
+   "wiki": "/Orkish_Maurader_(17C81)",
    "collInfo": "17C81",
    "rarity": "C",
    "revs": [
@@ -2824,10 +2824,10 @@
       "lore": "As the Orcs silently approached, the fear they brought multiplied."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S081.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S081.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S081.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S081.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S081.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S081.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S081.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S081.0_portrait.jpg"
      }
     }
    ]
@@ -2837,7 +2837,7 @@
    "gemp_id": "17_82",
    "set": "17",
    "number": 82,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Rider_(17R82)",
+   "wiki": "/Orkish_Rider_(17R82)",
    "collInfo": "17R82",
    "rarity": "R",
    "revs": [
@@ -2858,10 +2858,10 @@
       "lore": "They formed the cavalry of the Orc legions."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S082.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S082.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S082.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S082.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S082.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S082.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S082.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S082.0_portrait.jpg"
      }
     }
    ]
@@ -2871,7 +2871,7 @@
    "gemp_id": "17_83",
    "set": "17",
    "number": 83,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Runner_(17C83)",
+   "wiki": "/Orkish_Runner_(17C83)",
    "collInfo": "17C83",
    "rarity": "C",
    "revs": [
@@ -2892,10 +2892,10 @@
       "lore": "Orcs were kept in check by the light of the Sun."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S083.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S083.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S083.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S083.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S083.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S083.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S083.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S083.0_portrait.jpg"
      }
     }
    ]
@@ -2905,7 +2905,7 @@
    "gemp_id": "17_84",
    "set": "17",
    "number": 84,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Scout_(17R84)",
+   "wiki": "/Orkish_Scout_(17R84)",
    "collInfo": "17R84",
    "rarity": "R",
    "revs": [
@@ -2926,10 +2926,10 @@
       "lore": "Bred in dark sorcery."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S084.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S084.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S084.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S084.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S084.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S084.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S084.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S084.0_portrait.jpg"
      }
     }
    ]
@@ -2939,7 +2939,7 @@
    "gemp_id": "17_85",
    "set": "17",
    "number": 85,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Traveler_(17C85)",
+   "wiki": "/Orkish_Traveler_(17C85)",
    "collInfo": "17C85",
    "rarity": "C",
    "revs": [
@@ -2960,10 +2960,10 @@
       "lore": "There is not much that is fouler than Orcs."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S085.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S085.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S085.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S085.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S085.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S085.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S085.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S085.0_portrait.jpg"
      }
     }
    ]
@@ -2973,7 +2973,7 @@
    "gemp_id": "17_86",
    "set": "17",
    "number": 86,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Veteran_(17R86)",
+   "wiki": "/Orkish_Veteran_(17R86)",
    "collInfo": "17R86",
    "rarity": "R",
    "revs": [
@@ -2994,10 +2994,10 @@
       "lore": "Skin as dark as wood that has been charred by flame."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S086.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S086.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S086.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S086.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S086.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S086.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S086.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S086.0_portrait.jpg"
      }
     }
    ]
@@ -3007,7 +3007,7 @@
    "gemp_id": "17_87",
    "set": "17",
    "number": 87,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Warg-master_(17R87)",
+   "wiki": "/Orkish_Warg-master_(17R87)",
    "collInfo": "17R87",
    "rarity": "R",
    "revs": [
@@ -3028,10 +3028,10 @@
       "lore": "\"Argh!!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S087.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S087.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S087.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S087.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S087.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S087.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S087.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S087.0_portrait.jpg"
      }
     },
     {
@@ -3043,7 +3043,7 @@
       "gameText": "Each time a mounted [ORC] minion wins a skirmish, you may make the Free Peoples player place a card from his or her hand on top of his or her draw deck. Shadow: Exert Orkish Warg-master to play an [ORC] mount from your discard pile."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S087.1_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S087.1_card.jpg"
      }
     }
    ]
@@ -3053,7 +3053,7 @@
    "gemp_id": "17_88",
    "set": "17",
    "number": 88,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orkish_Warrior_(17U88)",
+   "wiki": "/Orkish_Warrior_(17U88)",
    "collInfo": "17U88",
    "rarity": "U",
    "revs": [
@@ -3074,10 +3074,10 @@
       "lore": "These Orcs were loathsome as Elves were fair."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S088.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S088.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S088.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S088.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S088.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S088.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S088.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S088.0_portrait.jpg"
      }
     }
    ]
@@ -3087,7 +3087,7 @@
    "gemp_id": "17_89",
    "set": "17",
    "number": 89,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Relentless_Warg_(17R89)",
+   "wiki": "/Relentless_Warg_(17R89)",
    "collInfo": "17R89",
    "rarity": "R",
    "revs": [
@@ -3107,10 +3107,10 @@
       "lore": "\"The wolves of Isengard will return.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S089.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S089.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S089.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S089.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S089.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S089.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S089.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S089.0_portrait.jpg"
      }
     }
    ]
@@ -3120,7 +3120,7 @@
    "gemp_id": "17_90",
    "set": "17",
    "number": 90,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Rider%27s_Gear_(17U90)",
+   "wiki": "/Rider%27s_Gear_(17U90)",
    "collInfo": "17U90",
    "rarity": "U",
    "revs": [
@@ -3139,10 +3139,10 @@
       "lore": "Foul of smell but light to bear, a warg would often allow its rider little leeway."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S090.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S090.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S090.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S090.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S090.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S090.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S090.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S090.0_portrait.jpg"
      }
     }
    ]
@@ -3152,7 +3152,7 @@
    "gemp_id": "17_91",
    "set": "17",
    "number": 91,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Threatening_Warg_(17U91)",
+   "wiki": "/Threatening_Warg_(17U91)",
    "collInfo": "17U91",
    "rarity": "U",
    "revs": [
@@ -3172,10 +3172,10 @@
       "lore": "\"'The wolf that one hears is worse than the orc that one fears.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S091.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S091.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S091.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S091.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S091.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S091.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S091.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S091.0_portrait.jpg"
      }
     }
    ]
@@ -3185,7 +3185,7 @@
    "gemp_id": "17_92",
    "set": "17",
    "number": 92,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Vicious_Warg_(17C92)",
+   "wiki": "/Vicious_Warg_(17C92)",
    "collInfo": "17C92",
    "rarity": "C",
    "revs": [
@@ -3205,10 +3205,10 @@
       "lore": "\"'...where the warg howls, there also the orc prowls.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S092.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S092.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S092.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S092.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S092.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S092.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S092.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S092.0_portrait.jpg"
      }
     }
    ]
@@ -3218,7 +3218,7 @@
    "gemp_id": "17_93",
    "set": "17",
    "number": 93,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Aragorn,_Defender_of_Rohan_(17R93)",
+   "wiki": "/Aragorn,_Defender_of_Rohan_(17R93)",
    "collInfo": "17R93",
    "rarity": "R",
    "revs": [
@@ -3241,11 +3241,11 @@
       "lore": "\"'No enemy has yet taken the Hornburg. Depart, or not one of you will be spared.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S093.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S093.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S093.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F093.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S093.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S093.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S093.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S093.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F093.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S093.0_portrait.jpg"
      }
     }
    ],
@@ -3256,24 +3256,24 @@
    "alts": [
     {
      "id": "LOTR-EN00S127",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Aragorn,_Defender_of_Rohan_(0P127)",
+     "wiki": "/Aragorn,_Defender_of_Rohan_(0P127)",
      "gemp_id": "0_127",
      "subset": "F",
      "collInfo": "0P127",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00S127.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/00/LOTR-EN00F127.0_card.jpg"
+      "1x": "/1X/EN/00/LOTR-EN00S127.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F127.0_card.jpg"
      }
     },
     {
      "id": "LOTR-EN17O004",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Aragorn,_Defender_of_Rohan_(17O4)",
+     "wiki": "/Aragorn,_Defender_of_Rohan_(17O4)",
      "gemp_id": "17_152",
      "subset": "O",
      "collInfo": "17O4",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O093.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G093.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O093.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G093.0_card.jpg"
      }
     }
    ]
@@ -3283,7 +3283,7 @@
    "gemp_id": "17_94",
    "set": "17",
    "number": 94,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Dispatched_with_Haste_(17U94)",
+   "wiki": "/Dispatched_with_Haste_(17U94)",
    "collInfo": "17U94",
    "rarity": "U",
    "revs": [
@@ -3301,10 +3301,10 @@
       "lore": "\"Assemble the army at Dunharrow, as many men as can be found.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S094.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S094.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S094.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S094.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S094.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S094.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S094.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S094.0_portrait.jpg"
      }
     }
    ]
@@ -3314,7 +3314,7 @@
    "gemp_id": "17_95",
    "set": "17",
    "number": 95,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Eomer,_Northman_(17R95)",
+   "wiki": "/Eomer,_Northman_(17R95)",
    "collInfo": "17R95",
    "rarity": "R",
    "revs": [
@@ -3337,10 +3337,10 @@
       "lore": "\"We cannot achieve victory through strength of arms.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S095.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S095.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S095.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S095.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S095.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S095.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S095.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S095.0_portrait.jpg"
      }
     }
    ]
@@ -3350,7 +3350,7 @@
    "gemp_id": "17_96",
    "set": "17",
    "number": 96,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Eowyn,_Northwoman_(17R96)",
+   "wiki": "/Eowyn,_Northwoman_(17R96)",
    "collInfo": "17R96",
    "rarity": "R",
    "revs": [
@@ -3372,10 +3372,10 @@
       "gameText": "While the Ringbearer is assigned to a skirmish, Eowyn cannot take wounds while skirmishing. Assignment: Exert Eowyn and assign a minion to the Ring-bearer to make that minion lose all keywords and unable to gain keywords until the regroup phase."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S096.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S096.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S096.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S096.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S096.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S096.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S096.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S096.0_portrait.jpg"
      }
     },
     {
@@ -3387,7 +3387,7 @@
       "gameText": "While the Ringbearer is assigned to a skirmish, Eowyn cannot take wounds while skirmishing. Assignment: Exert Eowyn and assign a minion to the Ringbearer to make that minion lose all game text keywords and unable to gain game text keywords until the regroup phase."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S096.1_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S096.1_card.jpg"
      }
     }
    ]
@@ -3397,7 +3397,7 @@
    "gemp_id": "17_97",
    "set": "17",
    "number": 97,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/For_Death_and_Glory_(17U97)",
+   "wiki": "/For_Death_and_Glory_(17U97)",
    "collInfo": "17U97",
    "rarity": "U",
    "revs": [
@@ -3414,10 +3414,10 @@
       "gameText": "While the Ringbearer is assigned to a skirmish, each minion skirmishing a [ROHAN] companion loses hunter and is unable to gain hunter. Skirmish: Exert a [ROHAN] companion to make that companion gain hunter 1 until the start of the regroup phase."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S097.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S097.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S097.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S097.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S097.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S097.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S097.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S097.0_portrait.jpg"
      }
     }
    ]
@@ -3427,7 +3427,7 @@
    "gemp_id": "17_98",
    "set": "17",
    "number": 98,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Throne_of_the_Golden_Hall_(17R98)",
+   "wiki": "/Throne_of_the_Golden_Hall_(17R98)",
    "collInfo": "17R98",
    "rarity": "R",
    "revs": [
@@ -3444,11 +3444,11 @@
       "gameText": "To play, spot Theoden (or 2 [ROHAN] companions). Saruman and Grima cannot be assigned to skirmishes. Response: If a [ROHAN] Man is about to take a wound, exert another [ROHAN] Man and add (2) to prevent that."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S098.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S098.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S098.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F098.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S098.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S098.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S098.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S098.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F098.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S098.0_portrait.jpg"
      }
     }
    ],
@@ -3458,13 +3458,13 @@
    "alts": [
     {
      "id": "LOTR-EN17O005",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Throne_of_the_Golden_Hall_(17O5)",
+     "wiki": "/Throne_of_the_Golden_Hall_(17O5)",
      "gemp_id": "17_153",
      "subset": "O",
      "collInfo": "17O5",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O098.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G098.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O098.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G098.0_card.jpg"
      }
     }
    ]
@@ -3474,7 +3474,7 @@
    "gemp_id": "17_99",
    "set": "17",
    "number": 99,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Hama,_Northman_(17R99)",
+   "wiki": "/Hama,_Northman_(17R99)",
    "collInfo": "17R99",
    "rarity": "R",
    "revs": [
@@ -3497,10 +3497,10 @@
       "lore": "\"Hail, Théoden King!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S099.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S099.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S099.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S099.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S099.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S099.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S099.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S099.0_portrait.jpg"
      }
     }
    ]
@@ -3510,7 +3510,7 @@
    "gemp_id": "17_100",
    "set": "17",
    "number": 100,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Into_the_Caves_(17U100)",
+   "wiki": "/Into_the_Caves_(17U100)",
    "collInfo": "17U100",
    "rarity": "U",
    "revs": [
@@ -3528,10 +3528,10 @@
       "lore": "\"Saruman's arm will have grown long indeed if he thinks he can reach us here.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S100.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S100.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S100.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S100.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S100.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S100.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S100.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S100.0_portrait.jpg"
      }
     }
    ]
@@ -3541,7 +3541,7 @@
    "gemp_id": "17_101",
    "set": "17",
    "number": 101,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Soldier_of_Rohan_(17U101)",
+   "wiki": "/Soldier_of_Rohan_(17U101)",
    "collInfo": "17U101",
    "rarity": "U",
    "revs": [
@@ -3563,10 +3563,10 @@
       "lore": "For ages, the people of Rohan have been allied to Gondor."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S101.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S101.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S101.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S101.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S101.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S101.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S101.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S101.0_portrait.jpg"
      }
     }
    ]
@@ -3576,7 +3576,7 @@
    "gemp_id": "17_102",
    "set": "17",
    "number": 102,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Theoden,_Northman,_King_of_Rohan_(17R102)",
+   "wiki": "/Theoden,_Northman,_King_of_Rohan_(17R102)",
    "collInfo": "17R102",
    "rarity": "R",
    "revs": [
@@ -3599,11 +3599,11 @@
       "lore": "\"When last I looked, Théoden, was King of Rohan.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S102.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S102.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S102.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F102.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S102.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S102.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S102.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S102.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F102.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S102.0_portrait.jpg"
      }
     }
    ],
@@ -3613,13 +3613,13 @@
    "alts": [
     {
      "id": "LOTR-EN17O006",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Theoden,_Northman,_King_of_Rohan_(17O6)",
+     "wiki": "/Theoden,_Northman,_King_of_Rohan_(17O6)",
      "gemp_id": "17_154",
      "subset": "O",
      "collInfo": "17O6",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O102.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G102.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O102.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G102.0_card.jpg"
      }
     }
    ]
@@ -3629,7 +3629,7 @@
    "gemp_id": "17_103",
    "set": "17",
    "number": 103,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Where_Now_the_Horse_(17U103)",
+   "wiki": "/Where_Now_the_Horse_(17U103)",
    "collInfo": "17U103",
    "rarity": "U",
    "revs": [
@@ -3647,10 +3647,10 @@
       "lore": "\"'They have passed like rain in the mountains, like the wind in the meadow.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S103.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S103.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S103.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S103.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S103.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S103.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S103.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S103.0_portrait.jpg"
      }
     }
    ]
@@ -3660,7 +3660,7 @@
    "gemp_id": "17_104",
    "set": "17",
    "number": 104,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Warrior_of_Rohan_(17U104)",
+   "wiki": "/Warrior_of_Rohan_(17U104)",
    "collInfo": "17U104",
    "rarity": "U",
    "revs": [
@@ -3682,10 +3682,10 @@
       "lore": "Rohirrim territories are not easily taken."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S104.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S104.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S104.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S104.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S104.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S104.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S104.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S104.0_portrait.jpg"
      }
     }
    ]
@@ -3695,7 +3695,7 @@
    "gemp_id": "17_105",
    "set": "17",
    "number": 105,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Throne_of_the_Dark_Lord_(17R105)",
+   "wiki": "/Throne_of_the_Dark_Lord_(17R105)",
    "collInfo": "17R105",
    "rarity": "R",
    "revs": [
@@ -3713,11 +3713,11 @@
       "lore": "\"One for the Dark Lord on his dark throne.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S105.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S105.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S105.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F105.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S105.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S105.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S105.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S105.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F105.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S105.0_portrait.jpg"
      }
     }
    ]
@@ -3727,7 +3727,7 @@
    "gemp_id": "17_106",
    "set": "17",
    "number": 106,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Halfling_Leaf_(17U106)",
+   "wiki": "/Halfling_Leaf_(17U106)",
    "collInfo": "17U106",
    "rarity": "U",
    "revs": [
@@ -3745,10 +3745,10 @@
       "lore": "\"'It feels good, and it smells good.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S106.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S106.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S106.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S106.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S106.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S106.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S106.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S106.0_portrait.jpg"
      }
     }
    ]
@@ -3758,7 +3758,7 @@
    "gemp_id": "17_107",
    "set": "17",
    "number": 107,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Merry,_In_the_Bloom_of_Health_(17U107)",
+   "wiki": "/Merry,_In_the_Bloom_of_Health_(17U107)",
    "collInfo": "17U107",
    "rarity": "U",
    "revs": [
@@ -3781,10 +3781,10 @@
       "lore": "\"'I think we may have made a mistake leaving the Shire, Pippin.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S107.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S107.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S107.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S107.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S107.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S107.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S107.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S107.0_portrait.jpg"
      }
     }
    ]
@@ -3794,7 +3794,7 @@
    "gemp_id": "17_108",
    "set": "17",
    "number": 108,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Hornblower_Leaf_(17U108)",
+   "wiki": "/Hornblower_Leaf_(17U108)",
    "collInfo": "17U108",
    "rarity": "U",
    "revs": [
@@ -3812,10 +3812,10 @@
       "lore": "\"'These are the Hornblower brandmarks...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S108.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S108.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S108.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S108.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S108.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S108.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S108.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S108.0_portrait.jpg"
      }
     }
    ]
@@ -3825,7 +3825,7 @@
    "gemp_id": "17_109",
    "set": "17",
    "number": 109,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Pippin,_In_the_Bloom_of_Health_(17U109)",
+   "wiki": "/Pippin,_In_the_Bloom_of_Health_(17U109)",
    "collInfo": "17U109",
    "rarity": "U",
    "revs": [
@@ -3848,10 +3848,10 @@
       "lore": "\"Ents are - well Ents are all different for one thing.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S109.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S109.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S109.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S109.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S109.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S109.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S109.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S109.0_portrait.jpg"
      }
     }
    ]
@@ -3861,7 +3861,7 @@
    "gemp_id": "17_110",
    "set": "17",
    "number": 110,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Southfarthing_Leaf_(17U110)",
+   "wiki": "/Southfarthing_Leaf_(17U110)",
    "collInfo": "17U110",
    "rarity": "U",
    "revs": [
@@ -3878,10 +3878,10 @@
       "gameText": "Pipeweed. To play, spot an unbound Hobbit. Skirmish: Discard a pipeweed from play to make an unbound Hobbit strength +2. Regroup: Discard this pipeweed from play to play a pipeweed from your draw deck. Reshuffle your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S110.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S110.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S110.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S110.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S110.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S110.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S110.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S110.0_portrait.jpg"
      }
     }
    ]
@@ -3891,7 +3891,7 @@
    "gemp_id": "17_111",
    "set": "17",
    "number": 111,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Southlinch_Leaf_(17U111)",
+   "wiki": "/Southlinch_Leaf_(17U111)",
    "collInfo": "17U111",
    "rarity": "U",
    "revs": [
@@ -3909,10 +3909,10 @@
       "lore": "\"'How it came here, I can't imagine. For Saruman's private use, I fancy.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S111.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S111.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S111.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S111.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S111.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S111.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S111.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S111.0_portrait.jpg"
      }
     }
    ]
@@ -3922,7 +3922,7 @@
    "gemp_id": "17_112",
    "set": "17",
    "number": 112,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Blade_of_the_White_Hand_(17U112)",
+   "wiki": "/Blade_of_the_White_Hand_(17U112)",
    "collInfo": "17U112",
    "rarity": "U",
    "revs": [
@@ -3941,10 +3941,10 @@
       "lore": "The servants of the White Hand laid waste to the Pride of Gondor."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S112.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S112.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S112.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S112.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S112.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S112.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S112.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S112.0_portrait.jpg"
      }
     }
    ]
@@ -3954,7 +3954,7 @@
    "gemp_id": "17_113",
    "set": "17",
    "number": 113,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Deathly_Roar_(17C113)",
+   "wiki": "/Deathly_Roar_(17C113)",
    "collInfo": "17C113",
    "rarity": "C",
    "revs": [
@@ -3972,10 +3972,10 @@
       "lore": "The Uruk-hai assault on Helm's Deep was relentless."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S113.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S113.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S113.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S113.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S113.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S113.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S113.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S113.0_portrait.jpg"
      }
     }
    ]
@@ -3985,7 +3985,7 @@
    "gemp_id": "17_114",
    "set": "17",
    "number": 114,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Land_Had_Changed_(17R114)",
+   "wiki": "/Land_Had_Changed_(17R114)",
    "collInfo": "17R114",
    "rarity": "R",
    "revs": [
@@ -4003,10 +4003,10 @@
       "lore": "\"'The Deeping Wall is taken, lord, and all the defense swept away...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S114.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S114.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S114.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S114.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S114.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S114.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S114.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S114.0_portrait.jpg"
      }
     }
    ]
@@ -4016,7 +4016,7 @@
    "gemp_id": "17_115",
    "set": "17",
    "number": 115,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Saruman,_Curunir_(17S115)",
+   "wiki": "/Saruman,_Curunir_(17S115)",
    "collInfo": "17S115",
    "rarity": "S",
    "revs": [
@@ -4038,10 +4038,10 @@
       "lore": "\"'He has claimed lordship over all this land...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S115.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S115.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S115.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S115.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S115.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S115.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S115.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S115.0_portrait.jpg"
      }
     }
    ]
@@ -4051,7 +4051,7 @@
    "gemp_id": "17_116",
    "set": "17",
    "number": 116,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Saruman,_Master_of_the_White_Hand_(17R116)",
+   "wiki": "/Saruman,_Master_of_the_White_Hand_(17R116)",
    "collInfo": "17R116",
    "rarity": "R",
    "revs": [
@@ -4073,10 +4073,10 @@
       "lore": "\"A new power is rising. Its victory is at hand.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S116.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S116.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S116.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S116.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S116.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S116.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S116.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S116.0_portrait.jpg"
      }
     }
    ]
@@ -4086,7 +4086,7 @@
    "gemp_id": "17_117",
    "set": "17",
    "number": 117,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Spear_of_the_White_Hand_(17U117)",
+   "wiki": "/Spear_of_the_White_Hand_(17U117)",
    "collInfo": "17U117",
    "rarity": "U",
    "revs": [
@@ -4106,10 +4106,10 @@
       "lore": "\"We will drive the machine of war with the sword and the spear...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S117.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S117.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S117.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S117.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S117.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S117.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S117.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S117.0_portrait.jpg"
      }
     }
    ]
@@ -4119,7 +4119,7 @@
    "gemp_id": "17_118",
    "set": "17",
    "number": 118,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Vile_Pit_(17C118)",
+   "wiki": "/Vile_Pit_(17C118)",
    "collInfo": "17C118",
    "rarity": "C",
    "revs": [
@@ -4137,10 +4137,10 @@
       "lore": "Saruman gazed on his creations with great pride"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S118.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S118.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S118.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S118.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S118.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S118.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S118.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S118.0_portrait.jpg"
      }
     },
     {
@@ -4152,7 +4152,7 @@
       "gameText": "To play, spot an [URUK-HAI] hunter. At the start of each Shadow phase, you may discard 2 [URUK-HAI] cards from hand to play an [URUK-HAI] hunter from your discard pile. Regroup: Discard this possession to return an [URUK-HAI] hunter from play to your hand."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S118.1_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S118.1_card.jpg"
      }
     }
    ]
@@ -4162,7 +4162,7 @@
    "gemp_id": "17_119",
    "set": "17",
    "number": 119,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Aggressor_(17C119)",
+   "wiki": "/White_Hand_Aggressor_(17C119)",
    "collInfo": "17C119",
    "rarity": "C",
    "revs": [
@@ -4183,10 +4183,10 @@
       "lore": "\"It's Saruman's army! The war has started.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S119.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S119.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S119.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S119.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S119.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S119.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S119.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S119.0_portrait.jpg"
      }
     }
    ]
@@ -4196,7 +4196,7 @@
    "gemp_id": "17_120",
    "set": "17",
    "number": 120,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Attacker_(17C120)",
+   "wiki": "/White_Hand_Attacker_(17C120)",
    "collInfo": "17C120",
    "rarity": "C",
    "revs": [
@@ -4217,10 +4217,10 @@
       "lore": "\"You will taste man flesh.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S120.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S120.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S120.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S120.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S120.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S120.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S120.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S120.0_portrait.jpg"
      }
     }
    ]
@@ -4230,7 +4230,7 @@
    "gemp_id": "17_121",
    "set": "17",
    "number": 121,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Berserker_(17R121)",
+   "wiki": "/White_Hand_Berserker_(17R121)",
    "collInfo": "17R121",
    "rarity": "R",
    "revs": [
@@ -4251,10 +4251,10 @@
       "lore": "\"...there was a crash and a flash of flame and smoke.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S121.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S121.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S121.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S121.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S121.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S121.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S121.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S121.0_portrait.jpg"
      }
     }
    ]
@@ -4264,7 +4264,7 @@
    "gemp_id": "17_122",
    "set": "17",
    "number": 122,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Butcher_(17C122)",
+   "wiki": "/White_Hand_Butcher_(17C122)",
    "collInfo": "17C122",
    "rarity": "C",
    "revs": [
@@ -4285,10 +4285,10 @@
       "lore": "\"'Bring out your skulking king!'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S122.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S122.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S122.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S122.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S122.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S122.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S122.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S122.0_portrait.jpg"
      }
     }
    ]
@@ -4298,7 +4298,7 @@
    "gemp_id": "17_123",
    "set": "17",
    "number": 123,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Captain_(17R123)",
+   "wiki": "/White_Hand_Captain_(17R123)",
    "collInfo": "17R123",
    "rarity": "R",
    "revs": [
@@ -4319,10 +4319,10 @@
       "lore": "They wore black armor and mail that was marked with the white hand of Saruman."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S123.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S123.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S123.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S123.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S123.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S123.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S123.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S123.0_portrait.jpg"
      }
     }
    ]
@@ -4332,7 +4332,7 @@
    "gemp_id": "17_124",
    "set": "17",
    "number": 124,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Destroyer_(17R124)",
+   "wiki": "/White_Hand_Destroyer_(17R124)",
    "collInfo": "17R124",
    "rarity": "R",
    "revs": [
@@ -4353,10 +4353,10 @@
       "lore": "\"'This is no parley. You have nothing to say.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S124.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S124.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S124.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S124.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S124.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S124.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S124.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S124.0_portrait.jpg"
      }
     }
    ]
@@ -4366,7 +4366,7 @@
    "gemp_id": "17_125",
    "set": "17",
    "number": 125,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Enforcer_(17C125)",
+   "wiki": "/White_Hand_Enforcer_(17C125)",
    "collInfo": "17C125",
    "rarity": "C",
    "revs": [
@@ -4387,10 +4387,10 @@
       "lore": "The Uruks were tireless in the pursuit of their prey."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S125.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S125.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S125.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S125.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S125.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S125.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S125.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S125.0_portrait.jpg"
      }
     }
    ]
@@ -4400,7 +4400,7 @@
    "gemp_id": "17_126",
    "set": "17",
    "number": 126,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Guard_(17C126)",
+   "wiki": "/White_Hand_Guard_(17C126)",
    "collInfo": "17C126",
    "rarity": "C",
    "revs": [
@@ -4421,10 +4421,10 @@
       "lore": "Under the banner of the white hand, they came in great numbers."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S126.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S126.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S126.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S126.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S126.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S126.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S126.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S126.0_portrait.jpg"
      }
     }
    ]
@@ -4434,7 +4434,7 @@
    "gemp_id": "17_127",
    "set": "17",
    "number": 127,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Intruder_(17C127)",
+   "wiki": "/White_Hand_Intruder_(17C127)",
    "collInfo": "17C127",
    "rarity": "C",
    "revs": [
@@ -4455,10 +4455,10 @@
       "lore": "\"March to Helm's Deep!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S127.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S127.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S127.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S127.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S127.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S127.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S127.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S127.0_portrait.jpg"
      }
     }
    ]
@@ -4468,7 +4468,7 @@
    "gemp_id": "17_128",
    "set": "17",
    "number": 128,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Invader_(17C128)",
+   "wiki": "/White_Hand_Invader_(17C128)",
    "collInfo": "17C128",
    "rarity": "C",
    "revs": [
@@ -4489,10 +4489,10 @@
       "lore": "\"There will be no dawn for men.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S128.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S128.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S128.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S128.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S128.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S128.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S128.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S128.0_portrait.jpg"
      }
     }
    ]
@@ -4502,7 +4502,7 @@
    "gemp_id": "17_129",
    "set": "17",
    "number": 129,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Legion_(17R129)",
+   "wiki": "/White_Hand_Legion_(17R129)",
    "collInfo": "17R129",
    "rarity": "R",
    "revs": [
@@ -4523,10 +4523,10 @@
       "lore": "\"The Orcs yelled and jeered.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S129.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S129.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S129.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S129.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S129.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S129.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S129.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S129.0_portrait.jpg"
      }
     }
    ]
@@ -4536,7 +4536,7 @@
    "gemp_id": "17_130",
    "set": "17",
    "number": 130,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Scout_(17C130)",
+   "wiki": "/White_Hand_Scout_(17C130)",
    "collInfo": "17C130",
    "rarity": "C",
    "revs": [
@@ -4557,10 +4557,10 @@
       "lore": "\"'You've got no guts outside your own sties.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S130.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S130.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S130.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S130.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S130.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S130.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S130.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S130.0_portrait.jpg"
      }
     }
    ]
@@ -4570,7 +4570,7 @@
    "gemp_id": "17_131",
    "set": "17",
    "number": 131,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Slayer_(17C131)",
+   "wiki": "/White_Hand_Slayer_(17C131)",
    "collInfo": "17C131",
    "rarity": "C",
    "revs": [
@@ -4591,10 +4591,10 @@
       "lore": "\"'...and there has been war between us for many months.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S131.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S131.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S131.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S131.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S131.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S131.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S131.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S131.0_portrait.jpg"
      }
     }
    ]
@@ -4604,7 +4604,7 @@
    "gemp_id": "17_132",
    "set": "17",
    "number": 132,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Taskmaster_(17R132)",
+   "wiki": "/White_Hand_Taskmaster_(17R132)",
    "collInfo": "17R132",
    "rarity": "R",
    "revs": [
@@ -4625,10 +4625,10 @@
       "lore": "White Hand warriors fell to evil deeds with a passion."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S132.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S132.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S132.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S132.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S132.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S132.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S132.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S132.0_portrait.jpg"
      }
     }
    ]
@@ -4638,7 +4638,7 @@
    "gemp_id": "17_133",
    "set": "17",
    "number": 133,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Trooper_(17C133)",
+   "wiki": "/White_Hand_Trooper_(17C133)",
    "collInfo": "17C133",
    "rarity": "C",
    "revs": [
@@ -4659,10 +4659,10 @@
       "lore": "\"...the West is no longer safe.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S133.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S133.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S133.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S133.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S133.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S133.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S133.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S133.0_portrait.jpg"
      }
     }
    ]
@@ -4672,7 +4672,7 @@
    "gemp_id": "17_134",
    "set": "17",
    "number": 134,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Vanquisher_(17C134)",
+   "wiki": "/White_Hand_Vanquisher_(17C134)",
    "collInfo": "17C134",
    "rarity": "C",
    "revs": [
@@ -4693,10 +4693,10 @@
       "lore": "\"'They have a blasting fire, and with it they took the wall.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S134.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S134.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S134.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S134.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S134.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S134.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S134.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S134.0_portrait.jpg"
      }
     }
    ]
@@ -4706,7 +4706,7 @@
    "gemp_id": "17_135",
    "set": "17",
    "number": 135,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Veteran_(17R135)",
+   "wiki": "/White_Hand_Veteran_(17R135)",
    "collInfo": "17R135",
    "rarity": "R",
    "revs": [
@@ -4727,10 +4727,10 @@
       "lore": "\"To War!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S135.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S135.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S135.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S135.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S135.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S135.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S135.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S135.0_portrait.jpg"
      }
     }
    ]
@@ -4740,7 +4740,7 @@
    "gemp_id": "17_136",
    "set": "17",
    "number": 136,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Hand_Warrior_(17C136)",
+   "wiki": "/White_Hand_Warrior_(17C136)",
    "collInfo": "17C136",
    "rarity": "C",
    "revs": [
@@ -4761,10 +4761,10 @@
       "lore": "\"Leave none alive!\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S136.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S136.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S136.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S136.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S136.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S136.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S136.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S136.0_portrait.jpg"
      }
     }
    ]
@@ -4774,7 +4774,7 @@
    "gemp_id": "17_137",
    "set": "17",
    "number": 137,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/You_Do_Not_Know_Fear_(17R137)",
+   "wiki": "/You_Do_Not_Know_Fear_(17R137)",
    "collInfo": "17R137",
    "rarity": "R",
    "revs": [
@@ -4792,10 +4792,10 @@
       "lore": "Endangering and entangling all those that stood before them, the Uruk-hai shrunk before none."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S137.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S137.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S137.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S137.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S137.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S137.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S137.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S137.0_portrait.jpg"
      }
     }
    ]
@@ -4805,7 +4805,7 @@
    "gemp_id": "17_138",
    "set": "17",
    "number": 138,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/You_Do_Not_Know_Pain_(17U138)",
+   "wiki": "/You_Do_Not_Know_Pain_(17U138)",
    "collInfo": "17U138",
    "rarity": "U",
    "revs": [
@@ -4823,10 +4823,10 @@
       "lore": "\"If the wall is breached, Helm's Deep will fall.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S138.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S138.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S138.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S138.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S138.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S138.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S138.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S138.0_portrait.jpg"
      }
     }
    ]
@@ -4836,7 +4836,7 @@
    "gemp_id": "17_139",
    "set": "17",
    "number": 139,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Cantea,_Duplicitous_Assassin_(17R139)",
+   "wiki": "/Ulaire_Cantea,_Duplicitous_Assassin_(17R139)",
    "collInfo": "17R139",
    "rarity": "R",
    "revs": [
@@ -4858,10 +4858,10 @@
       "lore": "\"Drawn to the power of the one. They will never stop hunting you.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S139.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S139.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S139.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S139.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S139.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S139.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S139.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S139.0_portrait.jpg"
      }
     }
    ]
@@ -4871,7 +4871,7 @@
    "gemp_id": "17_140",
    "set": "17",
    "number": 140,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Enquea,_Duplicitous_Lieutenant_(17R140)",
+   "wiki": "/Ulaire_Enquea,_Duplicitous_Lieutenant_(17R140)",
    "collInfo": "17R140",
    "rarity": "R",
    "revs": [
@@ -4893,10 +4893,10 @@
       "lore": "\"At all times they feel the presence of the ring.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S140.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S140.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S140.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S140.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S140.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S140.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S140.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S140.0_portrait.jpg"
      }
     }
    ]
@@ -4906,7 +4906,7 @@
    "gemp_id": "17_141",
    "set": "17",
    "number": 141,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Otsea,_Duplicitous_Specter_(17R141)",
+   "wiki": "/Ulaire_Otsea,_Duplicitous_Specter_(17R141)",
    "collInfo": "17R141",
    "rarity": "R",
    "revs": [
@@ -4928,11 +4928,11 @@
       "lore": "\"Blinded by their greed, they took them without question.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S141.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S141.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S141.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F141.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S141.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S141.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S141.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S141.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F141.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S141.0_portrait.jpg"
      }
     }
    ],
@@ -4942,13 +4942,13 @@
    "alts": [
     {
      "id": "LOTR-EN17O007",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Ulaire_Otsea,_Duplicitous_Specter_(17O7)",
+     "wiki": "/Ulaire_Otsea,_Duplicitous_Specter_(17O7)",
      "gemp_id": "17_155",
      "subset": "O",
      "collInfo": "17O7",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O141.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G141.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O141.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G141.0_card.jpg"
      }
     }
    ]
@@ -4958,7 +4958,7 @@
    "gemp_id": "17_142",
    "set": "17",
    "number": 142,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Savagery_(17R142)",
+   "wiki": "/Ring_of_Savagery_(17R142)",
    "collInfo": "17R142",
    "rarity": "R",
    "revs": [
@@ -4976,11 +4976,11 @@
       "gameText": "Bearer must be a Nazgul. Each time bearer wins a skirmish, the Free Peoples player must either add a burden or exert a companion. Response: If a player reconciles, return bearer to his owner's hand."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S142.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S142.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S142.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F142.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S142.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S142.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S142.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S142.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F142.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S142.0_portrait.jpg"
      }
     }
    ],
@@ -4990,13 +4990,13 @@
    "alts": [
     {
      "id": "LOTR-EN17O008",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Savagery_(17O8)",
+     "wiki": "/Ring_of_Savagery_(17O8)",
      "gemp_id": "17_156",
      "subset": "O",
      "collInfo": "17O8",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O142.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G142.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O142.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G142.0_card.jpg"
      }
     }
    ]
@@ -5006,7 +5006,7 @@
    "gemp_id": "17_143",
    "set": "17",
    "number": 143,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Terror_(17R143)",
+   "wiki": "/Ring_of_Terror_(17R143)",
    "collInfo": "17R143",
    "rarity": "R",
    "revs": [
@@ -5023,11 +5023,11 @@
       "gameText": "Bearer must be a Nazgul. Bearer is damage +1. When you play this artifact, you may remove two threats to take a [WRAITH] card into hand from your discard pile. Response: If a player reconciles, return bearer to his owner's hand."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S143.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S143.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S143.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17F143.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S143.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S143.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S143.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S143.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F143.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S143.0_portrait.jpg"
      }
     }
    ],
@@ -5037,13 +5037,13 @@
    "alts": [
     {
      "id": "LOTR-EN17O009",
-     "wiki": "https://wiki.lotrtcgpc.net/wiki/Ring_of_Terror_(17O9)",
+     "wiki": "/Ring_of_Terror_(17O9)",
      "gemp_id": "17_157",
      "subset": "O",
      "collInfo": "17O9",
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17O143.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17G143.0_card.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17O143.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G143.0_card.jpg"
      }
     }
    ]
@@ -5053,7 +5053,7 @@
    "gemp_id": "17_144",
    "set": "17",
    "number": 144,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Witch-king,_Conqueror_of_Arthedain_(17R144)",
+   "wiki": "/The_Witch-king,_Conqueror_of_Arthedain_(17R144)",
    "collInfo": "17R144",
    "rarity": "R",
    "revs": [
@@ -5074,10 +5074,10 @@
       "gameText": "Fierce. Each time the Witch-king wins a fierce skirmish, you may exert a companion for each companion you can spot over 4."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S144.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S144.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S144.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S144.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S144.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S144.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S144.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S144.0_portrait.jpg"
      }
     }
    ]
@@ -5087,7 +5087,7 @@
    "gemp_id": "17_145",
    "set": "17",
    "number": 145,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Dol_Guldur_(17U145)",
+   "wiki": "/Dol_Guldur_(17U145)",
    "collInfo": "17U145",
    "rarity": "U",
    "revs": [
@@ -5105,10 +5105,10 @@
       "gameText": "Regroup: Exert your minion and remove a threat to make the Free Peoples player discard one of his or her conditions."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S145.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S145.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S145.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S145.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S145.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S145.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S145.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S145.0_portrait.jpg"
      }
     }
    ]
@@ -5118,7 +5118,7 @@
    "gemp_id": "17_146",
    "set": "17",
    "number": 146,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Falls_of_Rauros_(17U146)",
+   "wiki": "/Falls_of_Rauros_(17U146)",
    "collInfo": "17U146",
    "rarity": "U",
    "revs": [
@@ -5136,10 +5136,10 @@
       "gameText": "River. When the fellowship moves to this site in region 2, the Free Peoples player places a card from the dead pile out of play."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S146.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S146.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S146.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S146.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S146.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S146.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S146.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S146.0_portrait.jpg"
      }
     }
    ]
@@ -5149,7 +5149,7 @@
    "gemp_id": "17_147",
    "set": "17",
    "number": 147,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Imladris_(17U147)",
+   "wiki": "/Imladris_(17U147)",
    "collInfo": "17U147",
    "rarity": "U",
    "revs": [
@@ -5167,10 +5167,10 @@
       "gameText": "River. When the fellowship moves to this site, if it is a Sanctuary, remove 2 burdens."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S147.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S147.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S147.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S147.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S147.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S147.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S147.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S147.0_portrait.jpg"
      }
     }
    ]
@@ -5180,7 +5180,7 @@
    "gemp_id": "17_148",
    "set": "17",
    "number": 148,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Nurn_(17U148)",
+   "wiki": "/Nurn_(17U148)",
    "collInfo": "17U148",
    "rarity": "U",
    "revs": [
@@ -5198,10 +5198,10 @@
       "gameText": "Plains. While you control this site, each of your hunter minions is strength +1."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S148.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/17/LOTR-EN17S148.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/17/LOTR-EN17S148.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/17/LOTR-EN17S148.0_portrait.jpg"
+      "1x": "/1X/EN/17/LOTR-EN17S148.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S148.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S148.0_card.jpg",
+      "portrait": "/1X/EN/17/LOTR-EN17S148.0_portrait.jpg"
      }
     }
    ]

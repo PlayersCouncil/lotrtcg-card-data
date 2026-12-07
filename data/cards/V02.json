@@ -6,7 +6,7 @@
    "gemp_id": "102_1",
    "set": "102",
    "number": 1,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Driven_into_the_Hills_(V2_1)",
+   "wiki": "/Driven_into_the_Hills_(V2_1)",
    "collInfo": "V2_1",
    "revs": [
     {
@@ -23,10 +23,10 @@
       "lore": "\"'Not in half a thousand years have they forgotten their grievance that the lords of Gondor gave the Mark to Eorl the Young and made alliance with him.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S001.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S001.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S001.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S001.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S001.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S001.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S001.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S001.0_portrait.jpg"
      }
     }
    ]
@@ -36,7 +36,7 @@
    "gemp_id": "102_2",
    "set": "102",
    "number": 2,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Dunlending_Raider_(V2_2)",
+   "wiki": "/Dunlending_Raider_(V2_2)",
    "collInfo": "V2_2",
    "revs": [
     {
@@ -56,10 +56,10 @@
       "lore": "\"'They bring fire...and are burning as they come, rick, cot, and tree.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S002.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S002.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S002.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S002.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S002.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S002.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S002.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S002.0_portrait.jpg"
      }
     }
    ]
@@ -69,7 +69,7 @@
    "gemp_id": "102_3",
    "set": "102",
    "number": 3,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Dunlending_Reaver_(V2_3)",
+   "wiki": "/Dunlending_Reaver_(V2_3)",
    "collInfo": "V2_3",
    "revs": [
     {
@@ -89,10 +89,10 @@
       "lore": "\"Now they could hear, borne over the dark, the sound of harsh singing...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S003.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S003.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S003.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S003.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S003.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S003.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S003.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S003.0_portrait.jpg"
      }
     }
    ]
@@ -102,7 +102,7 @@
    "gemp_id": "102_4",
    "set": "102",
    "number": 4,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Horsemen_Took_Your_Lands_(V2_4)",
+   "wiki": "/Horsemen_Took_Your_Lands_(V2_4)",
    "collInfo": "V2_4",
    "revs": [
     {
@@ -119,10 +119,10 @@
       "lore": "\"They will not give way now for dusk or dawn...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S004.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S004.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S004.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S004.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S004.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S004.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S004.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S004.0_portrait.jpg"
      }
     }
    ]
@@ -132,7 +132,7 @@
    "gemp_id": "102_5",
    "set": "102",
    "number": 5,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ritual_Oath_of_Enmity_(V2_5)",
+   "wiki": "/Ritual_Oath_of_Enmity_(V2_5)",
    "collInfo": "V2_5",
    "revs": [
     {
@@ -148,10 +148,10 @@
       "gameText": "While you can spot 18 twilight tokens in region 1, this card can be played from your draw deck. Shadow: Spot 18 twilight tokens (or 25 if in region 3) and remove (7) to add a [dunland] token here. Shadow: Spot a [dunland] token here to take control of 2 sites.  Discard this artifact."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S005.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S005.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S005.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S005.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S005.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S005.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S005.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S005.0_portrait.jpg"
      }
     },
     {
@@ -163,7 +163,7 @@
       "gameText": "While you can spot 18 twilight tokens in region 1, this card can be played from your draw deck. Shadow: Spot 18 twilight tokens (or 25 if in regions 2 or 3) and remove (7) to add a [DUNLAND] token here. Shadow: Spot a [DUNLAND] token here to take control of 2 sites. Discard this artifact."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S005.1_card.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S005.1_card.jpg"
      }
     }
    ]
@@ -173,7 +173,7 @@
    "gemp_id": "102_6",
    "set": "102",
    "number": 6,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Arwen,_Lady_of_Rivendell_(V2_6)",
+   "wiki": "/Arwen,_Lady_of_Rivendell_(V2_6)",
    "collInfo": "V2_6",
    "revs": [
     {
@@ -198,10 +198,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S006.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S006.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S006.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S006.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S006.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S006.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S006.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S006.0_portrait.jpg"
      }
     }
    ]
@@ -211,7 +211,7 @@
    "gemp_id": "102_7",
    "set": "102",
    "number": 7,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Deadly_Contest_(V2_7)",
+   "wiki": "/Deadly_Contest_(V2_7)",
    "collInfo": "V2_7",
    "revs": [
     {
@@ -228,10 +228,10 @@
       "lore": "\"'Good!' said Legolas. 'But my count is now two dozen. It has been knife-work up here.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S007.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S007.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S007.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S007.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S007.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S007.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S007.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S007.0_portrait.jpg"
      }
     }
    ]
@@ -241,7 +241,7 @@
    "gemp_id": "102_8",
    "set": "102",
    "number": 8,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Haldir,_Naith_Commander_(V2_8)",
+   "wiki": "/Haldir,_Naith_Commander_(V2_8)",
    "collInfo": "V2_8",
    "revs": [
     {
@@ -262,10 +262,10 @@
       "gameText": "Valiant. While Haldir bears a ranged weapon, each valiant Elf is strength +1 and each valiant Elf does not add to the fellowship archery total. Each time an [elven] possession is about to be discarded by a card effect, you may exert Haldir to prevent that."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S008.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S008.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S008.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S008.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S008.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S008.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S008.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S008.0_portrait.jpg"
      }
     }
    ]
@@ -275,7 +275,7 @@
    "gemp_id": "102_9",
    "set": "102",
    "number": 9,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Leithio_i_Phillin!_(V2_9)",
+   "wiki": "/Leithio_i_Phillin!_(V2_9)",
    "collInfo": "V2_9",
    "revs": [
     {
@@ -292,10 +292,10 @@
       "lore": "\"'I must go and seek some arrows,' said Legolas. 'Would that this night would end, and I could have better light for shooting.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S009.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S009.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S009.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S009.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S009.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S009.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S009.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S009.0_portrait.jpg"
      }
     }
    ]
@@ -305,7 +305,7 @@
    "gemp_id": "102_10",
    "set": "102",
    "number": 10,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Naith_Armaments_(V2_10)",
+   "wiki": "/Naith_Armaments_(V2_10)",
    "collInfo": "V2_10",
    "revs": [
     {
@@ -324,10 +324,10 @@
       "lore": "\"The great bow of Lórien sang...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S010.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S010.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S010.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S010.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S010.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S010.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S010.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S010.0_portrait.jpg"
      }
     }
    ]
@@ -337,7 +337,7 @@
    "gemp_id": "102_11",
    "set": "102",
    "number": 11,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/To_Honour_That_Allegiance_(V2_11)",
+   "wiki": "/To_Honour_That_Allegiance_(V2_11)",
    "collInfo": "V2_11",
    "revs": [
     {
@@ -354,10 +354,10 @@
       "lore": "\"'It is told that Elendil stood there watching for the coming of Gil-galad out of the West, in the days of the Last Alliance.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S011.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S011.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S011.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S011.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S011.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S011.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S011.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S011.0_portrait.jpg"
      }
     }
    ]
@@ -367,7 +367,7 @@
    "gemp_id": "102_12",
    "set": "102",
    "number": 12,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Your_Friends_Are_With_You_(V2_12)",
+   "wiki": "/Your_Friends_Are_With_You_(V2_12)",
    "collInfo": "V2_12",
    "revs": [
     {
@@ -384,10 +384,10 @@
       "lore": "\"'With hope or without hope we will follow the trail of our enemies....We will make such a chase as shall be accounted a marvel among the Three Kindreds of Elves. Dwarves, and Men.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S012.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S012.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S012.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S012.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S012.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S012.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S012.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S012.0_portrait.jpg"
      }
     }
    ]
@@ -397,7 +397,7 @@
    "gemp_id": "102_13",
    "set": "102",
    "number": 13,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Lathspell_(V2_13)",
+   "wiki": "/Gandalf,_Lathspell_(V2_13)",
    "collInfo": "V2_13",
    "revs": [
     {
@@ -420,10 +420,10 @@
       "lore": "\"'No counsel have I to give to those that despair. Yet counsel I could give, and words I could speak to you.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S013.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S013.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S013.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S013.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S013.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S013.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S013.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S013.0_portrait.jpg"
      }
     },
     {
@@ -436,9 +436,9 @@
       "gameText": "Each mounted companion gains valiant. Each time a minion's special ability is used (except during a skirmish), you may spot 3 valiant companions and exert Gandalf to prevent that."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S013.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S013.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S013.1_card.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S013.1_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S013.1_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S013.1_card.jpg"
      }
     },
     {
@@ -450,7 +450,7 @@
       "gameText": "Each mounted companion gains valiant. Each time a minion's special ability is used (except during a skirmish), you may spot 3 valiant companions and exert Gandalf twice to prevent that and exert that minion."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S013.2_card.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S013.2_card.jpg"
      }
     }
    ]
@@ -460,7 +460,7 @@
    "gemp_id": "102_14",
    "set": "102",
    "number": 14,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Remember_Your_Old_Strength_(V2_14)",
+   "wiki": "/Remember_Your_Old_Strength_(V2_14)",
    "collInfo": "V2_14",
    "revs": [
     {
@@ -477,10 +477,10 @@
       "lore": "\"'If this is bewitchment,' said Théoden, 'it seems to me more wholesome than your whisperings.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S014.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S014.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S014.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S014.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S014.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S014.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S014.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S014.0_portrait.jpg"
      }
     }
    ]
@@ -490,7 +490,7 @@
    "gemp_id": "102_15",
    "set": "102",
    "number": 15,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Watching_and_Waiting_(V2_15)",
+   "wiki": "/Watching_and_Waiting_(V2_15)",
    "collInfo": "V2_15",
    "revs": [
     {
@@ -506,10 +506,10 @@
       "gameText": "Shadow: Spot your minion and remove (3) to draw 2 cards. Shadow: Spot 18 twilight tokens (or 25 if in region 3) and remove (3) to draw 8 cards. If in region 1, this action can be performed from your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S015.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S015.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S015.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S015.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S015.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S015.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S015.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S015.0_portrait.jpg"
      }
     }
    ]
@@ -519,7 +519,7 @@
    "gemp_id": "102_16",
    "set": "102",
    "number": 16,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Aragorn,_Last_Hope_of_Men_(V2_16)",
+   "wiki": "/Aragorn,_Last_Hope_of_Men_(V2_16)",
    "collInfo": "V2_16",
    "revs": [
     {
@@ -541,10 +541,10 @@
       "gameText": "Valiant. At the start of each turn you may spot another valiant companion to draw a card. Skirmish: Exert Aragorn to make a skirmishing valiant companion strength +2."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S016.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S016.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S016.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S016.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S016.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S016.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S016.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S016.0_portrait.jpg"
      }
     }
    ]
@@ -554,7 +554,7 @@
    "gemp_id": "102_17",
    "set": "102",
    "number": 17,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/I_Will_Die_as_One_of_Them_(V2_17)",
+   "wiki": "/I_Will_Die_as_One_of_Them_(V2_17)",
    "collInfo": "V2_17",
    "revs": [
     {
@@ -571,10 +571,10 @@
       "lore": "\"'Andúril! Andúril goes to war. The Blade that was Broken shines again!'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S017.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S017.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S017.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S017.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S017.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S017.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S017.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S017.0_portrait.jpg"
      }
     }
    ]
@@ -584,7 +584,7 @@
    "gemp_id": "102_18",
    "set": "102",
    "number": 18,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Back_on_the_Menu_(V2_18)",
+   "wiki": "/Back_on_the_Menu_(V2_18)",
    "collInfo": "V2_18",
    "revs": [
     {
@@ -601,10 +601,10 @@
       "lore": "\"Five dead Orcs lay there. They had been hewn with many cruel strokes, and two had been beheaded.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S018.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S018.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S018.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S018.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S018.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S018.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S018.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S018.0_portrait.jpg"
      }
     }
    ]
@@ -614,7 +614,7 @@
    "gemp_id": "102_19",
    "set": "102",
    "number": 19,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Berserk_Deathseeker_(V2_19)",
+   "wiki": "/Berserk_Deathseeker_(V2_19)",
    "collInfo": "V2_19",
    "revs": [
     {
@@ -634,10 +634,10 @@
       "lore": "\"The foremost fell with Legolas' last arrow in his throat. but the rest sprang over him.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S019.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S019.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S019.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S019.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S019.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S019.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S019.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S019.0_portrait.jpg"
      }
     }
    ]
@@ -647,7 +647,7 @@
    "gemp_id": "102_20",
    "set": "102",
    "number": 20,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Berserk_Fanatic_(V2_20)",
+   "wiki": "/Berserk_Fanatic_(V2_20)",
    "collInfo": "V2_20",
    "revs": [
     {
@@ -667,10 +667,10 @@
       "lore": "\"Then the Orcs screamed, waving spear and sword, and shooting a cloud of arrows.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S020.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S020.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S020.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S020.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S020.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S020.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S020.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S020.0_portrait.jpg"
      }
     }
    ]
@@ -680,7 +680,7 @@
    "gemp_id": "102_21",
    "set": "102",
    "number": 21,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Breaching_Shot_(V2_21)",
+   "wiki": "/Breaching_Shot_(V2_21)",
    "collInfo": "V2_21",
    "revs": [
     {
@@ -697,10 +697,10 @@
       "lore": "\"'They have crept in the culvert again, while we talked, and they have lit the fire of Orthanc beneath our feet.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S021.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S021.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S021.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S021.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S021.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S021.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S021.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S021.0_portrait.jpg"
      }
     }
    ]
@@ -710,7 +710,7 @@
    "gemp_id": "102_22",
    "set": "102",
    "number": 22,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Fell_from_Wisdom_into_Folly_(V2_22)",
+   "wiki": "/Fell_from_Wisdom_into_Folly_(V2_22)",
    "collInfo": "V2_22",
    "revs": [
     {
@@ -726,10 +726,10 @@
       "gameText": "Shadow: Spot your minion and remove (3) to draw 2 cards. Shadow: Spot 18 twilight tokens (or 25 if in region 3) and remove (5) to take up to 4 Shadow items into hand from your draw deck. If in region 1, this action can be performed from your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S022.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S022.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S022.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S022.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S022.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S022.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S022.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S022.0_portrait.jpg"
      }
     }
    ]
@@ -739,7 +739,7 @@
    "gemp_id": "102_23",
    "set": "102",
    "number": 23,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Fires_of_Industry_(V2_23)",
+   "wiki": "/Fires_of_Industry_(V2_23)",
    "collInfo": "V2_23",
    "revs": [
     {
@@ -756,10 +756,10 @@
       "lore": "\"'For bole and bough are burning now, the furnace roars...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S023.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S023.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S023.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S023.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S023.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S023.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S023.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S023.0_portrait.jpg"
      }
     }
    ]
@@ -769,7 +769,7 @@
    "gemp_id": "102_24",
    "set": "102",
    "number": 24,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Hound_of_Isengard_(V2_24)",
+   "wiki": "/Hound_of_Isengard_(V2_24)",
    "collInfo": "V2_24",
    "revs": [
     {
@@ -788,10 +788,10 @@
       "lore": "\"'He has taken Orcs into his service, and Wolf-riders, and evil Men...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S024.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S024.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S024.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S024.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S024.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S024.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S024.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S024.0_portrait.jpg"
      }
     }
    ]
@@ -801,7 +801,7 @@
    "gemp_id": "102_25",
    "set": "102",
    "number": 25,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Isengard_Foreman_(V2_25)",
+   "wiki": "/Isengard_Foreman_(V2_25)",
    "collInfo": "V2_25",
    "revs": [
     {
@@ -821,10 +821,10 @@
       "lore": "\"'He has taken up with foul folk, with the Orcs.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S025.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S025.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S025.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S025.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S025.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S025.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S025.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S025.0_portrait.jpg"
      }
     }
    ]
@@ -834,7 +834,7 @@
    "gemp_id": "102_26",
    "set": "102",
    "number": 26,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Isengard_Grunt_(V2_26)",
+   "wiki": "/Isengard_Grunt_(V2_26)",
    "collInfo": "V2_26",
    "revs": [
     {
@@ -854,10 +854,10 @@
       "lore": "\"...Saruman was mustering a great force on his own account, in rivalry of Sauron and not in his service yet.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S026.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S026.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S026.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S026.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S026.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S026.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S026.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S026.0_portrait.jpg"
      }
     }
    ]
@@ -867,7 +867,7 @@
    "gemp_id": "102_27",
    "set": "102",
    "number": 27,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Legion_of_Isengard_(V2_27)",
+   "wiki": "/Legion_of_Isengard_(V2_27)",
    "collInfo": "V2_27",
    "revs": [
     {
@@ -887,10 +887,10 @@
       "lore": "\"...blazoned upon every helm and shield the ghastly hand of Isengard was seen...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S027.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S027.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S027.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S027.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S027.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S027.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S027.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S027.0_portrait.jpg"
      }
     }
    ]
@@ -900,7 +900,7 @@
    "gemp_id": "102_28",
    "set": "102",
    "number": 28,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Machinery_of_War_(V2_28)",
+   "wiki": "/Machinery_of_War_(V2_28)",
    "collInfo": "V2_28",
    "revs": [
     {
@@ -916,10 +916,10 @@
       "gameText": "When you play this condition, spot a Wizard to add 2 [isengard] tokens here. Each time an [isengard] Orc loses a skirmish, add an [isengard] token here. Skirmish: Discard this condition (or remove 2 [isengard] tokens here) to cancel a skirmish involving an [isengard] Orc."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S028.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S028.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S028.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S028.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S028.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S028.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S028.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S028.0_portrait.jpg"
      }
     }
    ]
@@ -929,7 +929,7 @@
    "gemp_id": "102_29",
    "set": "102",
    "number": 29,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Saruman,_Mind_of_Metal_and_Wheels_(V2_29)",
+   "wiki": "/Saruman,_Mind_of_Metal_and_Wheels_(V2_29)",
    "collInfo": "V2_29",
    "revs": [
     {
@@ -950,10 +950,10 @@
       "lore": "\"'I think that I now understand what he is up to. He\\is plotting to become a Power.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S029.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S029.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S029.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S029.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S029.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S029.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S029.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S029.0_portrait.jpg"
      }
     }
    ],
@@ -966,7 +966,7 @@
    "gemp_id": "102_30",
    "set": "102",
    "number": 30,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Strength_of_the_Pack_(V2_30)",
+   "wiki": "/Strength_of_the_Pack_(V2_30)",
    "collInfo": "V2_30",
    "revs": [
     {
@@ -983,10 +983,10 @@
       "lore": "\"At a gap in the circle a great dark wolf-shape could be seen halted, gazing at them. A shuddering howl broke from him, as if he were a captain summoning his pack to the assault.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S030.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S030.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S030.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S030.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S030.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S030.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S030.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S030.0_portrait.jpg"
      }
     }
    ]
@@ -996,7 +996,7 @@
    "gemp_id": "102_31",
    "set": "102",
    "number": 31,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Trail_of_Savagery_(V2_31)",
+   "wiki": "/Trail_of_Savagery_(V2_31)",
    "collInfo": "V2_31",
    "revs": [
     {
@@ -1013,10 +1013,10 @@
       "lore": "\"'They are burning or despoiling all that is left in the vale.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S031.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S031.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S031.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S031.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S031.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S031.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S031.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S031.0_portrait.jpg"
      }
     }
    ]
@@ -1026,7 +1026,7 @@
    "gemp_id": "102_32",
    "set": "102",
    "number": 32,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Uneasy_Alliance_(V2_32)",
+   "wiki": "/Uneasy_Alliance_(V2_32)",
    "collInfo": "V2_32",
    "revs": [
     {
@@ -1043,10 +1043,10 @@
       "lore": "\"...a quarrel seemed on the point of breaking out again between the Northerners and the Isengarders.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S032.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S032.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S032.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S032.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S032.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S032.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S032.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S032.0_portrait.jpg"
      }
     }
    ]
@@ -1056,7 +1056,7 @@
    "gemp_id": "102_33",
    "set": "102",
    "number": 33,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Uruk_Grumbler_(V2_33)",
+   "wiki": "/Uruk_Grumbler_(V2_33)",
    "collInfo": "V2_33",
    "revs": [
     {
@@ -1076,10 +1076,10 @@
       "lore": "\"'We came out of Isengard, and led you here, and we shall lead you back by the way we choose.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S033.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S033.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S033.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S033.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S033.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S033.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S033.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S033.0_portrait.jpg"
      }
     }
    ]
@@ -1089,7 +1089,7 @@
    "gemp_id": "102_34",
    "set": "102",
    "number": 34,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Uruk_Occupier_(V2_34)",
+   "wiki": "/Uruk_Occupier_(V2_34)",
    "collInfo": "V2_34",
    "revs": [
     {
@@ -1109,10 +1109,10 @@
       "lore": "\"'Our scouts have gained no news of him, and the enemy fills all the valley behind us.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S034.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S034.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S034.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S034.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S034.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S034.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S034.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S034.0_portrait.jpg"
      }
     }
    ]
@@ -1122,7 +1122,7 @@
    "gemp_id": "102_35",
    "set": "102",
    "number": 35,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Uruk_Shield_Wall_(V2_35)",
+   "wiki": "/Uruk_Shield_Wall_(V2_35)",
    "collInfo": "V2_35",
    "revs": [
     {
@@ -1139,10 +1139,10 @@
       "lore": "\"They held their great shields above them like a roof...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S035.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S035.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S035.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S035.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S035.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S035.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S035.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S035.0_portrait.jpg"
      }
     }
    ]
@@ -1152,7 +1152,7 @@
    "gemp_id": "102_36",
    "set": "102",
    "number": 36,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Wolf_Pit_(V2_36)",
+   "wiki": "/Wolf_Pit_(V2_36)",
    "collInfo": "V2_36",
    "revs": [
     {
@@ -1169,10 +1169,10 @@
       "lore": "\"Horsemen were galloping on the grass of Rohan; wolves poured from Isengard.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S036.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S036.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S036.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S036.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S036.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S036.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S036.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S036.0_portrait.jpg"
      }
     }
    ]
@@ -1182,7 +1182,7 @@
    "gemp_id": "102_37",
    "set": "102",
    "number": 37,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ancient_Evil_(V2_37)",
+   "wiki": "/Ancient_Evil_(V2_37)",
    "collInfo": "V2_37",
    "revs": [
     {
@@ -1199,10 +1199,10 @@
       "lore": "\"'...I found myself suddenly faced by something that I have not met before.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S037.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S037.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S037.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S037.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S037.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S037.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S037.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S037.0_portrait.jpg"
      }
     }
    ]
@@ -1212,7 +1212,7 @@
    "gemp_id": "102_38",
    "set": "102",
    "number": 38,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Balrog,_Lieutenant_of_Morgoth_(V2_38)",
+   "wiki": "/The_Balrog,_Lieutenant_of_Morgoth_(V2_38)",
    "collInfo": "V2_38",
    "revs": [
     {
@@ -1232,10 +1232,10 @@
       "gameText": "Fierce. Damage +1.Each time a minion takes a wound, you may remove (1) to add a threat. Each time the Free Peoples player uses a skirmish special ability during a skirmish involving the Balrog, you may wound a companion it is skirmishing."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S038.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S038.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S038.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S038.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S038.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S038.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S038.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S038.0_portrait.jpg"
      }
     }
    ]
@@ -1245,7 +1245,7 @@
    "gemp_id": "102_39",
    "set": "102",
    "number": 39,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/From_Deepest_Dungeon_(V2_39)",
+   "wiki": "/From_Deepest_Dungeon_(V2_39)",
    "collInfo": "V2_39",
    "revs": [
     {
@@ -1262,10 +1262,10 @@
       "lore": "\"'Far, far below the deepest delving of the Dwarves, the world is gnawed by nameless things.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S039.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S039.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S039.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S039.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S039.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S039.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S039.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S039.0_portrait.jpg"
      }
     }
    ]
@@ -1275,7 +1275,7 @@
    "gemp_id": "102_40",
    "set": "102",
    "number": 40,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Through_Fire_and_Water_(V2_40)",
+   "wiki": "/Through_Fire_and_Water_(V2_40)",
    "collInfo": "V2_40",
    "revs": [
     {
@@ -1292,10 +1292,10 @@
       "lore": "\"'His fire was quenched, but now he was a thing of slime, stronger than a strangling snake.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S040.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S040.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S040.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S040.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S040.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S040.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S040.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S040.0_portrait.jpg"
      }
     }
    ]
@@ -1305,7 +1305,7 @@
    "gemp_id": "102_41",
    "set": "102",
    "number": 41,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/To_Highest_Peak_(V2_41)",
+   "wiki": "/To_Highest_Peak_(V2_41)",
    "collInfo": "V2_41",
    "revs": [
     {
@@ -1322,10 +1322,10 @@
       "lore": "\"'There was none to see, or perhaps in after ages songs would still be sung of the Battle of the Peak.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S041.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S041.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S041.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S041.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S041.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S041.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S041.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S041.0_portrait.jpg"
      }
     }
    ]
@@ -1335,7 +1335,7 @@
    "gemp_id": "102_42",
    "set": "102",
    "number": 42,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Valiant_but_Foolish_(V2_42)",
+   "wiki": "/Valiant_but_Foolish_(V2_42)",
    "collInfo": "V2_42",
    "revs": [
     {
@@ -1351,10 +1351,10 @@
       "gameText": "Shadow: Spot your minion and remove (3) to draw 2 cards. Shadow: Spot 18 twilight tokens (or 25 if in region 3) and remove (6) to take up to 4 Shadow conditions into hand from your draw deck. If in region 1, this action can be performed from your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S042.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S042.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S042.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S042.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S042.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S042.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S042.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S042.0_portrait.jpg"
      }
     }
    ]
@@ -1364,7 +1364,7 @@
    "gemp_id": "102_43",
    "set": "102",
    "number": 43,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/All_Hope_of_Secrecy_Lost_(V2_43)",
+   "wiki": "/All_Hope_of_Secrecy_Lost_(V2_43)",
    "collInfo": "V2_43",
    "revs": [
     {
@@ -1380,10 +1380,10 @@
       "gameText": "Shadow: Spot your minion and remove (3) to draw 2 cards. Shadow: Spot 18 twilight tokens (or 25 if in region 3) and remove (4) to take up to 4 Shadow events into hand from your draw deck. If in region 1, this action can be performed from your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S043.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S043.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S043.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S043.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S043.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S043.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S043.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S043.0_portrait.jpg"
      }
     }
    ]
@@ -1393,7 +1393,7 @@
    "gemp_id": "102_44",
    "set": "102",
    "number": 44,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Threats_on_All_Sides_(V2_44)",
+   "wiki": "/Threats_on_All_Sides_(V2_44)",
    "collInfo": "V2_44",
    "revs": [
     {
@@ -1409,10 +1409,10 @@
       "gameText": "Shadow: Spot your minion and remove (3) to draw 2 cards. Shadow: Spot 18 twilight tokens (or 25 if in region 3) and remove (9) to add up to 6 threats. If in region 1, this action can be performed from your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S044.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S044.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S044.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S044.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S044.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S044.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S044.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S044.0_portrait.jpg"
      }
     }
    ]
@@ -1422,7 +1422,7 @@
    "gemp_id": "102_45",
    "set": "102",
    "number": 45,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Do_Not_Trust_to_Hope_(V2_45)",
+   "wiki": "/Do_Not_Trust_to_Hope_(V2_45)",
    "collInfo": "V2_45",
    "revs": [
     {
@@ -1440,10 +1440,10 @@
       "lore": "\"'I fret in this prison,' said Théoden. 'If I could have set a spear in rest, riding before my men upon the field, maybe I could have felt again the joy of battle, and so ended. But I serve little purpose here.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S045.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S045.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S045.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S045.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S045.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S045.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S045.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S045.0_portrait.jpg"
      }
     }
    ]
@@ -1453,7 +1453,7 @@
    "gemp_id": "102_46",
    "set": "102",
    "number": 46,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/An_End_Worthy_of_Remembrance_(V2_46)",
+   "wiki": "/An_End_Worthy_of_Remembrance_(V2_46)",
    "collInfo": "V2_46",
    "revs": [
     {
@@ -1470,10 +1470,10 @@
       "lore": "\"Captains and champions fell or fled before them. Neither orc nor man withstood them.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S046.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S046.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S046.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S046.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S046.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S046.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S046.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S046.0_portrait.jpg"
      }
     }
    ]
@@ -1483,7 +1483,7 @@
    "gemp_id": "102_47",
    "set": "102",
    "number": 47,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Erkenbrand,_Kinsman_of_the_House_of_Eorl_(V2_47)",
+   "wiki": "/Erkenbrand,_Kinsman_of_the_House_of_Eorl_(V2_47)",
    "collInfo": "V2_47",
    "revs": [
     {
@@ -1506,10 +1506,10 @@
       "lore": "\"'He was a mighty man. In him lived again the valour of Helm the Hammerhand.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S047.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S047.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S047.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S047.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S047.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S047.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S047.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S047.0_portrait.jpg"
      }
     }
    ]
@@ -1519,7 +1519,7 @@
    "gemp_id": "102_48",
    "set": "102",
    "number": 48,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Stronghold_of_My_Fathers_(V2_48)",
+   "wiki": "/Stronghold_of_My_Fathers_(V2_48)",
    "collInfo": "V2_48",
    "revs": [
     {
@@ -1536,10 +1536,10 @@
       "lore": "\"'Is it not said that no foe has ever taken the Hornburg, if men defended it?'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S048.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S048.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S048.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S048.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S048.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S048.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S048.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S048.0_portrait.jpg"
      }
     }
    ]
@@ -1549,7 +1549,7 @@
    "gemp_id": "102_49",
    "set": "102",
    "number": 49,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Guthwine,_Eomer%27s_Blade_(V2_49)",
+   "wiki": "/Guthwine,_Eomer%27s_Blade_(V2_49)",
    "collInfo": "V2_49",
    "revs": [
     {
@@ -1568,10 +1568,10 @@
       "lore": "\"The swords flashed from the sheath as one.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S049.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S049.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S049.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S049.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S049.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S049.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S049.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S049.0_portrait.jpg"
      }
     }
    ]
@@ -1581,7 +1581,7 @@
    "gemp_id": "102_50",
    "set": "102",
    "number": 50,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Let_This_Be_the_Hour_(V2_50)",
+   "wiki": "/Let_This_Be_the_Hour_(V2_50)",
    "collInfo": "V2_50",
    "revs": [
     {
@@ -1598,10 +1598,10 @@
       "lore": "\"At his right hand was Aragorn, Elendil's heir, behind him rode the lords of the House of Eorl the Young.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S050.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S050.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S050.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S050.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S050.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S050.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S050.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S050.0_portrait.jpg"
      }
     }
    ]
@@ -1611,7 +1611,7 @@
    "gemp_id": "102_51",
    "set": "102",
    "number": 51,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Now_for_Wrath_(V2_51)",
+   "wiki": "/Now_for_Wrath_(V2_51)",
    "collInfo": "V2_51",
    "revs": [
     {
@@ -1628,10 +1628,10 @@
       "lore": "\"'How shall any tower withstand such numbers and such reckless hate?'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S051.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S051.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S051.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S051.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S051.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S051.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S051.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S051.0_portrait.jpg"
      }
     },
     {
@@ -1643,9 +1643,9 @@
       "gameText": "Each time a [rohan] item or [rohan] ally is killed or discarded from play or from hand (except during the fellowship phase), add a [rohan] token here. Each time a minion is exerted by a Free Peoples card, you may remove 2 [rohan] tokens here and exert a valiant companion to wound that minion."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S051.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S051.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S051.1_card.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S051.1_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S051.1_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S051.1_card.jpg"
      }
     }
    ]
@@ -1655,7 +1655,7 @@
    "gemp_id": "102_52",
    "set": "102",
    "number": 52,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Now_for_Ruin_(V2_52)",
+   "wiki": "/Now_for_Ruin_(V2_52)",
    "collInfo": "V2_52",
    "revs": [
     {
@@ -1671,10 +1671,10 @@
       "gameText": "Each time a minion is killed, spot 2 valiant companions to add a [rohan] token here. Each time there are 3 [rohan] tokens here, remove all tokens here to play a [rohan] condition or event from your discard pile. The Shadow player may then play a minion from their discard pile."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S052.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S052.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S052.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S052.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S052.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S052.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S052.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S052.0_portrait.jpg"
      }
     }
    ]
@@ -1684,7 +1684,7 @@
    "gemp_id": "102_53",
    "set": "102",
    "number": 53,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/And_the_Red_Dawn_(V2_53)",
+   "wiki": "/And_the_Red_Dawn_(V2_53)",
    "collInfo": "V2_53",
    "revs": [
     {
@@ -1701,10 +1701,10 @@
       "lore": "\"'The end will not be long,' said the king. 'But I will not end here, taken like an old badger in a trap.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S053.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S053.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S053.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S053.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S053.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S053.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S053.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S053.0_portrait.jpg"
      }
     }
    ]
@@ -1714,7 +1714,7 @@
    "gemp_id": "102_54",
    "set": "102",
    "number": 54,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Royal_Guard_(V2_54)",
+   "wiki": "/Royal_Guard_(V2_54)",
    "collInfo": "V2_54",
    "revs": [
     {
@@ -1738,10 +1738,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S054.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S054.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S054.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S054.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S054.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S054.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S054.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S054.0_portrait.jpg"
      }
     }
    ]
@@ -1751,7 +1751,7 @@
    "gemp_id": "102_55",
    "set": "102",
    "number": 55,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Theoden,_Last_of_His_House_(V2_55)",
+   "wiki": "/Theoden,_Last_of_His_House_(V2_55)",
    "collInfo": "V2_55",
    "revs": [
     {
@@ -1774,10 +1774,10 @@
       "lore": "\"His beard was laid like snow upon his knees; but his eyes still burned with a bright light, glinting as he gazed...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S055.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S055.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S055.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S055.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S055.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S055.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S055.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S055.0_portrait.jpg"
      }
     }
    ]
@@ -1787,7 +1787,7 @@
    "gemp_id": "102_56",
    "set": "102",
    "number": 56,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/To_the_King!_(V2_56)",
+   "wiki": "/To_the_King!_(V2_56)",
    "collInfo": "V2_56",
    "revs": [
     {
@@ -1804,10 +1804,10 @@
       "lore": "\"'Helm for Théoden King!'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S056.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S056.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S056.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S056.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S056.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S056.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S056.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S056.0_portrait.jpg"
      }
     }
    ]
@@ -1817,7 +1817,7 @@
    "gemp_id": "102_57",
    "set": "102",
    "number": 57,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Attention_of_the_Eye_(V2_57)",
+   "wiki": "/Attention_of_the_Eye_(V2_57)",
    "collInfo": "V2_57",
    "revs": [
     {
@@ -1833,10 +1833,10 @@
       "gameText": "Shadow: Spot your minion and remove (3) to draw 2 cards. Shadow: Spot 18 twilight tokens (or 25 if in region 3) to play up to 2 minions from your draw deck costing (5) or more. If in region 1, this action can be performed from your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S057.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S057.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S057.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S057.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S057.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S057.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S057.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S057.0_portrait.jpg"
      }
     }
    ]
@@ -1846,7 +1846,7 @@
    "gemp_id": "102_58",
    "set": "102",
    "number": 58,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Down_to_Join_the_Dead_Ones_(V2_58)",
+   "wiki": "/Down_to_Join_the_Dead_Ones_(V2_58)",
    "collInfo": "V2_58",
    "revs": [
     {
@@ -1863,10 +1863,10 @@
       "lore": "\"'They lie in all the pools, pale faces, deep deep under the dark water.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S058.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S058.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S058.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S058.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S058.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S058.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S058.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S058.0_portrait.jpg"
      }
     }
    ]
@@ -1876,7 +1876,7 @@
    "gemp_id": "102_59",
    "set": "102",
    "number": 59,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Grishnakh,_Servant_of_Lugburz_(V2_59)",
+   "wiki": "/Grishnakh,_Servant_of_Lugburz_(V2_59)",
    "collInfo": "V2_59",
    "revs": [
     {
@@ -1897,10 +1897,10 @@
       "lore": "\"'My dear little fellows, please believe me when I say that it was not out of kindness: that's not even one of Uglúk's faults.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S059.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S059.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S059.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S059.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S059.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S059.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S059.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S059.0_portrait.jpg"
      }
     }
    ]
@@ -1910,7 +1910,7 @@
    "gemp_id": "102_60",
    "set": "102",
    "number": 60,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Lugburz_Spotter_(V2_60)",
+   "wiki": "/Lugburz_Spotter_(V2_60)",
    "collInfo": "V2_60",
    "revs": [
     {
@@ -1930,10 +1930,10 @@
       "lore": "\"'You're as bad as the other rabble: the maggots and the apes of Lugbúrz.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S060.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S060.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S060.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S060.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S060.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S060.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S060.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S060.0_portrait.jpg"
      }
     }
    ]
@@ -1943,7 +1943,7 @@
    "gemp_id": "102_61",
    "set": "102",
    "number": 61,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Marsh_Wight_(V2_61)",
+   "wiki": "/Marsh_Wight_(V2_61)",
    "collInfo": "V2_61",
    "revs": [
     {
@@ -1963,10 +1963,10 @@
       "lore": "\"'The Dead can't be really there! Is it some devilry hatched in the Dark Land?'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S061.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S061.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S061.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S061.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S061.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S061.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S061.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S061.0_portrait.jpg"
      }
     }
    ]
@@ -1976,7 +1976,7 @@
    "gemp_id": "102_62",
    "set": "102",
    "number": 62,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/No_One%27s_Going_to_Save_You_Now_(V2_62)",
+   "wiki": "/No_One%27s_Going_to_Save_You_Now_(V2_62)",
    "collInfo": "V2_62",
    "revs": [
     {
@@ -1993,10 +1993,10 @@
       "lore": "\"'You'll wish there was more that you could tell to satisfy the Questioner, indeed you will: quite soon.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S062.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S062.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S062.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S062.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S062.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S062.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S062.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S062.0_portrait.jpg"
      }
     }
    ]
@@ -2006,7 +2006,7 @@
    "gemp_id": "102_63",
    "set": "102",
    "number": 63,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orc_of_Lugburz_(V2_63)",
+   "wiki": "/Orc_of_Lugburz_(V2_63)",
    "collInfo": "V2_63",
    "revs": [
     {
@@ -2026,10 +2026,10 @@
       "lore": "\"'Is Saruman the master or the Great Eye?' said the evil voice. 'We should go back at once to Lugbúrz.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S063.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S063.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S063.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S063.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S063.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S063.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S063.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S063.0_portrait.jpg"
      }
     }
    ]
@@ -2039,7 +2039,7 @@
    "gemp_id": "102_64",
    "set": "102",
    "number": 64,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orc_Searcher_(V2_64)",
+   "wiki": "/Orc_Searcher_(V2_64)",
    "collInfo": "V2_64",
    "revs": [
     {
@@ -2059,10 +2059,10 @@
       "lore": "\"'We'll find a use for your legs before long. You'll wish you had got none before we get home.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S064.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S064.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S064.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S064.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S064.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S064.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S064.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S064.0_portrait.jpg"
      }
     }
    ]
@@ -2072,7 +2072,7 @@
    "gemp_id": "102_65",
    "set": "102",
    "number": 65,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Shapes_to_See,_Not_to_Touch_(V2_65)",
+   "wiki": "/Shapes_to_See,_Not_to_Touch_(V2_65)",
    "collInfo": "V2_65",
    "revs": [
     {
@@ -2089,10 +2089,10 @@
       "lore": "\"'You cannot reach them, you cannot touch them.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S065.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S065.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S065.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S065.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S065.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S065.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S065.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S065.0_portrait.jpg"
      }
     }
    ]
@@ -2102,7 +2102,7 @@
    "gemp_id": "102_66",
    "set": "102",
    "number": 66,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Trapped_in_its_Gaze_(V2_66)",
+   "wiki": "/Trapped_in_its_Gaze_(V2_66)",
    "collInfo": "V2_66",
    "revs": [
     {
@@ -2119,10 +2119,10 @@
       "lore": "\"Very soon it would nail him down, know just exactly where he was.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S066.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S066.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S066.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S066.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S066.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S066.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S066.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S066.0_portrait.jpg"
      }
     }
    ]
@@ -2132,7 +2132,7 @@
    "gemp_id": "102_67",
    "set": "102",
    "number": 67,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Eastemnet_Hills_(V2_67)",
+   "wiki": "/Eastemnet_Hills_(V2_67)",
    "collInfo": "V2_67",
    "revs": [
     {
@@ -2152,10 +2152,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S067.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S067.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S067.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S067.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S067.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S067.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S067.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S067.0_portrait.jpg"
      }
     }
    ]
@@ -2165,7 +2165,7 @@
    "gemp_id": "102_68",
    "set": "102",
    "number": 68,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Theodred%27s_Tomb_(V2_68)",
+   "wiki": "/Theodred%27s_Tomb_(V2_68)",
    "collInfo": "V2_68",
    "revs": [
     {
@@ -2185,10 +2185,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S068.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S068.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S068.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S068.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S068.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S068.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S068.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S068.0_portrait.jpg"
      }
     }
    ]
@@ -2198,7 +2198,7 @@
    "gemp_id": "102_69",
    "set": "102",
    "number": 69,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Westfold_Plains_(V2_69)",
+   "wiki": "/Westfold_Plains_(V2_69)",
    "collInfo": "V2_69",
    "revs": [
     {
@@ -2218,10 +2218,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S069.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S069.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S069.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S069.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S069.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S069.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S069.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S069.0_portrait.jpg"
      }
     }
    ]
@@ -2231,7 +2231,7 @@
    "gemp_id": "102_70",
    "set": "102",
    "number": 70,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Breached_Wall_(V2_70)",
+   "wiki": "/Breached_Wall_(V2_70)",
    "collInfo": "V2_70",
    "revs": [
     {
@@ -2251,10 +2251,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S070.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S070.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S070.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S070.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S070.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S070.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S070.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S070.0_portrait.jpg"
      }
     }
    ]
@@ -2264,7 +2264,7 @@
    "gemp_id": "102_71",
    "set": "102",
    "number": 71,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Helm%27s_Tower_(V2_71)",
+   "wiki": "/Helm%27s_Tower_(V2_71)",
    "collInfo": "V2_71",
    "revs": [
     {
@@ -2284,10 +2284,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S071.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S071.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S071.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S071.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S071.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S071.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S071.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S071.0_portrait.jpg"
      }
     }
    ]
@@ -2297,7 +2297,7 @@
    "gemp_id": "102_72",
    "set": "102",
    "number": 72,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Desolation_of_Saruman_(V2_72)",
+   "wiki": "/Desolation_of_Saruman_(V2_72)",
    "collInfo": "V2_72",
    "revs": [
     {
@@ -2317,10 +2317,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S072.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S072.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S072.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S072.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S072.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S072.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S072.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S072.0_portrait.jpg"
      }
     }
    ]
@@ -2330,7 +2330,7 @@
    "gemp_id": "102_73",
    "set": "102",
    "number": 73,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Isengard_Clefts_(V2_73)",
+   "wiki": "/Isengard_Clefts_(V2_73)",
    "collInfo": "V2_73",
    "revs": [
     {
@@ -2350,10 +2350,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S073.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S073.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S073.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S073.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S073.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S073.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S073.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S073.0_portrait.jpg"
      }
     }
    ]
@@ -2363,7 +2363,7 @@
    "gemp_id": "102_74",
    "set": "102",
    "number": 74,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Path_of_the_Fellowship_(V2_74)",
+   "wiki": "/Path_of_the_Fellowship_(V2_74)",
    "collInfo": "V2_74",
    "revs": [
     {
@@ -2376,10 +2376,10 @@
       "lore": "\"'It's a dangerous business, Frodo, going out your door. You step onto the Road, and if you don't keep your feet, there's no knowing where you might be swept off to.\"'"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S074.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S074.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S074.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S074.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S074.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S074.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S074.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S074.0_portrait.jpg"
      }
     }
    ]
@@ -2389,7 +2389,7 @@
    "gemp_id": "102_75",
    "set": "102",
    "number": 75,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Road_to_the_Towers_(V2_75)",
+   "wiki": "/Road_to_the_Towers_(V2_75)",
    "collInfo": "V2_75",
    "revs": [
     {
@@ -2402,10 +2402,10 @@
       "lore": "\"'Faithless is he that says farewell when the road darkens.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S075.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S075.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S075.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S075.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S075.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S075.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S075.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S075.0_portrait.jpg"
      }
     }
    ]
@@ -2415,7 +2415,7 @@
    "gemp_id": "102_76",
    "set": "102",
    "number": 76,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Journey_of_the_King_(V2_76)",
+   "wiki": "/Journey_of_the_King_(V2_76)",
    "collInfo": "V2_76",
    "revs": [
     {
@@ -2428,10 +2428,10 @@
       "lore": "\"'Tall ships and tall kings / Three times three,\\What brought they from the foundered land /\\Over the flowing sea?\\Seven stars and seven stones / And one white tree.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S076.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S076.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S076.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S076.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S076.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S076.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S076.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S076.0_portrait.jpg"
      }
     }
    ]
@@ -2441,7 +2441,7 @@
    "gemp_id": "102_77",
    "set": "102",
    "number": 77,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gandalf%27s_Staff,_Old_Man%27s_Crutch_(V2_77)",
+   "wiki": "/Gandalf%27s_Staff,_Old_Man%27s_Crutch_(V2_77)",
    "collInfo": "V2_77",
    "revs": [
     {
@@ -2460,10 +2460,10 @@
       "lore": "\"'The staff in the hand of a wizard may be more than a prop for age.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S077.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V2/LOTR-ENV2S077.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V2/LOTR-ENV2S077.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S077.0_portrait.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S077.0_card.jpg",
+      "2x": "/2X/EN/V2/LOTR-ENV2S077.0_card.jpg",
+      "4x": "/4X/EN/V2/LOTR-ENV2S077.0_card.jpg",
+      "portrait": "/1X/EN/V2/LOTR-ENV2S077.0_portrait.jpg"
      }
     },
     {
@@ -2475,7 +2475,7 @@
       "gameText": "Bearer must be Gandalf. Discard any weapon he bears. Response: If Gandalf is exerted by a Free Peoples card, heal him (limit once per turn)."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V2/LOTR-ENV2S077.1_card.jpg"
+      "1x": "/1X/EN/V2/LOTR-ENV2S077.1_card.jpg"
      }
     }
    ]

@@ -289,7 +289,7 @@ None.
 - gempId: `103_95`, wiki: `LOTR-ENV3S095.0`, unique: `2`
 - gempId: `103_97`, wiki: `LOTR-ENV3S097.0`, unique: `3`
 
-## Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any) (0)
+## Wiki cards not stored on Data:<card page>/Data (page is the card's page as worked out, if any) (0)
 
 None.
 
@@ -297,7 +297,7 @@ None.
 
 None.
 
-## Cards or revisions the format timeline names that this build doesn't have (or a timeline of a schema it doesn't read) (0)
+## Cards or revisions the format timeline names that this build doesn't have (or a timeline of a schema it doesn't check) (0)
 
 None.
 

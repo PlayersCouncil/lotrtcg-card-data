@@ -6,7 +6,7 @@
    "gemp_id": "101_1",
    "set": "101",
    "number": 1,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Hospitality_of_the_Dwarves_(V1_1)",
+   "wiki": "/Hospitality_of_the_Dwarves_(V1_1)",
    "collInfo": "V1_1",
    "revs": [
     {
@@ -23,10 +23,10 @@
       "lore": "\"'Roaring fires, malt beer, red meat off the bone...'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S001.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S001.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S001.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S001.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S001.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S001.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S001.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S001.0_portrait.jpg"
      }
     },
     {
@@ -38,9 +38,9 @@
       "gameText": "Maneuver: Spot an unbound Dwarf bearing 2 or more items and hinder this condition to choose one: make that Dwarf damage +1 until the regroup phase, or make that Dwarf take no more than 1 wound until the regroup phase.  If at an underground site, do both."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S001.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S001.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S001.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S001.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S001.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S001.1_card.jpg"
      }
     }
    ]
@@ -50,7 +50,7 @@
    "gemp_id": "101_2",
    "set": "101",
    "number": 2,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Deepest_Delvings_(V1_2)",
+   "wiki": "/Deepest_Delvings_(V1_2)",
    "collInfo": "V1_2",
    "revs": [
     {
@@ -67,10 +67,10 @@
       "lore": "\"'Far, far below the deepest delvings of the Dwarves, the world is gnawed by nameless things.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S002.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S002.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S002.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S002.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S002.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S002.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S002.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S002.0_portrait.jpg"
      }
     }
    ]
@@ -80,7 +80,7 @@
    "gemp_id": "101_3",
    "set": "101",
    "number": 3,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gimli,_Vengeful_Naugrim_(V1_3)",
+   "wiki": "/Gimli,_Vengeful_Naugrim_(V1_3)",
    "collInfo": "V1_3",
    "revs": [
     {
@@ -103,8 +103,8 @@
       "lore": "\"'...there is one dwarf in Moria who still draws breath!'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S003.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S003.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S003.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S003.0_portrait.jpg"
      }
     },
     {
@@ -118,9 +118,9 @@
       "gameText": "Damage +1. While Gimli bears 2 items, he is strength +2. While Gimli bears 3 items, he is damage +1."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S003.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S003.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S003.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S003.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S003.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S003.1_card.jpg"
      }
     },
     {
@@ -132,9 +132,9 @@
       "gameText": "Damage +1. While Gimli bears 2 items, he is damage +1. While Gimli bears 3 items, he is strength +2."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S003.2_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S003.2_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S003.2_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S003.2_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S003.2_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S003.2_card.jpg"
      }
     }
    ],
@@ -147,7 +147,7 @@
    "gemp_id": "101_4",
    "set": "101",
    "number": 4,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/I_Name_You_Elf-Friend_(V1_4)",
+   "wiki": "/I_Name_You_Elf-Friend_(V1_4)",
    "collInfo": "V1_4",
    "revs": [
     {
@@ -164,10 +164,10 @@
       "lore": "\"'...and may the stars shine upon the end of your road.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S004.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S004.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S004.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S004.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S004.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S004.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S004.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S004.0_portrait.jpg"
      }
     }
    ]
@@ -177,7 +177,7 @@
    "gemp_id": "101_5",
    "set": "101",
    "number": 5,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/One_Dwarf_in_Moria_(V1_5)",
+   "wiki": "/One_Dwarf_in_Moria_(V1_5)",
    "collInfo": "V1_5",
    "revs": [
     {
@@ -194,10 +194,10 @@
       "lore": "\"'Let them come...!'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S005.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S005.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S005.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S005.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S005.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S005.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S005.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S005.0_portrait.jpg"
      }
     }
    ]
@@ -207,7 +207,7 @@
    "gemp_id": "101_6",
    "set": "101",
    "number": 6,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/So_Bold_and_So_Courteous_(V1_6)",
+   "wiki": "/So_Bold_and_So_Courteous_(V1_6)",
    "collInfo": "V1_6",
    "revs": [
     {
@@ -224,10 +224,10 @@
       "lore": "\"'Let none say again that Dwarves are grasping and ungracious.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S006.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S006.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S006.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S006.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S006.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S006.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S006.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S006.0_portrait.jpg"
      }
     }
    ]
@@ -237,7 +237,7 @@
    "gemp_id": "101_7",
    "set": "101",
    "number": 7,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/I_Was_There_(V1_7)",
+   "wiki": "/I_Was_There_(V1_7)",
    "collInfo": "V1_7",
    "revs": [
     {
@@ -254,10 +254,10 @@
       "lore": "\"'...the day the strength of men failed.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S007.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S007.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S007.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S007.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S007.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S007.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S007.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S007.0_portrait.jpg"
      }
     }
    ]
@@ -267,7 +267,7 @@
    "gemp_id": "101_8",
    "set": "101",
    "number": 8,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Lament_for_the_Fallen_(V1_8)",
+   "wiki": "/Lament_for_the_Fallen_(V1_8)",
    "collInfo": "V1_8",
    "revs": [
     {
@@ -282,10 +282,10 @@
       "gameText": "To play, exert an Elf and spot a unique companion in the dead pile.  Bearer must be an unbound companion. Bearer cannot be exerted, wounded, or assigned to a skirmish. At the start of the regroup phase, discard a condition on bearer (and heal bearer if Gandalf is in the dead pile)."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S008.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S008.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S008.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S008.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S008.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S008.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S008.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S008.0_portrait.jpg"
      }
     }
    ]
@@ -295,7 +295,7 @@
    "gemp_id": "101_9",
    "set": "101",
    "number": 9,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Legolas,_Keen-eyed_(V1_9)",
+   "wiki": "/Legolas,_Keen-eyed_(V1_9)",
    "collInfo": "V1_9",
    "revs": [
     {
@@ -318,10 +318,10 @@
       "lore": "\"He saw not a shadow, nor a blur, but the small figures of horsemen.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S009.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S009.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S009.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S009.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S009.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S009.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S009.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S009.0_portrait.jpg"
      }
     },
     {
@@ -335,9 +335,9 @@
       "gameText": "Archer. Each time a minion takes a wound during the archery phase, make Legolas strength +1 until the regroup phase."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S009.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S009.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S009.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S009.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S009.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S009.1_card.jpg"
      }
     }
    ]
@@ -347,7 +347,7 @@
    "gemp_id": "101_10",
    "set": "101",
    "number": 10,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Let_Fly_the_Darts_of_Lindon_(V1_10)",
+   "wiki": "/Let_Fly_the_Darts_of_Lindon_(V1_10)",
    "collInfo": "V1_10",
    "revs": [
     {
@@ -363,10 +363,10 @@
       "lore": "\"'It recalled to me the glory of the Elder Days and the hosts of Beleriand, so many great princes and captains were assembled.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S010.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S010.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S010.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S010.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S010.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S010.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S010.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S010.0_portrait.jpg"
      }
     }
    ]
@@ -376,7 +376,7 @@
    "gemp_id": "101_11",
    "set": "101",
    "number": 11,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Library_of_Rivendell_(V1_11)",
+   "wiki": "/Library_of_Rivendell_(V1_11)",
    "collInfo": "V1_11",
    "revs": [
     {
@@ -392,10 +392,10 @@
       "gameText": "Fellowship: Stack your tale or artifact from play or from hand here to draw a card. Regroup: Exert an [elven] ally to draw X cards, exert X minions, and remove up to X wounds from companions, where X is the number of Free Peoples cultures on cards stacked here. Discard this artifact."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S011.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S011.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S011.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S011.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S011.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S011.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S011.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S011.0_portrait.jpg"
      }
     }
    ]
@@ -405,7 +405,7 @@
    "gemp_id": "101_12",
    "set": "101",
    "number": 12,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Three_for_the_Elven-Kings_(V1_12)",
+   "wiki": "/Three_for_the_Elven-Kings_(V1_12)",
    "collInfo": "V1_12",
    "revs": [
     {
@@ -422,10 +422,10 @@
       "lore": "\"'The Three, fairest of all, the Elf-lords hid from him, and his hand never touched them or sullied them.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S012.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S012.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S012.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S012.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S012.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S012.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S012.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S012.0_portrait.jpg"
      }
     }
    ]
@@ -435,7 +435,7 @@
    "gemp_id": "101_13",
    "set": "101",
    "number": 13,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Counsel_of_the_Wise_(V1_13)",
+   "wiki": "/Counsel_of_the_Wise_(V1_13)",
    "collInfo": "V1_13",
    "revs": [
     {
@@ -452,10 +452,10 @@
       "lore": "\"Beside Glorfindel there were several other counsellors of Elrond's household, of whom Erestor was the chief; and with him was Galdor, an Elf from the Grey Havens...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S013.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S013.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S013.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S013.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S013.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S013.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S013.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S013.0_portrait.jpg"
      }
     }
    ]
@@ -465,7 +465,7 @@
    "gemp_id": "101_14",
    "set": "101",
    "number": 14,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gandalf,_Olorin_(V1_14)",
+   "wiki": "/Gandalf,_Olorin_(V1_14)",
    "collInfo": "V1_14",
    "revs": [
     {
@@ -487,10 +487,10 @@
       "gameText": "At the start of your fellowship phase, you may spot 2 [elven] allies and exert Gandalf to shuffle a [Gandalf] or [elven] card from your discard pile into your draw deck. While you can spot 3 [elven] allies, Gandalf is strength +2. While you can spot Elrond, Galadriel, and Celeborn, Gandalf is strength +2."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S014.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S014.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S014.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S014.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S014.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S014.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S014.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S014.0_portrait.jpg"
      }
     },
     {
@@ -504,9 +504,9 @@
       "gameText": "At the start of your fellowship phase, you may spot 3 [ELVEN] allies and exert Gandalf to take a [GANDALF] or [ELVEN] event from your discard pile into your hand. Gandalf is strength +1 for each of these characters you can spot: Celeborn, Elrond, Galadriel, Saruman."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S014.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S014.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S014.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S014.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S014.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S014.1_card.jpg"
      }
     }
    ]
@@ -516,7 +516,7 @@
    "gemp_id": "101_15",
    "set": "101",
    "number": 15,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gwaihir,_Lord_of_Eagles_(V1_15)",
+   "wiki": "/Gwaihir,_Lord_of_Eagles_(V1_15)",
    "collInfo": "V1_15",
    "revs": [
     {
@@ -540,10 +540,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S015.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S015.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S015.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S015.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S015.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S015.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S015.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S015.0_portrait.jpg"
      }
     }
    ]
@@ -553,7 +553,7 @@
    "gemp_id": "101_16",
    "set": "101",
    "number": 16,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/My_Heart_Tells_Me_(V1_16)",
+   "wiki": "/My_Heart_Tells_Me_(V1_16)",
    "collInfo": "V1_16",
    "revs": [
     {
@@ -570,10 +570,10 @@
       "lore": "\"'Then do not be too eager to deal out death in judgement.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S016.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S016.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S016.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S016.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S016.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S016.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S016.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S016.0_portrait.jpg"
      }
     }
    ]
@@ -583,7 +583,7 @@
    "gemp_id": "101_17",
    "set": "101",
    "number": 17,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Two_Eyes,_as_Often_as_I_Can_Spare_Them_(V1_17)",
+   "wiki": "/Two_Eyes,_as_Often_as_I_Can_Spare_Them_(V1_17)",
    "collInfo": "V1_17",
    "revs": [
     {
@@ -600,10 +600,10 @@
       "lore": "\"'You'll keep an eye on Frodo, won't you?'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S017.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S017.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S017.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S017.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S017.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S017.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S017.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S017.0_portrait.jpg"
      }
     }
    ]
@@ -613,7 +613,7 @@
    "gemp_id": "101_18",
    "set": "101",
    "number": 18,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_White_Council_(V1_18)",
+   "wiki": "/The_White_Council_(V1_18)",
    "collInfo": "V1_18",
    "revs": [
     {
@@ -630,10 +630,10 @@
       "lore": "\"'For even the very wise cannot see all ends.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S018.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S018.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S018.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S018.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S018.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S018.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S018.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S018.0_portrait.jpg"
      }
     }
    ]
@@ -643,7 +643,7 @@
    "gemp_id": "101_19",
    "set": "101",
    "number": 19,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Aragorn,_Estel_(V1_19)",
+   "wiki": "/Aragorn,_Estel_(V1_19)",
    "collInfo": "V1_19",
    "revs": [
     {
@@ -666,10 +666,10 @@
       "lore": "\"'I gave Hope to the Dúnedain, I have kept no hope for myself.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S019.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S019.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S019.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S019.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S019.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S019.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S019.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S019.0_portrait.jpg"
      }
     },
     {
@@ -682,9 +682,9 @@
       "gameText": "When you play Aragorn, you may take an Elf with a twilight cost of 2 or less into hand from your draw deck. Maneuver: Discard an [ELVEN] card from hand to make Aragorn damage +1, archer, or strength +2 until the regroup phase."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S019.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S019.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S019.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S019.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S019.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S019.1_card.jpg"
      }
     },
     {
@@ -696,9 +696,9 @@
       "gameText": "When you play Aragorn (except in your starting fellowship), you may play an Elf with a twilight cost of 2 or less from your draw deck. Skirmish: Discard an [ELVEN] card from hand to make Aragorn strength +2 or damage +1."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S019.2_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S019.2_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S019.2_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S019.2_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S019.2_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S019.2_card.jpg"
      }
     }
    ]
@@ -708,7 +708,7 @@
    "gemp_id": "101_20",
    "set": "101",
    "number": 20,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Boromir,_Redeemed_(V1_20)",
+   "wiki": "/Boromir,_Redeemed_(V1_20)",
    "collInfo": "V1_20",
    "revs": [
     {
@@ -731,10 +731,10 @@
       "lore": "\"'Few have gained such a victory. Be at peace!'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S020.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S020.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S020.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S020.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S020.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S020.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S020.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S020.0_portrait.jpg"
      }
     },
     {
@@ -747,9 +747,9 @@
       "gameText": "Boromir is strength +2 for each minion he is skirmishing. At the start of each assignment phase, make Boromir defender +1 if you can spot an unbound Hobbit or another companion with the Aragorn signet."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S020.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S020.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S020.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S020.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S020.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S020.1_card.jpg"
      }
     }
    ],
@@ -762,7 +762,7 @@
    "gemp_id": "101_21",
    "set": "101",
    "number": 21,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Sons_of_Gondor_Have_Returned_(V1_21)",
+   "wiki": "/The_Sons_of_Gondor_Have_Returned_(V1_21)",
    "collInfo": "V1_21",
    "revs": [
     {
@@ -779,10 +779,10 @@
       "lore": "\"They blew a great fanfare, and the heralds cried aloud:...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S021.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S021.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S021.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S021.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S021.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S021.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S021.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S021.0_portrait.jpg"
      }
     }
    ]
@@ -792,7 +792,7 @@
    "gemp_id": "101_22",
    "set": "101",
    "number": 22,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gilraen%27s_Memorial_(V1_22)",
+   "wiki": "/Gilraen%27s_Memorial_(V1_22)",
    "collInfo": "V1_22",
    "revs": [
     {
@@ -809,10 +809,10 @@
       "lore": "\"'Ónen i-estel edain, ú-chebin estel anim.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S022.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S022.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S022.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S022.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S022.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S022.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S022.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S022.0_portrait.jpg"
      }
     }
    ]
@@ -822,7 +822,7 @@
    "gemp_id": "101_23",
    "set": "101",
    "number": 23,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/I_Would_Have_Gone_With_You_to_the_End_(V1_23)",
+   "wiki": "/I_Would_Have_Gone_With_You_to_the_End_(V1_23)",
    "collInfo": "V1_23",
    "revs": [
     {
@@ -838,10 +838,10 @@
       "gameText": "Each time you play a skirmish event during a skirmish involving a companion with the Aragorn signet, you may spot Aragorn to stack that event here. Skirmish: Spot Aragorn and discard X cards here to make a skirmishing companion with the Aragorn signet strength +X (limit +3)."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S023.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S023.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S023.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S023.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S023.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S023.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S023.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S023.0_portrait.jpg"
      }
     }
    ]
@@ -851,7 +851,7 @@
    "gemp_id": "101_24",
    "set": "101",
    "number": 24,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/You_Have_My_Sword_(V1_24)",
+   "wiki": "/You_Have_My_Sword_(V1_24)",
    "collInfo": "V1_24",
    "revs": [
     {
@@ -868,10 +868,10 @@
       "lore": "\"'I am Aragorn son of Arathorn; and if by life or death I can save you, I will.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S024.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S024.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S024.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S024.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S024.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S024.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S024.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S024.0_portrait.jpg"
      }
     }
    ]
@@ -881,7 +881,7 @@
    "gemp_id": "101_25",
    "set": "101",
    "number": 25,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Crebain_Flock_(V1_25)",
+   "wiki": "/Crebain_Flock_(V1_25)",
    "collInfo": "V1_25",
    "revs": [
     {
@@ -901,10 +901,10 @@
       "lore": "\"'...one harsh croak was heard.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S025.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S025.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S025.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S025.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S025.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S025.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S025.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S025.0_portrait.jpg"
      }
     },
     {
@@ -919,9 +919,9 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S025.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S025.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S025.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S025.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S025.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S025.1_card.jpg"
      }
     }
    ]
@@ -931,7 +931,7 @@
    "gemp_id": "101_26",
    "set": "101",
    "number": 26,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Crows_of_Isengard_(V1_26)",
+   "wiki": "/Crows_of_Isengard_(V1_26)",
    "collInfo": "V1_26",
    "revs": [
     {
@@ -950,10 +950,10 @@
       "gameText": "When you play this minion, spot a companion to add (1) for each Free Peoples card borne by that companion (limit (3)). Maneuver: Spot 2 Free Peoples items (or spot Saruman) and discard this minion to place an [isengard] item from your draw deck or discard pile on top of your draw deck."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S026.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S026.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S026.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S026.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S026.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S026.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S026.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S026.0_portrait.jpg"
      }
     },
     {
@@ -968,9 +968,9 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S026.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S026.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S026.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S026.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S026.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S026.1_card.jpg"
      }
     }
    ]
@@ -980,7 +980,7 @@
    "gemp_id": "101_27",
    "set": "101",
    "number": 27,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Frostbite_(V1_27)",
+   "wiki": "/Frostbite_(V1_27)",
    "collInfo": "V1_27",
    "revs": [
     {
@@ -996,10 +996,10 @@
       "lore": "\"'Gandalf, we must turn back!'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S027.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S027.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S027.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S027.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S027.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S027.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S027.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S027.0_portrait.jpg"
      }
     }
    ]
@@ -1009,7 +1009,7 @@
    "gemp_id": "101_28",
    "set": "101",
    "number": 28,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Just_a_Wisp_of_Cloud_(V1_28)",
+   "wiki": "/Just_a_Wisp_of_Cloud_(V1_28)",
    "collInfo": "V1_28",
    "revs": [
     {
@@ -1026,10 +1026,10 @@
       "lore": "\"'It is moving fast...and against the wind.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S028.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S028.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S028.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S028.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S028.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S028.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S028.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S028.0_portrait.jpg"
      }
     },
     {
@@ -1043,9 +1043,9 @@
       "gameText": "Spell. Weather. Discard a Free Peoples card from hand to play Saruman from your draw deck or discard pile; his twilight cost is -1 for each Crow you can spot."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S028.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S028.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S028.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S028.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S028.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S028.1_card.jpg"
      }
     }
    ]
@@ -1055,7 +1055,7 @@
    "gemp_id": "101_29",
    "set": "101",
    "number": 29,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Murder_of_Crows_(V1_29)",
+   "wiki": "/Murder_of_Crows_(V1_29)",
    "collInfo": "V1_29",
    "revs": [
     {
@@ -1075,10 +1075,10 @@
       "lore": "\"...a whole regiment of birds had broken away...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S029.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S029.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S029.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S029.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S029.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S029.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S029.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S029.0_portrait.jpg"
      }
     },
     {
@@ -1094,9 +1094,9 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S029.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S029.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S029.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S029.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S029.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S029.1_card.jpg"
      }
     }
    ]
@@ -1106,7 +1106,7 @@
    "gemp_id": "101_30",
    "set": "101",
    "number": 30,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Saruman,_Fell_Voice_(V1_30)",
+   "wiki": "/Saruman,_Fell_Voice_(V1_30)",
    "collInfo": "V1_30",
    "revs": [
     {
@@ -1126,10 +1126,10 @@
       "gameText": "While you cannot spot a weather, Saruman may not take wounds in the archery phase and may not be assigned to a skirmish. While at a site bearing a weather, each [isengard] minion is strength +2.Response: If the fellowship moves from a site bearing a weather, discard this minion to exert each companion."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S030.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S030.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S030.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S030.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S030.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S030.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S030.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S030.0_portrait.jpg"
      }
     }
    ]
@@ -1139,7 +1139,7 @@
    "gemp_id": "101_31",
    "set": "101",
    "number": 31,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Guided_by_One_Purpose_(V1_31)",
+   "wiki": "/Guided_by_One_Purpose_(V1_31)",
    "collInfo": "V1_31",
    "revs": [
     {
@@ -1155,10 +1155,10 @@
       "gameText": "Each time a tentacle wins a skirmish, you may stack it here. Assignment: Spot 4 tentacles stacked here and discard this condition to assign a [moria] creature to the Ring-bearer. The Free Peoples player may exert the Ring-bearer twice to prevent this."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S031.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S031.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S031.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S031.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S031.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S031.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S031.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S031.0_portrait.jpg"
      }
     },
     {
@@ -1173,9 +1173,9 @@
       "type": "Event"
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S031.2_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S031.2_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S031.2_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S031.2_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S031.2_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S031.2_card.jpg"
      }
     }
    ]
@@ -1185,7 +1185,7 @@
    "gemp_id": "101_32",
    "set": "101",
    "number": 32,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Terror_at_Its_Coming_(V1_32)",
+   "wiki": "/Terror_at_Its_Coming_(V1_32)",
    "collInfo": "V1_32",
    "revs": [
     {
@@ -1202,10 +1202,10 @@
       "lore": "\"The orcs stood still, and a dead silence fell.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S032.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S032.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S032.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S032.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S032.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S032.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S032.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S032.0_portrait.jpg"
      }
     }
    ]
@@ -1215,7 +1215,7 @@
    "gemp_id": "101_33",
    "set": "101",
    "number": 33,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Thrashing_Tentacle_(V1_33)",
+   "wiki": "/Thrashing_Tentacle_(V1_33)",
    "collInfo": "V1_33",
    "revs": [
     {
@@ -1235,10 +1235,10 @@
       "lore": "\"The others swung round and saw the waters of the lake seething...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S033.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S033.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S033.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S033.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S033.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S033.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S033.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S033.0_portrait.jpg"
      }
     },
     {
@@ -1254,9 +1254,9 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S033.2_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S033.2_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S033.2_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S033.2_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S033.2_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S033.2_card.jpg"
      }
     }
    ]
@@ -1266,7 +1266,7 @@
    "gemp_id": "101_34",
    "set": "101",
    "number": 34,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Out_of_Dark_Waters_(V1_34)",
+   "wiki": "/Out_of_Dark_Waters_(V1_34)",
    "collInfo": "V1_34",
    "revs": [
     {
@@ -1282,10 +1282,10 @@
       "gameText": "Shadow: Remove (1) to stack a tentacle from hand here. Shadow: Remove (1) to play a tentacle stacked here as if from hand. Response: If this condition is about to be discarded, discard a tentacle stacked here to prevent that."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S034.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S034.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S034.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S034.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S034.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S034.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S034.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S034.0_portrait.jpg"
      }
     },
     {
@@ -1298,9 +1298,9 @@
       "gameText": "Each time a tentacle takes a wound, you may stack that tentacle here. Shadow: Play a tentacle from here as if from hand. Response: If this condition is about to be discarded, discard 2 tentacles stacked here to prevent that."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S034.2_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S034.2_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S034.2_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S034.2_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S034.2_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S034.2_card.jpg"
      }
     }
    ]
@@ -1310,7 +1310,7 @@
    "gemp_id": "101_35",
    "set": "101",
    "number": 35,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/The_Darkness_Grew_(V1_35)",
+   "wiki": "/The_Darkness_Grew_(V1_35)",
    "collInfo": "V1_35",
    "revs": [
     {
@@ -1327,10 +1327,10 @@
       "lore": "\"... he seemed small, and altogether alone: grey and bent, like a wizened tree before the onset of a storm.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S035.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S035.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S035.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S035.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S035.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S035.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S035.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S035.0_portrait.jpg"
      }
     }
    ]
@@ -1340,7 +1340,7 @@
    "gemp_id": "101_36",
    "set": "101",
    "number": 36,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Vile_Tentacle_(V1_36)",
+   "wiki": "/Vile_Tentacle_(V1_36)",
    "collInfo": "V1_36",
    "revs": [
     {
@@ -1360,10 +1360,10 @@
       "lore": "\"...it was pale-green and luminous and wet.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S036.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S036.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S036.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S036.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S036.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S036.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S036.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S036.0_portrait.jpg"
      }
     }
    ]
@@ -1373,7 +1373,7 @@
    "gemp_id": "101_37",
    "set": "101",
    "number": 37,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Fell_Voices_Call_(V1_37)",
+   "wiki": "/Fell_Voices_Call_(V1_37)",
    "collInfo": "V1_37",
    "revs": [
     {
@@ -1390,10 +1390,10 @@
       "lore": "\"A breath of deadly cold pierced him like a spear...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S037.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S037.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S037.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S037.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S037.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S037.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S037.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S037.0_portrait.jpg"
      }
     }
    ]
@@ -1403,7 +1403,7 @@
    "gemp_id": "101_38",
    "set": "101",
    "number": 38,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Harry_Goatleaf,_In_Thrall_to_the_Nine_(V1_38)",
+   "wiki": "/Harry_Goatleaf,_In_Thrall_to_the_Nine_(V1_38)",
    "collInfo": "V1_38",
    "revs": [
     {
@@ -1424,10 +1424,10 @@
       "lore": "\"'But you'll find maybe that more folk than old Harry at the gate will be asking you questions.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S038.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S038.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S038.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S038.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S038.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S038.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S038.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S038.0_portrait.jpg"
      }
     }
    ]
@@ -1437,7 +1437,7 @@
    "gemp_id": "101_39",
    "set": "101",
    "number": 39,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Pale_Crown_(V1_39)",
+   "wiki": "/Pale_Crown_(V1_39)",
    "collInfo": "V1_39",
    "revs": [
     {
@@ -1455,10 +1455,10 @@
       "lore": "\"'They were once men.  Great kings of men.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S039.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S039.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S039.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S039.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S039.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S039.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S039.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S039.0_portrait.jpg"
      }
     }
    ]
@@ -1468,7 +1468,7 @@
    "gemp_id": "101_40",
    "set": "101",
    "number": 40,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Ringwraith_in_Twilight_(V1_40)",
+   "wiki": "/Ringwraith_in_Twilight_(V1_40)",
    "collInfo": "V1_40",
    "revs": [
     {
@@ -1487,10 +1487,10 @@
       "gameText": "Twilight. This minion is strength +1 for each wound on the Ring-bearer. At the start of the maneuver phase, you may exert this minion to make it fierce until the regroup phase. The Free Peoples player may exert the Ring-bearer to prevent this."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S040.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S040.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S040.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S040.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S040.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S040.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S040.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S040.0_portrait.jpg"
      }
     }
    ],
@@ -1503,7 +1503,7 @@
    "gemp_id": "101_41",
    "set": "101",
    "number": 41,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Their_Eyes_Fell_Upon_Him_(V1_41)",
+   "wiki": "/Their_Eyes_Fell_Upon_Him_(V1_41)",
    "collInfo": "V1_41",
    "revs": [
     {
@@ -1520,10 +1520,10 @@
       "lore": "\"'...you had become visible to them, being already on the threshold of their world.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S041.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S041.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S041.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S041.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S041.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S041.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S041.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S041.0_portrait.jpg"
      }
     }
    ]
@@ -1533,7 +1533,7 @@
    "gemp_id": "101_42",
    "set": "101",
    "number": 42,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Walks_in_Twilight_(V1_42)",
+   "wiki": "/Walks_in_Twilight_(V1_42)",
    "collInfo": "V1_42",
    "revs": [
     {
@@ -1550,10 +1550,10 @@
       "lore": "\"The Riders made straight for you, as soon as you fled.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S042.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S042.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S042.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S042.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S042.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S042.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S042.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S042.0_portrait.jpg"
      }
     }
    ]
@@ -1563,7 +1563,7 @@
    "gemp_id": "101_43",
    "set": "101",
    "number": 43,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/White_Faces_Burned_(V1_43)",
+   "wiki": "/White_Faces_Burned_(V1_43)",
    "collInfo": "V1_43",
    "revs": [
     {
@@ -1580,10 +1580,10 @@
       "lore": "\"Immediately, though everything else remained as before, dim and dark, the shapes became terribly clear.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S043.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S043.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S043.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S043.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S043.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S043.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S043.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S043.0_portrait.jpg"
      }
     }
    ]
@@ -1593,7 +1593,7 @@
    "gemp_id": "101_44",
    "set": "101",
    "number": 44,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Fell_to_Its_Power_(V1_44)",
+   "wiki": "/Fell_to_Its_Power_(V1_44)",
    "collInfo": "V1_44",
    "revs": [
     {
@@ -1610,10 +1610,10 @@
       "lore": "\"'If the Dark Lord knows so much as you say, Mithrandir, will he not rather smile than fear, and with his little finger crush us like a fly that tries to sting him?'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S044.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S044.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S044.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S044.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S044.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S044.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S044.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S044.0_portrait.jpg"
      }
     }
    ]
@@ -1623,7 +1623,7 @@
    "gemp_id": "101_45",
    "set": "101",
    "number": 45,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Gaze_of_the_Eye_(V1_45)",
+   "wiki": "/Gaze_of_the_Eye_(V1_45)",
    "collInfo": "V1_45",
    "revs": [
     {
@@ -1640,10 +1640,10 @@
       "lore": "\"Then the Eye began to rove, searching this way and that; and Frodo knew with certainty and horror that among the many things that it sought he himself was one.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S045.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S045.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S045.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S045.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S045.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S045.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S045.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S045.0_portrait.jpg"
      }
     }
    ]
@@ -1653,7 +1653,7 @@
    "gemp_id": "101_46",
    "set": "101",
    "number": 46,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/I_See_You_(V1_46)",
+   "wiki": "/I_See_You_(V1_46)",
    "collInfo": "V1_46",
    "revs": [
     {
@@ -1670,10 +1670,10 @@
       "lore": "\"...to pin you under its deadly gaze, naked, immovable.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S046.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S046.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S046.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S046.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S046.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S046.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S046.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S046.0_portrait.jpg"
      }
     }
    ],
@@ -1686,7 +1686,7 @@
    "gemp_id": "101_47",
    "set": "101",
    "number": 47,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/It_Betrayed_Isildur_(V1_47)",
+   "wiki": "/It_Betrayed_Isildur_(V1_47)",
    "collInfo": "V1_47",
    "revs": [
     {
@@ -1703,10 +1703,10 @@
       "lore": "\"'He leaped into the waters, but the Ring slipped from his finger as he swam, and then the Orcs saw him and killed him with arrows.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S047.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S047.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S047.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S047.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S047.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S047.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S047.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S047.0_portrait.jpg"
      }
     }
    ]
@@ -1716,7 +1716,7 @@
    "gemp_id": "101_48",
    "set": "101",
    "number": 48,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Orc_Ambush_Troop_(V1_48)",
+   "wiki": "/Orc_Ambush_Troop_(V1_48)",
    "collInfo": "V1_48",
    "revs": [
     {
@@ -1736,10 +1736,10 @@
       "lore": "\"'...he was waylaid by the Orcs of the Mountains, and almost all his folk were slain.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S048.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S048.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S048.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S048.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S048.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S048.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S048.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S048.0_portrait.jpg"
      }
     }
    ]
@@ -1749,7 +1749,7 @@
    "gemp_id": "101_49",
    "set": "101",
    "number": 49,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/A_Shadow_of_the_Past_(V1_49)",
+   "wiki": "/A_Shadow_of_the_Past_(V1_49)",
    "collInfo": "V1_49",
    "revs": [
     {
@@ -1766,10 +1766,10 @@
       "lore": "\"'He has indeed arisen again... and returned to his ancient fastness in the Dark Tower of Mordor.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S049.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S049.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S049.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S049.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S049.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S049.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S049.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S049.0_portrait.jpg"
      }
     },
     {
@@ -1782,9 +1782,9 @@
       "gameText": "While you can spot 4 burdens, each [sauron] Orc is damage +1. While you can spot 6 burdens, each [Sauron] Orc is fierce. At the end of each Shadow phase, exert 2 [sauron] Orcs or hinder this condition."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S049.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S049.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S049.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S049.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S049.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S049.1_card.jpg"
      }
     }
    ]
@@ -1794,7 +1794,7 @@
    "gemp_id": "101_50",
    "set": "101",
    "number": 50,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Bilbo,_Of_Bag_End_(V1_50)",
+   "wiki": "/Bilbo,_Of_Bag_End_(V1_50)",
    "collInfo": "V1_50",
    "revs": [
     {
@@ -1819,10 +1819,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S050.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S050.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S050.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S050.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S050.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S050.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S050.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S050.0_portrait.jpg"
      }
     }
    ]
@@ -1832,7 +1832,7 @@
    "gemp_id": "101_51",
    "set": "101",
    "number": 51,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Griffo_Boffin,_Uncouth_Fellow_(V1_51)",
+   "wiki": "/Griffo_Boffin,_Uncouth_Fellow_(V1_51)",
    "collInfo": "V1_51",
    "revs": [
     {
@@ -1857,10 +1857,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S051.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S051.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S051.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S051.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S051.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S051.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S051.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S051.0_portrait.jpg"
      }
     }
    ]
@@ -1870,7 +1870,7 @@
    "gemp_id": "101_52",
    "set": "101",
    "number": 52,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Merry,_Of_Buckland_(V1_52)",
+   "wiki": "/Merry,_Of_Buckland_(V1_52)",
    "collInfo": "V1_52",
    "revs": [
     {
@@ -1893,10 +1893,10 @@
       "lore": "\"'...we are going to do our best to help you against the Enemy.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S052.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S052.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S052.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S052.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S052.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S052.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S052.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S052.0_portrait.jpg"
      }
     },
     {
@@ -1909,9 +1909,9 @@
       "gameText": "Assignment: Exert Merry twice to prevent a minion from being assigned to a skirmish until the regroup phase. The Shadow player may exhaust that minion to prevent this."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S052.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S052.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S052.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S052.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S052.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S052.1_card.jpg"
      }
     }
    ]
@@ -1921,7 +1921,7 @@
    "gemp_id": "101_53",
    "set": "101",
    "number": 53,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Pippin,_Of_Tuckborough_(V1_53)",
+   "wiki": "/Pippin,_Of_Tuckborough_(V1_53)",
    "collInfo": "V1_53",
    "revs": [
     {
@@ -1944,10 +1944,10 @@
       "lore": "\"'You must go - and therefore we must, too. Merry and I are coming with you.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S053.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S053.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S053.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S053.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S053.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S053.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S053.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S053.0_portrait.jpg"
      }
     }
    ]
@@ -1957,7 +1957,7 @@
    "gemp_id": "101_54",
    "set": "101",
    "number": 54,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sam,_Of_Bagshot_Row_(V1_54)",
+   "wiki": "/Sam,_Of_Bagshot_Row_(V1_54)",
    "collInfo": "V1_54",
    "revs": [
     {
@@ -1980,10 +1980,10 @@
       "lore": "\"'Don't turn me into anything... unnatural.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S054.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S054.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S054.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S054.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S054.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S054.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S054.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S054.0_portrait.jpg"
      }
     },
     {
@@ -1997,9 +1997,9 @@
       "gameText": "Each time a companion with the Frodo signet wins a skirmish, heal that companion. Response: If Frodo is killed, make Sam the Ring-bearer (resistance 5)."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S054.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S054.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S054.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S054.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S054.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S054.1_card.jpg"
      }
     },
     {
@@ -2011,9 +2011,9 @@
       "gameText": "Each time a companion with the Frodo signet wins a skirmish, you may spot Frodo to heal that companion. Response: If Frodo is killed, make Sam the Ring-bearer (resistance 5)."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S054.2_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S054.2_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S054.2_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S054.2_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S054.2_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S054.2_card.jpg"
      }
     }
    ]
@@ -2023,7 +2023,7 @@
    "gemp_id": "101_55",
    "set": "101",
    "number": 55,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/We_May_Yet_(V1_55)",
+   "wiki": "/We_May_Yet_(V1_55)",
    "collInfo": "V1_55",
    "revs": [
     {
@@ -2040,10 +2040,10 @@
       "lore": "\"'I don't suppose we'll ever see them again.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S055.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S055.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S055.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S055.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S055.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S055.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S055.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S055.0_portrait.jpg"
      }
     }
    ]
@@ -2053,7 +2053,7 @@
    "gemp_id": "101_56",
    "set": "101",
    "number": 56,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/We%27re_Coming,_Too!_(V1_56)",
+   "wiki": "/We%27re_Coming,_Too!_(V1_56)",
    "collInfo": "V1_56",
    "revs": [
     {
@@ -2070,10 +2070,10 @@
       "lore": "\"'We hobbits ought to stick together, and we will. I shall go, unless they chain me up.'\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S056.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S056.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S056.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S056.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S056.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S056.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S056.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S056.0_portrait.jpg"
      }
     }
    ]
@@ -2083,7 +2083,7 @@
    "gemp_id": "101_57",
    "set": "101",
    "number": 57,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Bag_End_Study_(V1_57)",
+   "wiki": "/Bag_End_Study_(V1_57)",
    "collInfo": "V1_57",
    "revs": [
     {
@@ -2102,10 +2102,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S057.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S057.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S057.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S057.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S057.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S057.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S057.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S057.0_portrait.jpg"
      }
     }
    ]
@@ -2115,7 +2115,7 @@
    "gemp_id": "101_58",
    "set": "101",
    "number": 58,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Prancing_Pony_Spare_Room_(V1_58)",
+   "wiki": "/Prancing_Pony_Spare_Room_(V1_58)",
    "collInfo": "V1_58",
    "revs": [
     {
@@ -2134,10 +2134,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S058.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S058.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S058.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S058.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S058.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S058.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S058.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S058.0_portrait.jpg"
      }
     }
    ]
@@ -2147,7 +2147,7 @@
    "gemp_id": "101_59",
    "set": "101",
    "number": 59,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Rivendell_Gateway_(V1_59)",
+   "wiki": "/Rivendell_Gateway_(V1_59)",
    "collInfo": "V1_59",
    "revs": [
     {
@@ -2166,10 +2166,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S059.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S059.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S059.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S059.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S059.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S059.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S059.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S059.0_portrait.jpg"
      }
     },
     {
@@ -2182,9 +2182,9 @@
       "gameText": "Sanctuary. Fellowship: Exert an unbound companion to make one of another culture strength +1 until the end of the turn (limit +6)."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S059.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S059.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S059.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S059.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S059.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S059.1_card.jpg"
      }
     }
    ]
@@ -2194,7 +2194,7 @@
    "gemp_id": "101_60",
    "set": "101",
    "number": 60,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Moria_Crossroads_(V1_60)",
+   "wiki": "/Moria_Crossroads_(V1_60)",
    "collInfo": "V1_60",
    "revs": [
     {
@@ -2213,10 +2213,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S060.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S060.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S060.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S060.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S060.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S060.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S060.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S060.0_portrait.jpg"
      }
     }
    ]
@@ -2226,7 +2226,7 @@
    "gemp_id": "101_61",
    "set": "101",
    "number": 61,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Lorien_Throne_Room_(V1_61)",
+   "wiki": "/Lorien_Throne_Room_(V1_61)",
    "collInfo": "V1_61",
    "revs": [
     {
@@ -2245,10 +2245,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S061.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S061.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S061.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S061.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S061.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S061.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S061.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S061.0_portrait.jpg"
      }
     },
     {
@@ -2261,9 +2261,9 @@
       "gameText": "Forest. Sanctuary. Each time a companion exerts here, you may exert an [ELVEN] ally to heal that companion (limit once per phase)."
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S061.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S061.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S061.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S061.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S061.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S061.1_card.jpg"
      }
     }
    ]
@@ -2273,7 +2273,7 @@
    "gemp_id": "101_62",
    "set": "101",
    "number": 62,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Valley_of_the_Anduin_(V1_62)",
+   "wiki": "/Valley_of_the_Anduin_(V1_62)",
    "collInfo": "V1_62",
    "revs": [
     {
@@ -2292,10 +2292,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S062.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S062.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S062.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S062.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S062.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S062.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S062.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S062.0_portrait.jpg"
      }
     }
    ]
@@ -2305,7 +2305,7 @@
    "gemp_id": "101_63",
    "set": "101",
    "number": 63,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Nen_Hithoel_(V1_63)",
+   "wiki": "/Nen_Hithoel_(V1_63)",
    "collInfo": "V1_63",
    "revs": [
     {
@@ -2324,10 +2324,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S063.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S063.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S063.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S063.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S063.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S063.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S063.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S063.0_portrait.jpg"
      }
     }
    ]
@@ -2337,7 +2337,7 @@
    "gemp_id": "101_64",
    "set": "101",
    "number": 64,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Amon_Hen_Ruins_(V1_64)",
+   "wiki": "/Amon_Hen_Ruins_(V1_64)",
    "collInfo": "V1_64",
    "revs": [
     {
@@ -2356,10 +2356,10 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S064.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S064.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S064.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S064.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S064.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S064.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S064.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S064.0_portrait.jpg"
      }
     }
    ]
@@ -2369,7 +2369,7 @@
    "gemp_id": "101_65",
    "set": "101",
    "number": 65,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Sirannon_Dam_(V1_65)",
+   "wiki": "/Sirannon_Dam_(V1_65)",
    "collInfo": "V1_65",
    "revs": [
     {
@@ -2386,10 +2386,10 @@
       "lore": "\"But either Gandalf was astray, or else the land had changed in recent years...\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S065.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S065.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S065.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S065.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S065.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S065.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S065.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S065.0_portrait.jpg"
      }
     }
    ]
@@ -2399,7 +2399,7 @@
    "gemp_id": "101_66",
    "set": "101",
    "number": 66,
-   "wiki": "https://wiki.lotrtcgpc.net/wiki/Writhing_Tentacle_(V1_66)",
+   "wiki": "/Writhing_Tentacle_(V1_66)",
    "collInfo": "V1_66",
    "revs": [
     {
@@ -2419,10 +2419,10 @@
       "lore": "\"Many coiling arms seized the doors on either side, and with horrible strength, swung them round.\""
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S066.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S066.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S066.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S066.0_portrait.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S066.0_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S066.0_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S066.0_card.jpg",
+      "portrait": "/1X/EN/V1/LOTR-ENV1S066.0_portrait.jpg"
      }
     },
     {
@@ -2437,9 +2437,9 @@
       ]
      },
      "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/V1/LOTR-ENV1S066.1_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/V1/LOTR-ENV1S066.1_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/V1/LOTR-ENV1S066.1_card.jpg"
+      "1x": "/1X/EN/V1/LOTR-ENV1S066.1_card.jpg",
+      "2x": "/2X/EN/V1/LOTR-ENV1S066.1_card.jpg",
+      "4x": "/4X/EN/V1/LOTR-ENV1S066.1_card.jpg"
      }
     }
    ]
