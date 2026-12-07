@@ -1,35 +1,35 @@
 {
- "schemaVersion": 2,
- "contentHash": "ef6286f5148662d3ddb99ffb7a00375642b35657204abc8f639ca05a9d1e37e1",
- "builtAt": "2026-12-02T03:48:20Z",
+ "schemaVersion": 3,
+ "contentHash": "14b8e240b02f2ff433c0ed1cf2ddcae817b5f5316ade2da78581adfebcfd0db4",
+ "builtAt": "2026-12-07T04:33:30Z",
  "sources": {
   "wiki": {
-   "revid": 131567,
-   "timestamp": "2026-11-29T18:12:40Z"
+   "revid": 131935,
+   "timestamp": "2026-12-07T02:22:17Z"
   },
   "gemp": {
    "repo": "PlayersCouncil/gemp-lotr",
-   "branch": "master",
+   "branch": "feature/yuletide-2026",
    "commits": {
-    "gemp-lotr/gemp-lotr-cards/src/main/resources/cards": "a08f402299491edc7cc2d0e5bb207adf09e3a4ff",
-    "gemp-lotr/gemp-lotr-cards/src/main/resources/blueprintMapping.txt": "22be5700e2b896406229ef97cc6b61b4421be17c"
+    "gemp-lotr/gemp-lotr-cards/src/main/resources/cards": "46d9bce49facacc5e8261f728d8059124c4c2608",
+    "gemp-lotr/gemp-lotr-cards/src/main/resources/blueprintMapping.txt": "46d9bce49facacc5e8261f728d8059124c4c2608"
    }
   },
   "cdn": {
    "manifestHash": "a3b0598466c000364816693b08e2fe8dae7695f73d24ae71176a4da95c017863"
   },
   "timeline": {
-   "sha256": "d509603e3d013219d5a10fb5c92625fe42539cc20def099b0085aebf51206b2e"
+   "sha256": "c596be16523bc6fd0d7bb2ca5306bb9195b3ac1544435fd81f49f2e02adbddb8"
   }
  },
  "counts": {
   "cards": 3580,
   "errata": 266,
-  "sets": 44,
+  "sets": 28,
   "errataBatches": 33
  },
  "timeline": {
-  "schema": "format-timeline/3",
+  "schema": "format-timeline/4",
   "generatedAt": "2026-12-01T19:22:28",
   "microformats": 175
  }

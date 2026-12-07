@@ -2,13 +2,11 @@
  "set": "16",
  "cards": [
   {
-   "id": "16_1",
+   "id": "LOTR-EN16S001",
+   "gemp_id": "16_1",
    "set": "16",
    "number": 1,
-   "kind": "card",
-   "source": "wiki",
-   "wikiId": "LOTR-EN16S001.0",
-   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Barrow-wight_Stalker_(16R1)",
+   "wiki": "https://wiki.lotrtcgpc.net/wiki/Barrow-wight_Stalker_(16R1)",
    "collInfo": "16R1",
    "rarity": "R",
    "culture": "Ringwraith",
@@ -21,60 +19,22 @@
    "strength": 11,
    "vitality": 4,
    "siteNumber": 2,
-   "signet": null,
-   "block": null,
-   "arrowDirection": null,
    "gameText": "Enduring. Each [WRAITH] Wraith cannot take wounds (except during skirmishes). Shadow: Remove a burden to play a [WRAITH] Wraith. That minion's twilight cost is -2.",
    "lore": "“The icy touch froze his bones, and he remembered no more.”",
-   "versions": [
-    {
-     "wikiId": "LOTR-EN16S001.0",
-     "revision": 0,
-     "issuer": null,
-     "releaseDate": null,
-     "batch": null,
-     "fields": {
-      "title": "Barrow-wight Stalker",
-      "unique": true,
-      "subtypes": "Wraith",
-      "twilight": 5,
-      "strength": 11,
-      "vitality": 4,
-      "siteNumber": 2,
-      "signet": "None",
-      "block": "None",
-      "arrowDirection": "None",
-      "gameText": "Enduring. Each [WRAITH] Wraith cannot take wounds (except during skirmishes). Shadow: Remove a burden to play a [WRAITH] Wraith. That minion's twilight cost is -2.",
-      "lore": "“The icy touch froze his bones, and he remembered no more.”"
-     },
-     "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S001.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S001.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S001.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F001.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S001.0_portrait.jpg"
-     }
-    }
-   ],
-   "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S001.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S001.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S001.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F001.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S001.0_portrait.jpg"
-   },
-   "reprints": [],
-   "alts": []
+    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S001.0_card.jpg",
+    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/16/LOTR-EN16S001.0_card.jpg",
+    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/16/LOTR-EN16S001.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16F001.0_card.jpg",
+    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S001.0_portrait.jpg"
+   }
   },
   {
-   "id": "16_2",
+   "id": "LOTR-EN16S002",
+   "gemp_id": "16_2",
    "set": "16",
    "number": 2,
-   "kind": "card",
-   "source": "wiki",
-   "wikiId": "LOTR-EN16S002.0",
-   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Candle_Corpses_(16R2)",
+   "wiki": "https://wiki.lotrtcgpc.net/wiki/Candle_Corpses_(16R2)",
    "collInfo": "16R2",
    "rarity": "R",
    "culture": "Ringwraith",
@@ -87,60 +47,22 @@
    "strength": 8,
    "vitality": 2,
    "siteNumber": 3,
-   "signet": null,
-   "block": null,
-   "arrowDirection": null,
    "gameText": "Enduring. Each time the Free Peoples player assigns this minion to a companion, you may spot another [WRAITH] Wraith and remove (2) to wound that companion.",
    "lore": "“...here and there they twisted like ghostly sheets unfurled by hidden hands.”",
-   "versions": [
-    {
-     "wikiId": "LOTR-EN16S002.0",
-     "revision": 0,
-     "issuer": null,
-     "releaseDate": null,
-     "batch": null,
-     "fields": {
-      "title": "Candle Corpses",
-      "unique": false,
-      "subtypes": "Wraith",
-      "twilight": 3,
-      "strength": 8,
-      "vitality": 2,
-      "siteNumber": 3,
-      "signet": "None",
-      "block": "None",
-      "arrowDirection": "None",
-      "gameText": "Enduring. Each time the Free Peoples player assigns this minion to a companion, you may spot another [WRAITH] Wraith and remove (2) to wound that companion.",
-      "lore": "“...here and there they twisted like ghostly sheets unfurled by hidden hands.”"
-     },
-     "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S002.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S002.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S002.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F002.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S002.0_portrait.jpg"
-     }
-    }
-   ],
-   "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S002.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S002.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S002.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F002.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S002.0_portrait.jpg"
-   },
-   "reprints": [],
-   "alts": []
+    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S002.0_card.jpg",
+    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/16/LOTR-EN16S002.0_card.jpg",
+    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/16/LOTR-EN16S002.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16F002.0_card.jpg",
+    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S002.0_portrait.jpg"
+   }
   },
   {
-   "id": "16_3",
+   "id": "LOTR-EN16S003",
+   "gemp_id": "16_3",
    "set": "16",
    "number": 3,
-   "kind": "card",
-   "source": "wiki",
-   "wikiId": "LOTR-EN16S003.0",
-   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Covetous_Wisp_(16R3)",
+   "wiki": "https://wiki.lotrtcgpc.net/wiki/Covetous_Wisp_(16R3)",
    "collInfo": "16R3",
    "rarity": "R",
    "culture": "Ringwraith",
@@ -153,60 +75,22 @@
    "strength": 4,
    "vitality": 2,
    "siteNumber": 3,
-   "signet": null,
-   "block": null,
-   "arrowDirection": null,
    "gameText": "Enduring. Each time the Free Peoples player assigns Covetous Wisp to a companion, you may spot another [WRAITH] Wraith and remove (2) to add a burden.",
    "lore": "“‘Only shapes to see, perhaps, not to touch.'”",
-   "versions": [
-    {
-     "wikiId": "LOTR-EN16S003.0",
-     "revision": 0,
-     "issuer": null,
-     "releaseDate": null,
-     "batch": null,
-     "fields": {
-      "title": "Covetous Wisp",
-      "unique": true,
-      "subtypes": "Wraith",
-      "twilight": 2,
-      "strength": 4,
-      "vitality": 2,
-      "siteNumber": 3,
-      "signet": "None",
-      "block": "None",
-      "arrowDirection": "None",
-      "gameText": "Enduring. Each time the Free Peoples player assigns Covetous Wisp to a companion, you may spot another [WRAITH] Wraith and remove (2) to add a burden.",
-      "lore": "“‘Only shapes to see, perhaps, not to touch.'”"
-     },
-     "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S003.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S003.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S003.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F003.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S003.0_portrait.jpg"
-     }
-    }
-   ],
-   "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S003.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S003.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S003.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F003.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S003.0_portrait.jpg"
-   },
-   "reprints": [],
-   "alts": []
+    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S003.0_card.jpg",
+    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/16/LOTR-EN16S003.0_card.jpg",
+    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/16/LOTR-EN16S003.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16F003.0_card.jpg",
+    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S003.0_portrait.jpg"
+   }
   },
   {
-   "id": "16_4",
+   "id": "LOTR-EN16S004",
+   "gemp_id": "16_4",
    "set": "16",
    "number": 4,
-   "kind": "card",
-   "source": "wiki",
-   "wikiId": "LOTR-EN16S004.0",
-   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Dead_Faces_(16R4)",
+   "wiki": "https://wiki.lotrtcgpc.net/wiki/Dead_Faces_(16R4)",
    "collInfo": "16R4",
    "rarity": "R",
    "culture": "Ringwraith",
@@ -219,60 +103,22 @@
    "strength": 4,
    "vitality": 2,
    "siteNumber": 3,
-   "signet": null,
-   "block": null,
-   "arrowDirection": null,
    "gameText": "Enduring. Each time the Free Peoples player assigns this minion to a companion, you may spot another [WRAITH] Wraith and remove (2) to discard a condition.",
    "lore": "“‘There are dead things, dead faces in the water!'”",
-   "versions": [
-    {
-     "wikiId": "LOTR-EN16S004.0",
-     "revision": 0,
-     "issuer": null,
-     "releaseDate": null,
-     "batch": null,
-     "fields": {
-      "title": "Dead Faces",
-      "unique": false,
-      "subtypes": "Wraith",
-      "twilight": 2,
-      "strength": 4,
-      "vitality": 2,
-      "siteNumber": 3,
-      "signet": "None",
-      "block": "None",
-      "arrowDirection": "None",
-      "gameText": "Enduring. Each time the Free Peoples player assigns this minion to a companion, you may spot another [WRAITH] Wraith and remove (2) to discard a condition.",
-      "lore": "“‘There are dead things, dead faces in the water!'”"
-     },
-     "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S004.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S004.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S004.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F004.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S004.0_portrait.jpg"
-     }
-    }
-   ],
-   "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S004.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S004.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S004.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F004.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S004.0_portrait.jpg"
-   },
-   "reprints": [],
-   "alts": []
+    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S004.0_card.jpg",
+    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/16/LOTR-EN16S004.0_card.jpg",
+    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/16/LOTR-EN16S004.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16F004.0_card.jpg",
+    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S004.0_portrait.jpg"
+   }
   },
   {
-   "id": "16_5",
+   "id": "LOTR-EN16S005",
+   "gemp_id": "16_5",
    "set": "16",
    "number": 5,
-   "kind": "card",
-   "source": "wiki",
-   "wikiId": "LOTR-EN16S005.0",
-   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Spirit_of_Dread_(16R5)",
+   "wiki": "https://wiki.lotrtcgpc.net/wiki/Spirit_of_Dread_(16R5)",
    "collInfo": "16R5",
    "rarity": "R",
    "culture": "Ringwraith",
@@ -285,60 +131,22 @@
    "strength": 14,
    "vitality": 3,
    "siteNumber": 2,
-   "signet": null,
-   "block": null,
-   "arrowDirection": null,
    "gameText": "Enduring. While you can spot another [WRAITH] Wraith, wounds cannot be healed and burdens can not be removed (except by Wraiths). Skirmish: Exert Spirit of Dread to make another [WRAITH] Wraith strength +1.",
    "lore": "“...across their three necks lay one long naked sword.”",
-   "versions": [
-    {
-     "wikiId": "LOTR-EN16S005.0",
-     "revision": 0,
-     "issuer": null,
-     "releaseDate": null,
-     "batch": null,
-     "fields": {
-      "title": "Spirit of Dread",
-      "unique": true,
-      "subtypes": "Wraith",
-      "twilight": 7,
-      "strength": 14,
-      "vitality": 3,
-      "siteNumber": 2,
-      "signet": "None",
-      "block": "None",
-      "arrowDirection": "None",
-      "gameText": "Enduring. While you can spot another [WRAITH] Wraith, wounds cannot be healed and burdens can not be removed (except by Wraiths). Skirmish: Exert Spirit of Dread to make another [WRAITH] Wraith strength +1.",
-      "lore": "“...across their three necks lay one long naked sword.”"
-     },
-     "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S005.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S005.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S005.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F005.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S005.0_portrait.jpg"
-     }
-    }
-   ],
-   "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S005.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S005.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S005.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F005.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S005.0_portrait.jpg"
-   },
-   "reprints": [],
-   "alts": []
+    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S005.0_card.jpg",
+    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/16/LOTR-EN16S005.0_card.jpg",
+    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/16/LOTR-EN16S005.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16F005.0_card.jpg",
+    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S005.0_portrait.jpg"
+   }
   },
   {
-   "id": "16_6",
+   "id": "LOTR-EN16S006",
+   "gemp_id": "16_6",
    "set": "16",
    "number": 6,
-   "kind": "card",
-   "source": "wiki",
-   "wikiId": "LOTR-EN16S006.0",
-   "wikiUrl": "https://wiki.lotrtcgpc.net/wiki/Undead_of_Angmar_(16R6)",
+   "wiki": "https://wiki.lotrtcgpc.net/wiki/Undead_of_Angmar_(16R6)",
    "collInfo": "16R6",
    "rarity": "R",
    "culture": "Ringwraith",
@@ -351,51 +159,15 @@
    "strength": 9,
    "vitality": 3,
    "siteNumber": 2,
-   "signet": null,
-   "block": null,
-   "arrowDirection": null,
    "gameText": "Enduring. While you can spot another [WRAITH] Wraith, each wounded companion is resistance -2. Shadow: Exert Undead of Angmar twice to play a [WRAITH] Wraith from your draw deck, then reshuffle.",
    "lore": "“In the dark there was a snarling noise.”",
-   "versions": [
-    {
-     "wikiId": "LOTR-EN16S006.0",
-     "revision": 0,
-     "issuer": null,
-     "releaseDate": null,
-     "batch": null,
-     "fields": {
-      "title": "Undead of Angmar",
-      "unique": true,
-      "subtypes": "Wraith",
-      "twilight": 4,
-      "strength": 9,
-      "vitality": 3,
-      "siteNumber": 2,
-      "signet": "None",
-      "block": "None",
-      "arrowDirection": "None",
-      "gameText": "Enduring. While you can spot another [WRAITH] Wraith, each wounded companion is resistance -2. Shadow: Exert Undead of Angmar twice to play a [WRAITH] Wraith from your draw deck, then reshuffle.",
-      "lore": "“In the dark there was a snarling noise.”"
-     },
-     "images": {
-      "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S006.0_card.jpg",
-      "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S006.0_card.jpg",
-      "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S006.0_card.jpg",
-      "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F006.0_card.jpg",
-      "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S006.0_portrait.jpg"
-     }
-    }
-   ],
-   "translations": [],
    "images": {
-    "1x": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S006.0_card.jpg",
-    "2x": "https://cdn.lotrtcgpc.net/wiki/double/EN/16/LOTR-EN16S006.0_card.jpg",
-    "4x": "https://cdn.lotrtcgpc.net/wiki/huge/EN/16/LOTR-EN16S006.0_card.jpg",
-    "foil": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16F006.0_card.jpg",
-    "portrait": "https://cdn.lotrtcgpc.net/wiki/original/EN/16/LOTR-EN16S006.0_portrait.jpg"
-   },
-   "reprints": [],
-   "alts": []
+    "1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S006.0_card.jpg",
+    "2x": "https://cdn.lotrtcgpc.net/wiki/2X/EN/16/LOTR-EN16S006.0_card.jpg",
+    "4x": "https://cdn.lotrtcgpc.net/wiki/4X/EN/16/LOTR-EN16S006.0_card.jpg",
+    "foil": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16F006.0_card.jpg",
+    "portrait": "https://cdn.lotrtcgpc.net/wiki/1X/EN/16/LOTR-EN16S006.0_portrait.jpg"
+   }
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Card data report
 
-Wiki revision 131567, Gemp `master`, CDN manifest `a3b0598466c0`.
+Wiki revision 131935, Gemp `feature/yuletide-2026`, CDN manifest `a3b0598466c0`.
 
 Where the wiki, Gemp and the CDN disagree. Fix the source (usually the wiki) and the next build picks it up.
 
@@ -17,7 +17,7 @@ None.
 
 None.
 
-## Gemp blueprints with no wiki card (included from Gemp's data) (0)
+## Gemp blueprints with no wiki card (left out: a record is a wiki card) (0)
 
 None.
 
@@ -259,7 +259,11 @@ None.
 
 None.
 
-## English cards, versions and alternate printings with no image in the tree (0)
+## English cards, revisions and alternate printings with no image in the tree (0)
+
+None.
+
+## Printings in another language that share a language and subset letter (the later revision is kept) (0)
 
 None.
 
@@ -267,7 +271,7 @@ None.
 
 None.
 
-## Cards or revisions the format timeline names that this build doesn't have (0)
+## Cards or revisions the format timeline names that this build doesn't have (or a timeline of a schema it doesn't read) (0)
 
 None.
 
