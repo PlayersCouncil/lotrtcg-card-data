@@ -34,24 +34,29 @@
     },
     "images": {
       "type": "object",
-      "description": "Image URLs on the CDN, each present only if the file is there. 1x: standard size, 2x and 4x: larger renders, foil: a scan of the foil printing, portrait: the character portrait",
+      "description": "Images, each as its path in the CDN's image tree, after the `images` address in locations.json (/1X/EN/01/LOTR-EN01S040.0_card.jpg). Each is present only if the file is there. 1x: standard size, 2x and 4x: larger renders, foil: a scan of the foil printing, portrait: the character portrait",
       "additionalProperties": false,
       "minProperties": 1,
       "properties": {
         "1x": {
-          "type": "string"
+          "type": "string",
+          "pattern": "^/"
         },
         "2x": {
-          "type": "string"
+          "type": "string",
+          "pattern": "^/"
         },
         "4x": {
-          "type": "string"
+          "type": "string",
+          "pattern": "^/"
         },
         "foil": {
-          "type": "string"
+          "type": "string",
+          "pattern": "^/"
         },
         "portrait": {
-          "type": "string"
+          "type": "string",
+          "pattern": "^/"
         }
       }
     },
@@ -83,7 +88,8 @@
         },
         "wiki": {
           "type": "string",
-          "description": "The card's page on the wiki"
+          "pattern": "^/",
+          "description": "The card's page on the wiki, as the path after the `wiki` address in locations.json (/Elrond,_Lord_of_Rivendell_(1R40))"
         },
         "aka": {
           "type": "array",
@@ -322,7 +328,8 @@
               },
               "wiki": {
                 "type": "string",
-                "description": "The printing's own page on the wiki"
+                "pattern": "^/",
+                "description": "The printing's own page on the wiki, as a path like the card's"
               },
               "subset": {
                 "type": "string"

@@ -94,9 +94,10 @@ DATA_PAGE = re.compile(r"^(Data:)?(.+)/Data$")
 PAGE_ADDRESS_SAFE = ";@$!*(),/~:"
 
 
-def page_url(pages, title):
-    """A wiki page's address as the wiki writes it: Slopes of Amon Hen (1U361) -> .../Slopes_of_Amon_Hen_(1U361)."""
-    return pages + urllib.parse.quote(title.replace(" ", "_"), safe=PAGE_ADDRESS_SAFE)
+def page_path(title):
+    """A wiki page as the path its address ends in, written as the wiki writes it: Slopes of Amon Hen (1U361) ->
+    /Slopes_of_Amon_Hen_(1U361). The address is the wiki's page location (data/locations.json) and this path."""
+    return "/" + urllib.parse.quote(title.replace(" ", "_"), safe=PAGE_ADDRESS_SAFE)
 
 
 
@@ -166,7 +167,6 @@ class Build:
         self.report = collections.defaultdict(list)
         self.card_ranges = config["sets"]["cards"]
         self.errata_ranges = config["sets"]["errata"]
-        self.wiki_pages = config["wiki"]["pages"]
         self._wiki_urls = {}
 
     # ---- wiki indexes ----
@@ -243,13 +243,13 @@ class Build:
                 self.report["wikiWithoutGempId"].append({"wiki": card["ID"], "title": card["Title"]})
 
     def _wiki_url(self, card):
-        """{"wiki": the card's wiki page}, from the page its row is stored on; {} when that isn't a Data
+        """{"wiki": the path of the card's wiki page}, from the page its row is stored on; {} when that isn't a Data
         subpage. A row stored anywhere but Data:<card page>/Data is listed in the report."""
         if card["ID"] not in self._wiki_urls:
             match = DATA_PAGE.match(card.get("Page") or "")
-            url = page_url(self.wiki_pages, match.group(2)) if match else None
+            url = page_path(match.group(2)) if match else None
             if not match or not match.group(1):
-                self.report["oddDataPage"].append({"wiki": card["ID"], "storedOn": card.get("Page") or None, "wikiUrl": url})
+                self.report["oddDataPage"].append({"wiki": card["ID"], "storedOn": card.get("Page") or None, "page": url})
             self._wiki_urls[card["ID"]] = {"wiki": url} if url else {}
         return self._wiki_urls[card["ID"]]
 

@@ -121,12 +121,11 @@ def cmd_build(args):
     build.report["akaWithoutRecord"] = [{"wiki": card_id} for card_id in sorted(build.aka) if card_id not in records]
     overrides = load_json(ROOT / "overrides.json", {})
     build.report.update(report.compare(build.played, blueprints, overrides.get("acknowledged", [])))
-    format_timeline = load_json(ROOT / timeline.SOURCE)
+    # The format timeline is in data/ already, committed there: the build checks it and leaves it as it is
+    timeline_file = ROOT / timeline.SOURCE
+    format_timeline = load_json(timeline_file)
     if format_timeline is not None:
         build.report["timeline"] = timeline.check(format_timeline, records)
-        if not timeline.readable(format_timeline):
-            # A timeline that names its cards another way is not published beside these cards
-            format_timeline = None
     final_report = report.finish(build.report)
 
     # Write the data, then work out whether it changed
@@ -146,10 +145,12 @@ def cmd_build(args):
     texts.append(dump(out / "sets.json", assemble.build_sets(pulled["sets"], records)))
     texts.append(dump(out / "errata-batches.json", batches))
     texts.append(dump(out / "report.json", final_report))
+    texts.append(dump(out / "locations.json", {"wiki": config["wiki"]["pages"].rstrip("/"), "images": cdn_index.location}))
     if format_timeline is not None:
-        texts.append(dump(out / "format-timeline.json", format_timeline))
-    elif (out / "format-timeline.json").exists():
-        (out / "format-timeline.json").unlink()
+        texts.append(timeline_file.read_text(encoding="utf-8"))
+        if out.resolve() != timeline_file.parent.resolve():
+            # A build written elsewhere (--out) gets the timeline beside it, so the folder is the whole data
+            (out / timeline_file.name).write_bytes(timeline_file.read_bytes())
     content_hash = hashlib.sha256("".join(texts).encode("utf-8")).hexdigest()
 
     previous = load_json(out / "version.json", {})

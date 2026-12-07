@@ -2,14 +2,14 @@
 
 Every card of the Lord of the Rings Trading Card Game as JSON, built from the [Players Council wiki](https://wiki.lotrtcgpc.net) and [Gemp](https://github.com/PlayersCouncil/gemp-lotr). Used by Red Book (the PC deck site) and anything else that needs card data.
 
-**Nobody edits `data/` by hand.** It's rebuilt from its sources:
+**Nobody edits `data/` by hand.** It's rebuilt from its sources (but for `data/format-timeline.json`, which decipher-map writes: see "The format timeline"):
 
 | Source | Provides |
 |---|---|
 | The wiki (Cargo tables `Cards`, `CardReleases`, `CardSets`) | The cards: their IDs, facts, game text, lore, every revision with issuer and release date, every language |
 | Gemp (`config.json` → `gemp.branch`) | Which blueprint IDs exist, and the alternate-ID mapping (`blueprintMapping.txt`) |
 | The CDN file list (`files.lotrtcgpc.net/_dirindex/manifest.json`) | Where each image the wiki names is in the CDN's image tree (`config.json` → `cdn.tree`), if it's there at all |
-| `timeline/format-timeline.json` (committed; written by decipher-map's `ru_formats.py`) | The format timeline: the official formats, their micro-formats, what changed at the start of each (errata, lists, cards legal on their own), and each one's nearest Gemp hall format |
+| `data/format-timeline.json` (committed; written by decipher-map's `ru_formats.py`) | The format timeline: the official formats, their micro-formats, what changed at the start of each (errata, lists, cards legal on their own), and each one's nearest Gemp hall format. Published as it is; the build checks it against the cards |
 
 To fix a card, fix the wiki (or Gemp); the next build picks it up. `data/report.md` lists where the sources disagree.
 
@@ -18,11 +18,12 @@ To fix a card, fix the wiki (or Gemp); the next build picks it up. `data/report.
 | File | Contents |
 |---|---|
 | `data/cards/*.json` | One file per Gemp set: `01.json` for Decipher sets (and `30.json` to `33.json` for the Hobbit Draft Game), `V01.json` for V-set 1 (Gemp set 101). `sets.json` gives each set's file. Schema: `schema/card-set.schema.json` |
+| `data/locations.json` | Where the wiki's pages and the card images are: the two addresses every `wiki` and `images` path in the card files follows |
 | `data/sets.json` | Set names, wiki set IDs, release dates, data file and `kind` (`decipher`, `fan` for the Hobbit Draft Game, `pc` for V-sets) |
 | `data/errata-batches.json` | Errata batches (issuer + release date), with names from `errata-batches.json` where given |
 | `data/version.json` | What the data was built from (wiki revision, Gemp commits, CDN manifest hash), a content hash, counts |
 | `data/report.json`, `data/report.md` | Where the wiki, Gemp and the CDN disagree |
-| `data/format-timeline.json` | The format timeline, copied from `timeline/` by the build after checking every card and revision it names against this build (problems are in the report's timeline section). Its schema: decipher-map's `notes/format-timeline-data.md`, Layer 6 |
+| `data/format-timeline.json` | The format timeline, as decipher-map wrote it. The build checks every card and revision it names against this build (problems are in the report's timeline section). Its schema: decipher-map's `notes/format-timeline-data.md`, Layer 6 |
 
 A card record is a wiki card:
 
@@ -31,17 +32,17 @@ A card record is a wiki card:
  "id": "LOTR-EN01S040",
  "gemp_id": "1_40",
  "set": "1", "number": 40,
- "wiki": "https://wiki.lotrtcgpc.net/wiki/Elrond,_Lord_of_Rivendell_(1R40)",
+ "wiki": "/Elrond,_Lord_of_Rivendell_(1R40)",
  "aka": ["…"],
  "collInfo": "1R40", "rarity": "R",
  "revs": [
   {"revision": 0,
    "fields": {"culture": "Elven", "side": "Free Peoples", "type": "Ally", "title": "Elrond", "subtitle": "Lord of Rivendell",
               "unique": 1, "subtypes": "Elf", "twilight": 4, "strength": 8, "vitality": 4, "siteNumber": 3, "gameText": "…", "lore": "…"},
-   "images": {"1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/01/LOTR-EN01S040.0_card.jpg", "2x": "…", "4x": "…", "foil": "…", "portrait": "…"}},
+   "images": {"1x": "/1X/EN/01/LOTR-EN01S040.0_card.jpg", "2x": "/2X/EN/01/LOTR-EN01S040.0_card.jpg", "4x": "…", "foil": "…", "portrait": "…"}},
   {"revision": 1, "issuer": "PC", "releaseDate": "2021-03-20", "batch": "pc-2021-03-20", "gemp_id": "51_40",
    "fields": {"gameText": "…"},
-   "images": {"1x": "https://cdn.lotrtcgpc.net/wiki/1X/EN/01/LOTR-EN01S040.1_card.jpg", "2x": "…", "4x": "…"}}
+   "images": {"1x": "/1X/EN/01/LOTR-EN01S040.1_card.jpg", "2x": "…", "4x": "…"}}
  ],
  "lang": {
   "DE": {"fields": {"subtitle": "Herrscher von Bruchtal", "lore": "…"}, "images": {"1x": "…"}},
@@ -50,6 +51,16 @@ A card record is a wiki card:
 }
 ```
 
+- **`wiki` and every `images` value are paths, starting with a slash.** `data/locations.json` has the address each follows:
+
+  ```json
+  {
+   "wiki": "https://wiki.lotrtcgpc.net/wiki",
+   "images": "https://cdn.lotrtcgpc.net/wiki"
+  }
+  ```
+
+  A card's page is `locations.wiki` + its `wiki` (`https://wiki.lotrtcgpc.net/wiki/Elrond,_Lord_of_Rivendell_(1R40)`), and an image is `locations.images` + its path (`https://cdn.lotrtcgpc.net/wiki/1X/EN/01/LOTR-EN01S040.0_card.jpg`).
 - `id` is the card's wiki ID without its revision. A revision's own wiki ID is `id`, a dot and its `revision`: `LOTR-EN01S040.1`.
 - `gemp_id` is the Gemp blueprint the card is played under; `set` and `number` are that blueprint's.
 - **A field is there only when it has a value.** There are no nulls and no empty lists: a card with no signet has no `signet`, one with no reprints has no `reprints`.
@@ -69,9 +80,9 @@ A card record is a wiki card:
 - Companions with no printed resistance have resistance 6 (how they're ruled in post-Shadows play); the wiki stores that 6.
 - `lang` holds the card in other languages, by language code: `fields` (only what differs from English) and `images`, each where the wiki has it. `{}` is a language the card is known to be printed in and nothing more. A language's printings (standard, foil) are one entry.
 - `reprints` are the Gemp IDs mapped to this card (promos, alternate images, reprints); `alts` are the wiki's other English printings of it, each with its own `id`, `gemp_id`, `wiki` page and `images`.
-- `images` are image URLs on `cdn.lotrtcgpc.net`: `1x` (standard size), `2x` and `4x` (larger renders), `foil` (a scan of the foil printing) and `portrait`. Each is there only if the file is in the CDN's image tree (`wiki/1X/`, `wiki/2X/`, `wiki/4X/`), found by the file name the wiki gives; with none, `images` is left out.
+- `images` are the image files, as paths in the CDN's image tree: `1x` (standard size), `2x` and `4x` (larger renders), `foil` (a scan of the foil printing) and `portrait`. Each is there only if the file is in the tree (its `1X/`, `2X/` and `4X/` folders), found by the file name the wiki gives; with none, `images` is left out.
   - `foil` is found by file name: a foil scan has the clean image's name with only the subset letter changed (`S` to `F`, `O` to `G`; `config.json` → `cdn.tree.foilOf`). Where the wiki's row names the scan itself, as for Masterworks, `1x` is the clean image and the scan is `foil`.
-- `wiki` is the card's page on the wiki, taken from where the wiki stores the card's data (`Data:<page>/Data`), so it is the wiki's own page name.
+- `wiki` is the path of the card's page on the wiki, taken from where the wiki stores the card's data (`Data:<page>/Data`), so it is the wiki's own page name.
 - A Gemp blueprint with no wiki card has no record: the report lists it.
 
 Pin a commit or tag rather than reading `main` if a consumer needs stable data.
@@ -99,12 +110,14 @@ python -m pytest
 
 ## The format timeline
 
-`timeline/format-timeline.json` is the one input committed by hand: decipher-map builds it from the Decipher archive,
-the rules documents and this card data, and it is copied in when it changes. It names cards by their `id` here. The
-build copies it to `data/format-timeline.json` unchanged, and lists in the report any card it names that the build
-doesn't have, or any revision a card doesn't have. A timeline of a schema the build doesn't read
-(`cardbuild/timeline.py` → `SCHEMA`) is reported and not copied. Its hash is one of the sources in `data/version.json`, so committing a new timeline makes
-the next scheduled check rebuild. Remove the file and the build removes the copy.
+`data/format-timeline.json` is the one file in `data/` the build doesn't write. decipher-map builds it from the
+Decipher archive, the rules documents and this card data, writes it there (`[rulings] publish` in its config), and it
+is committed by hand when it changes. It names cards by their `id` here.
+
+The build reads it and lists in the report any card it names that the build doesn't have, or any revision a card
+doesn't have; a timeline of a schema the build can't check (`cardbuild/timeline.py` → `SCHEMA`) is reported as that.
+Its hash is one of the sources in `data/version.json`, so committing a new timeline makes the next scheduled check
+rebuild, and with it the report.
 
 ## Exceptions
 

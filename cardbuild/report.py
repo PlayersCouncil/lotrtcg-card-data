@@ -179,9 +179,9 @@ SECTIONS = [
     ("revisionWithoutIssuer", "Revisions without an issuer"),
     ("noImage", "English cards, revisions and alternate printings with no image in the tree"),
     ("uniqueFromGemp", "Two- and three-dot cards: the number of dots is Gemp's, since the wiki records only unique or not"),
-    ("oddDataPage", "Wiki cards not stored on Data:<card page>/Data (wikiUrl is the page worked out, if any)"),
+    ("oddDataPage", "Wiki cards not stored on Data:<card page>/Data (page is the card's page as worked out, if any)"),
     ("akaWithoutRecord", "Cards aka.json gives nicknames for that have no record in this build"),
-    ("timeline", "Cards or revisions the format timeline names that this build doesn't have (or a timeline of a schema it doesn't read)"),
+    ("timeline", "Cards or revisions the format timeline names that this build doesn't have (or a timeline of a schema it doesn't check)"),
     ("unusableGempId", "Wiki Gemp IDs that aren't in set_number form"),
     ("acknowledged", "Known differences, acknowledged in overrides.json (not errors)"),
 ]

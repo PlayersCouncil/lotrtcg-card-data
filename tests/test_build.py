@@ -125,7 +125,8 @@ def test_errata_blueprint_whose_card_has_no_record_is_reported():
     assert {"gempId": "51_50", "title": "Legolas"} not in build.report["gempOnly"]
 
 
-EN01 = CDN + "wiki/{}/EN/01/LOTR-EN01S050.{}"
+# An image is its path in the CDN's tree; the tree's address is in locations.json
+EN01 = "/{}/EN/01/LOTR-EN01S050.{}"
 
 
 def test_images_in_every_size_the_tree_has(built):
@@ -136,7 +137,7 @@ def test_images_in_every_size_the_tree_has(built):
     # 1x and 4x only; the portrait the revision repeats is revision 0's, so it isn't repeated here
     assert later["images"] == {"1x": EN01.format("1X", "1_card.jpg"), "4x": EN01.format("4X", "1_card.jpg")}
     # 1x only; the portrait the wiki names isn't in the tree
-    assert records[CACHE]["revs"][0]["images"] == {"1x": CDN + "wiki/1X/EN/18/LOTR-EN18S058.0_card.jpg"}
+    assert records[CACHE]["revs"][0]["images"] == {"1x": "/1X/EN/18/LOTR-EN18S058.0_card.jpg"}
 
 
 def test_images_left_out_when_the_tree_has_no_file(built):
@@ -148,7 +149,7 @@ def test_lang_is_by_language(built):
     _, records, _, _ = built
     # The German printing has an image in the tree; the French one has none
     assert records[LEGOLAS]["lang"] == {
-        "DE": {"fields": {"lore": "Und auch ich"}, "images": {"1x": CDN + "wiki/1X/DE/01/LOTR-DE01S050.0_card.jpg"}},
+        "DE": {"fields": {"lore": "Und auch ich"}, "images": {"1x": "/1X/DE/01/LOTR-DE01S050.0_card.jpg"}},
         "FR": {"fields": {"lore": "Et moi aussi"}}}
     assert "lang" not in records[AXE]
 
@@ -164,7 +165,7 @@ def test_a_language_is_one_entry_whatever_its_printings():
     _, records = build_from(wiki)
     lang = records[LEGOLAS]["lang"]
     assert lang["DE"]["fields"] == {"subtitle": "Grünblatt", "lore": "Und auch ich", "promoText": "Promo"}
-    assert lang["DE"]["images"] == {"1x": CDN + "wiki/1X/DE/01/LOTR-DE01S050.0_card.jpg"}
+    assert lang["DE"]["images"] == {"1x": "/1X/DE/01/LOTR-DE01S050.0_card.jpg"}
     assert lang["IT"] == {} and list(lang) == ["DE", "FR", "IT"]
 
 
@@ -179,14 +180,14 @@ def test_a_language_printed_in_two_revisions_shows_the_later():
 def test_alt_has_its_own_images_and_portrait_override(built):
     _, records, _, _ = built
     alt = records[LEGOLAS]["alts"][0]
-    assert alt["images"] == {"1x": CDN + "wiki/1X/EN/00/LOTR-EN00S013.0_card.jpg",
-                             "portrait": CDN + "wiki/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"}
+    assert alt["images"] == {"1x": "/1X/EN/00/LOTR-EN00S013.0_card.jpg",
+                             "portrait": "/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"}
 
 
 def test_only_an_overriding_portrait_gives_a_variant_images():
     build = assemble.Build(CONFIG, {}, {}, {}, cdn.Cdn(json.loads((FIXTURES / "manifest.json").read_text()), CDN, TREE), {}, {})
     row = {"ImageFilename": "", "PortraitFilename": "LOTR-EN00S013.0_portrait.jpg"}
-    assert build._images(row, "LOTR-EN01S050.0_portrait.jpg") == {"portrait": CDN + "wiki/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"}
+    assert build._images(row, "LOTR-EN01S050.0_portrait.jpg") == {"portrait": "/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"}
     assert build._images(row, "LOTR-EN00S013.0_portrait.jpg") is None
 
 
@@ -221,15 +222,15 @@ def test_foil_scans_sit_beside_the_clean_image():
              "wiki/1X/EN/01/LOTR-EN01S050.1_card.jpg"]
     foils = dict(TREE, foilOf={"S": "F", "O": "G"})
     build = assemble.Build(CONFIG, {}, {}, {}, cdn.Cdn(tree(*files), CDN, foils), {}, {})
-    at = CDN + "wiki/1X/EN/12/LOTR-EN12"
+    at = "/1X/EN/12/LOTR-EN12"
     # A row naming the scan shows the clean image, in every size it has, and lists the scan as foil
     assert build._images({"ImageFilename": "LOTR-EN12G079.0_card.jpg"}, None) == {
-        "1x": at + "O079.0_card.jpg", "4x": CDN + "wiki/4X/EN/12/LOTR-EN12O079.0_card.jpg", "foil": at + "G079.0_card.jpg"}
+        "1x": at + "O079.0_card.jpg", "4x": "/4X/EN/12/LOTR-EN12O079.0_card.jpg", "foil": at + "G079.0_card.jpg"}
     # A clean image gets the scan of its foil printing
     assert build._images({"ImageFilename": "LOTR-EN12S079.0_card.jpg"}, None) == {"1x": at + "S079.0_card.jpg", "foil": at + "F079.0_card.jpg"}
     # No counterpart in the tree: the file stands for itself, and nothing is called a foil
-    assert build._images({"ImageFilename": "LOTR-EN15G060.0_card.jpg"}, None) == {"1x": CDN + "wiki/1X/EN/15/LOTR-EN15G060.0_card.jpg"}
-    assert build._images({"ImageFilename": "LOTR-EN01S050.1_card.jpg"}, None) == {"1x": CDN + "wiki/1X/EN/01/LOTR-EN01S050.1_card.jpg"}
+    assert build._images({"ImageFilename": "LOTR-EN15G060.0_card.jpg"}, None) == {"1x": "/1X/EN/15/LOTR-EN15G060.0_card.jpg"}
+    assert build._images({"ImageFilename": "LOTR-EN01S050.1_card.jpg"}, None) == {"1x": "/1X/EN/01/LOTR-EN01S050.1_card.jpg"}
     # A row naming a file the tree does not hold has no images, whatever sits beside that name
     assert build._images({"ImageFilename": "LOTR-EN01F050.1_card.jpg"}, None) is None
     assert build._images({"ImageFilename": "LOTR-EN12S080.0_card.jpg"}, None) is None
@@ -237,10 +238,10 @@ def test_foil_scans_sit_beside_the_clean_image():
 
 def test_images_are_found_by_name_in_their_size_folder_only():
     index = cdn.Cdn(tree("wiki/4X/EN/01/a.jpg", "wiki/other/b.jpg", "cards/c.jpg", "wiki/1X/EN/01/d.jpg"), CDN, TREE)
-    assert index.url("4x", "a.jpg") == CDN + "wiki/4X/EN/01/a.jpg"
+    assert index.url("4x", "a.jpg") == "/4X/EN/01/a.jpg"
     assert index.url("1x", "a.jpg") is None
     assert index.url("1x", "b.jpg") is None and index.url("1x", "c.jpg") is None
-    assert index.url("1x", "d.jpg") == CDN + "wiki/1X/EN/01/d.jpg"
+    assert index.url("1x", "d.jpg") == "/1X/EN/01/d.jpg"
     assert index.url("1x", None) is None
 
 
@@ -264,9 +265,9 @@ def test_reprints_and_alts(built):
 
 def test_wiki_is_the_page_the_card_is_stored_under(built):
     build, records, _, _ = built
-    assert records[LEGOLAS]["wiki"] == WIKI + "Legolas,_Greenleaf_(1R50)"
-    assert records[LEGOLAS]["alts"][0]["wiki"] == WIKI + "Legolas,_Greenleaf_(0P13)"  # a printing has its own page
-    assert records[CACHE]["wiki"] == WIKI + "Soldier%27s_Cache_(18U58)"  # written as the wiki writes it
+    assert records[LEGOLAS]["wiki"] == "/Legolas,_Greenleaf_(1R50)"
+    assert records[LEGOLAS]["alts"][0]["wiki"] == "/Legolas,_Greenleaf_(0P13)"  # a printing has its own page
+    assert records[CACHE]["wiki"] == "/Soldier%27s_Cache_(18U58)"  # written as the wiki writes it
     assert not build.report["oddDataPage"]
 
 
@@ -278,18 +279,30 @@ def test_wiki_card_stored_off_its_data_page_is_reported():
     build, records = build_from(wiki)
     assert "wiki" not in records[AXE]
     # The Data subpage in the main namespace still names the card's page
-    assert records[LEGOLAS]["wiki"] == WIKI + "Legolas,_Greenleaf_(1R50)"
+    assert records[LEGOLAS]["wiki"] == "/Legolas,_Greenleaf_(1R50)"
     assert sorted(build.report["oddDataPage"], key=lambda e: e["wiki"]) == [
-        {"wiki": "LOTR-EN01S003.0", "storedOn": "Data:Scratch", "wikiUrl": None},
-        {"wiki": "LOTR-EN01S050.0", "storedOn": "Legolas, Greenleaf (1R50)/Data", "wikiUrl": WIKI + "Legolas,_Greenleaf_(1R50)"},
+        {"wiki": "LOTR-EN01S003.0", "storedOn": "Data:Scratch", "page": None},
+        {"wiki": "LOTR-EN01S050.0", "storedOn": "Legolas, Greenleaf (1R50)/Data", "page": "/Legolas,_Greenleaf_(1R50)"},
     ]
     assert "oddDataPage" in dict(report.SECTIONS)
 
 
-def test_page_addresses_keep_the_punctuation_the_wiki_keeps():
-    assert assemble.page_url(WIKI, "Forth the Three Hunters! (15C60)") == WIKI + "Forth_the_Three_Hunters!_(15C60)"
-    assert assemble.page_url(WIKI, "Rath Dinen (V0 1)") == WIKI + "Rath_Dinen_(V0_1)"
-    assert assemble.page_url(WIKI, "What Are We Waiting For? (1C1)") == WIKI + "What_Are_We_Waiting_For%3F_(1C1)"
+def test_a_wiki_page_is_a_path_that_keeps_the_punctuation_the_wiki_keeps():
+    assert assemble.page_path("Forth the Three Hunters! (15C60)") == "/Forth_the_Three_Hunters!_(15C60)"
+    assert assemble.page_path("Rath Dinen (V0 1)") == "/Rath_Dinen_(V0_1)"
+    assert assemble.page_path("What Are We Waiting For? (1C1)") == "/What_Are_We_Waiting_For%3F_(1C1)"
+
+
+def test_paths_start_with_a_slash_and_the_tree_says_where_it_is(built):
+    _, records, _, _ = built
+    index = cdn.Cdn(json.loads((FIXTURES / "manifest.json").read_text()), CDN, TREE)
+    assert index.location == "https://cdn.lotrtcgpc.net/wiki"
+    assert index.location + records[LEGOLAS]["revs"][0]["images"]["1x"] == "https://cdn.lotrtcgpc.net/wiki/1X/EN/01/LOTR-EN01S050.0_card.jpg"
+    paths = [records[LEGOLAS]["wiki"], records[LEGOLAS]["alts"][0]["wiki"]]
+    for record in records.values():
+        for holder in [*record["revs"], *record.get("lang", {}).values(), *record.get("alts", [])]:
+            paths += list(holder.get("images", {}).values())
+    assert len(paths) > 10 and all(path.startswith("/") and "://" not in path for path in paths)
 
 
 def test_unique_is_the_number_of_dots(built):
@@ -349,10 +362,10 @@ def test_hobbit_draft_game_card_is_played_with_its_pc_revision(built):
     # No errata blueprint for set 30 (there is no set 80): the revision has no Gemp ID of its own,
     # and Gemp plays 30_43 with it applied
     assert revision == {"revision": 1, "issuer": "PC", "fields": {"gameText": "Burglar. Revised."},
-                        "images": {"1x": CDN + "wiki/1X/EN/30/HDG-EN30S043.1_card.jpg"}}
+                        "images": {"1x": "/1X/EN/30/HDG-EN30S043.1_card.jpg"}}
     assert build.played["30_43"]["gameText"] == "Burglar. Revised."
-    assert first["images"] == {"1x": CDN + "wiki/1X/EN/30/HDG-EN30S043.0_card.jpg"}
-    assert bilbo["wiki"] == WIKI + "Bilbo,_Expert_Burglar_(30HDG43)"
+    assert first["images"] == {"1x": "/1X/EN/30/HDG-EN30S043.0_card.jpg"}
+    assert bilbo["wiki"] == "/Bilbo,_Expert_Burglar_(30HDG43)"
 
 
 def test_two_rows_marked_standard_the_one_named_standard_is_the_card():

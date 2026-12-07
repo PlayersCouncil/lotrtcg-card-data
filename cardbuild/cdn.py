@@ -4,6 +4,9 @@ Card images live in one tree on the CDN, one folder per size under the tree's pr
 wiki/1X/ (standard size: card images and portraits), wiki/2X/ and wiki/4X/ (larger renders). Within each
 size folder a file name is unique, so an image is found by its wiki file name alone; where in the folder it sits
 (language, set) is taken from the file list.
+
+An image is given by its path in the tree, starting with a slash (/1X/EN/01/LOTR-EN01S050.0_card.jpg); the tree's
+own address (`location`: https://cdn.lotrtcgpc.net/wiki) is published once, in data/locations.json.
 """
 import json
 import re
@@ -21,7 +24,9 @@ def fetch_manifest(url, user_agent="lotrtcg-card-data"):
 
 class Cdn:
     def __init__(self, manifest, base, tree):
-        self.base = base
+        # Where the tree is: every image path follows this
+        self.location = base + tree["prefix"].rstrip("/")
+        self.prefix = tree["prefix"]
         self.hash = manifest.get("hash")
         self.folders = {size: tree["prefix"] + folder + "/" for size, folder in tree["sizes"].items()}
         self.by_size = {size: {} for size in self.folders}
@@ -59,6 +64,7 @@ class Cdn:
         return name, scan if scan in self.by_size["1x"] else None
 
     def url(self, size, name):
-        """The URL of the file with this name in this size's folder, or None if it isn't there."""
+        """The path in the tree of the file with this name in this size's folder (/1X/EN/01/<name>), or None if
+        it isn't there. `location` and the path make its address."""
         path = self.by_size[size].get(name) if name else None
-        return self.base + path if path else None
+        return "/" + path[len(self.prefix):] if path else None
