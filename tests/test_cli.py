@@ -28,7 +28,7 @@ def test_build_without_the_image_tree_fails_and_writes_nothing(tmp_path, monkeyp
     args = argparse.Namespace(gemp=str(FIXTURES / "gemp"), wiki_cache=None, manifest=str(manifest), out=str(out), gemp_sha="abc")
     assert cli.cmd_build(args) != 0
     assert not out.exists()
-    assert "wiki/original/" in capsys.readouterr().err
+    assert "wiki/1X/" in capsys.readouterr().err
 
 
 @pytest.mark.parametrize("schema_version, changed", [(cli.SCHEMA_VERSION, False), (cli.SCHEMA_VERSION - 1, True)])

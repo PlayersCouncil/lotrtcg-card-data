@@ -1,7 +1,7 @@
 """The CDN's file list (files.lotrtcgpc.net/_dirindex/manifest.json), for finding card images.
 
 Card images live in one tree on the CDN, one folder per size under the tree's prefix (config.json → cdn.tree):
-wiki/original/ (standard size: card images and portraits), wiki/double/ (2x) and wiki/huge/ (4x). Within each
+wiki/1X/ (standard size: card images and portraits), wiki/2X/ and wiki/4X/ (larger renders). Within each
 size folder a file name is unique, so an image is found by its wiki file name alone; where in the folder it sits
 (language, set) is taken from the file list.
 """

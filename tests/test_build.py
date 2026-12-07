@@ -10,7 +10,7 @@ from cardbuild import assemble, cdn, gemp, report
 FIXTURES = pathlib.Path(__file__).parent / "fixtures"
 WIKI = "https://wiki.lotrtcgpc.net/wiki/"
 CONFIG = {"wiki": {"pages": WIKI}, "sets": {"cards": [[0, 19], [30, 33], [100, 149]], "errata": [[50, 69]]}}
-TREE = {"prefix": "wiki/", "sizes": {"1x": "original", "2x": "double", "4x": "huge"}}
+TREE = {"prefix": "wiki/", "sizes": {"1x": "1X", "2x": "2X", "4x": "4X"}}
 CDN = "https://cdn.lotrtcgpc.net/"
 OVERRIDES = {"gempIds": [{"match": {"title": "Soldier's Cache"}, "gempId": "17_35"}]}
 
@@ -63,12 +63,12 @@ EN01 = CDN + "wiki/{}/EN/01/LOTR-EN01S050.{}"
 def test_images_in_every_size_the_tree_has(built):
     _, records, _, _ = built
     base, revision = records["1_50"]["versions"]
-    assert base["images"] == {"1x": EN01.format("original", "0_card.jpg"), "2x": EN01.format("double", "0_card.jpg"),
-                              "4x": EN01.format("huge", "0_card.jpg"), "portrait": EN01.format("original", "0_portrait.jpg")}
+    assert base["images"] == {"1x": EN01.format("1X", "0_card.jpg"), "2x": EN01.format("2X", "0_card.jpg"),
+                              "4x": EN01.format("4X", "0_card.jpg"), "portrait": EN01.format("1X", "0_portrait.jpg")}
     # 1x and 4x only; the portrait the revision repeats is the base's, so it isn't repeated here
-    assert revision["images"] == {"1x": EN01.format("original", "1_card.jpg"), "4x": EN01.format("huge", "1_card.jpg")}
+    assert revision["images"] == {"1x": EN01.format("1X", "1_card.jpg"), "4x": EN01.format("4X", "1_card.jpg")}
     # 1x only; the portrait the wiki names isn't in the tree
-    assert records["17_35"]["images"] == {"1x": CDN + "wiki/original/EN/18/LOTR-EN18S058.0_card.jpg"}
+    assert records["17_35"]["images"] == {"1x": CDN + "wiki/1X/EN/18/LOTR-EN18S058.0_card.jpg"}
 
 
 def test_a_record_shows_the_images_of_the_version_it_describes(built):
@@ -76,8 +76,8 @@ def test_a_record_shows_the_images_of_the_version_it_describes(built):
     # The card as Decipher left it: revision 0
     assert records["1_50"]["images"] == records["1_50"]["versions"][0]["images"]
     # The PC erratum: revision 1, with the base version's portrait in effect
-    assert records["51_50"]["images"] == {"1x": EN01.format("original", "1_card.jpg"), "4x": EN01.format("huge", "1_card.jpg"),
-                                          "portrait": EN01.format("original", "0_portrait.jpg")}
+    assert records["51_50"]["images"] == {"1x": EN01.format("1X", "1_card.jpg"), "4x": EN01.format("4X", "1_card.jpg"),
+                                          "portrait": EN01.format("1X", "0_portrait.jpg")}
 
 
 def test_images_left_out_when_the_tree_has_no_file(built):
@@ -86,21 +86,21 @@ def test_images_left_out_when_the_tree_has_no_file(built):
     assert all("images" not in v for v in records["1_3"]["versions"])
     assert "images" not in records["1_99"]  # from Gemp only
     de, fr = records["1_50"]["translations"]
-    assert de["images"] == {"1x": CDN + "wiki/original/DE/01/LOTR-DE01S050.0_card.jpg"}
+    assert de["images"] == {"1x": CDN + "wiki/1X/DE/01/LOTR-DE01S050.0_card.jpg"}
     assert fr["language"] == "FR" and "images" not in fr
 
 
 def test_alt_has_its_own_images_and_portrait_override(built):
     _, records, _, _ = built
     alt = records["1_50"]["alts"][0]
-    assert alt["images"] == {"1x": CDN + "wiki/original/EN/00/LOTR-EN00S013.0_card.jpg",
-                             "portrait": CDN + "wiki/original/EN/00/LOTR-EN00S013.0_portrait.jpg"}
+    assert alt["images"] == {"1x": CDN + "wiki/1X/EN/00/LOTR-EN00S013.0_card.jpg",
+                             "portrait": CDN + "wiki/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"}
 
 
 def test_only_an_overriding_portrait_gives_a_variant_images():
     build = assemble.Build(CONFIG, {}, {}, {}, cdn.Cdn(json.loads((FIXTURES / "manifest.json").read_text()), CDN, TREE), {}, {})
     row = {"ImageFilename": "", "PortraitFilename": "LOTR-EN00S013.0_portrait.jpg"}
-    assert build._images(row, "LOTR-EN01S050.0_portrait.jpg") == {"portrait": CDN + "wiki/original/EN/00/LOTR-EN00S013.0_portrait.jpg"}
+    assert build._images(row, "LOTR-EN01S050.0_portrait.jpg") == {"portrait": CDN + "wiki/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"}
     assert build._images(row, "LOTR-EN00S013.0_portrait.jpg") is None
 
 
@@ -130,39 +130,39 @@ def tree(*paths):
 
 
 def test_foil_scans_sit_beside_the_clean_image():
-    files = ["wiki/original/EN/12/LOTR-EN12S079.0_card.jpg", "wiki/original/EN/12/LOTR-EN12F079.0_card.jpg",
-             "wiki/original/EN/12/LOTR-EN12O079.0_card.jpg", "wiki/original/EN/12/LOTR-EN12G079.0_card.jpg",
-             "wiki/huge/EN/12/LOTR-EN12O079.0_card.jpg", "wiki/original/EN/15/LOTR-EN15G060.0_card.jpg",
-             "wiki/original/EN/01/LOTR-EN01S050.1_card.jpg"]
+    files = ["wiki/1X/EN/12/LOTR-EN12S079.0_card.jpg", "wiki/1X/EN/12/LOTR-EN12F079.0_card.jpg",
+             "wiki/1X/EN/12/LOTR-EN12O079.0_card.jpg", "wiki/1X/EN/12/LOTR-EN12G079.0_card.jpg",
+             "wiki/4X/EN/12/LOTR-EN12O079.0_card.jpg", "wiki/1X/EN/15/LOTR-EN15G060.0_card.jpg",
+             "wiki/1X/EN/01/LOTR-EN01S050.1_card.jpg"]
     foils = dict(TREE, foilOf={"S": "F", "O": "G"})
     build = assemble.Build(CONFIG, {}, {}, {}, cdn.Cdn(tree(*files), CDN, foils), {}, {})
-    at = CDN + "wiki/original/EN/12/LOTR-EN12"
+    at = CDN + "wiki/1X/EN/12/LOTR-EN12"
     # A row naming the scan shows the clean image, in every size it has, and lists the scan as foil
     assert build._images({"ImageFilename": "LOTR-EN12G079.0_card.jpg"}, None) == {
-        "1x": at + "O079.0_card.jpg", "4x": CDN + "wiki/huge/EN/12/LOTR-EN12O079.0_card.jpg", "foil": at + "G079.0_card.jpg"}
+        "1x": at + "O079.0_card.jpg", "4x": CDN + "wiki/4X/EN/12/LOTR-EN12O079.0_card.jpg", "foil": at + "G079.0_card.jpg"}
     # A clean image gets the scan of its foil printing
     assert build._images({"ImageFilename": "LOTR-EN12S079.0_card.jpg"}, None) == {"1x": at + "S079.0_card.jpg", "foil": at + "F079.0_card.jpg"}
     # No counterpart in the tree: the file stands for itself, and nothing is called a foil
-    assert build._images({"ImageFilename": "LOTR-EN15G060.0_card.jpg"}, None) == {"1x": CDN + "wiki/original/EN/15/LOTR-EN15G060.0_card.jpg"}
-    assert build._images({"ImageFilename": "LOTR-EN01S050.1_card.jpg"}, None) == {"1x": CDN + "wiki/original/EN/01/LOTR-EN01S050.1_card.jpg"}
+    assert build._images({"ImageFilename": "LOTR-EN15G060.0_card.jpg"}, None) == {"1x": CDN + "wiki/1X/EN/15/LOTR-EN15G060.0_card.jpg"}
+    assert build._images({"ImageFilename": "LOTR-EN01S050.1_card.jpg"}, None) == {"1x": CDN + "wiki/1X/EN/01/LOTR-EN01S050.1_card.jpg"}
     # A row naming a file the tree does not hold has no images, whatever sits beside that name
     assert build._images({"ImageFilename": "LOTR-EN01F050.1_card.jpg"}, None) is None
     assert build._images({"ImageFilename": "LOTR-EN12S080.0_card.jpg"}, None) is None
 
 
 def test_images_are_found_by_name_in_their_size_folder_only():
-    index = cdn.Cdn(tree("wiki/huge/EN/01/a.jpg", "wiki/other/b.jpg", "cards/c.jpg", "wiki/original/EN/01/d.jpg"), CDN, TREE)
-    assert index.url("4x", "a.jpg") == CDN + "wiki/huge/EN/01/a.jpg"
+    index = cdn.Cdn(tree("wiki/4X/EN/01/a.jpg", "wiki/other/b.jpg", "cards/c.jpg", "wiki/1X/EN/01/d.jpg"), CDN, TREE)
+    assert index.url("4x", "a.jpg") == CDN + "wiki/4X/EN/01/a.jpg"
     assert index.url("1x", "a.jpg") is None
     assert index.url("1x", "b.jpg") is None and index.url("1x", "c.jpg") is None
-    assert index.url("1x", "d.jpg") == CDN + "wiki/original/EN/01/d.jpg"
+    assert index.url("1x", "d.jpg") == CDN + "wiki/1X/EN/01/d.jpg"
     assert index.url("1x", None) is None
 
 
 def test_a_name_twice_in_one_size_folder_fails():
-    cdn.Cdn(tree("wiki/original/EN/01/a.jpg", "wiki/huge/EN/01/a.jpg"), CDN, TREE)  # different sizes: fine
-    with pytest.raises(RuntimeError, match="a.jpg is in wiki/original/ twice"):
-        cdn.Cdn(tree("wiki/original/EN/01/a.jpg", "wiki/original/DE/01/a.jpg"), CDN, TREE)
+    cdn.Cdn(tree("wiki/1X/EN/01/a.jpg", "wiki/4X/EN/01/a.jpg"), CDN, TREE)  # different sizes: fine
+    with pytest.raises(RuntimeError, match="a.jpg is in wiki/1X/ twice"):
+        cdn.Cdn(tree("wiki/1X/EN/01/a.jpg", "wiki/1X/DE/01/a.jpg"), CDN, TREE)
 
 
 def test_reprints_and_alts(built):
@@ -226,8 +226,8 @@ def test_hobbit_draft_game_card_has_its_pc_revision_in_the_card(built):
     assert bilbo["kind"] == "card" and bilbo["wikiId"] == "HDG-EN30S043.0"
     # No errata blueprint for set 30 (there is no set 80), so the PC revision is the card
     assert bilbo["gameText"] == "Burglar. Revised."
-    assert bilbo["images"] == {"1x": CDN + "wiki/original/EN/30/HDG-EN30S043.1_card.jpg"}
-    assert bilbo["versions"][0]["images"] == {"1x": CDN + "wiki/original/EN/30/HDG-EN30S043.0_card.jpg"}
+    assert bilbo["images"] == {"1x": CDN + "wiki/1X/EN/30/HDG-EN30S043.1_card.jpg"}
+    assert bilbo["versions"][0]["images"] == {"1x": CDN + "wiki/1X/EN/30/HDG-EN30S043.0_card.jpg"}
     assert bilbo["wikiUrl"] == WIKI + "Bilbo,_Expert_Burglar_(30HDG43)"
     assert "errataId" not in bilbo
 

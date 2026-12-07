@@ -19,7 +19,7 @@
   "cdn": {
     "manifest": "https://files.lotrtcgpc.net/_dirindex/manifest.json",
     "base": "https://cdn.lotrtcgpc.net/",
-    "tree": {"prefix": "wiki/", "sizes": {"1x": "original", "2x": "double", "4x": "huge"}, "foilOf": {"S": "F", "O": "G"}}
+    "tree": {"prefix": "wiki/", "sizes": {"1x": "1X", "2x": "2X", "4x": "4X"}, "foilOf": {"S": "F", "O": "G"}}
   },
   "sets": {
     "cards": [[0, 19], [30, 33], [100, 149]],
