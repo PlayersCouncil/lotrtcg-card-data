@@ -1,6 +1,6 @@
 # Card data report
 
-Wiki revision 131952, Gemp `feature/yuletide-2026`, CDN manifest `4f6e96b8fba8`.
+Wiki revision 131952, Gemp `feature/yuletide-2026`, CDN manifest `3362f2a0e53a`.
 
 Where the wiki, Gemp and the CDN disagree. Fix the source (usually the wiki) and the next build picks it up.
 
