@@ -490,20 +490,8 @@
     "IT": {}
    },
    "reprints": [
-    "13_195"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O001",
-     "wiki": "/Celeborn,_The_Wise_(13O1)",
-     "gemp_id": "13_195",
-     "subset": "O",
-     "collInfo": "13O1",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O011.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G011.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A001",
+    "LOTR-EN13O001"
    ]
   },
   {
@@ -680,20 +668,8 @@
     "IT": {}
    },
    "reprints": [
-    "13_196"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O002",
-     "wiki": "/Galadriel,_Sorceress_of_the_Hidden_Land_(13O2)",
-     "gemp_id": "13_196",
-     "subset": "O",
-     "collInfo": "13O2",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O015.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G015.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A002",
+    "LOTR-EN13O002"
    ]
   },
   {
@@ -827,20 +803,8 @@
     "IT": {}
    },
    "reprints": [
-    "13_197"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O003",
-     "wiki": "/Legolas,_of_the_Grey_Company_(13O3)",
-     "gemp_id": "13_197",
-     "subset": "O",
-     "collInfo": "13O3",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O018.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G018.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A003",
+    "LOTR-EN13O003"
    ]
   },
   {
@@ -1517,20 +1481,8 @@
     "IT": {}
    },
    "reprints": [
-    "13_198"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O004",
-     "wiki": "/Gandalf,_Bearer_of_Obligation_(13O4)",
-     "gemp_id": "13_198",
-     "subset": "O",
-     "collInfo": "13O4",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O033.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G033.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A004",
+    "LOTR-EN13O004"
    ]
   },
   {
@@ -1705,21 +1657,8 @@
     "IT": {}
    },
    "reprints": [
-    "13_199",
-    "13_206"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O005",
-     "wiki": "/Pallando,_Far-traveling_One_(13O5)",
-     "gemp_id": "13_199",
-     "subset": "O",
-     "collInfo": "13O5",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O037.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G037.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A005",
+    "LOTR-EN13O005"
    ]
   },
   {
@@ -1978,21 +1917,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_90"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S090",
-     "wiki": "/Vapour_and_Steam_(0P90)",
-     "gemp_id": "0_90",
-     "subset": "F",
-     "collInfo": "0P90",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S090.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F090.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S090.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S090"
    ]
   },
   {
@@ -2131,7 +2056,10 @@
       "foil": "/1X/TW/13/LOTR-TW13F046.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN13A006"
+   ]
   },
   {
    "id": "LOTR-EN13S047",
@@ -2683,20 +2611,8 @@
     "IT": {}
    },
    "reprints": [
-    "13_200"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O006",
-     "wiki": "/Aragorn,_Isildur%27s_Heir_(13O6)",
-     "gemp_id": "13_200",
-     "subset": "O",
-     "collInfo": "13O6",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O059.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G059.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A007",
+    "LOTR-EN13O006"
    ]
   },
   {
@@ -2921,20 +2837,8 @@
     "IT": {}
    },
    "reprints": [
-    "13_201"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O007",
-     "wiki": "/Denethor,_Last_Ruling_Steward_(13O7)",
-     "gemp_id": "13_201",
-     "subset": "O",
-     "collInfo": "13O7",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O064.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G064.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A008",
+    "LOTR-EN13O007"
    ]
   },
   {
@@ -2982,7 +2886,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D006"
+   ]
   },
   {
    "id": "LOTR-EN13S066",
@@ -3031,21 +2938,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_117"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S117",
-     "wiki": "/Faramir,_Prince_of_Ithilien_(0P117)",
-     "gemp_id": "0_117",
-     "subset": "F",
-     "collInfo": "0P117",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S117.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F117.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S117.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S117"
    ]
   },
   {
@@ -3094,21 +2987,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_107"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S107",
-     "wiki": "/Guard_of_the_White_Tree_(0P107)",
-     "gemp_id": "0_107",
-     "subset": "F",
-     "collInfo": "0P107",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S107.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F107.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S107.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S107"
    ]
   },
   {
@@ -3284,21 +3163,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_119"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S119",
-     "wiki": "/Isildur,_Heir_of_Elendil_(0P119)",
-     "gemp_id": "0_119",
-     "subset": "F",
-     "collInfo": "0P119",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S119.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F119.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S119.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S119"
    ]
   },
   {
@@ -4201,21 +4066,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_102"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S102",
-     "wiki": "/Grima,_Footman_of_Saruman_(0P102)",
-     "gemp_id": "0_102",
-     "subset": "F",
-     "collInfo": "0P102",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S102.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F102.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S102.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S102"
    ]
   },
   {
@@ -4607,7 +4458,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN13A009"
+   ]
   },
   {
    "id": "LOTR-EN13S102",
@@ -4745,7 +4599,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN13A010"
+   ]
   },
   {
    "id": "LOTR-EN13S105",
@@ -5046,21 +4903,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_91"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S091",
-     "wiki": "/Massing_Strength_(0P91)",
-     "gemp_id": "0_91",
-     "subset": "F",
-     "collInfo": "0P91",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S091.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F091.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S091.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S091"
    ]
   },
   {
@@ -5117,7 +4960,10 @@
       "foil": "/1X/TW/13/LOTR-TW13F112.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN13A011"
+   ]
   },
   {
    "id": "LOTR-EN13S113",
@@ -5342,7 +5188,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D007"
+   ]
   },
   {
    "id": "LOTR-EN13S118",
@@ -5606,20 +5455,8 @@
     "IT": {}
    },
    "reprints": [
-    "13_202"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O008",
-     "wiki": "/Eomer,_Heir_to_Meduseld_(13O8)",
-     "gemp_id": "13_202",
-     "subset": "O",
-     "collInfo": "13O8",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O123.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G123.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A012",
+    "LOTR-EN13O008"
    ]
   },
   {
@@ -5669,21 +5506,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_118"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S118",
-     "wiki": "/Eowyn,_Restless_Warrior_(0P118)",
-     "gemp_id": "0_118",
-     "subset": "F",
-     "collInfo": "0P118",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S118.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F118.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S118.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S118"
    ]
   },
   {
@@ -5859,21 +5682,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_106"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S106",
-     "wiki": "/Hama,_Captain_of_the_King%27s_Guard_(0P106)",
-     "gemp_id": "0_106",
-     "subset": "F",
-     "collInfo": "0P106",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S106.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F106.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S106.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S106"
    ]
   },
   {
@@ -6290,20 +6099,8 @@
     }
    },
    "reprints": [
-    "13_203"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN13O009",
-     "wiki": "/Theoden,_The_Renowned_(13O9)",
-     "gemp_id": "13_203",
-     "subset": "O",
-     "collInfo": "13O9",
-     "images": {
-      "1x": "/1X/EN/13/LOTR-EN13O137.0_card.jpg",
-      "foil": "/1X/EN/13/LOTR-EN13G137.0_card.jpg"
-     }
-    }
+    "LOTR-EN13A013",
+    "LOTR-EN13O009"
    ]
   },
   {
@@ -6351,7 +6148,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D005"
+   ]
   },
   {
    "id": "LOTR-EN13S139",
@@ -6438,7 +6238,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN13A014"
+   ]
   },
   {
    "id": "LOTR-EN13S141",
@@ -6528,7 +6331,7 @@
     "IT": {}
    },
    "reprints": [
-    "13_205"
+    "LOTR-EN00D008"
    ]
   },
   {
@@ -6830,7 +6633,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN13A015"
+   ]
   },
   {
    "id": "LOTR-EN13S150",
@@ -7003,21 +6809,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_94"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S094",
-     "wiki": "/Mithril-coat,_Dwarf-mail_(0P94)",
-     "gemp_id": "0_94",
-     "subset": "F",
-     "collInfo": "0P94",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S094.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F094.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S094.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S094"
    ]
   },
   {
@@ -7164,7 +6956,7 @@
     }
    },
    "reprints": [
-    "13_204"
+    "LOTR-EN13A016"
    ]
   },
   {
@@ -7731,7 +7523,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN13A017"
+   ]
   },
   {
    "id": "LOTR-EN13S170",
@@ -7965,7 +7760,10 @@
       "foil": "/1X/TW/13/LOTR-TW13F174.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN13A018"
+   ]
   },
   {
    "id": "LOTR-EN13S175",
@@ -8307,21 +8105,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_113"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S113",
-     "wiki": "/Ulaire_Enquea,_Sixth_of_the_Nine_Riders_(0P113)",
-     "gemp_id": "0_113",
-     "subset": "F",
-     "collInfo": "0P113",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S113.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F113.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S113.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S113"
    ]
   },
   {
@@ -8537,7 +8321,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D010"
+   ]
   },
   {
    "id": "LOTR-EN13S188",
@@ -8845,6 +8632,847 @@
      "fields": {
       "title": "Rothornpass",
       "gameText": "Gebirge. Kulturmarken können nicht platziert, entfernt oder ergänzt werden."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A001",
+   "reprintOf": "LOTR-EN13S011",
+   "set": "13",
+   "number": 1,
+   "wiki": "/Celeborn,_The_Wise_(13RF1)",
+   "collInfo": "13RF1",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S011.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S011.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S011.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F011.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der Weise",
+      "gameText": "Solange sich die Gemeinschaft in einem Wald befindet, erhält jeder Elb, der eine Resistenz von 7 oder mehr hat, Appell . Jedes Mal, wenn sich die Gemeinschaft in der Sammelphase bewegt, darfst du ein [ELVEN] Ereignis aus dem Ablagestapel auf deine Hand nehmen.",
+      "lore": "\"Ich wusste nicht, dass Eure Lage so schlimm war.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A002",
+   "reprintOf": "LOTR-EN13S015",
+   "set": "13",
+   "number": 2,
+   "wiki": "/Galadriel,_Sorceress_of_the_Hidden_Land_(13RF2)",
+   "collInfo": "13RF2",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S015.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S015.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S015.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F015.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Zauberin des verborgenen Landes",
+      "gameText": "Entdecke 3 Elben, um Galadriel zu spielen. Jedes Mal, wenn sich die Gemeinschaft in der Sammelphase bewegt, darfst du eine Karte von deinem Spieldeck für jeden Wald auf dem Abenteuerpfad aufdecken. Heile einen Elben für jede so aufgedeckte [ELVEN] Karte.",
+      "lore": "\"Lasst euch das Herz nicht schwer machen....“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A003",
+   "reprintOf": "LOTR-EN13S018",
+   "set": "13",
+   "number": 3,
+   "wiki": "/Legolas,_of_the_Grey_Company_(13RF3)",
+   "collInfo": "13RF3",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S018.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S018.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S018.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F018.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Von der Grauen Schar",
+      "gameText": "Bogenschütze. Du darfst zu Beginn jeder Fernkampf-phase die oberste Karte deines Spieldecks aufdecken. Verwunde einen Diener, wenn es sich um eine [ELVEN] Karte handelt.",
+      "lore": "\"Mein Herz heißt mich weitergehen.... Aber wir müssen zusammenbleiben. Ich werde mich eurer Meinung anschließen.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A004",
+   "reprintOf": "LOTR-EN13S033",
+   "set": "13",
+   "number": 4,
+   "wiki": "/Gandalf,_Bearer_of_Obligation_(13RF4)",
+   "collInfo": "13RF4",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S033.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S033.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S033.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F033.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der Aufgabe verpflichtet",
+      "gameText": "Lege, solange Gandalf der Ringträger ist, jedes Mal, wenn sich die Gemeinschaft bewegt, 3 Lastmarken auf ihn, es sei denn, du entdeckst 2 andere Gefährten und legst 2 [GANDALF] Karten aus deiner Hand ab.",
+      "lore": "\"Doch alles, was Wert hat in der Welt, so wie die Dinge jetzt liegen, das steht unter meinem Schutz.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A005",
+   "reprintOf": "LOTR-EN13S037",
+   "set": "13",
+   "number": 5,
+   "wiki": "/Pallando,_Far-travelling_One_(13RF5)",
+   "collInfo": "13RF5",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "strengthMod": null
+     },
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S037.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S037.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S037.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F037.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der Weitgereiste",
+      "gameText": "Hilfe – (2). Strenge den Beigestandenen jedes Mal zwei-mal an, wenn du diese Karte nicht auf einen [GANDALF] Gefährten verschiebst. Jedes Mal, wenn der Beigestandene einen Kampf gewinnt, darfst du einen Effekt aus dem Spiel ablegen.",
+      "lore": "Von Alatar als Begleiter nach Mittelerde gebracht, reiste er in den Süden und Osten...."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A006",
+   "reprintOf": "LOTR-EN13S046",
+   "set": "13",
+   "number": 6,
+   "wiki": "/Deagol,_Fateful_Finder_(13RF6)",
+   "collInfo": "13RF6",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "resistanceMod": null
+     },
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S046.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S046.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S046.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F046.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Verhängnisvoller Finder",
+      "gameText": "Entdecke Sméagol, um Déagol zu spielen. Hilfe – Lege eine Lastmarke auf den Ringträger. Kampf: Lege diesen Gefolgsmann ab, um ein Artefakt oder eine Ausrüstung direkt aus deinem Spieldeck auf den Beigestandenen zu spielen, wenn dieser keinem Kampf zugewiesen ist."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A007",
+   "reprintOf": "LOTR-EN13S059",
+   "set": "13",
+   "number": 7,
+   "wiki": "/Aragorn,_Isildur%27s_Heir_(13RF7)",
+   "collInfo": "13RF7",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S059.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S059.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S059.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F059.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Isildurs Erbe",
+      "gameText": "Aragorn erhält Stärke +1 für jede [GONDOR] Karte, auf der eine Kulturmarke liegt. Du darfst zu Beginn jeder Zuweisungs-phase Aragorn anstrengen, um einen nicht-verbundenen Gefährten, der eine Resistenz von 7 oder mehr hat, bis zur Sammelphase Verteidiger +1 zu machen.",
+      "lore": "So kam Aragorn, Arathorns Sohn, Elessar...."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A008",
+   "reprintOf": "LOTR-EN13S064",
+   "set": "13",
+   "number": 8,
+   "wiki": "/Denethor,_Last_Ruling_Steward_(13RF8)",
+   "collInfo": "13RF8",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S064.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S064.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S064.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F064.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Letzter Truchsess",
+      "gameText": "Denethor erhält Resistenz +1 für jede [GONDOR] Ausrüstung in deinem Ablagestapel. Manöver: Entdecke eine [GONDOR] Ausrüstung auf einem Gefährten und entferne diese Ausrüstung ganz aus dem Spiel, um einen Diener zweimal anzustrengen.",
+      "lore": "... nahm er den Stab seines Truchseßamtes auf... und zerbrach ihn auf seinem Knie."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A009",
+   "reprintOf": "LOTR-EN13S101",
+   "set": "13",
+   "number": 9,
+   "wiki": "/Voice_of_the_Desert,_Southron_Troop_(13RF9)",
+   "collInfo": "13RF9",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S101.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S101.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S101.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F101.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Die Stimme der Wüste",
+      "subtitle": "Südländischer Elitetrupp",
+      "gameText": "Entdecke einen [MEN] Diener, um diese Karte zu spielen. Solange sich die Gemeinschaft in Region 1 befindet, kann kein [MEN] Diener Wunden erleiden. Solange sich die Gemeinschaft in Region 2 befindet, ist jeder [MEN] Diener Bogenschütze . Solange sich die Gemeinschaft in Region 3 befindet, ist jeder [MEN] Diener erbittert ."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A010",
+   "reprintOf": "LOTR-EN13S104",
+   "set": "13",
+   "number": 10,
+   "wiki": "/Chamber_Patrol_(13RF10)",
+   "collInfo": "13RF10",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S104.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S104.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S104.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F104.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Grabkammerpatrouille",
+      "gameText": "Entdecke einen [ORC] Diener, um diese Karte zu spielen. Solange sich die Gemeinschaft in Region 1 befindet, kann kein [ORC] Ork Wunden erleiden. Solange sich die Gemeinschaft in Region 2 befindet, wird ihr Aufenthaltsort unterirdisch . Solange sich die Gemeinschaft in Region 3 befindet, erhält jeder [ORC] Ork Stärke +2."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A011",
+   "reprintOf": "LOTR-EN13S112",
+   "set": "13",
+   "number": 11,
+   "wiki": "/Orc_Crusher_(13RF11)",
+   "collInfo": "13RF11",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S112.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S112.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S112.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F112.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Ork Zermalmer",
+      "gameText": "Entdecke einen [ORC] Ork, um diesen Diener zu spielen. Die Kosten für diesen Diener reduzieren sich um 1 für jede Lastmarke auf dem Ringträger. Jedes Mal, wenn ein Ring-verbundener Gefährte einen Kampf verliert, an dem ein [ORC] Diener beteiligt ist, darfst du diesen Diener von deiner Hand aufdecken, um eine Lastmarke auf den Ringträger zu legen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A012",
+   "reprintOf": "LOTR-EN13S123",
+   "set": "13",
+   "number": 12,
+   "wiki": "/Eomer,_Heir_to_Meduseld_(13RF12)",
+   "collInfo": "13RF12",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S123.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S123.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S123.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F123.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Erbe von Meduseld",
+      "gameText": "Éomer erhält Schaden +1 , solange er beritten ist. Solange kein anderer Gefährte einem Kampf zugewiesen ist, erhält Éomer für jeden anderen [ROHAN] Gefährten, den du entdecken kannst, Stärke +1.",
+      "lore": "\"Ich habe kein Kind.... Ich bestimme Éomer, meinen Schwestersohn, zu meinem Erben.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A013",
+   "reprintOf": "LOTR-EN13S137",
+   "set": "13",
+   "number": 13,
+   "wiki": "/Theoden,_The_Renowned_(13RF13)",
+   "collInfo": "13RF13",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S137.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S137.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S137.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F137.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der Gerühmte",
+      "gameText": "Solange du Éowyn entdecken kannst, ist Théoden Verteidiger +1. Solange du Éomer entdecken kannst, erhält Théoden Schaden +1 . Solange du Théodred entdecken kannst, erhöht sich die Bewegungsweite um 1.",
+      "lore": "\"Die Rösser gezäumt! Das Horn erschalle!“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A014",
+   "reprintOf": "LOTR-EN13S140",
+   "set": "13",
+   "number": 14,
+   "wiki": "/Sauron,_Dark_Lord_of_Mordor_(13RF14)",
+   "collInfo": "13RF14",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S140.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S140.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S140.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F140.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Dunkler Fürst von Mordor",
+      "gameText": "Schaden +1, Erbittert. Du darfst eine beliebige Anzahl an Dienern anstrengen, wenn du Sauron spielst. Saurons Kosten reduzieren sich um X für jeden angestrengten Diener, wobei X der aktuellen Region entspricht.",
+      "lore": "\"Da der Schatten von neuem wächst....“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A015",
+   "reprintOf": "LOTR-EN13S149",
+   "set": "13",
+   "number": 15,
+   "wiki": "/Frodo,_Frenzied_Fighter_(13RF15)",
+   "collInfo": "13RF15",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S149.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S149.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S149.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F149.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Entschlossener Kämpfer",
+      "gameText": "Ring-verbunden Solange du mehr Diener als Gefährten entdecken kannst, kann Frodo nur mit dreifacher Stärke überwältigt werden. Kampf: Strenge Frodo an, wenn er keinem Kampf zugewiesen ist, um ihn einen Ring-verbundenen Gefährten in einem Kampf gegen einen Diener ersetzen zu lassen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A016",
+   "reprintOf": "LOTR-EN13S156",
+   "set": "13",
+   "number": 16,
+   "wiki": "/Sam,_Bearer_of_Great_Need_(13RF16)",
+   "collInfo": "13RF16",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "canBearRing": false
+     },
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S156.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S156.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S156.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F156.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Hoffnung in der Not",
+      "gameText": "Ring-verbunden. Sam erhält Resistenz +1 für jeden Hobbit, den du entdecken kannst. Sammeln: Strenge Sam an und verschiebe einen Gefolgsmann von ihm in deinen Unterstützungsbereich, um einen Diener abzulegen.",
+      "lore": "\"Und du bist der letzte der ganzen Gemeinschaft. Dein Auftrag darf nicht scheitern.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A017",
+   "reprintOf": "LOTR-EN13S169",
+   "set": "13",
+   "number": 17,
+   "wiki": "/Uruk_Blitz_(13RF17)",
+   "collInfo": "13RF17",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S169.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S169.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S169.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F169.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Blitzschneller Uruk",
+      "gameText": "Entdecke einen [URUK-HAI] Diener, um diese Karte zu spielen. Solange sich die Gemeinschaft in Region 1 befindet, erhalten alle Uruk-hai Schaden +1 . Solange sich die Gemeinschaft in Region 2 befindet, erhalten alle Gefährten Stärke -1. Solange sich die Gemeinschaft in Region 3 befindet, erhalten alle nicht-verbundenen Gefährten Resistenz -2."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13A018",
+   "reprintOf": "LOTR-EN13S174",
+   "set": "13",
+   "number": 18,
+   "wiki": "/Uruk_Rogue_(13RF18)",
+   "collInfo": "13RF18",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13S174.0_card.jpg",
+      "2x": "/2X/EN/13/LOTR-EN13S174.0_card.jpg",
+      "4x": "/4X/EN/13/LOTR-EN13S174.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13F174.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Uruk Einzelgänger",
+      "gameText": "Schaden +1. Kampf: Strenge diesen Diener zweimal an, wenn kein anderer Diener einem Kampf zugewiesen ist, um ihn bis zur Sammelphase erbittert zu machen und ihm Stärke +4 zu geben.",
+      "lore": "Manche Uruks kämpfen lieber allein."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O001",
+   "reprintOf": "LOTR-EN13S011",
+   "gemp_id": "13_195",
+   "set": "13",
+   "number": 1,
+   "wiki": "/Celeborn,_The_Wise_(13O1)",
+   "collInfo": "13O1",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O011.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G011.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der Weise",
+      "gameText": "Solange sich die Gemeinschaft in einem Wald befindet, erhält jeder Elb, der eine Resistenz von 7 oder mehr hat, Appell . Jedes Mal, wenn sich die Gemeinschaft in der Sammelphase bewegt, darfst du ein [ELVEN] Ereignis aus dem Ablagestapel auf deine Hand nehmen.",
+      "lore": "\"Ich wusste nicht, dass Eure Lage so schlimm war.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O002",
+   "reprintOf": "LOTR-EN13S015",
+   "gemp_id": "13_196",
+   "set": "13",
+   "number": 2,
+   "wiki": "/Galadriel,_Sorceress_of_the_Hidden_Land_(13O2)",
+   "collInfo": "13O2",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "To play spot 3 Elves. Each time the fellowship moves during the regroup phase, you may reveal a card from the top of your draw deck for each forest on the adventure path to heal an Elf for each [ELVEN] card revealed."
+     },
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O015.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G015.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Zauberin des verborgenen Landes",
+      "gameText": "Entdecke 3 Elben, um Galadriel zu spielen. Jedes Mal, wenn sich die Gemeinschaft in der Sammelphase bewegt, darfst du eine Karte von deinem Spieldeck für jeden Wald auf dem Abenteuerpfad aufdecken. Heile einen Elben für jede so aufgedeckte [ELVEN] Karte.",
+      "lore": "\"Lasst euch das Herz nicht schwer machen....“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O003",
+   "reprintOf": "LOTR-EN13S018",
+   "gemp_id": "13_197",
+   "set": "13",
+   "number": 3,
+   "wiki": "/Legolas,_of_the_Grey_Company_(13O3)",
+   "collInfo": "13O3",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O018.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G018.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Von der Grauen Schar",
+      "gameText": "Bogenschütze. Du darfst zu Beginn jeder Fernkampf-phase die oberste Karte deines Spieldecks aufdecken. Verwunde einen Diener, wenn es sich um eine [ELVEN] Karte handelt.",
+      "lore": "\"Mein Herz heißt mich weitergehen.... Aber wir müssen zusammenbleiben. Ich werde mich eurer Meinung anschließen.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O004",
+   "reprintOf": "LOTR-EN13S033",
+   "gemp_id": "13_198",
+   "set": "13",
+   "number": 4,
+   "wiki": "/Gandalf,_Bearer_of_Obligation_(13O4)",
+   "collInfo": "13O4",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O033.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G033.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der Aufgabe verpflichtet",
+      "gameText": "Lege, solange Gandalf der Ringträger ist, jedes Mal, wenn sich die Gemeinschaft bewegt, 3 Lastmarken auf ihn, es sei denn, du entdeckst 2 andere Gefährten und legst 2 [GANDALF] Karten aus deiner Hand ab.",
+      "lore": "\"Doch alles, was Wert hat in der Welt, so wie die Dinge jetzt liegen, das steht unter meinem Schutz.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O005",
+   "reprintOf": "LOTR-EN13S037",
+   "gemp_id": "13_199",
+   "set": "13",
+   "number": 5,
+   "wiki": "/Pallando,_Far-traveling_One_(13O5)",
+   "collInfo": "13O5",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtitle": "Far-traveling One",
+      "strengthMod": null,
+      "gameText": "Aid-(2). Each time you transfer this to a companion, except a [GANDALF] companion, exert bearer twice. Each time bearer wins a skirmish, you may discard a condition from play.",
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O037.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G037.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O006",
+   "reprintOf": "LOTR-EN13S059",
+   "gemp_id": "13_200",
+   "set": "13",
+   "number": 6,
+   "wiki": "/Aragorn,_Isildur%27s_Heir_(13O6)",
+   "collInfo": "13O6",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Aragorn is strength is +1 for each [GONDOR] card that has a culture token on it. At the start of each assignment phase, you may exert Aragorn to make an unbound companion that has resistance 7 or more Defender +1 until the regroup phase."
+     },
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O059.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G059.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Isildurs Erbe",
+      "gameText": "Aragorn erhält Stärke +1 für jede [GONDOR] Karte, auf der eine Kulturmarke liegt. Du darfst zu Beginn jeder Zuweisungs-phase Aragorn anstrengen, um einen nicht-verbundenen Gefährten, der eine Resistenz von 7 oder mehr hat, bis zur Sammelphase Verteidiger +1 zu machen.",
+      "lore": "So kam Aragorn, Arathorns Sohn, Elessar...."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O007",
+   "reprintOf": "LOTR-EN13S064",
+   "gemp_id": "13_201",
+   "set": "13",
+   "number": 7,
+   "wiki": "/Denethor,_Last_Ruling_Steward_(13O7)",
+   "collInfo": "13O7",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O064.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G064.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Letzter Truchsess",
+      "gameText": "Denethor erhält Resistenz +1 für jede [GONDOR] Ausrüstung in deinem Ablagestapel. Manöver: Entdecke eine [GONDOR] Ausrüstung auf einem Gefährten und entferne diese Ausrüstung ganz aus dem Spiel, um einen Diener zweimal anzustrengen.",
+      "lore": "... nahm er den Stab seines Truchseßamtes auf... und zerbrach ihn auf seinem Knie."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O008",
+   "reprintOf": "LOTR-EN13S123",
+   "gemp_id": "13_202",
+   "set": "13",
+   "number": 8,
+   "wiki": "/Eomer,_Heir_to_Meduseld_(13O8)",
+   "collInfo": "13O8",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O123.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G123.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Erbe von Meduseld",
+      "gameText": "Éomer erhält Schaden +1 , solange er beritten ist. Solange kein anderer Gefährte einem Kampf zugewiesen ist, erhält Éomer für jeden anderen [ROHAN] Gefährten, den du entdecken kannst, Stärke +1.",
+      "lore": "\"Ich habe kein Kind.... Ich bestimme Éomer, meinen Schwestersohn, zu meinem Erben.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN13O009",
+   "reprintOf": "LOTR-EN13S137",
+   "gemp_id": "13_203",
+   "set": "13",
+   "number": 9,
+   "wiki": "/Theoden,_The_Renowned_(13O9)",
+   "collInfo": "13O9",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "While you can spot Eowyn, Theoden is Defender +1. While you can spot Eomer, Theoden is damage +1. While you can spot Theodred, the move limit is +1."
+     },
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O137.0_card.jpg",
+      "foil": "/1X/EN/13/LOTR-EN13G137.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der Gerühmte",
+      "gameText": "Solange du Éowyn entdecken kannst, ist Théoden Verteidiger +1. Solange du Éomer entdecken kannst, erhält Théoden Schaden +1 . Solange du Théodred entdecken kannst, erhöht sich die Bewegungsweite um 1.",
+      "lore": "\"Die Rösser gezäumt! Das Horn erschalle!“"
      }
     },
     "FR": {},

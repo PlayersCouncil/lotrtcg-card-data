@@ -253,23 +253,7 @@
     }
    },
    "reprints": [
-    "2_128",
-    "12_5"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S005",
-     "wiki": "/Dwarven_Bracers_(12U5)",
-     "gemp_id": "12_5",
-     "subset": "S",
-     "collInfo": "12U5",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S005.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S005.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S005.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S005.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S005"
    ]
   },
   {
@@ -1869,10 +1853,7 @@
       "1x": "/1X/PL/02/LOTR-PL02S022.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "2_127"
-   ]
+   }
   },
   {
    "id": "LOTR-EN02S023",
@@ -2440,23 +2421,7 @@
     }
    },
    "reprints": [
-    "7_52"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S052",
-     "wiki": "/Wizard_Staff_(7C52)",
-     "gemp_id": "7_52",
-     "subset": "S",
-     "collInfo": "7C52",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S052.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S052.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S052.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F052.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S052.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S052"
    ]
   },
   {
@@ -4269,19 +4234,7 @@
     }
    },
    "reprints": [
-    "0_42"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S042",
-     "wiki": "/The_Balrog%27s_Sword_(0P42)",
-     "gemp_id": "0_42",
-     "subset": "S",
-     "collInfo": "0P42",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S042.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S042"
    ]
   },
   {
@@ -4371,20 +4324,7 @@
     }
    },
    "reprints": [
-    "0_10",
-    "2_125"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S010",
-     "wiki": "/The_Balrog,_Durin%27s_Bane_(0P10)",
-     "gemp_id": "0_10",
-     "subset": "S",
-     "collInfo": "0P10",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S010.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S010"
    ]
   },
   {
@@ -4477,10 +4417,7 @@
       "1x": "/1X/TW/02/LOTR-TW02S052.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "2_129"
-   ]
+   }
   },
   {
    "id": "LOTR-EN02S053",
@@ -6180,10 +6117,7 @@
       "1x": "/1X/PL/02/LOTR-PL02S073.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "2_131"
-   ]
+   }
   },
   {
    "id": "LOTR-EN02S074",
@@ -6265,19 +6199,7 @@
     }
    },
    "reprints": [
-    "0_36"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S036",
-     "wiki": "/Whip_of_Many_Thongs_(0P36)",
-     "gemp_id": "0_36",
-     "subset": "S",
-     "collInfo": "0P36",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S036.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S036"
    ]
   },
   {
@@ -7146,19 +7068,7 @@
     }
    },
    "reprints": [
-    "0_43"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S043",
-     "wiki": "/Ulaire_Nelya,_Ringwraith_in_Twilight_(0P43)",
-     "gemp_id": "0_43",
-     "subset": "S",
-     "collInfo": "0P43",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S043.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S043"
    ]
   },
   {
@@ -7266,20 +7176,8 @@
     }
    },
    "reprints": [
-    "0_37",
-    "2_123"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S037",
-     "wiki": "/The_Witch-king,_Lord_of_the_Nazgul_(0P37)",
-     "gemp_id": "0_37",
-     "subset": "S",
-     "collInfo": "0P37",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S037.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S037",
+    "LOTR-EN02M001"
    ]
   },
   {
@@ -8689,8 +8587,7 @@
     }
    },
    "reprints": [
-    "2_124",
-    "2_130"
+    "LOTR-EN02M002"
    ]
   },
   {
@@ -9567,23 +9464,7 @@
     }
    },
    "reprints": [
-    "2_132",
-    "12_128"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S128",
-     "wiki": "/A_Promise_(12R128)",
-     "gemp_id": "12_128",
-     "subset": "S",
-     "collInfo": "12R128",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S128.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S128.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S128.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S128.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S128"
    ]
   },
   {
@@ -9747,7 +9628,10 @@
       "1x": "/1X/PL/02/LOTR-PL02S114.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN02M003"
+   ]
   },
   {
    "id": "LOTR-EN02S115",
@@ -10314,7 +10198,10 @@
       "1x": "/1X/PL/02/LOTR-PL02S121.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN02M004"
+   ]
   },
   {
    "id": "LOTR-EN02S122",
@@ -10399,10 +10286,215 @@
       "1x": "/1X/PL/02/LOTR-PL02S122.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "2_126"
-   ]
+   }
+  },
+  {
+   "id": "LOTR-EN02M001",
+   "reprintOf": "LOTR-EN02S085",
+   "set": "2",
+   "number": 1,
+   "wiki": "/The_Witch-king,_Lord_of_the_Nazgul_(2M1)",
+   "collInfo": "2M1",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/02/LOTR-EN02M001.0_card.jpg",
+      "portrait": "/1X/EN/02/LOTR-EN02M001.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Hexenkönig",
+      "subtitle": "Erster der Nazgûl",
+      "gameText": "Zwielicht. Zurück zu seinem Herrn darf nicht gespielt werden. Jedesmal, wenn der Hexenkönig einen Kampf gewinnt, darfst du ihn anstrengen, um den Ringträger zweimal zu verwunden.",
+      "lore": "\"Ein großer König und Hexenmeister war er einstmals, und jetzt verbreitet er eine tödliche Furcht.“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "El Rey Brujo",
+      "subtitle": "Señor de los Nazgûl",
+      "gameText": "Penumbra. No se puede jugar Retorno a su Amo. Cada vez que El Rey Brujo gana una escaramuza, puedes esforzarlo para herir dos veces al Portador del Anillo.",
+      "lore": "“Un gran rey y hechicero fue de tiempos antiguos, y ahora ejerce un miedo mortal.”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Le Roi-Sorcier",
+      "subtitle": "Seigneur des Nazgûl",
+      "gameText": "Crépusculaire. Retourner à Son Maître ne peut pas être joué. Chaque fois que le Roi-Sorcier gagne un combat, vous pouvez l’affaiblir pour blesser le Porteur de l’Anneau deux fois.",
+      "lore": "« “Ce fut jadis un grand roi et un grand sorcier, et maintenant il entretient une peur mortelle.” »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Il Re Stregone",
+      "subtitle": "Signore dei Nazgûl",
+      "gameText": "Crepuscolo. Ritorno al Suo Padrone non può essere giocato. Ogni volta che Il Re Stregone vince una schermaglia, puoi sforzarlo per ferire due volte il Portatore dell’Anello.",
+      "lore": "“‘Grande re e grande mago era stato in passato, e ora la sua arma è la paura mortale.'”"
+     }
+    },
+    "PL": {}
+   }
+  },
+  {
+   "id": "LOTR-EN02M002",
+   "reprintOf": "LOTR-EN02S102",
+   "set": "2",
+   "number": 2,
+   "wiki": "/Frodo,_Reluctant_Adventurer_(2M2)",
+   "collInfo": "2M2",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "canBearRing": false,
+      "signet": null
+     },
+     "images": {
+      "1x": "/1X/EN/02/LOTR-EN02M002.0_card.jpg",
+      "portrait": "/1X/EN/02/LOTR-EN02M002.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Abenteurer wider Willen",
+      "gameText": "Ringträger (Resistenz 10). Die Kosten für Artefakte, Ausrüstung und [SHIRE] Erzählungen, die auf Frodo gespielt werden, reduzieren sich um 1.",
+      "lore": "\"Denn ich bin nicht geeignet für gefährliche Unternehmungen. Ich wollte, ich hätte den Ring nie gesehen! Warum ist er nur auf mich gekommen? Warum wurde ich erwählt?“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Aventurero reluctante",
+      "gameText": "Portador del Anillo (resistencia 10). El coste de penumbra de cada cuento [SHIRE], artefacto y posesión jugado en Frodo es -1.",
+      "lore": "“No estoy hecho para búsquedas peligrosas. ¡Desearía no haber visto nunca el Anillo! ¿Porqué vino a mí? ¿Porqué fui yo el elegido?”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Frodon",
+      "subtitle": "Aventurier Malgré Lui",
+      "gameText": "Porteur de l’Anneau (résistance 10). Le coût de chaque artefact, possession et récit [SHIRE] joué sur Frodon est de -1.",
+      "lore": "« “Je ne suis pas fait pour les quêtes périlleuses. Je voudrais bien n'avoir jamais vu l'Anneau! Pourquoi m'est-il venu? Pourquoi ai-je été choisi?” »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Avventuriero Riluttante",
+      "gameText": "Portatore dell’Anello (resistenza 10). Sottrai -1 al costo crepuscolo di ogni artefatto, bene, e racconto [SHIRE] giocati su Frodo.",
+      "lore": "“‘Non sono affatto amante delle imprese perigliose. Cosa darei per non aver mai visto quest'Anello! Perché è toccato a me? Come mai sono stato scelto io?'”"
+     }
+    },
+    "PL": {}
+   }
+  },
+  {
+   "id": "LOTR-EN02M003",
+   "reprintOf": "LOTR-EN02S114",
+   "set": "2",
+   "number": 3,
+   "wiki": "/Sam,_Proper_Poet_(2M3)",
+   "collInfo": "2M3",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "signet": null
+     },
+     "images": {
+      "1x": "/1X/EN/02/LOTR-EN02M003.0_card.jpg",
+      "portrait": "/1X/EN/02/LOTR-EN02M003.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "ein wahrer Poet",
+      "gameText": "Manöver: Strenge Sam zweimal an, um ihn Verteidiger +1 bis zur Sammelphase zu machen. Reaktion: Wenn Frodo stirbt, wird Sam Ringträger (Resistenz 5).",
+      "lore": "\"Erst war er Verschwörer, jetzt ist er Possenreißer. Zu guter Letzt wird er noch Zauberer – oder Krieger!“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Poeta peculiar",
+      "gameText": "Maniobra: Esfuerza dos veces a Sam para darle defensor +1 hasta la fase de reagrupación. Respuesta: Si Frodo muere, haz a Sam el Portador del Anillo (Resistencia 5).",
+      "lore": "“Primero era un conspirador, ahora es un bufón. Terminara convirtiéndose en un mago – ¡o en un guerrero!”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "subtitle": "Hobbit Presque Poète",
+      "gameText": "Manœuvre : Affaiblissez Sam deux fois pour le rendre défenseur +1 jusqu’à la phase de ralliement. Réponse : Si Frodon meurt, faites de Sam le Porteur de l’Anneau (résistance de 5).",
+      "lore": "« “Il a commencé par être un conspirateur, et maintenant c'est un ménestrel. Il finira par devenir un magicien – ou un guerrier!” »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Vero Poeta",
+      "gameText": "Manovra: Sforza Sam due volte per renderlo Difensore +1 fino alla fase di raccolta. Risposta: Se Frodo muore, Sam diventa il Portatore dell’Anello (resistenza 10).",
+      "lore": "“‘Prima cospiratore, poi menestrello... Finirà col diventare stregone, o guerriero!'”"
+     }
+    },
+    "PL": {}
+   }
+  },
+  {
+   "id": "LOTR-EN02M004",
+   "reprintOf": "LOTR-EN02S121",
+   "set": "2",
+   "number": 4,
+   "wiki": "/Gimli,_Dwarf_of_the_Mountain-race_(2M4)",
+   "collInfo": "2M4",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/02/LOTR-EN02M004.0_card.jpg",
+      "portrait": "/1X/EN/02/LOTR-EN02M004.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Zwerg des Bergvolkes",
+      "gameText": "Schaden +1. Die Schattenzahl aller unterirdischer Orte reduziert sich um 2.",
+      "lore": "\"In den Ruinen der Zwerge wird der Kopf eines Zwergs weniger leicht zu verwirren sein, als die Köpfe von Elben, Menschen oder Hobbits.“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Enano de las Montañas",
+      "gameText": "Daño +1. El número de sombra de cada sitio subterráneo es -2.",
+      "lore": "“En las ruinas de los Enanos, la cabeza de un enano será menos fácil de confundir que la de los Elfos, los Hombres o los Hobbits.”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "subtitle": "Nain de Sang de Montagne",
+      "gameText": "Dégâts +1. La puissance de l’Ombre de chaque site souterrain est de -2.",
+      "lore": "« “Dans les ruines des Nains, il sera plus difficile de faire perdre la tête à un Nain qu'à des Elfes, des Hommes ou des Hobbits.” »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Nano della Stirpe delle Montagne",
+      "gameText": "Danno+1. Il numero Ombra di ogni sito sotterraneo diminuisce di -2.",
+      "lore": "“‘Fra le rovine dei Nani, la testa di un Nano sarà meno stupefacente che non la presenza di Elfi, Uomini o Hobbit.'”"
+     }
+    },
+    "PL": {}
+   }
   }
  ]
 }

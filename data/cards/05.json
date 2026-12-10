@@ -375,23 +375,7 @@
     }
    },
    "reprints": [
-    "5_123"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN05S123",
-     "wiki": "/Baruk_Khazad_(AI)_(5R123)",
-     "gemp_id": "5_123",
-     "subset": "S",
-     "collInfo": "5R123",
-     "images": {
-      "1x": "/1X/EN/05/LOTR-EN05S123.0_card.jpg",
-      "2x": "/2X/EN/05/LOTR-EN05S123.0_card.jpg",
-      "4x": "/4X/EN/05/LOTR-EN05S123.0_card.jpg",
-      "foil": "/1X/EN/05/LOTR-EN05F123.0_card.jpg",
-      "portrait": "/1X/EN/05/LOTR-EN05S123.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN05S123"
    ]
   },
   {
@@ -562,19 +546,7 @@
     }
    },
    "reprints": [
-    "0_46"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S046",
-     "wiki": "/Gimli,_Skilled_Defender_(0P46)",
-     "gemp_id": "0_46",
-     "subset": "S",
-     "collInfo": "0P46",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S046.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S046"
    ]
   },
   {
@@ -890,23 +862,7 @@
     }
    },
    "reprints": [
-    "5_124"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN05S124",
-     "wiki": "/Break_the_Charge_(AI)_(5R124)",
-     "gemp_id": "5_124",
-     "subset": "S",
-     "collInfo": "5R124",
-     "images": {
-      "1x": "/1X/EN/05/LOTR-EN05S124.0_card.jpg",
-      "2x": "/2X/EN/05/LOTR-EN05S124.0_card.jpg",
-      "4x": "/4X/EN/05/LOTR-EN05S124.0_card.jpg",
-      "foil": "/1X/EN/05/LOTR-EN05F124.0_card.jpg",
-      "portrait": "/1X/EN/05/LOTR-EN05S124.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN05S124"
    ]
   },
   {
@@ -1758,10 +1714,7 @@
       "1x": "/1X/IT/05/LOTR-IT05S022.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "5_129"
-   ]
+   }
   },
   {
    "id": "LOTR-EN05S023",
@@ -1992,7 +1945,10 @@
       "1x": "/1X/TW/05/LOTR-TW05S025.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN05M001"
+   ]
   },
   {
    "id": "LOTR-EN05S026",
@@ -2219,21 +2175,7 @@
     }
    },
    "reprints": [
-    "0_18"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S018",
-     "wiki": "/Smeagol,_Old_Noser_(0P18)",
-     "gemp_id": "0_18",
-     "subset": "S",
-     "collInfo": "0P18",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S018.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F018.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S018.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S018"
    ]
   },
   {
@@ -3908,23 +3850,7 @@
     }
    },
    "reprints": [
-    "5_125"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN05S125",
-     "wiki": "/Foul_Horde_(AI)_(5R125)",
-     "gemp_id": "5_125",
-     "subset": "S",
-     "collInfo": "5R125",
-     "images": {
-      "1x": "/1X/EN/05/LOTR-EN05S125.0_card.jpg",
-      "2x": "/2X/EN/05/LOTR-EN05S125.0_card.jpg",
-      "4x": "/4X/EN/05/LOTR-EN05S125.0_card.jpg",
-      "foil": "/1X/EN/05/LOTR-EN05F125.0_card.jpg",
-      "portrait": "/1X/EN/05/LOTR-EN05S125.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN05S125"
    ]
   },
   {
@@ -4023,7 +3949,10 @@
       "1x": "/1X/IT/05/LOTR-IT05S051.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN05M002"
+   ]
   },
   {
    "id": "LOTR-EN05S052",
@@ -5479,23 +5408,7 @@
     }
    },
    "reprints": [
-    "5_126"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN05S126",
-     "wiki": "/Army_of_Haradrim_(AI)_(5R126)",
-     "gemp_id": "5_126",
-     "subset": "S",
-     "collInfo": "5R126",
-     "images": {
-      "1x": "/1X/EN/05/LOTR-EN05S126.0_card.jpg",
-      "2x": "/2X/EN/05/LOTR-EN05S126.0_card.jpg",
-      "4x": "/4X/EN/05/LOTR-EN05S126.0_card.jpg",
-      "foil": "/1X/EN/05/LOTR-EN05F126.0_card.jpg",
-      "portrait": "/1X/EN/05/LOTR-EN05S126.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN05S126"
    ]
   },
   {
@@ -6961,23 +6874,7 @@
     }
    },
    "reprints": [
-    "5_127"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN05S127",
-     "wiki": "/Rohirrim_Helm_(AI)_(5R127)",
-     "gemp_id": "5_127",
-     "subset": "S",
-     "collInfo": "5R127",
-     "images": {
-      "1x": "/1X/EN/05/LOTR-EN05S127.0_card.jpg",
-      "2x": "/2X/EN/05/LOTR-EN05S127.0_card.jpg",
-      "4x": "/4X/EN/05/LOTR-EN05S127.0_card.jpg",
-      "foil": "/1X/EN/05/LOTR-EN05F127.0_card.jpg",
-      "portrait": "/1X/EN/05/LOTR-EN05S127.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN05S127"
    ]
   },
   {
@@ -7309,20 +7206,7 @@
     }
    },
    "reprints": [
-    "0_19"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S019",
-     "wiki": "/Theoden,_King_of_the_Golden_Hall_(0P19)",
-     "gemp_id": "0_19",
-     "subset": "S",
-     "collInfo": "0P19",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S019.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S019.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S019"
    ]
   },
   {
@@ -7398,23 +7282,7 @@
     }
    },
    "reprints": [
-    "5_128"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN05S128",
-     "wiki": "/Thundering_Host_(AI)_(5R128)",
-     "gemp_id": "5_128",
-     "subset": "S",
-     "collInfo": "5R128",
-     "images": {
-      "1x": "/1X/EN/05/LOTR-EN05S128.0_card.jpg",
-      "2x": "/2X/EN/05/LOTR-EN05S128.0_card.jpg",
-      "4x": "/4X/EN/05/LOTR-EN05S128.0_card.jpg",
-      "foil": "/1X/EN/05/LOTR-EN05F128.0_card.jpg",
-      "portrait": "/1X/EN/05/LOTR-EN05S128.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN05S128"
    ]
   },
   {
@@ -9553,6 +9421,495 @@
      },
      "images": {
       "1x": "/1X/IT/05/LOTR-IT05S122.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN05S123",
+   "reprintOf": "LOTR-EN05S005",
+   "gemp_id": "5_123",
+   "set": "5",
+   "number": 123,
+   "wiki": "/Baruk_Khazad_(AI)_(5R123)",
+   "collInfo": "5R123",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“Axes of the Dwarves!” cried Gimli in the secret tongue of his kin."
+     },
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05S123.0_card.jpg",
+      "2x": "/2X/EN/05/LOTR-EN05S123.0_card.jpg",
+      "4x": "/4X/EN/05/LOTR-EN05S123.0_card.jpg",
+      "foil": "/1X/EN/05/LOTR-EN05F123.0_card.jpg",
+      "portrait": "/1X/EN/05/LOTR-EN05S123.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "gameText": "Manöver: Strenge einen Zwerg an, um einen Diener zu verwunden. Du darfst die nächste Manöveraktion spielen.",
+      "lore": "“Äxte der Zwerge” rief Gimli in der geheimen Sprache seines Volkes."
+     },
+     "images": {
+      "1x": "/1X/DE/05/LOTR-DE05S123.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "gameText": "Maniobra: Esfuerza un Enano para herir un siervo. Puedes realizar la próxima acción de maniobra.",
+      "lore": "“¡Hachas de los Enanos!” gritó Gimli en la lengua secreta de su pueblo."
+     },
+     "images": {
+      "1x": "/1X/ES/05/LOTR-ES05S123.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Barouk Khazâd",
+      "gameText": "Manœuvre : Affaiblissez un Nain pour blesser un séide. Vous pouvez effectuer le prochaine action de manœuvre.",
+      "lore": "« Haches des Nains! » s'écria Gimli dans la langue secrète de son peuple."
+     },
+     "images": {
+      "1x": "/1X/FR/05/LOTR-FR05S123.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "gameText": "Manovra: Sforza un Nano per ferire un servitore. Puoi eseguire la prossima azione di manovra.",
+      "lore": "“Asce dei Nani!” gridò Gimli nella lingua segreta della sua stirpe."
+     },
+     "images": {
+      "1x": "/1X/IT/05/LOTR-IT05S123.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN05S124",
+   "reprintOf": "LOTR-EN05S011",
+   "gemp_id": "5_124",
+   "set": "5",
+   "number": 124,
+   "wiki": "/Break_the_Charge_(AI)_(5R124)",
+   "collInfo": "5R124",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "A wall of Elven arrows met the attackers before they reached the Hornburg itself."
+     },
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05S124.0_card.jpg",
+      "2x": "/2X/EN/05/LOTR-EN05S124.0_card.jpg",
+      "4x": "/4X/EN/05/LOTR-EN05S124.0_card.jpg",
+      "foil": "/1X/EN/05/LOTR-EN05F124.0_card.jpg",
+      "portrait": "/1X/EN/05/LOTR-EN05S124.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Stoppt den Ansturm",
+      "gameText": "FernKampf Strenge 3 Elbengefährten an, um den Fernkampfwert der Gemeinschaft um 2 zu erhöhen.",
+      "lore": "Ein Hagel von Elbenpfeilen schlug den Angreifern entgegen, bevor sie die Hornburg erreichten."
+     },
+     "images": {
+      "1x": "/1X/DE/05/LOTR-DE05S124.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Romped la carga",
+      "gameText": "Arquería: Esfuerza 3 compañeros Elfos para dar un +2 al total de arquería de la comunidad.",
+      "lore": "Un muro de flechas Élficas recibió a los atacantes antes de que llegaran a la própia Cuernavilla."
+     },
+     "images": {
+      "1x": "/1X/ES/05/LOTR-ES05S124.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Briser la Charge",
+      "gameText": "Archerie : Affaiblissez 3 compagnons Elfes pour donner +2 au total d’archerie de la compagnie.",
+      "lore": "Un mur de flèches elfiques vint à la rencontre des assaillants avant même qu'ils n'atteignent le For le Cor lui-même."
+     },
+     "images": {
+      "1x": "/1X/FR/05/LOTR-FR05S124.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Rompere la Carica",
+      "gameText": "Arcieri: Sforza 3 compagni Elfi per aggiungere +2 al totale degli arcieri della compagnia.",
+      "lore": "Un muro di frecce elfiche colpì gli attaccanti prima che arrivassero al Trombatorrione."
+     },
+     "images": {
+      "1x": "/1X/IT/05/LOTR-IT05S124.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN05S125",
+   "reprintOf": "LOTR-EN05S050",
+   "gemp_id": "5_125",
+   "set": "5",
+   "number": 125,
+   "wiki": "/Foul_Horde_(AI)_(5R125)",
+   "collInfo": "5R125",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05S125.0_card.jpg",
+      "2x": "/2X/EN/05/LOTR-EN05S125.0_card.jpg",
+      "4x": "/4X/EN/05/LOTR-EN05S125.0_card.jpg",
+      "foil": "/1X/EN/05/LOTR-EN05F125.0_card.jpg",
+      "portrait": "/1X/EN/05/LOTR-EN05S125.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Abscheuliche Horde",
+      "gameText": "Wargreiter. Solange die Abscheuliche Horde nicht erschöpft ist, ist sie erbittert. Solange die Abscheuliche Horde mindestens Vitalität 3 hat, erhält sie Hinterhalt (1). Solange die Abscheuliche Horde mindestens Vitalität 4 hat, erhält sie schaden +1 ."
+     },
+     "images": {
+      "1x": "/1X/DE/05/LOTR-DE05S125.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Horda Inmunda",
+      "gameText": "Jinete de huargo. Mientras la Horda Inmunda no esta exhausta, es fiero. Mientras la Horda Inmunda tiene al menos vitalidad 3, es Emboscar (1). Mientras la Horda Inmunda tiene al menos vitalidad 4, es daño +1."
+     },
+     "images": {
+      "1x": "/1X/ES/05/LOTR-ES05S125.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Horde Infecte",
+      "gameText": "Chevaucheur de ouargue. Tant que Horde Infecte n’est pas épuisée, elle est acharné e. Tant que Horde Infecte a au moins 3 de vitalité, elle a embuscade (1). Tant que Horde Infecte a au moins 4 de vitalité, elle inflige des dégâts +1 ."
+     },
+     "images": {
+      "1x": "/1X/FR/05/LOTR-FR05S125.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Orda Infida",
+      "gameText": "Cavalcalupi. Mentre Orda Infida non è esausto, è Feroce. Mentre Orda Infida ha almeno Vitalità 3, ha Imboscata (1) . Mentre Orda Infida ha almeno Vitalità 4, ha Danno +1."
+     },
+     "images": {
+      "1x": "/1X/IT/05/LOTR-IT05S125.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN05S126",
+   "reprintOf": "LOTR-EN05S070",
+   "gemp_id": "5_126",
+   "set": "5",
+   "number": 126,
+   "wiki": "/Army_of_Haradrim_(AI)_(5R126)",
+   "collInfo": "5R126",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Lacking shields and armor, Southron forces rely on speed and numbers."
+     },
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05S126.0_card.jpg",
+      "2x": "/2X/EN/05/LOTR-EN05S126.0_card.jpg",
+      "4x": "/4X/EN/05/LOTR-EN05S126.0_card.jpg",
+      "foil": "/1X/EN/05/LOTR-EN05F126.0_card.jpg",
+      "portrait": "/1X/EN/05/LOTR-EN05S126.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Heer der Haradrim",
+      "gameText": "Südländer. Kampf Verringere den Einfluss um (3), um ein [RAIDER] Reittier aus deinem Ablagestapel zu spielen.",
+      "lore": "Da sie nur leicht gerüstet waren, vertrauten die Südländer auf ihre Anzahl und Schnelligkeit."
+     },
+     "images": {
+      "1x": "/1X/DE/05/LOTR-DE05S126.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Ejército de Haradrim",
+      "gameText": "Sureño. Escaramuza: Quita (3) para jugar una montura [RAIDER] de tu pila de descartes.",
+      "lore": "Faltos de escudos y armaduras, las fuerzas Sureñas dependen de la velocidad y de su número."
+     },
+     "images": {
+      "1x": "/1X/ES/05/LOTR-ES05S126.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Armée des Haradrim",
+      "gameText": "Suderon Combat : Retirez (3) pour jouer une monture [RAIDER] de votre pile de défausse.",
+      "lore": "Faibles du côté des armes et des armures, les forces suderone s'en remettent à leurs nombres et à leur vitesse."
+     },
+     "images": {
+      "1x": "/1X/FR/05/LOTR-FR05S126.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Esercito degli Haradrim",
+      "gameText": "Sudrone. Schermaglia: Rimuovi (3) per giocare una cavalcatura [RAIDER] dalla tua pila degli scarti.",
+      "lore": "Non avendo scudi e armature, le forze dei Sudroni si basavano sulla velocità e sul numero."
+     },
+     "images": {
+      "1x": "/1X/IT/05/LOTR-IT05S126.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN05S127",
+   "reprintOf": "LOTR-EN05S089",
+   "gemp_id": "5_127",
+   "set": "5",
+   "number": 127,
+   "wiki": "/Rohirrim_Helm_(AI)_(5R127)",
+   "collInfo": "5R127",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "A helm split by an Uruk blade often still saves the rider who wears it."
+     },
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05S127.0_card.jpg",
+      "2x": "/2X/EN/05/LOTR-EN05S127.0_card.jpg",
+      "4x": "/4X/EN/05/LOTR-EN05S127.0_card.jpg",
+      "foil": "/1X/EN/05/LOTR-EN05F127.0_card.jpg",
+      "portrait": "/1X/EN/05/LOTR-EN05S127.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Helm der Rohirrim",
+      "gameText": "Muss auf einen [ROHAN] Menschen gespielt werden. Kampf Lege diese Ausrüstung ab, um einen Kampf, an dem der Träger beteiligt ist, aufzuheben. Ein Diener, der an diesem Kampf beteiligt ist, darf sich anstrengen, um dies zu verhindern.",
+      "lore": "Die Helme der Reiter retteten oftmals deren Leben, auch wenn sie von Urukklingen gespalten wurden."
+     },
+     "images": {
+      "1x": "/1X/DE/05/LOTR-DE05S127.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Yelmo de los Rohirrim",
+      "gameText": "El portador debe ser un Hombre [. Escaramuza: Descarta esta posesión para cancelar una escaramuza en la que participe el portador. Un siervo en esta escaramuza se puede esforzar para prevenir esto.",
+      "lore": "Un yelmo partido por una hoja Uruk todavia salva a veces al jinete que lo lleva."
+     },
+     "images": {
+      "1x": "/1X/ES/05/LOTR-ES05S127.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Heaume Rohirrim",
+      "gameText": "Le détenteur doit être un Homme [ROHAN]. Combat : Défaussez cette possession pour annuler un combat impliquant le détenteur. Un séide dans ce combat peut s’affaiblir pour empêcher ceci.",
+      "lore": "Un heaume tranché en deux par une lame Ourouk sauve encore souvent la vie du cavalier qui le porte."
+     },
+     "images": {
+      "1x": "/1X/FR/05/LOTR-FR05S127.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Elmo Rohirrim",
+      "gameText": "Il possessore deve essere un Uomo [. Schermaglia: Scarta questo bene per cancellare una schermaglia che coinvolga il possessore. Un servitore in questa schermaglia può sforzarsi per prevenire questo effetto.",
+      "lore": "Un elmo spaccato da una lama Uruk spesso salva ancora il cavaliere che lo indossa."
+     },
+     "images": {
+      "1x": "/1X/IT/05/LOTR-IT05S127.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN05S128",
+   "reprintOf": "LOTR-EN05S094",
+   "gemp_id": "5_128",
+   "set": "5",
+   "number": 128,
+   "wiki": "/Thundering_Host_(AI)_(5R128)",
+   "collInfo": "5R128",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Plays to your support area. Skirmish: Discard this condition to make a mounted [ROHAN] Man strength +3 (and heal that man if at a plains).",
+      "lore": "The roar of hooves was enough to rout the Uruk-hai without sword or spear."
+     },
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05S128.0_card.jpg",
+      "2x": "/2X/EN/05/LOTR-EN05S128.0_card.jpg",
+      "4x": "/4X/EN/05/LOTR-EN05S128.0_card.jpg",
+      "foil": "/1X/EN/05/LOTR-EN05F128.0_card.jpg",
+      "portrait": "/1X/EN/05/LOTR-EN05S128.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Donnernde Hufe",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Kampf Lege diesen Effekt ab, um einem berittenen [ROHAN] Menschen Stärke +3 zu geben (und ihn zu heilen, wenn er sich auf einer Ebene befindet).",
+      "lore": "Allein der Donnerhall der Hufe reichte aus, um die Uruk-hai in die Flucht zu schlagen."
+     },
+     "images": {
+      "1x": "/1X/DE/05/LOTR-DE05S128.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Hueste atronadora",
+      "gameText": "Escaramuza: Descarta esta condición para dar a un Hombre [ROHAN] con montura fuerza +3 (y curar ese Hombre si está en una llanura).",
+      "lore": "El rugido de los cascos era suficiente para hacer huir los Uruk-hai sin lanza o espada."
+     },
+     "images": {
+      "1x": "/1X/ES/05/LOTR-ES05S128.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Armée Tonitruante",
+      "gameText": "Combat : Défaussez cette situation pour donner +3 en force à un Homme [ROHAN] qui détient une monture (et guérissez cette Homme s’il se trouve à une plaine).",
+      "lore": "Le grondement des sabots suffisait à mettre les Ourouk-Haï en déroute, sans besoin de recourir ni à l'épée, ni à la lance."
+     },
+     "images": {
+      "1x": "/1X/FR/05/LOTR-FR05S128.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Schiera Rombante",
+      "gameText": "Schermaglia: Scarta questa condizione per aggiungere +3 alla forza di un Uomo a cavallo [ROHAN] (e curare quell’Uomo, se presso una pianura).",
+      "lore": "Il rombo degli zoccoli era sufficiente a mandare in rotta gli Uruk-hai senza bisogno di spade o lance."
+     },
+     "images": {
+      "1x": "/1X/IT/05/LOTR-IT05S128.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN05M001",
+   "reprintOf": "LOTR-EN05S025",
+   "set": "5",
+   "number": 1,
+   "wiki": "/Gollum,_Stinker_(5M1)",
+   "collInfo": "5M1",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05M001.0_card.jpg",
+      "portrait": "/1X/EN/05/LOTR-EN05M001.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "gameText": "Gollum erhält Stärke +1 für jede Lastmarke auf dem Ringträger. Jedes Mal, wenn Gollum einen Kampf gewinnt, darfst du eine Lastmarke auf den Ringträger legen.",
+      "lore": "\"Immerhin ist er ein Beutlin, mein Schatz, ja, ein Beutlin. Ein Beutlin hat ihn gestohlen. Er fand ihn und hat nichts gesagt, nichts. Wir hassen Beutlins.“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Adulón",
+      "gameText": "Gollum es fuerza +1 por cada carga. Cada vez que Gollum gana una escaramuza, puedes añadir una carga.",
+      "lore": "“Sin embargo es un Bolsón, mi tesoro, un Bolsón. Y fue un Bolsón quien lo robó. Lo encontró y no dijo nada, nada. Odiamos a los Bolsones.”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "subtitle": "Le Puant",
+      "gameText": "Gollum a +1 en force pour chaque point-fardeau. Chaque fois que Gollum gagne un combat, vous pouvez ajouter un point-fardeau.",
+      "lore": "« “C'est pourtant un Sacquet, mon Trésor, oui, un Sacquet. C'est un Sacquet qui l'a volé. Il l'a trouvé, et il n'a rien dit, rien. On déteste les Sacquet.” »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Scurrile",
+      "gameText": "Aggiungi +1 alla forza di Gollum per ogni segnalino fardello. Ogni volta che Gollum vince una schermaglia, puoi aggiungere un segnalino fardello.",
+      "lore": "“‘Eppure è un Baggins, tesoro mio, sì, un Baggins. Fu un Baggins a rubarlo. Lo trovò e non disse nulla, nulla. Noi odiamo Baggins.'”"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN05M002",
+   "reprintOf": "LOTR-EN05S051",
+   "set": "5",
+   "number": 2,
+   "wiki": "/Grima,_Chief_Counselor_(5M2)",
+   "collInfo": "5M2",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05M002.0_card.jpg",
+      "portrait": "/1X/EN/05/LOTR-EN05M002.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Oberster Berater",
+      "gameText": "Manöver: Entdecke 4 Kulturen der Freien Völker und strenge Gríma an, um einen nicht-verbundenen Gefährten und alle Karten darauf auf die Hand ihrer Besitzer zurückzuschicken.",
+      "lore": "\"Ich sorge für Euch und die Euren, so gut ich kann... Überlasst es anderen, sich mit diesen lästigen Gästen zu befassen.“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Consejero en jefe",
+      "gameText": "Maniobra: Avista 4 culturas de Gentes Libres y esfuerza a Gríma para devolver un compañero no-vinculado, y todas las cartas en él o ella, a las mano de sus propietarios.",
+      "lore": "“Me preocupo por vos y por los vuestros tanto como puedo...Dejad que otros se ocupen de estos huéspedes inoportunos.”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Grima",
+      "subtitle": "Conseiller en Chef",
+      "gameText": "Manœuvre : Désignez 4 cultures des Peuples Libres et affaiblissez Grima pour retourner un compagnon dissocié et toutes les cartes sur celui-ci dans la main de leur propriétaire.",
+      "lore": "« “Je me soucie de vous et des vôtres du mieux que je le puis... Laissez à d'autres le soin de disposer de ces hôtes importuns.” »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Capo Consigliere",
+      "gameText": "Manovra: Avvista 4 culture dei Popoli Liberi e sforza Gríma per far riprendere in mano ai possessori un compagno Non Legato e tutte le carte da lui portate.",
+      "lore": "“‘Io mi prendo cura di te e dei tuoi averi, come meglio posso... Lascia che altri si occupino di questi fastidiosi ospiti.'”"
      }
     }
    }

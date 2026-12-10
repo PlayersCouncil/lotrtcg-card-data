@@ -51,6 +51,55 @@
       "foil": "/1X/TW/11/LOTR-TW11F001.0_card.jpg"
      }
     }
+   },
+   "reprints": [
+    "LOTR-EN11A001"
+   ]
+  },
+  {
+   "id": "LOTR-EN11S002",
+   "reprintOf": "LOTR-EN01S002",
+   "gemp_id": "11_2",
+   "set": "11",
+   "number": 2,
+   "wiki": "/The_One_Ring,_The_Ruling_Ring_(11S2)",
+   "collInfo": "11S2",
+   "rarity": "S",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Response: If the Ring-bearer is about to take a wound in a skirmish, he or she wears The One Ring until the regroup phase. While the Ring-bearer is wearing The One Ring, each time he or she is about to take a wound in a skirmish, add a burden instead."
+     },
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S002.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S002.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S002.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Eine Ring",
+      "subtitle": "Der Eine Ring",
+      "gameText": "Reaktion: Wenn der Ringträger im Begriff ist, im Kampf eine Wunde zu erleiden, kann er den Einen Ring bis zur Sammelphase benutzen. Solange er den Ring benutzt, erhält er für jede Wunde, die ihm im Kampf zugefügt wird, statt dessen eine Lastmarke.",
+      "lore": "\"Ein Ring sie zu knechten....”"
+     },
+     "images": {
+      "portrait": "/1X/EN/11/LOTR-EN11S002.0_portrait.jpg"
+     }
+    },
+    "FR": {
+     "images": {
+      "portrait": "/1X/EN/11/LOTR-EN11S002.0_portrait.jpg"
+     }
+    },
+    "IT": {
+     "images": {
+      "portrait": "/1X/EN/11/LOTR-EN11S002.0_portrait.jpg"
+     }
+    }
    }
   },
   {
@@ -314,10 +363,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "11_271"
-   ]
+   }
   },
   {
    "id": "LOTR-EN11S009",
@@ -624,21 +670,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_79"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S079",
-     "wiki": "/Arwen,_Staunch_Defender_(0P79)",
-     "gemp_id": "0_79",
-     "subset": "F",
-     "collInfo": "0P79",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S079.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F079.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S079.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S079"
    ]
   },
   {
@@ -725,7 +757,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A002"
+   ]
   },
   {
    "id": "LOTR-EN11S018",
@@ -904,21 +939,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_87"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S087",
-     "wiki": "/Legolas,_Companion_of_the_Ring_(0P87)",
-     "gemp_id": "0_87",
-     "subset": "F",
-     "collInfo": "0P87",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S087.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F087.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S087.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S087"
    ]
   },
   {
@@ -967,7 +988,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A003"
+   ]
   },
   {
    "id": "LOTR-EN11S023",
@@ -1095,21 +1119,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_69"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S069",
-     "wiki": "/Nocked_(0P69)",
-     "gemp_id": "0_69",
-     "subset": "F",
-     "collInfo": "0P69",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S069.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F069.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S069.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S069"
    ]
   },
   {
@@ -1487,22 +1497,7 @@
     }
    },
    "reprints": [
-    "0_70",
-    "11_269"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S070",
-     "wiki": "/Gandalf,_Leader_of_the_Company_(0P70)",
-     "gemp_id": "0_70",
-     "subset": "F",
-     "collInfo": "0P70",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S070.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F070.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S070.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S070"
    ]
   },
   {
@@ -1591,7 +1586,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A004"
+   ]
   },
   {
    "id": "LOTR-EN11S036",
@@ -1890,7 +1888,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A005"
+   ]
   },
   {
    "id": "LOTR-EN11S043",
@@ -2272,7 +2273,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A006"
+   ]
   },
   {
    "id": "LOTR-EN11S052",
@@ -2422,7 +2426,7 @@
     }
    },
    "reprints": [
-    "11_267"
+    "LOTR-EN11A007"
    ]
   },
   {
@@ -2567,21 +2571,7 @@
     }
    },
    "reprints": [
-    "0_71"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S071",
-     "wiki": "/Boromir,_Hero_of_Osgiliath_(0P71)",
-     "gemp_id": "0_71",
-     "subset": "F",
-     "collInfo": "0P71",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S071.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F071.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S071.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S071"
    ]
   },
   {
@@ -2627,21 +2617,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_72"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S072",
-     "wiki": "/Bow_of_Minas_Tirith_(0P72)",
-     "gemp_id": "0_72",
-     "subset": "F",
-     "collInfo": "0P72",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S072.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F072.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S072.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S072"
    ]
   },
   {
@@ -3079,21 +3055,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_73"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S073",
-     "wiki": "/Armored_Easterling_(0P73)",
-     "gemp_id": "0_73",
-     "subset": "F",
-     "collInfo": "0P73",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S073.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F073.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S073.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S073"
    ]
   },
   {
@@ -3182,7 +3144,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A008"
+   ]
   },
   {
    "id": "LOTR-EN11S071",
@@ -3672,7 +3637,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A009"
+   ]
   },
   {
    "id": "LOTR-EN11S082",
@@ -4241,10 +4209,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "11_270"
-   ]
+   }
   },
   {
    "id": "LOTR-EN11S095",
@@ -4289,21 +4254,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_74"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S074",
-     "wiki": "/Poleaxe_(0P74)",
-     "gemp_id": "0_74",
-     "subset": "F",
-     "collInfo": "0P74",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S074.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F074.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S074.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S074"
    ]
   },
   {
@@ -4893,21 +4844,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_85"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S085",
-     "wiki": "/Olog-Hai_Bestial_(0P85)",
-     "gemp_id": "0_85",
-     "subset": "F",
-     "collInfo": "0P85",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S085.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F085.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S085.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S085"
    ]
   },
   {
@@ -5039,21 +4976,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_75"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S075",
-     "wiki": "/Champion_Orc_(0P75)",
-     "gemp_id": "0_75",
-     "subset": "F",
-     "collInfo": "0P75",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S075.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F075.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S075.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S075"
    ]
   },
   {
@@ -6159,7 +6082,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A010"
+   ]
   },
   {
    "id": "LOTR-EN11S136",
@@ -6338,21 +6264,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_76"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S076",
-     "wiki": "/Spurred_to_Battle_(0P76)",
-     "gemp_id": "0_76",
-     "subset": "F",
-     "collInfo": "0P76",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S076.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F076.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S076.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S076"
    ]
   },
   {
@@ -6438,7 +6350,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A011"
+   ]
   },
   {
    "id": "LOTR-EN11S142",
@@ -6666,21 +6581,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_88"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S088",
-     "wiki": "/Eowyn,_Shieldmaiden_of_Rohan_(0P88)",
-     "gemp_id": "0_88",
-     "subset": "F",
-     "collInfo": "0P88",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S088.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F088.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S088.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S088"
    ]
   },
   {
@@ -6729,7 +6630,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A012"
+   ]
   },
   {
    "id": "LOTR-EN11S148",
@@ -6951,6 +6855,38 @@
    }
   },
   {
+   "id": "LOTR-EN11S153",
+   "reprintOf": "LOTR-EN04S288",
+   "gemp_id": "11_153",
+   "set": "11",
+   "number": 153,
+   "wiki": "/Rider%27s_Spear_(11S153)",
+   "collInfo": "11S153",
+   "rarity": "S",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S153.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S153.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S153.0_card.jpg",
+      "portrait": "/1X/EN/11/LOTR-EN11S153.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Reiterspeer",
+      "gameText": "Muss auf einen [ROHAN] Menschen gespielt werden. Wenn der Träger beritten ist, erhält er Schaden +1 .",
+      "lore": "Sonnenstrahlen flammten über den östlichen Bergen auf und glitzerten auf ihren Speeren."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN11S154",
    "gemp_id": "11_154",
    "set": "11",
@@ -6996,21 +6932,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_77"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S077",
-     "wiki": "/Riders_of_the_Mark_(0P77)",
-     "gemp_id": "0_77",
-     "subset": "F",
-     "collInfo": "0P77",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S077.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F077.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S077.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S077"
    ]
   },
   {
@@ -7179,7 +7101,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A013"
+   ]
   },
   {
    "id": "LOTR-EN11S159",
@@ -7402,21 +7327,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_93"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S093",
-     "wiki": "/Farmer_Maggot,_Hobbit_of_the_Marish_(0P93)",
-     "gemp_id": "0_93",
-     "subset": "F",
-     "collInfo": "0P93",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S093.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F093.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S093.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S093"
    ]
   },
   {
@@ -7501,6 +7412,38 @@
       "title": "Gewohnheiten von Zuhause",
       "gameText": "Mühe 2. Muss auf einen Hobbit gespielt werden. Maximal 1 pro Hobbit. Verringere jedes Mal den Einfluss um (1), wenn sich die Gemeinschaft von einer Heimstatt oder einem Wald fortbewegt.",
       "lore": "\"Aber was ist mit dem zweiten Frühstück?“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11S166",
+   "reprintOf": "LOTR-EN01S299",
+   "gemp_id": "11_166",
+   "set": "11",
+   "number": 166,
+   "wiki": "/Hobbit_Sword_(11S166)",
+   "collInfo": "11S166",
+   "rarity": "S",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S166.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S166.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S166.0_card.jpg",
+      "portrait": "/1X/EN/11/LOTR-EN11S166.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Hobbit Schwert",
+      "gameText": "Muss auf einen Hobbit gespielt werden.",
+      "lore": "\"Legt Euch diese an...“"
      }
     },
     "FR": {},
@@ -7685,21 +7628,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_86"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S086",
-     "wiki": "/Pippin,_Brave_Decoy_(0P86)",
-     "gemp_id": "0_86",
-     "subset": "F",
-     "collInfo": "0P86",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S086.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F086.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S086.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S086"
    ]
   },
   {
@@ -7742,7 +7671,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A014"
+   ]
   },
   {
    "id": "LOTR-EN11S172",
@@ -7791,21 +7723,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_78"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S078",
-     "wiki": "/Sam,_Steadfast_Friend_(0P78)",
-     "gemp_id": "0_78",
-     "subset": "F",
-     "collInfo": "0P78",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S078.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F078.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S078.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S078"
    ]
   },
   {
@@ -7852,21 +7770,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_84"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S084",
-     "wiki": "/Sting,_Weapon_of_Heritage_(0P84)",
-     "gemp_id": "0_84",
-     "subset": "F",
-     "collInfo": "0P84",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S084.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F084.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S084.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S084"
    ]
   },
   {
@@ -8129,7 +8033,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A015"
+   ]
   },
   {
    "id": "LOTR-EN11S180",
@@ -8789,7 +8696,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A016"
+   ]
   },
   {
    "id": "LOTR-EN11S195",
@@ -9414,6 +9324,43 @@
    }
   },
   {
+   "id": "LOTR-EN11S209",
+   "reprintOf": "LOTR-EN01S211",
+   "gemp_id": "11_209",
+   "set": "11",
+   "number": 209,
+   "wiki": "/Drawn_to_its_Power_(11S209)",
+   "collInfo": "11S209",
+   "rarity": "S",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "title": "Drawn to its Power",
+      "subtypes": "Support Area",
+      "gameText": "Each time a companion is killed in a skirmish involving a Nazgul, add a burden."
+     },
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S209.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S209.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S209.0_card.jpg",
+      "portrait": "/1X/EN/11/LOTR-EN11S209.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Von seiner Macht angezogen",
+      "gameText": "Lege jedes Mal eine Lastmarke auf den Ringträger, wenn ein Gefährte in einem Kampf getötet wird, an dem ein Nazgûl beteiligt ist.",
+      "lore": "\"Und auch der Ring zog sie an.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN11S210",
    "gemp_id": "11_210",
    "set": "11",
@@ -9497,21 +9444,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_96"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S096",
-     "wiki": "/Keening_Wail_(0P96)",
-     "gemp_id": "0_96",
-     "subset": "F",
-     "collInfo": "0P96",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S096.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F096.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S096.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S096"
    ]
   },
   {
@@ -9640,7 +9573,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN11A017"
+   ]
   },
   {
    "id": "LOTR-EN11S215",
@@ -9852,34 +9788,8 @@
     "IT": {}
    },
    "reprints": [
-    "0_83",
-    "0_109"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S083",
-     "wiki": "/Ulaire_Attea,_Second_of_the_Nine_Riders_(0P83)",
-     "gemp_id": "0_83",
-     "subset": "F",
-     "collInfo": "0P83",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S083.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F083.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S083.0_portrait.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN00S109",
-     "wiki": "/Ulaire_Attea,_Second_of_the_Nine_Riders_(0P109)",
-     "gemp_id": "0_109",
-     "subset": "F",
-     "collInfo": "0P109",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S109.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F109.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S109.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S083",
+    "LOTR-EN00S109"
    ]
   },
   {
@@ -9928,21 +9838,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_111"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S111",
-     "wiki": "/Ulaire_Cantea,_Fourth_of_the_Nine_Riders_(0P111)",
-     "gemp_id": "0_111",
-     "subset": "F",
-     "collInfo": "0P111",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S111.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F111.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S111.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S111"
    ]
   },
   {
@@ -9991,21 +9887,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_112"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S112",
-     "wiki": "/Ulaire_Lemenya,_Fifth_of_the_Nine_Riders_(0P112)",
-     "gemp_id": "0_112",
-     "subset": "F",
-     "collInfo": "0P112",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S112.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F112.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S112.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S112"
    ]
   },
   {
@@ -10054,34 +9936,8 @@
     "IT": {}
    },
    "reprints": [
-    "0_97",
-    "0_110"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S097",
-     "wiki": "/Ulaire_Nelya,_Third_of_the_Nine_Riders_(0P97)",
-     "gemp_id": "0_97",
-     "subset": "F",
-     "collInfo": "0P97",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S097.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F097.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S097.0_portrait.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN00S110",
-     "wiki": "/Ulaire_Nelya,_Third_of_the_Nine_Riders_(0P110)",
-     "gemp_id": "0_110",
-     "subset": "F",
-     "collInfo": "0P110",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S110.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F110.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S110.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S097",
+    "LOTR-EN00S110"
    ]
   },
   {
@@ -10130,21 +9986,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_116"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S116",
-     "wiki": "/Ulaire_Nertea,_Ninth_of_the_Nine_Riders_(0P116)",
-     "gemp_id": "0_116",
-     "subset": "F",
-     "collInfo": "0P116",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S116.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F116.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S116.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S116"
    ]
   },
   {
@@ -10193,34 +10035,8 @@
     "IT": {}
    },
    "reprints": [
-    "0_105",
-    "0_114"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S105",
-     "wiki": "/Ulaire_Otsea,_Seventh_of_the_Nine_Riders_(0P105)",
-     "gemp_id": "0_105",
-     "subset": "F",
-     "collInfo": "0P105",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S105.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F105.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S105.0_portrait.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN00S114",
-     "wiki": "/Ulaire_Otsea,_Seventh_of_the_Nine_Riders_(0P114)",
-     "gemp_id": "0_114",
-     "subset": "F",
-     "collInfo": "0P114",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S114.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F114.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S114.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S105",
+    "LOTR-EN00S114"
    ]
   },
   {
@@ -10269,21 +10085,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_115"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S115",
-     "wiki": "/Ulaire_Toldea,_Eighth_of_the_Nine_Riders_(0P115)",
-     "gemp_id": "0_115",
-     "subset": "F",
-     "collInfo": "0P115",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S115.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F115.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S115.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S115"
    ]
   },
   {
@@ -10345,22 +10147,8 @@
     }
    },
    "reprints": [
-    "0_108",
-    "11_268"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S108",
-     "wiki": "/The_Witch-king,_Captain_of_the_Nine_Riders_(0P108)",
-     "gemp_id": "0_108",
-     "subset": "F",
-     "collInfo": "0P108",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S108.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F108.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S108.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S108",
+    "LOTR-EN11A018"
    ]
   },
   {
@@ -10539,7 +10327,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D001"
+   ]
   },
   {
    "id": "LOTR-EN11S231",
@@ -10579,7 +10370,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D002"
+   ]
   },
   {
    "id": "LOTR-EN11S232",
@@ -10650,7 +10444,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D003"
+   ]
   },
   {
    "id": "LOTR-EN11S233",
@@ -11362,7 +11159,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D004"
+   ]
   },
   {
    "id": "LOTR-EN11S250",
@@ -11608,7 +11408,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D011"
+   ]
   },
   {
    "id": "LOTR-EN11S256",
@@ -11649,7 +11452,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN00D012"
+   ]
   },
   {
    "id": "LOTR-EN11S257",
@@ -12055,6 +11861,564 @@
      "fields": {
       "title": "Waldende",
       "gameText": "Wald. Schatten: Entferne eine Lastmarke, um einen Nazgûl aus deinem Ablagestapel zu spielen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A001",
+   "reprintOf": "LOTR-EN11S001",
+   "set": "11",
+   "number": 1,
+   "wiki": "/The_One_Ring,_The_Ring_of_Rings_(11RF1)",
+   "collInfo": "11RF1",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S001.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S001.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S001.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F001.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Eine Ring",
+      "subtitle": "Der Ring der Ringe",
+      "gameText": "Reaktion: Wenn der Ringträger im Begriff ist, eine Wunde zu erleiden, kann er den Einen Ring bis zur Sammelphase benutzen. Solange er den Einen Ring benutzt, erhält er für jede Wunde, die ihm zugefügt wird, statt dessen eine Lastmarke."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A002",
+   "reprintOf": "LOTR-EN11S017",
+   "set": "11",
+   "number": 2,
+   "wiki": "/Elven_Marksmanship_(11RF2)",
+   "collInfo": "11RF2",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S017.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S017.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S017.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F017.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Elbische Treffsicherheit",
+      "gameText": "Entdecke einen Elben um diese Karte zu spielen. Mühe 2. Fernkampf: Lege diesen Effekt ab, um den Fernkampfwert der Gemeinschaft um 2 zu erhöhen.",
+      "lore": "Gut gezielt und schnell geschossen, verfehlen die Pfeile der Elben selten ihr Ziel."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A003",
+   "reprintOf": "LOTR-EN11S022",
+   "set": "11",
+   "number": 3,
+   "wiki": "/Legolas,_Woodland_Emissary_(11RF3)",
+   "collInfo": "11RF3",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S022.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S022.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S022.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F022.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Botschafter vom Waldreich",
+      "gameText": "Entdecke einen anderen Elben zu Beginn der Fernkampfphase, um einen Diener anzustrengen.",
+      "lore": "Zum Rat von Imladris zu wandern war nur der Beginn einer viel größeren Reise für den Elbenprinz. \"Wenige können voraussehen, wohin ihr Weg sie führt, ehe sie an seinem Ende angelangt sind.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A004",
+   "reprintOf": "LOTR-EN11S035",
+   "set": "11",
+   "number": 4,
+   "wiki": "/Glamdring,_Foe-hammer_(11RF4)",
+   "collInfo": "11RF4",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S035.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S035.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S035.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F035.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Feindhammer",
+      "gameText": "Muss auf Gandalf gespielt werden. Jedes Mal, wenn Gandalf einen Kampf gewinnt, darfst du eine Lastmarke entfernen.",
+      "lore": "\"Es gab einen klirrenden Aufprall und eine weiße Stichflamme.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A005",
+   "reprintOf": "LOTR-EN11S042",
+   "set": "11",
+   "number": 5,
+   "wiki": "/Gollum,_Skulker_(11RF5)",
+   "collInfo": "11RF5",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S042.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S042.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S042.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F042.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Schleicher",
+      "gameText": "Schleicher. Kampf: Strenge Gollum zweimal an, um einem anderen Diener Stärke +2 zu geben.",
+      "lore": "\"Oh ja, Kankra wird ihn kriegen, nicht Sméagol: er hat versprochen, er würde dem Herrn gar nichts tun.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A006",
+   "reprintOf": "LOTR-EN11S051",
+   "set": "11",
+   "number": 6,
+   "wiki": "/Smeagol,_Scout_and_Guide_(11RF6)",
+   "collInfo": "11RF6",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S051.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S051.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S051.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F051.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Späher und Führer",
+      "gameText": "Ring-verbunden . Lege eine Lastmarke auf den Ringträger, um Sméagol zu spielen. Jedes Mal, wenn Sméagol einen Kampf gewinnt, darfst du den nächsten Ort der Gemeinschaft ausspielen. Kampf: Wenn sich Sméagol an einem Sumpf befindet, strenge ihn an, um einen Kampf, an dem er beteiligt ist, aufzuheben."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A007",
+   "reprintOf": "LOTR-EN11S054",
+   "set": "11",
+   "number": 7,
+   "wiki": "/Aragorn,_Strider_(11RF7)",
+   "collInfo": "11RF7",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S054.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S054.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S054.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F054.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Streicher",
+      "gameText": "Waldläufer . Erhöhe jedes Mal den Einfluss um (1) , wenn sich die Gemeinschaft bewegt.",
+      "lore": "... und trug trotz der Hitze im Raum eine Kapuze, die sein Gesicht beschattete; aber seine Augen sah man funkeln, als er die Hobbits betrachtete."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A008",
+   "reprintOf": "LOTR-EN11S070",
+   "set": "11",
+   "number": 8,
+   "wiki": "/Bloodthirsty_(11RF8)",
+   "collInfo": "11RF8",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S070.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S070.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S070.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F070.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Blutrünstig",
+      "gameText": "Entdecke 2 [MEN] Diener, um einen nicht-verbundenen Gefährten zu verwunden.",
+      "lore": "Die Wildheit der Dunländer lässt sich nur schwer besänftigen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A009",
+   "reprintOf": "LOTR-EN11S081",
+   "set": "11",
+   "number": 9,
+   "wiki": "/Fletcher_of_Harad_(11RF9)",
+   "collInfo": "11RF9",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S081.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S081.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S081.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F081.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Pfeilmacher aus Harad",
+      "gameText": "Solange sich dieser Diener an einer Ebene befindet, ist er Bogenschütze . Solange du 6 Gefährten entdecken kannst, ist jeder [MEN] Diener Bogenschütze .",
+      "lore": "Bogner und Pfeilmacher treiben guten Handel mit den Räubern aus Harad."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A010",
+   "reprintOf": "LOTR-EN11S135",
+   "set": "11",
+   "number": 10,
+   "wiki": "/Porter_Troll_(11RF10)",
+   "collInfo": "11RF10",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S135.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S135.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S135.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F135.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Troll Toröffner",
+      "gameText": "Schaden +1. Erbittert. Entdecke einen [ORC] Diener, um diesen Diener zu spielen. Lege, wenn du diesen Diener spielst, eine Lastmarke auf den Ringträger, wenn der Freie Völker Spieler nicht ein Freie Völker Ereignis von seiner Hand aufdeckt.",
+      "lore": "Um die monströse Ramme Grond zu schwingen, braucht es monströse Kraft."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A011",
+   "reprintOf": "LOTR-EN11S141",
+   "set": "11",
+   "number": 11,
+   "wiki": "/Undisciplined_(11RF11)",
+   "collInfo": "11RF11",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S141.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S141.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S141.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F141.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Undiszipliniert",
+      "gameText": "Mühe 3. Weise einen [ORC] Diener einem Gefährten (außer dem Ringträger) zu.",
+      "lore": "Die Hitze der Schlacht lässt Orksoldaten oft die Formation brechen und voller Blutdurst angreifen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A012",
+   "reprintOf": "LOTR-EN11S147",
+   "set": "11",
+   "number": 12,
+   "wiki": "/Gamling,_Defender_of_the_Hornburg_(11RF12)",
+   "collInfo": "11RF12",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S147.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S147.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S147.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F147.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Verteidiger der Hornburg",
+      "gameText": "Zu Beginn der Gemeinschaftsphase darfst du den Einfluss um (1) erhöhen, um eine Ausrüstung aus deinem Spieldeck auf Gamling zu spielen.",
+      "lore": "\"Wenn sie nach Helms Tor kommen und um unsere Waren feilschen wollen, werden sie einen hohen Preis bezahlen müssen.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A013",
+   "reprintOf": "LOTR-EN11S158",
+   "set": "11",
+   "number": 13,
+   "wiki": "/Sword_Rack_(11RF13)",
+   "collInfo": "11RF13",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S158.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S158.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S158.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F158.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Schwertständer",
+      "gameText": "Reaktion: Wenn hier nicht mehr als eine Karte gelagert ist, lagere hier eine [ROHAN] Ausrüstung, die aus dem Spiel abgelegt wird. Gemeinschaft: Erhöhe den Einfluss um (1) , um eine hier gelagerte Ausrüstung wie von der Hand zu spielen.",
+      "lore": "In Rohan ist das Aussehen der Klinge ebenso wichtig wie ihre Qualität."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A014",
+   "reprintOf": "LOTR-EN11S171",
+   "set": "11",
+   "number": 14,
+   "wiki": "/Salt_from_the_Shire_(11RF14)",
+   "collInfo": "11RF14",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S171.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S171.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S171.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F171.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Salz aus dem Auenland",
+      "gameText": "Muss auf einen Hobbit gespielt werden. Gemeinschaft: Lege diese Ausrüstung ab, um eine Lastmarke zu entfernen. Kampf: Wenn ein nicht-verbundener Hobbit der Träger ist, lege diese Ausrüstung ab, damit er nur noch mit dreifacher Stärke überwältigt werden kann."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A015",
+   "reprintOf": "LOTR-EN11S179",
+   "set": "11",
+   "number": 15,
+   "wiki": "/Brawling_Uruk_(11RF15)",
+   "collInfo": "11RF15",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S179.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S179.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S179.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F179.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Ringender Uruk",
+      "gameText": "Schaden +1 . Reaktion: Wenn ein Gefährte mit Resistenz 5 oder weniger eine Fähigkeit benutzt, strenge diesen Diener an, um ihren Effekt aufzuheben.",
+      "lore": "Sie sind geübt darin, die Schwerter ihrer Feinde zu parieren."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A016",
+   "reprintOf": "LOTR-EN11S194",
+   "set": "11",
+   "number": 16,
+   "wiki": "/Lurtz,_Minion_of_the_White_Wizard_(11RF16)",
+   "collInfo": "11RF16",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S194.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S194.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S194.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F194.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Diener des Weißen Zauberers",
+      "gameText": "Bogenschütze . Schaden +1 . Appell . Für jeden erschöpften Gefährten, den du entdecken kannst, erhält Lurtz Stärke +3.",
+      "lore": "Um die Gemeinschaft zu jagen, züchtete Saruman einen gnadenlosen Anführer, dessen Brutalität seinem eigenen Ehrgeiz gleichkam."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A017",
+   "reprintOf": "LOTR-EN11S214",
+   "set": "11",
+   "number": 17,
+   "wiki": "/The_Pale_Blade,_Sword_of_Flame_(11RF17)",
+   "collInfo": "11RF17",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S214.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S214.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S214.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F214.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Die Bleiche Klinge",
+      "subtitle": "Flammenschwert",
+      "gameText": "Muss auf einen Nazgûl gespielt werden. Wenn der Hexenkönig der Träger ist, darfst du ihn jedes Mal, wenn er einen Kampf gewinnt, anstrengen, um eine Lastmarke auf den Ringträger zu legen.",
+      "lore": "\"Stirb jetzt und fluche vergebens!“ Und damit hob er sein Schwert hoch, und Flammen liefen an der Klinge entlang."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN11A018",
+   "reprintOf": "LOTR-EN11S226",
+   "set": "11",
+   "number": 18,
+   "wiki": "/The_Witch-king,_Captain_of_the_Nine_Riders_(11RF18)",
+   "collInfo": "11RF18",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/11/LOTR-EN11S226.0_card.jpg",
+      "2x": "/2X/EN/11/LOTR-EN11S226.0_card.jpg",
+      "4x": "/4X/EN/11/LOTR-EN11S226.0_card.jpg",
+      "foil": "/1X/EN/11/LOTR-EN11F226.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Hexenkönig",
+      "subtitle": "Heermeister der Neun Reiter",
+      "gameText": "Erbittert. Mühe 2. Appell . (Zu Beginn der Sammelphase darfst du eine Karte aus deiner Hand ablegen, um eine Karte zu ziehen.)",
+      "lore": "...eine Gestalt in schwarzem Mantel, gewaltig und bedrohlich."
      }
     },
     "FR": {},

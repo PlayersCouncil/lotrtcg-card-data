@@ -43,19 +43,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_68"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S068",
-     "wiki": "/The_One_Ring,_The_Binding_Ring_(0P68)",
-     "gemp_id": "0_68",
-     "subset": "S",
-     "collInfo": "0P68",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S068.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S068"
    ]
   },
   {
@@ -103,10 +91,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_60"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S003",
@@ -155,10 +140,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_55"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S004",
@@ -221,10 +203,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_56"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S005",
@@ -694,10 +673,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_54"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S015",
@@ -808,20 +784,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_50"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S050",
-     "wiki": "/Glorfindel,_Revealed_in_Wrath_(0P50)",
-     "gemp_id": "0_50",
-     "subset": "S",
-     "collInfo": "0P50",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S050.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S050.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S050"
    ]
   },
   {
@@ -1285,20 +1248,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_51"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S051",
-     "wiki": "/Radagast,_The_Brown_(0P51)",
-     "gemp_id": "0_51",
-     "subset": "S",
-     "collInfo": "0P51",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S051.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S051.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S051"
    ]
   },
   {
@@ -1401,10 +1351,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_59"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S029",
@@ -1700,10 +1647,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_53"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S034",
@@ -1807,10 +1751,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_58"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S036",
@@ -2071,10 +2012,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_61"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S042",
@@ -2351,10 +2289,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "9_57"
-   ]
+   }
   },
   {
    "id": "LOTR-EN09S048",
@@ -2403,20 +2338,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_54"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S054",
-     "wiki": "/Sauron,_The_Lord_of_the_Rings_(0P54)",
-     "gemp_id": "0_54",
-     "subset": "S",
-     "collInfo": "0P54",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S054.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S054.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S054"
    ]
   },
   {
@@ -2575,20 +2497,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_52"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S052",
-     "wiki": "/Goldberry,_River-daughter_(0P52)",
-     "gemp_id": "0_52",
-     "subset": "S",
-     "collInfo": "0P52",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S052.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S052.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S052"
    ]
   },
   {
@@ -2640,20 +2549,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_53"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S053",
-     "wiki": "/Tom_Bombadil,_The_Master_(0P53)",
-     "gemp_id": "0_53",
-     "subset": "S",
-     "collInfo": "0P53",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S053.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S053.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S053"
    ]
   }
  ]

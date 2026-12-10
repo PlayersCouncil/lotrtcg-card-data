@@ -2,6 +2,50 @@
  "set": "7",
  "cards": [
   {
+   "id": "LOTR-EN07S001",
+   "reprintOf": "LOTR-EN01S002",
+   "gemp_id": "7_1",
+   "set": "7",
+   "number": 1,
+   "wiki": "/The_One_Ring,_The_Ruling_Ring_(7C1)",
+   "collInfo": "7C1",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S001.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S001.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S001.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F001.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Eine Ring",
+      "subtitle": "Der Meisterring",
+      "gameText": "Reaktion: Wenn der Ringträger im Begriff ist, im Kampf eine Wunde zu erleiden, kann er den Ring bis zur Sammelphase benutzen. Solange er den Ring benutzt, erhält der Ringträger für jede Wunde, die ihm im Kampf zugefügt wird, statt dessen 1 Lastmarke.",
+      "lore": "\"Ein Ring sie zu knechten....\""
+     },
+     "images": {
+      "portrait": "/1X/EN/07/LOTR-EN07S001.0_portrait.jpg"
+     }
+    },
+    "FR": {
+     "images": {
+      "portrait": "/1X/EN/07/LOTR-EN07S001.0_portrait.jpg"
+     }
+    },
+    "IT": {
+     "images": {
+      "portrait": "/1X/EN/07/LOTR-EN07S001.0_portrait.jpg"
+     }
+    }
+   }
+  },
+  {
    "id": "LOTR-EN07S002",
    "gemp_id": "7_2",
    "set": "7",
@@ -673,20 +717,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_28"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S028",
-     "wiki": "/Arwen,_Fair_Elf_Maiden_(0P28)",
-     "gemp_id": "0_28",
-     "subset": "S",
-     "collInfo": "0P28",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S028.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S028.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S028"
    ]
   },
   {
@@ -813,6 +844,43 @@
       "title": "Sorgfältige Studien",
       "gameText": "Entdecke einen Elben und lege 3 Karten aus deiner Hand ab, um deine Handkarten wieder aufzufüllen.",
       "lore": "\"Die Tage sind kurz. Wenn du in Eile bist, gedenke der Pfade der Toten.\""
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN07S020",
+   "reprintOf": "LOTR-EN01S037",
+   "gemp_id": "7_20",
+   "set": "7",
+   "number": 20,
+   "wiki": "/Defiance_(7C20)",
+   "collInfo": "7C20",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Skirmish",
+      "gameText": "Make an Elf strength +2 (or +4 if skirmishing a Nazgul).",
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S020.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S020.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S020.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F020.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S020.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Trotz",
+      "gameText": "Gib einem Elben Stärke +2 (oder Stärke +4, wenn er gegen einen Nazgûl kämpft)."
      }
     },
     "FR": {},
@@ -1531,20 +1599,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_26"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S026",
-     "wiki": "/Gandalf,_Defender_of_the_West_(0P26)",
-     "gemp_id": "0_26",
-     "subset": "S",
-     "collInfo": "0P26",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S026.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S026.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S026"
    ]
   },
   {
@@ -1675,6 +1730,80 @@
      "fields": {
       "subtitle": "Elbenklinge",
       "gameText": "Muss auf Gandalf gespielt werden. Er erhält Schaden +1 . Kampf: Wenn du mehr Handkarten hast als jeder deiner Gegenspieler, lege 2 Karten aus deiner Hand ab, um einen Gegenspieler zu zwingen, einen Diener anzustrengen ."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN07S040",
+   "reprintOf": "LOTR-EN04S093",
+   "gemp_id": "7_40",
+   "set": "7",
+   "number": 40,
+   "wiki": "/Have_Patience_(7C40)",
+   "collInfo": "7C40",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Fellowship",
+      "gameText": "Spot Gandalf to heal an unbound companion twice.",
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S040.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S040.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S040.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F040.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S040.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Habt Geduld",
+      "gameText": "Entdecke Gandalf, um einen nicht-verbundenen Gefährten zweimal zu heilen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN07S041",
+   "reprintOf": "LOTR-EN01S076",
+   "gemp_id": "7_41",
+   "set": "7",
+   "number": 41,
+   "wiki": "/Intimidate_(7C41)",
+   "collInfo": "7C41",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Response",
+      "gameText": "Spell. If a companion is about to take a wound, spot Gandalf to prevent that wound.",
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S041.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S041.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S041.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F041.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S041.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Einschüchtern",
+      "gameText": "Zauberspruch. Wenn einem Gefährten eine Wunde zugefügt wird, entdecke Gandalf, um diese zu verhindern."
      }
     },
     "FR": {},
@@ -2118,6 +2247,41 @@
    }
   },
   {
+   "id": "LOTR-EN07S052",
+   "reprintOf": "LOTR-EN02S029",
+   "gemp_id": "7_52",
+   "set": "7",
+   "number": 52,
+   "wiki": "/Wizard_Staff_(7C52)",
+   "collInfo": "7C52",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S052.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S052.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S052.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F052.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S052.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Stab des Zauberers",
+      "gameText": "Muss auf einen Zauberer gespielt werden. Kampf: Strenge den Träger zweimal an, um einem Diener Stärke -3 zu geben."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN07S053",
    "gemp_id": "7_53",
    "set": "7",
@@ -2158,10 +2322,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "7_368"
-   ]
+   }
   },
   {
    "id": "LOTR-EN07S054",
@@ -3301,10 +3462,7 @@
       "1x": "/1X/TW/07/LOTR-TW07S079.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "7_366"
-   ]
+   }
   },
   {
    "id": "LOTR-EN07S080",
@@ -3415,20 +3573,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_23"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S023",
-     "wiki": "/Aragorn,_Captain_of_Gondor_(0P23)",
-     "gemp_id": "0_23",
-     "subset": "S",
-     "collInfo": "0P23",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S023.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S023.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S023"
    ]
   },
   {
@@ -3536,6 +3681,43 @@
    }
   },
   {
+   "id": "LOTR-EN07S084",
+   "reprintOf": "LOTR-EN01S102",
+   "gemp_id": "7_84",
+   "set": "7",
+   "number": 84,
+   "wiki": "/Dagger_Strike_(7C84)",
+   "collInfo": "7C84",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Skirmish",
+      "gameText": "Make a [GONDOR] or [SHIRE] companion bearing a hand weapon strength +2 and damage +1.",
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S084.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S084.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S084.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F084.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S084.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Dolchstoß",
+      "gameText": "Gib einem [GONDOR] oder [SHIRE] Gefährten Stärke +2 und Schaden +1 , wenn er eine Handwaffe trägt."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN07S085",
    "gemp_id": "7_85",
    "set": "7",
@@ -3631,20 +3813,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_25"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S025",
-     "wiki": "/Denethor,_Wizened_Steward_(0P25)",
-     "gemp_id": "0_25",
-     "subset": "S",
-     "collInfo": "0P25",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S025.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S025.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S025"
    ]
   },
   {
@@ -4797,10 +4966,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "7_367"
-   ]
+   }
   },
   {
    "id": "LOTR-EN07S113",
@@ -5832,6 +5998,76 @@
      "fields": {
       "title": "Wüstenspion",
       "gameText": "Südländer. Hinterhalt (1). Wenn du die Initiative besitzt, verwunde einen Charakter, den der Freie Völker Spieler diesem Diener zuweist."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN07S136",
+   "reprintOf": "LOTR-EN04S220",
+   "gemp_id": "7_136",
+   "set": "7",
+   "number": 136,
+   "wiki": "/Desert_Soldier_(7U136)",
+   "collInfo": "7U136",
+   "rarity": "U",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S136.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S136.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S136.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F136.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S136.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Wüstensoldat",
+      "gameText": "Südländer. Zu Beginn jedes Kampfes an dem dieser Diener beteiligt ist, darfst du den Einfluss um (3) verringern, um einen Gefährten oder Verbündeten gegen den dieser Diener kämpft zu verwunden."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN07S137",
+   "reprintOf": "LOTR-EN04S221",
+   "gemp_id": "7_137",
+   "set": "7",
+   "number": 137,
+   "wiki": "/Desert_Spearman_(7C137)",
+   "collInfo": "7C137",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S137.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S137.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S137.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F137.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S137.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Wüstenspeerkämpfer",
+      "gameText": "Südländer. Zu Beginn jedes Kampfes an dem dieser Diener beteiligt ist, darfst du den Einfluss um (3) verringern, um einen Gefährten oder Verbündeten gegen den dieser Diener kämpft zu verwunden."
      }
     },
     "FR": {},
@@ -8864,6 +9100,43 @@
    }
   },
   {
+   "id": "LOTR-EN07S207",
+   "reprintOf": "LOTR-EN01S226",
+   "gemp_id": "7_207",
+   "set": "7",
+   "number": 207,
+   "wiki": "/Their_Power_Is_in_Terror_(7U207)",
+   "collInfo": "7U207",
+   "rarity": "U",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Maneuver",
+      "gameText": "Exert a Nazgul to wound each ally.",
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S207.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S207.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S207.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F207.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S207.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Ihre Stärke ist die Furcht",
+      "gameText": "Strenge einen Nazgûl an, um jeden Verbündeten zu verwunden."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN07S208",
    "gemp_id": "7_208",
    "set": "7",
@@ -9649,6 +9922,41 @@
    }
   },
   {
+   "id": "LOTR-EN07S225",
+   "reprintOf": "LOTR-EN04S265",
+   "gemp_id": "7_225",
+   "set": "7",
+   "number": 225,
+   "wiki": "/Elite_Rider_(7C225)",
+   "collInfo": "7C225",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S225.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S225.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S225.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F225.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S225.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Elitereiter",
+      "gameText": "Wenn dieser Gefährte Teil deiner Anfangsgemeinschaft ist, reduzieren sich seine Zwielichtkosten um 1. Solange dieser Gefährte gegen einen verwundeten Diener kämpft, erhält er Stärke +2."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN07S226",
    "gemp_id": "7_226",
    "set": "7",
@@ -9793,20 +10101,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_29"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S029",
-     "wiki": "/Eowyn,_Dernhelm_(0P29)",
-     "gemp_id": "0_29",
-     "subset": "S",
-     "collInfo": "0P29",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S029.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S029.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S029"
    ]
   },
   {
@@ -12866,6 +13161,38 @@
    }
   },
   {
+   "id": "LOTR-EN07S297",
+   "reprintOf": "LOTR-EN03S094",
+   "gemp_id": "7_297",
+   "set": "7",
+   "number": 297,
+   "wiki": "/Orc_Butcher_(7C297)",
+   "collInfo": "7C297",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S297.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S297.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S297.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F297.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S297.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Ork Schlächter",
+      "gameText": "Für jeden [SAURON] Effekt, den du entdecken kannst, erhält dieser Diener Stärke +1."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN07S298",
    "gemp_id": "7_298",
    "set": "7",
@@ -13798,6 +14125,41 @@
    }
   },
   {
+   "id": "LOTR-EN07S319",
+   "reprintOf": "LOTR-EN01S299",
+   "gemp_id": "7_319",
+   "set": "7",
+   "number": 319,
+   "wiki": "/Hobbit_Sword_(7C319)",
+   "collInfo": "7C319",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S319.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S319.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S319.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F319.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S319.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Hobbitschwert",
+      "gameText": "Muss auf einen Hobbit gespielt werden."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN07S320",
    "gemp_id": "7_320",
    "set": "7",
@@ -13898,6 +14260,43 @@
       "1x": "/1X/TW/07/LOTR-TW07S321.0_card.jpg"
      }
     }
+   }
+  },
+  {
+   "id": "LOTR-EN07S322",
+   "reprintOf": "LOTR-EN01S304",
+   "gemp_id": "7_322",
+   "set": "7",
+   "number": 322,
+   "wiki": "/Noble_Intentions_(7C322)",
+   "collInfo": "7C322",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Skirmish",
+      "gameText": "Exert a companion (except a Hobbit) to make a Hobbit strength +3.",
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07S322.0_card.jpg",
+      "2x": "/2X/EN/07/LOTR-EN07S322.0_card.jpg",
+      "4x": "/4X/EN/07/LOTR-EN07S322.0_card.jpg",
+      "foil": "/1X/EN/07/LOTR-EN07F322.0_card.jpg",
+      "portrait": "/1X/EN/07/LOTR-EN07S322.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Noble Absichten",
+      "gameText": "Strenge einen Gefährten (außer einen Hobbit) an, um einem Hobbit Stärke +3 zu geben."
+     }
+    },
+    "FR": {},
+    "IT": {}
    }
   },
   {
@@ -14136,10 +14535,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "7_369"
-   ]
+   }
   },
   {
    "id": "LOTR-EN07S328",

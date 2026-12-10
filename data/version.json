@@ -1,7 +1,7 @@
 {
- "schemaVersion": 3,
- "contentHash": "755538ce0fbe5d755a01d22f47804c357aec680964bb05148cfd2e376f8c6be1",
- "builtAt": "2026-12-10T22:32:16Z",
+ "schemaVersion": 4,
+ "contentHash": "52391cee10844560ecec29735113161c596e6bbe29bd9b88b40c7e6e5c2297d4",
+ "builtAt": "2026-12-10T22:43:25Z",
  "sources": {
   "wiki": {
    "revid": 131952,
@@ -26,7 +26,8 @@
   }
  },
  "counts": {
-  "cards": 3580,
+  "cards": 3981,
+  "reprints": 350,
   "errata": 266,
   "sets": 28,
   "errataBatches": 33

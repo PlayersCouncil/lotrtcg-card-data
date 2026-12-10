@@ -21,6 +21,172 @@ None.
 
 None.
 
+## Gemp copies of a card (blueprintMapping.txt) that no wiki card names (left out until the wiki has them; picture is the mapping's name for the copy's own image) (108)
+
+- gempId: `0_130`, copyOf: `4_117`, wiki: `LOTR-EN04S117.0`, title: `Faramir`, picture: `LOTR-EN00O016.0`
+- gempId: `0_131`, copyOf: `4_270`, wiki: `LOTR-EN04S270.0`, title: `Éowyn`, picture: `LOTR-EN00O017.0`
+- gempId: `101_101`, copyOf: `101_20`, wiki: `LOTR-ENV1S020.0`, title: `Boromir`, picture: `LOTR-ENV1U020.1`
+- gempId: `101_102`, copyOf: `101_46`, wiki: `LOTR-ENV1S046.0`, title: `I See You`, picture: `LOTR-ENV1U046.0`
+- gempId: `101_103`, copyOf: `101_3`, wiki: `LOTR-ENV1S003.0`, title: `Gimli`, picture: `LOTR-ENV1O003.0`
+- gempId: `101_104`, copyOf: `101_40`, wiki: `LOTR-ENV1S040.0`, title: `Ringwraith in Twilight`, picture: `LOTR-ENV1U040.0`
+- gempId: `102_100`, copyOf: `102_29`, wiki: `LOTR-ENV2S029.0`, title: `Saruman`, picture: `LOTR-ENV2U029.0`
+- gempId: `10_123`, copyOf: `10_23`, wiki: `LOTR-EN10S023.0`, title: `Shelob`, picture: `LOTR-EN10U123.0`
+- gempId: `10_124`, copyOf: `10_72`, wiki: `LOTR-EN10S072.0`, title: `Éowyn`, picture: `LOTR-EN10O072.0`
+- gempId: `10_125`, copyOf: `10_6`, wiki: `LOTR-EN10S006.0`, title: `Arwen`, picture: `LOTR-EN10H006.0`
+- gempId: `10_126`, copyOf: `10_116`, wiki: `LOTR-EN10S116.0`, title: `The Tale of the Great Ring`, picture: `LOTR-EN10O116.0`
+- gempId: `10_127`, copyOf: `10_25`, wiki: `LOTR-EN10S025.0`, title: `Aragorn`, picture: `LOTR-EN10U025.0`
+- gempId: `10_128`, copyOf: `10_6`, wiki: `LOTR-EN10S006.0`, title: `Arwen`, picture: `LOTR-EN10U006.0`
+- gempId: `10_129`, copyOf: `10_122`, wiki: `LOTR-EN10S122.0`, title: `Sam`, picture: `LOTR-EN10U122.0`
+- gempId: `11_267`, copyOf: `11_54`, wiki: `LOTR-EN11S054.0`, title: `Aragorn`, picture: `LOTR-EN11U054.0`
+- gempId: `11_268`, copyOf: `11_226`, wiki: `LOTR-EN11S226.0`, title: `The Witch-king`, picture: `LOTR-EN11U226.0`
+- gempId: `11_269`, copyOf: `11_33`, wiki: `LOTR-EN11S033.0`, title: `Gandalf`, picture: `LOTR-EN11O033.0`
+- gempId: `11_270`, copyOf: `11_94`, wiki: `LOTR-EN11S094.0`, title: `Pavise`, picture: `LOTR-EN11U094.0`
+- gempId: `11_271`, copyOf: `11_8`, wiki: `LOTR-EN11S008.0`, title: `Gimli`, picture: `LOTR-EN11H008.0`
+- gempId: `13_204`, copyOf: `13_156`, wiki: `LOTR-EN13S156.0`, title: `Sam`, picture: `LOTR-EN13O156.0`
+- gempId: `13_205`, copyOf: `13_142`, wiki: `LOTR-EN13S142.0`, title: `Bilbo`, picture: `LOTR-EN13O142.0`
+- gempId: `13_206`, copyOf: `13_37`, wiki: `LOTR-EN13S037.0`, title: `Pallando`, picture: `LOTR-EN13U037.0`
+- gempId: `14_16`, copyOf: `14_9`, wiki: `LOTR-EN14S009.0`, title: `Halbarad`, picture: `LOTR-EN14O009.0`
+- gempId: `15_207`, copyOf: `15_29`, wiki: `LOTR-EN15S029.0`, title: `Gandalf`, picture: `LOTR-EN15J029.0`
+- gempId: `15_208`, copyOf: `15_56`, wiki: `LOTR-EN15S056.0`, title: `Aragorn's Bow`, picture: `LOTR-EN15O056.0`
+- gempId: `15_209`, copyOf: `15_38`, wiki: `LOTR-EN15S038.0`, title: `Treebeard`, picture: `LOTR-EN15O038.0`
+- gempId: `15_210`, copyOf: `15_193`, wiki: `LOTR-EN15S193.0`, title: `Mount Doom`, picture: `LOTR-EN15U193.0`
+- gempId: `15_211`, copyOf: `15_86`, wiki: `LOTR-EN15S086.0`, title: `Mûmak Commander`, picture: `LOTR-EN15U086.0`
+- gempId: `17_158`, copyOf: `17_38`, wiki: `LOTR-EN17S038.0`, title: `Saruman`, picture: `LOTR-EN17U038.0`
+- gempId: `18_150`, copyOf: `18_80`, wiki: `LOTR-EN18S080.0`, title: `Gothmog`, picture: `LOTR-EN18U080.0`
+- gempId: `18_151`, copyOf: `18_138`, wiki: `LOTR-EN18S138.0`, title: `Sirannon Ruins`, picture: `LOTR-EN18U138.0`
+- gempId: `19_41`, copyOf: `19_18`, wiki: `LOTR-EN19S018.0`, title: `The Balrog`, picture: `LOTR-EN19U018.0`
+- gempId: `1_366`, copyOf: `1_298`, wiki: `LOTR-EN01S298.0`, title: `Hobbit Stealth`, picture: `LOTR-EN01U298.0`
+- gempId: `1_367`, copyOf: `1_349`, wiki: `LOTR-EN01S349.0`, title: `The Bridge of Khazad-dûm`, picture: `LOTR-EN01U349.0`
+- gempId: `1_368`, copyOf: `1_83`, wiki: `LOTR-EN01S083.0`, title: `Servant of the Secret Fire`, picture: `LOTR-EN01U083.0`
+- gempId: `1_369`, copyOf: `1_127`, wiki: `LOTR-EN01S127.0`, title: `Lurtz`, picture: `LOTR-EN01U127.0`
+- gempId: `1_370`, copyOf: `1_97`, wiki: `LOTR-EN01S097.0`, title: `Boromir`, picture: `LOTR-EN01O097.0`
+- gempId: `1_371`, copyOf: `1_89`, wiki: `LOTR-EN01S089.0`, title: `Aragorn`, picture: `LOTR-EN01O089.0`
+- gempId: `1_372`, copyOf: `1_50`, wiki: `LOTR-EN01S050.0`, title: `Legolas`, picture: `LOTR-EN01O050.0`
+- gempId: `1_373`, copyOf: `1_173`, wiki: `LOTR-EN01S173.0`, title: `Goblin Armory`, picture: `LOTR-EN01O173.0`
+- gempId: `1_374`, copyOf: `1_299`, wiki: `LOTR-EN01S299.0`, title: `Hobbit Sword`, picture: `LOTR-EN01U299.0`
+- gempId: `1_375`, copyOf: `1_365`, wiki: `LOTR-EN01S365.0`, title: `Aragorn`, picture: `LOTR-EN01U365.0`
+- gempId: `1_376`, copyOf: `1_72`, wiki: `LOTR-EN01S072.0`, title: `Gandalf`, picture: `LOTR-EN01U072.0`
+- gempId: `1_377`, copyOf: `1_302`, wiki: `LOTR-EN01S302.0`, title: `Merry`, picture: `LOTR-EN01O302.0`
+- gempId: `1_378`, copyOf: `1_50`, wiki: `LOTR-EN01S050.0`, title: `Legolas`, picture: `LOTR-EN01H050.0`
+- gempId: `1_379`, copyOf: `1_30`, wiki: `LOTR-EN01S030.0`, title: `Arwen`, picture: `LOTR-EN01O030.0`
+- gempId: `1_380`, copyOf: `1_165`, wiki: `LOTR-EN01S165.0`, title: `Cave Troll of Moria`, picture: `LOTR-EN01U165.0`
+- gempId: `1_381`, copyOf: `1_209`, wiki: `LOTR-EN01S209.0`, title: `Blade Tip`, picture: `LOTR-EN01U209.0`
+- gempId: `1_382`, copyOf: `1_231`, wiki: `LOTR-EN01S231.0`, title: `Úlairë Enquëa`, picture: `LOTR-EN01U231.0`
+- gempId: `1_383`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.2`
+- gempId: `1_384`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.3`
+- gempId: `1_385`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.4`
+- gempId: `1_386`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.1`
+- gempId: `1_387`, copyOf: `1_307`, wiki: `LOTR-EN01S307.0`, title: `Pippin`, picture: `LOTR-EN01H307.1`
+- gempId: `1_388`, copyOf: `1_302`, wiki: `LOTR-EN01S302.0`, title: `Merry`, picture: `LOTR-EN01H302.1`
+- gempId: `1_389`, copyOf: `1_143`, wiki: `LOTR-EN01S143.0`, title: `Troop of Uruk-hai`, picture: `LOTR-EN01U143.0`
+- gempId: `1_390`, copyOf: `1_230`, wiki: `LOTR-EN01S230.0`, title: `Úlairë Cantëa`, picture: `LOTR-EN01O230.0`
+- gempId: `1_391`, copyOf: `1_50`, wiki: `LOTR-EN01S050.0`, title: `Legolas`, picture: `LOTR-EN01U050.0`
+- gempId: `1_392`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.5`
+- gempId: `1_393`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.0`
+- gempId: `1_394`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.1`
+- gempId: `1_395`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.2`
+- gempId: `1_396`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.3`
+- gempId: `1_397`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.4`
+- gempId: `1_398`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.0`
+- gempId: `1_399`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.1`
+- gempId: `1_400`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.2`
+- gempId: `1_401`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.3`
+- gempId: `1_402`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.4`
+- gempId: `1_403`, copyOf: `1_72`, wiki: `LOTR-EN01S072.0`, title: `Gandalf`, picture: `LOTR-EN01H072.0`
+- gempId: `1_404`, copyOf: `1_298`, wiki: `LOTR-EN01S298.0`, title: `Hobbit Stealth`, picture: `LOTR-EN01H298.0`
+- gempId: `1_405`, copyOf: `1_297`, wiki: `LOTR-EN01S297.0`, title: `Hobbit Party Guest`, picture: `LOTR-EN01U297.0`
+- gempId: `2_123`, copyOf: `2_85`, wiki: `LOTR-EN02S085.0`, title: `The Witch-king`, picture: `LOTR-EN02U085.0`
+- gempId: `2_124`, copyOf: `2_102`, wiki: `LOTR-EN02S102.0`, title: `Frodo`, picture: `LOTR-EN02O102.0`
+- gempId: `2_125`, copyOf: `2_51`, wiki: `LOTR-EN02S051.0`, title: `The Balrog`, picture: `LOTR-EN02U051.0`
+- gempId: `2_126`, copyOf: `2_122`, wiki: `LOTR-EN02S122.0`, title: `Gandalf`, picture: `LOTR-EN02O122.0`
+- gempId: `2_127`, copyOf: `2_22`, wiki: `LOTR-EN02S022.0`, title: `Gandalf's Staff`, picture: `LOTR-EN02O022.0`
+- gempId: `2_128`, copyOf: `2_3`, wiki: `LOTR-EN02S003.0`, title: `Dwarven Bracers`, picture: `LOTR-EN02U003.0`
+- gempId: `2_129`, copyOf: `2_52`, wiki: `LOTR-EN02S052.0`, title: `The Balrog`, picture: `LOTR-EN02O052.0`
+- gempId: `2_130`, copyOf: `2_102`, wiki: `LOTR-EN02S102.0`, title: `Frodo`, picture: `LOTR-EN02H102.0`
+- gempId: `2_131`, copyOf: `2_73`, wiki: `LOTR-EN02S073.0`, title: `Watcher in the Water`, picture: `LOTR-EN02U073.0`
+- gempId: `2_132`, copyOf: `2_112`, wiki: `LOTR-EN02S112.0`, title: `A Promise`, picture: `LOTR-EN02U112.0`
+- gempId: `4_366`, copyOf: `4_219`, wiki: `LOTR-EN04S219.0`, title: `Desert Lord`, picture: `LOTR-EN04U219.0`
+- gempId: `4_367`, copyOf: `4_225`, wiki: `LOTR-EN04S225.0`, title: `Easterling Captain`, picture: `LOTR-EN04U225.0`
+- gempId: `4_368`, copyOf: `4_173`, wiki: `LOTR-EN04S173.0`, title: `Saruman`, picture: `LOTR-EN04U173.0`
+- gempId: `4_369`, copyOf: `4_174`, wiki: `LOTR-EN04S174.0`, title: `Saruman's Staff`, picture: `LOTR-EN04U174.0`
+- gempId: `4_370`, copyOf: `4_267`, wiki: `LOTR-EN04S267.0`, title: `Éomer`, picture: `LOTR-EN04U267.0`
+- gempId: `5_129`, copyOf: `5_22`, wiki: `LOTR-EN05S022.0`, title: `Evil-smelling Fens`, picture: `LOTR-EN05U022.0`
+- gempId: `6_129`, copyOf: `6_122`, wiki: `LOTR-EN06S122.0`, title: `The Witch-king`, picture: `LOTR-EN06U122.0`
+- gempId: `6_130`, copyOf: `6_28`, wiki: `LOTR-EN06S028.0`, title: `Ent Horde`, picture: `LOTR-EN06U028.0`
+- gempId: `7_366`, copyOf: `7_79`, wiki: `LOTR-EN07S079.0`, title: `Andúril`, picture: `LOTR-EN07U079.0`
+- gempId: `7_367`, copyOf: `7_112`, wiki: `LOTR-EN07S112.0`, title: `Noble Leaders`, picture: `LOTR-EN07O112.0`
+- gempId: `7_368`, copyOf: `7_53`, wiki: `LOTR-EN07S053.0`, title: `Captured by the Ring`, picture: `LOTR-EN07U053.0`
+- gempId: `7_369`, copyOf: `7_327`, wiki: `LOTR-EN07S327.0`, title: `Sam`, picture: `LOTR-EN07H327.0`
+- gempId: `8_123`, copyOf: `8_102`, wiki: `LOTR-EN08S102.0`, title: `Great Hill Troll`, picture: `LOTR-EN08U102.0`
+- gempId: `8_124`, copyOf: `8_15`, wiki: `LOTR-EN08S015.0`, title: `Gandalf`, picture: `LOTR-EN08O015.0`
+- gempId: `8_125`, copyOf: `8_77`, wiki: `LOTR-EN08S077.0`, title: `Morgul Squealer`, picture: `LOTR-EN08O077.0`
+- gempId: `8_126`, copyOf: `8_113`, wiki: `LOTR-EN08S113.0`, title: `Sting`, picture: `LOTR-EN08O113.0`
+- gempId: `8_127`, copyOf: `8_92`, wiki: `LOTR-EN08S092.0`, title: `Théoden`, picture: `LOTR-EN08U092.0`
+- gempId: `9_53`, copyOf: `9_33`, wiki: `LOTR-EN09S033.0`, title: `Isildur`, picture: `LOTR-EN09U033.0`
+- gempId: `9_54`, copyOf: `9_14`, wiki: `LOTR-EN09S014.0`, title: `Galadriel`, picture: `LOTR-EN09U014.0`
+- gempId: `9_55`, copyOf: `9_3`, wiki: `LOTR-EN09S003.0`, title: `Durin III`, picture: `LOTR-EN09O003.0`
+- gempId: `9_56`, copyOf: `9_4`, wiki: `LOTR-EN09S004.0`, title: `Gimli`, picture: `LOTR-EN09O004.0`
+- gempId: `9_57`, copyOf: `9_47`, wiki: `LOTR-EN09S047.0`, title: `Ithil Stone`, picture: `LOTR-EN09U047.0`
+- gempId: `9_58`, copyOf: `9_35`, wiki: `LOTR-EN09S035.0`, title: `Sapling of the White Tree`, picture: `LOTR-EN09O035.0`
+- gempId: `9_59`, copyOf: `9_28`, wiki: `LOTR-EN09S028.0`, title: `Gollum`, picture: `LOTR-EN09U028.0`
+- gempId: `9_60`, copyOf: `9_2`, wiki: `LOTR-EN09S002.0`, title: `Freca`, picture: `LOTR-EN09U002.0`
+- gempId: `9_61`, copyOf: `9_41`, wiki: `LOTR-EN09S041.0`, title: `Host of Moria`, picture: `LOTR-EN09U041.0`
+
+## Wiki cards in their own right that name a Gemp ID another wiki card is played under (0)
+
+None.
+
+## Printings the wiki's ReprintBaseID and Gemp's mapping place under different cards (0)
+
+None.
+
+## Printings whose ReprintBaseID names another printing (followed to the original) (0)
+
+None.
+
+## Printings whose ReprintBaseID names no wiki card (kept as cards in their own right) (0)
+
+None.
+
+## Reprints with no value where their original has one (null in the data: check the wiki row isn't just incomplete) (36)
+
+- wiki: `LOTR-EN00D009.0`, reprintOf: `LOTR-EN15S188.0`, field: `gameText`
+- wiki: `LOTR-EN00D010.0`, reprintOf: `LOTR-EN13S187.0`, field: `gameText`
+- wiki: `LOTR-EN00D011.0`, reprintOf: `LOTR-EN11S255.0`, field: `gameText`
+- wiki: `LOTR-EN00D012.0`, reprintOf: `LOTR-EN11S256.0`, field: `gameText`
+- wiki: `LOTR-EN00D013.0`, reprintOf: `LOTR-EN17S146.0`, field: `arrowDirection`
+- wiki: `LOTR-EN00D013.0`, reprintOf: `LOTR-EN17S146.0`, field: `gameText`
+- wiki: `LOTR-EN00D014.0`, reprintOf: `LOTR-EN17S147.0`, field: `arrowDirection`
+- wiki: `LOTR-EN00D014.0`, reprintOf: `LOTR-EN17S147.0`, field: `gameText`
+- wiki: `LOTR-EN00S015.0`, reprintOf: `LOTR-EN03S121.0`, field: `lore`
+- wiki: `LOTR-EN00S019.0`, reprintOf: `LOTR-EN05S093.0`, field: `lore`
+- wiki: `LOTR-EN00S021.0`, reprintOf: `LOTR-EN06S037.0`, field: `lore`
+- wiki: `LOTR-EN00S026.0`, reprintOf: `LOTR-EN07S036.0`, field: `lore`
+- wiki: `LOTR-EN02M002.0`, reprintOf: `LOTR-EN02S102.0`, field: `signet`
+- wiki: `LOTR-EN02M003.0`, reprintOf: `LOTR-EN02S114.0`, field: `signet`
+- wiki: `LOTR-EN04M001.0`, reprintOf: `LOTR-EN04S001.0`, field: `gameText`
+- wiki: `LOTR-EN04M001.0`, reprintOf: `LOTR-EN04S001.0`, field: `lore`
+- wiki: `LOTR-EN04M001.0`, reprintOf: `LOTR-EN04S001.0`, field: `subtitle`
+- wiki: `LOTR-EN07S020.0`, reprintOf: `LOTR-EN01S037.0`, field: `lore`
+- wiki: `LOTR-EN07S040.0`, reprintOf: `LOTR-EN04S093.0`, field: `lore`
+- wiki: `LOTR-EN07S041.0`, reprintOf: `LOTR-EN01S076.0`, field: `lore`
+- wiki: `LOTR-EN07S052.0`, reprintOf: `LOTR-EN02S029.0`, field: `lore`
+- wiki: `LOTR-EN07S084.0`, reprintOf: `LOTR-EN01S102.0`, field: `lore`
+- wiki: `LOTR-EN07S136.0`, reprintOf: `LOTR-EN04S220.0`, field: `lore`
+- wiki: `LOTR-EN07S137.0`, reprintOf: `LOTR-EN04S221.0`, field: `lore`
+- wiki: `LOTR-EN07S207.0`, reprintOf: `LOTR-EN01S226.0`, field: `lore`
+- wiki: `LOTR-EN07S225.0`, reprintOf: `LOTR-EN04S265.0`, field: `lore`
+- wiki: `LOTR-EN07S319.0`, reprintOf: `LOTR-EN01S299.0`, field: `lore`
+- wiki: `LOTR-EN07S322.0`, reprintOf: `LOTR-EN01S304.0`, field: `lore`
+- wiki: `LOTR-EN13A005.0`, reprintOf: `LOTR-EN13S037.0`, field: `strengthMod`
+- wiki: `LOTR-EN13A006.0`, reprintOf: `LOTR-EN13S046.0`, field: `resistanceMod`
+- wiki: `LOTR-EN13O005.0`, reprintOf: `LOTR-EN13S037.0`, field: `lore`
+- wiki: `LOTR-EN13O005.0`, reprintOf: `LOTR-EN13S037.0`, field: `strengthMod`
+- wiki: `LOTR-EN17A004.0`, reprintOf: `LOTR-EN17S020.0`, field: `resistanceMod`
+- wiki: `LOTR-EN17A004.0`, reprintOf: `LOTR-EN17S020.0`, field: `strengthMod`
+- wiki: `LOTR-EN17O002.0`, reprintOf: `LOTR-EN17S020.0`, field: `resistanceMod`
+- wiki: `LOTR-EN17O002.0`, reprintOf: `LOTR-EN17S020.0`, field: `strengthMod`
+
 ## Playable wiki cards without a Gemp ID (125)
 
 - wiki: `LOTR-EN00D001.0`, title: `Buckland Homestead`
@@ -249,9 +415,32 @@ None.
 
 None.
 
-## English cards whose GameText and TaggedGameText say different things on the wiki (the data has GameText) (199)
+## English cards whose GameText and TaggedGameText say different things on the wiki (the data has GameText) (260)
 
+- wiki: `LOTR-EN00J001.0`, GameText: `Bearer must be a [GONDOR] companion. Each time you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, discard 2 random cards from hand or discard this possession.`, TaggedGameText: `Bearer must be a [GONDOR] companion. Each time a you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, discard two random cards from hand or discard this possession.`
+- wiki: `LOTR-EN00J002.0`, GameText: `Bearer must be a Hobbit. Each time you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, exert bearer or discard this possession.`, TaggedGameText: `Bearer must be a Hobbit. Each time a you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, exert bearer or discard this possession.`
+- wiki: `LOTR-EN00J003.0`, GameText: `Bearer must be a [ROHAN] companion. Each time you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, add (2) or discard this possession.`, TaggedGameText: `Bearer must be a [ROHAN] companion. Each time a you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, add (2) or discard this possession.`
+- wiki: `LOTR-EN00S002.0`, GameText: `Bearer must be a Hobbit companion. The Shadow number of each site is -1. Discard Bill the Pony if he is at an underground site during the fellowship or regroup phase.`, TaggedGameText: `Bearer must be a Hobbit companion. The Shadow number of each site is -1. Discard Bill the Pony when at an underground site.`
+- wiki: `LOTR-EN00S006.0`, GameText: `Underground. Maneuver: Discard a tale from play or from hand to heal your companion.`, TaggedGameText: `Underground. Maneuver: Discard your tale from play or from hand to heal your companion.`
+- wiki: `LOTR-EN00S027.0`, GameText: `Ring-bearer (resistance 12).`, TaggedGameText: `Ring-bearer (resistance 12). Ring-bound.`
+- wiki: `LOTR-EN00S055.0`, GameText: `Besieger. When you play this minion, if you can spot another besieger, you may spot 6 companions to play a besieger from your discard pile and control a site.`, TaggedGameText: `Besieger. When you play this minion, you may spot another besieger and 6 companions to play a besieger from your discard pile and control a site.`
 - wiki: `LOTR-EN00S067.0`, GameText: `Ring-bearer (resistance 10). The cost of each artifact, possession, and [SHIRE] tale played on Frodo is -1.`, TaggedGameText: `Ring-bound. Ring-bearer (resistance 10). The cost of each artifact, possession, and [SHIRE] tale played on Frodo is -1.`
+- wiki: `LOTR-EN00S085.0`, GameText: `Degats +1. Acharne. Pour jouer, designez un seide [ORC]. Affectation : Affaiblissez ce seide pour l'affecter a un compagnon qui detient un artefact. Le joueur des Peuples Libres peut defausser un artefact en jeu pour prevenir ceci.`, TaggedGameText: `Damage +1. Fierce. To play, spot an [ORC] minion. Assignment: Exert this minion to assign it to a companion bearing an artifact. The Free Peoples player may discard an artifact from play to prevent this.`
+- wiki: `LOTR-EN00S126.0`, GameText: `Damage +1. Each time Lurtz wins a skirmish, the Free People?s player must exert X companions, where X is the current region number.`, TaggedGameText: `Damage +1 . Each time Lurtz wins a skirmish, the Free People’s player must exert X companions, where X is the current region number.`
+- wiki: `LOTR-EN00S127.0`, GameText: `Valiant. While the Ringbearer is assigned to a skirmish, each [ROHAN] companion gains hunter 1.`, TaggedGameText: `Valiant. While the Ring-bearer is assigned to a skirmish, each [ROHAN] companion gains hunter 1 .`
+- wiki: `LOTR-EN00W001.0`, GameText: `To play, spot a [DUNLAND] Man. Menace - When you play this minion, discard up to 2 Free People's possessions.`, TaggedGameText: `To play, spot a [DUNLAND] Man. Menace - When you play this minion you may discard up to 2 Free Peoples possessions.`
+- wiki: `LOTR-EN00W002.0`, GameText: `Damage +1. Triumph - At the start of the fellowship phase draw 4 cards.`, TaggedGameText: `Damage +1. Triumph - At the start of the fellowship phase you may draw 4 cards`
+- wiki: `LOTR-EN00W003.0`, GameText: `Archer. Triumph - At the start of the archery phase, make the fellowship archery total +1.`, TaggedGameText: `Archer. Triumph - At the start of the archery phase, you may make the fellowship archery total +1.`
+- wiki: `LOTR-EN00W004.0`, GameText: `Triumph - At the start of a skirmish involving Treebeard discard a minion he is skirmishing.`, TaggedGameText: `Unhasty. Triumph - At the start of a skirmish involving Treebeard you may discard a minion he is skirmishing. Assignment: Exert an unbound Hobbit to allow Treebeard to skirmish.`
+- wiki: `LOTR-EN00W005.0`, GameText: `To play, spot a [GOLLUM] condition. Menace - When you play Gollum make the move limit for this turn -1.`, TaggedGameText: `To play, spot a [GOLLUM] condition. Menace - When you play Gollum you may make the move limit for this turn –1.`
+- wiki: `LOTR-EN00W008.0`, GameText: `To play, spot a [MORIA] Orc. Menace - When you play this minion, draw 3 cards.`, TaggedGameText: `Damage +1. Fierce. To play, spot a [MORIA] Orc. Menace - When you play this minion you may draw 3 cards.`
+- wiki: `LOTR-EN00W009.0`, GameText: `Southron. Archer. To play, spot a [RAIDER] Man. Menace - When you play this minion, add ten tokens to the twilight pool.`, TaggedGameText: `Southron. Archer. To play, spot a [RAIDER] Man. Menace - When you play this minion you may make it ambush (9).`
+- wiki: `LOTR-EN00W010.0`, GameText: `Fierce. To play, spot a Nazgul. Menace - When you play this minion add 2 burdens.`, TaggedGameText: `Fierce. To play, spot a Nazgûl. Menace - When you play this minion, you may add 2 burdens.`
+- wiki: `LOTR-EN00W011.0`, GameText: `Triumph - At the start of the fellowship phase, the move limit for this turn is +1.`, TaggedGameText: `Triumph - At the start of the fellowship phase, you may make the move limit for this turn +1.`
+- wiki: `LOTR-EN00W013.0`, GameText: `Triumph - At the start of the fellowship phase remove 3 burdens. Response: If Frodo dies, make Sam the Ring-bearer (Resistance 5).`, TaggedGameText: `Triumph - At the start of the fellowship phase you may remove 3 burdens. Response: If Frodo dies, make Sam the Ring-bearer (Resistance 5).`
+- wiki: `LOTR-EN00W034.0`, GameText: `Damage +1. Hunter 1. (While skirmishing a non-hunter character, this character is strength +1.) Each time Gimli wins a skirmish, you may add a threat to wound a minion (or wound a hunter minion twice).`, TaggedGameText: `Damage + 1. Hunter 1 (While skirmishing a non-hunter character, this character is strength +1.) Each time Gimli wins a skirmish, you may add a threat to wound a minion (or wound a hunter minion twice).`
+- wiki: `LOTR-EN00W036.0`, GameText: `Saruman cannot be assigned to a skirmish. While you can spot 6 companions, each minion gains hunter 2. Response: If a hunter minion is about to take a wound, exert Saruman to prevent that.`, TaggedGameText: `Saruman cannot be assigned to skirmish an unwounded character. While you can spot 6 companions, all minions gain hunter 2. Response: If a hunter minion is about to take a wound, exert Saruman to prevent that.`
+- wiki: `LOTR-EN00W037.0`, GameText: `Fierce. Each time the Witch-king wins a fierce skirmish, you may exert a companion for each companion you can spot over 4.`, TaggedGameText: `Fierce. When you play the Witch-king, you may spot an exhausted companion to add 2 threats. Each time the Witch-king wins a skirmish, you may remove a threat to exert a companion for each companion over 4.`
 - wiki: `LOTR-EN01S001.0`, GameText: `Response: If bearer is about to take a wound, he wears The One Ring until the regroup phase. While wearing The One Ring, each time the Ring-bearer is about to take a wound, add 2 burdens instead.`, TaggedGameText: `Response: If bearer is about to take a wound, he wears The One Ring until the regroup phase. While wearing The One Ring, each time the Ring-bearer is about to take a wound, add two burdens instead.`
 - wiki: `LOTR-EN01S008.0`, GameText: `Bearer must be a Dwarf. Bearer may not be overwhelmed unless his strength is tripled.`, TaggedGameText: `Bearer must be a Dwarf. Bearer may not be overwhelmed unless his or her strength is tripled.`
 - wiki: `LOTR-EN01S009.0`, GameText: `Bearer must be a Dwarf. Each time a player's minion loses a skirmish to bearer, that player discards the top card from his draw deck.`, TaggedGameText: `Bearer must be a Dwarf. Each time a player’s minion loses a skirmish to bearer, that player discards the top card from his or her draw deck.`
@@ -274,6 +463,7 @@ None.
 - wiki: `LOTR-EN01S338.0`, GameText: `River. Sanctuary. The twilight cost of the first Nazgul played at Ford of Bruinen each turn is -5.`, TaggedGameText: `River. Sanctuary. The twilight cost of the first Nazgûl played at Ford at Bruinen each turn is -5.`
 - wiki: `LOTR-EN01S338.1`, GameText: `River. Sanctuary. The twilight cost of the first Nazgul played to Ford of Bruinen each turn is -5.`, TaggedGameText: `River. Sanctuary. The twilight cost of the first Nazgûl played at Ford of Bruinen each turn is -5.`
 - wiki: `LOTR-EN01S348.0`, GameText: `Mountain. Shadow: Spot a [ISENGARD] minion to play a weather card from your draw deck (limit one per turn).`, TaggedGameText: `Mountain. Shadow: Spot a [ISENGARD] minion to play a weather card from your draw deck (limit 1 per turn).`
+- wiki: `LOTR-EN02M002.0`, GameText: `Ring-bearer (resistance 10). The cost of each artifact, possession, and [SHIRE] tale played on Frodo is -1.`, TaggedGameText: `Ring-bound. Ring-bearer (resistance 10). The cost of each artifact, possession, and [SHIRE] tale played on Frodo is -1.`
 - wiki: `LOTR-EN02S102.0`, GameText: `Ring-bearer (resistance 10). The cost of each artifact, possession, and [SHIRE] tale played on Frodo is -1.`, TaggedGameText: `Ring-bound. Ring-bearer (resistance 10). The cost of each artifact, possession, and [SHIRE] tale played on Frodo is -1.`
 - wiki: `LOTR-EN04S111.0`, GameText: `Bearer must be Faramir. Skirmish: Discard a [GONDOR] card from hand to make a Ringbound Man strength +1.`, TaggedGameText: `Bearer must be Faramir. Skirmish: Discard a [GONDOR] card from hand to make a Ring-bound Man strength +1.`
 - wiki: `LOTR-EN04S120.0`, GameText: `Plays to your support area. While the fellowship is at site 6T, each Ring-bound Man takes no more than 1 wound during each skirmish phase. Fellowship: Add (2) and discard this condition to heal a Ring-bound Man.`, TaggedGameText: `Plays to your support area. While the fellowship is at site 6[TOWER], each Ring-bound Man takes no more than 1 wound during each skirmish phase. Fellowship: Add (2) and discard this condition to heal a Ring-bound Man.`
@@ -290,6 +480,8 @@ None.
 - wiki: `LOTR-EN04S303.0`, GameText: `Bearer must be Frodo. Skirmish: At sites 1T to 4T, add a burden and discard this possession to cancel a skirmish involving Frodo. At any other site, discard this possession to remove a burden and heal Frodo.`, TaggedGameText: `Bearer must be Frodo. Skirmish: At sites 1[TOWER] to 4[TOWER], add a burden and discard this possession to cancel a skirmish involving Frodo. At any other site, discard this possession to remove a burden and heal Frodo.`
 - wiki: `LOTR-EN04S319.0`, GameText: `Stealth. Skirmish: At sites 1T to 4T, cancel a skirmish involving a Hobbit. At any other site, prevent a Hobbit from being overwhelmed unless his or her strength is tripled.`, TaggedGameText: `Stealth. Skirmish: At sites 1[TOWER] to 4[TOWER], cancel a skirmish involving a Hobbit. At any other site, prevent a Hobbit from being overwhelmed unless his or her strength is tripled.`
 - wiki: `LOTR-EN04S321.0`, GameText: `Stealth. Skirmish: At sites 1T to 5T, cancel a skirmish involving a Hobbit. At any other site, prevent a Hobbit from taking more than 1 wound.`, TaggedGameText: `Stealth. Skirmish: At sites 1[TOWER] to 5[TOWER], cancel a skirmish involving a Hobbit. At any other site, prevent a Hobbit from taking more than 1 wound.`
+- wiki: `LOTR-EN05M001.0`, GameText: `Gollum is strength +1 for each burden. Each times Gollum wins a skirmish, you may add a burden.`, TaggedGameText: `Gollum is strength +1 for each burden. Each time Gollum wins a skirmish, you may add a burden.`
+- wiki: `LOTR-EN05M002.0`, GameText: `Maneuver: Spot 4 Free Peoples cultures and exert Grima to return an unbound companion, and all cards on him or her, to their owners? hands.`, TaggedGameText: `Maneuver: Spot 4 Free Peoples cultures and exert Gríma to return an unbound companion, and all cards on him or her, to their owners’ hands.`
 - wiki: `LOTR-EN05S019.0`, GameText: `Unhasty. Assignment: Exert an unbound Hobbit or discard 2 cards from hand to allow Lidenroot to skirmish. Skirmish: Exert Lidenroot to wound an [ISENGARD] minion he is skirmishing.`, TaggedGameText: `Unhasty. Assignment: Exert an unbound Hobbit or discard 2 cards from hand to allow Lindenroot to skirmish. Skirmish: Exert Lindenroot to wound an [ISENGARD] minion he is skirmishing.`
 - wiki: `LOTR-EN05S025.0`, GameText: `Gollum is strength +1 for each burden. Each times Gollum wins a skirmish, you may add a burden.`, TaggedGameText: `Gollum is strength +1 for each burden. Each time Gollum wins a skirmish, you may add a burden.`
 - wiki: `LOTR-EN05S030.0`, GameText: `Shadow: Play Gollum from your draw deck or your discard pile. Skirmish: Discard a card at random from hand to make Gollum strength +3.`, TaggedGameText: `Shadow: Play Gollum from your draw deck or discard pile. Skirmish: Discard a card at random from hand to make Gollum strength +3.`
@@ -306,20 +498,25 @@ None.
 - wiki: `LOTR-EN05S096.0`, GameText: `Skirmish: Make a companion or ally skirmishing a [SAURON] Orc strength -1 for each ring-bound companion. Response: If a free people player reveals this card from your hand, discard this card to add 2 burdens.`, TaggedGameText: `Skirmish: Make a companion or ally skirmishing a [SAURON] Orc strength -1 for each Ring-bound companion. Response: If a Free Peoples player reveals this card from your hand, discard this card to add 2 burdens.`
 - wiki: `LOTR-EN05S102.0`, GameText: `Plays to your support area. The twilight cost of the first [SAURON] Orc played at site 4T is -3. Shadow: Spot 2 [SAURON] Orcs and discard 4 cards from hand to draw 3 cards. Discard this condition.`, TaggedGameText: `Plays to your support area. The twilight cost of the first [SAURON] Orc played at site 4[TOWER] is -3. Shadow: Spot 2 [SAURON] Orcs and discard 4 cards from hand to draw 3 cards. Discard this condition.`
 - wiki: `LOTR-EN05S115.0`, GameText: `Ring-bound. While you can spot Frodo and Smeagol, Sam may not be overwhelmed unless is strength is tripled. Response: If Frodo is killed, make Sam the Ring-bearer (resistance 5).`, TaggedGameText: `Ring-bound. While you can spot Frodo and Sméagol, Sam may not be overwhelmed unless his strength is tripled. Response: If Frodo is killed, make Sam the Ring-bearer (resistance 5).`
+- wiki: `LOTR-EN05S125.0`, GameText: `Warg-rider. While Foul Horde is not exhausted, it is fierce. While Foul Horde has at least 3 vitality, it is ambush (1). While Foul Horde has at least 4 vitality, it is damage + 1.`, TaggedGameText: `Warg-rider. While Foul Horde is not exhausted, it is fierce. While Foul Horde has at least 3 vitality, it is ambush (1). While Foul Horde has at least 4 vitality, it is damage +1.`
+- wiki: `LOTR-EN05S127.0`, GameText: `Bearer must be [ROHAN] Man. Skirmish: Discard this possession to cancel a skirmish involving bearer. A minion in this skirmish may exert to prevent this.`, TaggedGameText: `Bearer must be a [ROHAN] Man. Skirmish: Discard this possession to cancel a skirmish involving bearer. A minion in this skirmish may exert to prevent this.`
 - wiki: `LOTR-EN06S033.0`, GameText: `Quickbeam's twilight cost is -1 for each Ent and unbound Hobbit you can spot.`, TaggedGameText: `Quickbeam’s twilight cost is –1 for each Ent or unbound Hobbit you can spot.`
 - wiki: `LOTR-EN06S075.0`, GameText: `Plays to your support area. Each time a companion or ally loses a skirmish involving a [ISENGARD] Man, you may spot a possession to stack that possession here.`, TaggedGameText: `Each time a companion or ally loses a skirmish involving an [ISENGARD] Man, you may spot a possession to stack that possession here.`
 - wiki: `LOTR-EN06S077.0`, GameText: `Plays to your support area. At sites 2T and 3T, The Balrog's twilight cost is -3. Skirmish: Discard this condition to make a unique [MORIA] minion strength +3.`, TaggedGameText: `At sites 2[TOWER] and 3[TOWER], The Balrog’s twilight cost is –3. Skirmish: Discard this condition to make a unique [MORIA] minion strength +3.`
 - wiki: `LOTR-EN06S085.1`, GameText: `Bearer must be a Nazgul. While bearer is Ulaire Toldea, each time he wins a skirmish the Free Peoples player must discard a Free Peoples possession or a Free Peoples condition.`, TaggedGameText: `Bearer must be a Nazgûl. While bearer is Úlairë Toldëa, each time he wins a skirmish the Free Peoples player must discard a Free Peoples possession or Free Peoples condition.`
 - wiki: `LOTR-EN07S044.0`, GameText: `At the start of the regroup phase, you may discard 2 cards from hand to heal Gandalf.`, TaggedGameText: `At the start of your regroup phase, you may discard 2 cards from hand to heal Gandalf.`
 - wiki: `LOTR-EN07S079.0`, GameText: `Bearer must be Aragorn. Discard any other weapon he bears. He is damage +1 and cannot bear other weapons. Fellowship or Regroup: If the fellowship is at any site 2 or any site 5, play the fellowship's next site (replacing opponent's site if necessary).`, TaggedGameText: `Bearer must be Aragorn. Discard other weapons he bears. He is damage +1 and cannot bear other weapons. Fellowship or Regroup: If the fellowship is at any site 2 or any site 5, play the fellowship’s next site (replacing opponent’s site if necessary).`
+- wiki: `LOTR-EN07S084.0`, GameText: `Make a [GONDOR] or [SHIRE] companion bearing a hand weapon strength +2 and damage +1.`, TaggedGameText: `Skirmish: Make a [GONDOR] or [SHIRE] companion bearing a hand weapon strength +2 and damage +1 .`
 - wiki: `LOTR-EN07S126.0`, GameText: `Bearer must be an [GONDOR] companion. Each minion gains this ability: 'Assignment: Assign this minion to bearer of Unexpected Visitor.' Regroup: Discard this condition to discard a minion and remove (4).`, TaggedGameText: `Bearer must be a [GONDOR] companion. Each minion gains this ability: “ Assignment: Assign this minion to bearer of Unexpected Visitor.” Regroup: Discard this condition to discard a minion and remove (4).`
 - wiki: `LOTR-EN07S170.0`, GameText: `Southron. Archer. While you have initiative, the Ring-bearer cannot take wounds during the archery phase and this minion is ambush (8).`, TaggedGameText: `Southron. Archer. While you have initiative, the Ring-bearer may not take wounds during the archery phase and this minion is ambush (8).`
+- wiki: `LOTR-EN07S207.0`, GameText: `Exert a Nazgul to wound each ally.`, TaggedGameText: `Exert a Nazgûl to wound every ally.`
 - wiki: `LOTR-EN07S218.0`, GameText: `Regroup: If you have initiative, discard Ulaire Otsea to make the Free Peoples player exert a Ring-bound companion twice or return and unbound companion to his or her hand.`, TaggedGameText: `Regroup: If you have initiative, discard Úlairë Otsëa to make the Free Peoples player exert a Ring–bound companion twice or return an unbound companion to his or her hand.`
 - wiki: `LOTR-EN07S219.0`, GameText: `Fierce. While you have initiative and can spot a Nazgul, Ulaire Toldea?s twilight cost is -6.`, TaggedGameText: `Fierce. While you have initiative and can spot a Nazgûl, Úlairë Toldëa’s twilight cost is –6.`
 - wiki: `LOTR-EN07S279.0`, GameText: `Besieger. Skirmish: Stack your besieger on a site you control to make Gorgoroth Troop strength +2.`, TaggedGameText: `Besieger. Skirmish: Stack a besieger on a site you control to make Gorgoroth Troop strength +2.`
 - wiki: `LOTR-EN07S293.0`, GameText: `Skirmish: Discard a card from hand to make a companion skirmishing this minion strength -1 for each other [SAURON] Orc you spot (limit -3).`, TaggedGameText: `Skirmish: Discard a card from your hand to make a companion skirmishing this minion strength –1 for each other [SAURON] Orc you spot (limit –3).`
 - wiki: `LOTR-EN07S312.0`, GameText: `If your [SAURON] Orc wins a skirmish, make all your [SAURON] Orc fierce until the regroup phase.`, TaggedGameText: `If your [SAURON] Orc wins a skirmish, make all your [SAURON] Orcs fierce until the regroup phase.`
 - wiki: `LOTR-EN07S318.0`, GameText: `Ring-bearer (resistance 10). Ring-bound. Skirmish: At sites 6K to 8K, add 4 burdens to wound a minion skirmishing Frodo.`, TaggedGameText: `Ring-bearer (resistance 10). Ring-bound. Skirmish: At sites 6[KING] to 8[KING], add 4 burdens to wound a minion skirmishing Frodo.`
+- wiki: `LOTR-EN07S322.0`, GameText: `Exert a companion (except a Hobbit) to make a Hobbit strength +3.`, TaggedGameText: `Skirmish: Exert a companion (except a Hobbit) to make a Hobbit strength +3.`
 - wiki: `LOTR-EN08S006.0`, GameText: `Spot a Dwarf who is damage +X to make him strength +X.`, TaggedGameText: `Make a Dwarf who is damage +X strength +X.`
 - wiki: `LOTR-EN08S009.0`, GameText: `Spot an Elf companion and make the fellowship archery total -X (to a minimum of 0) to heal X unbound companions. You cannot use archery special abilities.`, TaggedGameText: `Spot an Elf companion and make the fellowship archery total –X (to a minimum of 0) to heal X unbound companions. You may not use archery special abilities.`
 - wiki: `LOTR-EN08S012.0`, GameText: `Exert an Elf companion and make the fellowship archery total -X (to a minimum of 0) to wound a minion X times. You cannot use archery special abilities.`, TaggedGameText: `Exert an Elf companion and make the fellowship archery total –X (to a minimum of 0) to wound a minion X times. You may not use archery special abilities.`
@@ -361,6 +558,9 @@ None.
 - wiki: `LOTR-EN11S229.0`, GameText: `Mountain. At the start of your fellowship phase, you may exert a Dwarf to play a [DWARF] possession from your draw deck.`, TaggedGameText: `Mountain. At the start of your fellowship phase, you may exert a Dwarf to play a [DWARVEN] possession from your draw deck.`
 - wiki: `LOTR-EN11S241.0`, GameText: `Battleground. When the fellowship moves to the site, add 2 for each companion over 5.`, TaggedGameText: `Battleground. When the fellowship moves to the site, add (2) for each companion over 5.`
 - wiki: `LOTR-EN11S257.0`, GameText: `Plains. During the archery phase, [URUK] minions cannot take wounds.`, TaggedGameText: `Plains. During the archery phase, [URUK-HAI] minions cannot take wounds.`
+- wiki: `LOTR-EN12O005.0`, GameText: `Play a Nazgul. His twilight cost is -1 for each forest site you can spot (limit +4).`, TaggedGameText: `Play a Nazgûl. His twilight cost is –1 for each forest site you can spot (limit –4).`
+- wiki: `LOTR-EN12O008.0`, GameText: `Fierce. Toil 1. Response: If you are playing a [WRAITH] event that has toil X, exert Ulaire Enquea to reduce that event's twilight cost by X.`, TaggedGameText: `Fierce. Toil 1. (For each [WRAITH] character you exert when playing this, its twilight cost is –1.) Response: If you are playing a [WRAITH] event that has toil X, exert Úlairë Enquëa to reduce that event’s twilight cost by X.`
+- wiki: `LOTR-EN12O009.0`, GameText: `Fierce. The Witch-king is twilight cost-1 for each wound on the Ring-bearer. Each time a companion is played, you may reveal this card from hand to exert the Ring-bearer.`, TaggedGameText: `Fierce. The Witch-king is twilight cost –1 for each wound on the Ring-bearer. Each time a companion is played, you may reveal this card from hand to exert the Ring-bearer.`
 - wiki: `LOTR-EN12S001.0`, GameText: `Spot a Dwarf to choose a Shadow player who must spot a race. Discard from play all minions of all other races.`, TaggedGameText: `Spot a Dwarf to choose a Shadow player who must spot a Shadow race. Discard from play all minions of all other races.`
 - wiki: `LOTR-EN12S002.0`, GameText: `Bearer must be a Dwarf. Each minion skirmishing bearer loses all damage bonus. Skirmish: Discard this possession to transfer one of bearer's possessions to another eligible bearer.`, TaggedGameText: `Bearer must be a Dwarf. Each minion skirmishing bearer loses all damage bonuses. Skirmish: Discard this possession to transfer one of bearer’s possessions to another eligible bearer.`
 - wiki: `LOTR-EN12S122.0`, GameText: `Each time you play a Hobbit, you may remove a burden. Then, if the fellowship is at a dwelling site, heal the Ring-bearer.`, TaggedGameText: `Each time you play a Hobbit, you may remove a burden. Then, if the fellowship is at dwelling site, heal the Ring-bearer.`
@@ -369,6 +569,9 @@ None.
 - wiki: `LOTR-EN12S159.0`, GameText: `Bearer must be an [URUK-HAI] minion. When you play this possession on a minion that has twilight cost of 4 or more, draw a card.`, TaggedGameText: `Bearer must be an [URUK-HAI] minion. When you play this possession on a minion that has a twilight cost of 4 or more, draw a card.`
 - wiki: `LOTR-EN12S187.0`, GameText: `Mountain. Maneuver: Remove 2 and exert your minion that is not fierce to make that minion fierce until the regroup phase.`, TaggedGameText: `Mountain. Maneuver: Remove (2) and exert your minion that is not fierce to make that minion fierce until the regroup phase.`
 - wiki: `LOTR-EN12S192.0`, GameText: `Mountain. Shadow: Remove 2 and discard 2 Free Peoples cards from hand to draw a card.`, TaggedGameText: `Mountain. Shadow: Remove (2) and discard 2 Free Peoples cards from hand to draw a card.`
+- wiki: `LOTR-EN13A008.0`, GameText: `Denethor is resistance +1 for each [GONDOR] possession in your discard pile. Maneuver: Spot a [GONDOR] possession borne by a companion and remove that possession from the game to exert a minion twice.`, TaggedGameText: `Denethor is resistance +1 for each [GONDOR] possession in your discard pile. Maneuver: Spot a [GONDOR] possession borne by a companion and remove that posssession from the game to exert a minion twice.`
+- wiki: `LOTR-EN13O006.0`, GameText: `Aragorn is strength is +1 for each [GONDOR] card that has a culture token on it. At the start of each assignment phase, you may exert Aragorn to make an unbound companion that has resistance 7 or more Defender +1 until the regroup phase.`, TaggedGameText: `Aragorn is strength +1 for each [GONDOR] card that has a culture token on it. At the start of each assignment phase, you may exert Aragorn to make an unbound companion that has resistance 7 or more defender +1 until the regroup phase.`
+- wiki: `LOTR-EN13O007.0`, GameText: `Denethor is resistance +1 for each [GONDOR] possession in your discard pile. Maneuver: Spot a [GONDOR] possession borne by a companion and remove that possession from the game to exert a minion twice.`, TaggedGameText: `Denethor is resistance +1 for each [GONDOR] possession in your discard pile. Maneuver: Spot a [GONDOR] possession borne by a companion and remove that posssession from the game to exert a minion twice.`
 - wiki: `LOTR-EN13S019.0`, GameText: `Spot 3 Elves, spot a Shadow race, and choose a Shadow player to wound each of that player?s minions which is not of that race.`, TaggedGameText: `Spot 3 Elves, spot a Shadow race, and choose a Shadow player to wound each of that player’s minions which is not of that race.`
 - wiki: `LOTR-EN13S021.0`, GameText: `Spot 2 Elf archers to make the fellowship archery total +1 (or +2 if a Shadow player has replaced the fellowship?s current site this turn).`, TaggedGameText: `Spot 2 Elf archers to make the fellowship archery total +1 (or +2 if a Shadow player has replaced the fellowship’s current site this turn).`
 - wiki: `LOTR-EN13S049.0`, GameText: `To play, spot Smeagol. When you play this, add a [GOLLUM] token here for each [GOLLUM] card you can spot. Maneuver: Discard this from play or remove 2 tokens from here to spot a Shadow condition and place that condition on top of its owner?s draw deck.`, TaggedGameText: `To play, spot Sméagol. When you play this, add a [GOLLUM] token here for each [GOLLUM]card you can spot. Maneuver: Discard this from play or remove 2 tokens from here to spot a Shadow condition and place that condition on top of its owner’s draw deck.`
@@ -381,6 +584,15 @@ None.
 - wiki: `LOTR-EN13S133.0`, GameText: `When you play this, you may reinforce a [ROHAN] token. Each time a Shadow player replaces the fellowship?s current site, you may spot another [ROHAN] Man to make, until the regroup phase, the fellowship archery total +2 and the minion archery total -2.`, TaggedGameText: `When you play this, you may reinforce a [ROHAN] token. Each time a Shadow player replaces the fellowship’s current site, you may spot another [ROHAN] Man to make, until the regroup phase, the fellowship archery total +2 and the minion archery total –2.`
 - wiki: `LOTR-EN13S147.0`, GameText: `When you play this, add a [SHIRE] token here. At the start of the regroup phase, you may discard this from play or remove a token from here to heal a [SHIRE] companion.`, TaggedGameText: `When you play this, add a [SHIRE] token here. At the start of the regoup phase, you may discard this from play or remove a token from here to heal a [SHIRE] companion.`
 - wiki: `LOTR-EN13S164.0`, GameText: `To play, spot an [URUK-HAI] minion. When you play this, if you spot a battleground site on the adventure path, reinforce 3 [URUK-HAI] tokens. Each time the Free Peoples player plays the fellowship?s next site, you may discard a condition from play.`, TaggedGameText: `To play, spot an [URUK-HAI] minion. When you play this, if you spot a battleground site on the adventure path, reinforce 3 [URUK-HAI] tokens. Each time the Free Peoples player plays the fellowship’s next site, you may discard a condition from play.`
+- wiki: `LOTR-EN15A006.0`, GameText: `Spell. Spot Gandalf and an unbound companion skirmishing a minion to use Gandalf?s resistance to resolve that skirmish instead of that companion?s strength.`, TaggedGameText: `Spell . Spot Gandalf and an unbound companion skirmishing a minion to use Gandalf’s resistance to resolve that skirmish instead of that companion’s strength.`
+- wiki: `LOTR-EN15A012.0`, GameText: `Hunter 3. (While skirmishing a non-hunter character, this character is strength +3.) When you play Gorbag, you may discard a card from the top of the Free Peoples player?s deck for each hunter character you can spot.`, TaggedGameText: `Hunter 3. (While skirmishing a non-hunter character, this character is strength +3.) When you play Gorbag, you may discard a card from the top of the Free Peoples player’s deck for each hunter character you can spot.`
+- wiki: `LOTR-EN15A013.0`, GameText: `Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Eomer?s twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Eomer strength +2.`, TaggedGameText: `Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Éomer’s twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Éomer strength +2.`
+- wiki: `LOTR-EN15O001.0`, GameText: `Archer. Hunter 1. Archery: Exert Legolas to make the fellowship archery total +1 for each hunter minion you can spot (limit +3).`, TaggedGameText: `Archer. Hunter 1 (While skirmishing a non-hunter character, this character is strength +1.) . Archery: Exert Legolas to make the fellowship archery total +1 for each hunter minion you can spot.(Limit +3)`
+- wiki: `LOTR-EN15O002.0`, GameText: `To play, spot 2 Hobbits. Each time you play a spell, you may add a burden to wound a minion. At the start of each skirmish involving Gandalf, you may draw a card, then discard a card from your hand.`, TaggedGameText: `To play, spot 2 Hobbits. Each time you play a spell, you may add a burden to wound a minion. At the start of each skirmish involving Gandalf, you may draw a card and then discard a card from your hand.`
+- wiki: `LOTR-EN15O003.0`, GameText: `Quickbeam is twilight cost -1 for each Ent you can spot. Maneuver: Discard this companion to place another [Gandalf} companion from your discard pile on the bottom of your draw deck and reinforce a [GANDALF] token.`, TaggedGameText: `Quickbeam is twilight cost -1 for each Ent you can spot. Maneuver: Discard this companion to place another [GANDALF] companion from your discard pile on the bottom of your draw deck and reinforce a [GANDALF] token.`
+- wiki: `LOTR-EN15O004.0`, GameText: `Ranger. Hunter 2. Maneuver: Add a threat to exert a non-hunter minion with strength less than Aragorn.`, TaggedGameText: `Ranger. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) Maneuver: Add a threat to exert a non-hunter minion with strength less than Aragorn's.`
+- wiki: `LOTR-EN15O006.0`, GameText: `Valiant. Hunter 2. While you can spot a [ROHAN] Man, Eomer's twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Eomer strength +2.`, TaggedGameText: `Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Éomer’s twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Éomer strength +2.`
+- wiki: `LOTR-EN15S002.0`, GameText: `Response: If bearer is about to take a wound in a skirmish, he wears The One Ring until the regroup phase. While wearing The One Ring, each time the Ring-bearer is about to take a wound during a skirmish, add a burden instead.`, TaggedGameText: `Response: If the Ring-bearer is about to take a wound in a skirmish, he or she wears The One Ring until the regroup phase. While the Ring-bearer is wearing The One Ring, each time he or she is about to take a wound in a skirmish, add a burden instead.`
 - wiki: `LOTR-EN15S021.0`, GameText: `Spot an Elf to make the fellowship archery total +1 for each minion with twilight cost 2 or less that you can spot.`, TaggedGameText: `Spot an Elf to make the fellowship archery total +1 for each minion with twilight cost of 2 or less that you can spot.`
 - wiki: `LOTR-EN15S026.0`, GameText: `Aid - (1). (At the start of the maneuver phase, you may add(1) to transfer this to a companion.) Each time you transfer this to a companion, you may exert an Elf to make the fellowship?s current site a forest until the end of the turn.`, TaggedGameText: `Aid – (1). (At the start of the maneuver phase, you may add (1) to transfer this to a companion.) Each time you transfer this to a companion, you may exert an Elf to make the fellowship’s current site a forest until the end of the turn.`
 - wiki: `LOTR-EN15S030.0`, GameText: `Leaflock?s twilight cost is -1 for each Ent you can spot. While you can spot 4 other Ents, Leaflock is strength +4.`, TaggedGameText: `Leaflock’s twilight cost is -1 for each Ent you can spot. While you can spot 3 other Ents, Leaflock is strength +4.`
@@ -410,6 +622,15 @@ None.
 - wiki: `LOTR-EN15S181.0`, GameText: `Remove 2 threats to play a Nazgul. That Nazgul is twilight cost -2 and gains hunter?2 (While skirmishing a non-hunter character, this character is strength +2.) until the start of the regroup phase.`, TaggedGameText: `Remove 2 threats to play a Nazgûl. That Nazgûl is twilight cost –2 and gains hunter 2 until the start of the regroup phase.`
 - wiki: `LOTR-EN15S192.0`, GameText: `Battleground. Each time a follower is transferred to a character, the first Shadow player may exert a companion twice.`, TaggedGameText: `Battleground. Each time a follower is transfered to a character, the first Shadow player may exert a companion twice.`
 - wiki: `LOTR-EN16S005.0`, GameText: `Enduring. While you can spot another [WRAITH] Wraith, wounds cannot be healed and burdens can not be removed (except by Wraiths). Skirmish: Exert Spirit of Dread to make another [WRAITH] Wraith strength +1.`, TaggedGameText: `Enduring. While you can spot another [WRAITH] Wraith, wounds cannot be healed and burdens can not be removed (except by Wraiths). Skrimish: Exert Spirit of Dread to make another [WRAITH] Wraith strength +1.`
+- wiki: `LOTR-EN17A006.0`, GameText: `While Faramir is the Ring-bearer, at the start of each skirmish involving him, add 2 burdens or 2 threats. Skirmish: While Faramir is the Ring-bearer, you may wound Faramir to make a minion skirmishing a [GONDOR] Man roaming until the end of turn.`, TaggedGameText: `While Faramir is the Ring-bearer, at the start of each skirmish involving him, add 2 burdens or 2 threats. Skirmish: While Faramir is the Ring-bearer, you may wound Faramir to make a minion skirmishing a [GONDOR] Man roaming until the end of the turn.`
+- wiki: `LOTR-EN17A007.0`, GameText: `c`, TaggedGameText: `Bearer must be Elendil or Isildur. Bearer is damage +1 . Each time bearer wins a skirmish, you may exert him to discard a Shadow possession.`
+- wiki: `LOTR-EN17A012.0`, GameText: `Valiant. While the Ringbearer is assigned to a skirmish, each [ROHAN] companion gains hunter 1.`, TaggedGameText: `Valiant. While the Ring-bearer is assigned to a skirmish, each [ROHAN] companion gains hunter 1 .`
+- wiki: `LOTR-EN17A014.0`, GameText: `While the Ringbearer is assigned to a skirmish, each [ROHAN] companion is strength +1. Regroup: Spot 2 [ROHAN] followers and exert Theoden to liberate a site.`, TaggedGameText: `While the Ring-bearer is assigned to a skirmish, each [ROHAN] companion is strength +1. Regroup: Spot 2 [ROHAN] followers and exert Théoden to liberate a site.`
+- wiki: `LOTR-EN17A018.0`, GameText: `Bearer must be a Nazgul. Bearer is damage +1. When you play this artifact, you may remove two threats to take a [WRAITH] card into hand from your discard pile. Response: If a player reconciles, return bearer to his owner's hand.`, TaggedGameText: `Bearer must be a Nazgûl. Bearer is damage +1 . When you play this artifact, you may remove 2 threats to take a [WRAITH] card into hand from your discard pile. Response: If a player reconciles, return bearer to his owner's hand.`
+- wiki: `LOTR-EN17O002.0`, GameText: `Aid - Add a threat. If bearer is a [GANDALF] Wizard, each time bearer wins a skirmish, you may exert a minion (if that minion is a Wizard, wound it instead).`, TaggedGameText: `Aid - Add a threat. (At the start of the maneuver phase, you may add a threat to transfer this to a companion.) If bearer is a [GANDALF] Wizard, each time bearer wins a skirmish, you may exert a minion (if that minion is a Wizard, wound it instead).`
+- wiki: `LOTR-EN17O003.0`, GameText: `To play, spot Denethor (or 2 [GONDOR] companions). Each time a minion is killed or discarded from play during a kirmish, you may reinforce a [GONDOR] token. Maneuver: Remove 3 [GONDOR] tokens to discard a possession.`, TaggedGameText: `To play, spot Denethor (or 2 [GONDOR] companions). Each time a minion is killed or discarded from play during a skirmish, you may reinforce a [GONDOR] token. Skirmish: Remove 3 [GONDOR] tokens to discard a possession.`
+- wiki: `LOTR-EN17O008.0`, GameText: `Bearer must be a Nazgul. Each time bearer wins a skirmish, the Free Peoples player must either add a burden or exert a companion. Response: If a player reconciles, return bearer to his owners hand.`, TaggedGameText: `Bearer must be a Nazgûl. Each time bearer wins a skirmish, the Free Peoples player must either add a burden or exert a companion. Response: If a player reconciles, return bearer to his owner's hand.`
+- wiki: `LOTR-EN17O009.0`, GameText: `Bearer must be a Nazgul. Bearer is damage +1. When you play this artifact, you may remove two threats to take a [WRAITH] card into hand from your discard pile. Response: If a player reconciles, return bearer to his owners hand.`, TaggedGameText: `Bearer must be a Nazgûl. Bearer is damage +1 . When you play this artifact, you may remove 2 threats to take a [WRAITH] card into hand from your discard pile. Response: If a player reconciles, return bearer to his owner's hand.`
 - wiki: `LOTR-EN17S002.0`, GameText: `When you play this condition, you may add a [DWARVEN] token here. While you can spot 4 [DWARVEN] tokens and 2 Dwarves, each [ORC] Orc gains this text 'To play, remove an [ORC] card from your discard pile from the game.' Skirmish: Discard this condition to exert a minion for each Dwarf you can spot.`, TaggedGameText: `When you play this condition, you may add a [DWARVEN] token here. While you can spot 4 [DWARVEN] tokens and 2 Dwarves, each[ORC]Orc gains this text "To play, remove an ¥ card from your discard pile from the game.” Skirmish: Discard this condition to exert a minion for each Dwarf you can spot.`
 - wiki: `LOTR-EN17S010.0`, GameText: `When you play this condition, add an [ELVEN] token here for each hunter you can spot. Maneuver: Discard this or remove a token from here and spot an [ELVEN] hunter to discard a condition.`, TaggedGameText: `When you play this, add an [ELVEN] token here for each hunter you can spot. Maneuver: Discard this or remove a token from here and spot an [ELVEN] hunter to discard a condition.`
 - wiki: `LOTR-EN17S013.0`, GameText: `To play, spot an Elf. Each time the fellowship moves to a region one site, add a threat. Each time the fellowship moves to a region two site, heal an Elf. Each time the fellowship moves to a region three site, draw a card.`, TaggedGameText: `To play, spot an Elf. Each time the fellowship moves to a region 1 site, add a threat. Each time the fellowship moves to a region 2 site, heal an Elf. Each time the fellowship moves to a region 3 site, draw a card.`
@@ -432,6 +653,12 @@ None.
 - wiki: `LOTR-EN17S133.0`, GameText: `Fierce. While this minion is assigned to a skirmish, each hunter companion loses its special abilities and skirmish events may not be played in those companions skirmishes.`, TaggedGameText: `Fierce. While this minion is assigned to a skirmish, each hunter companion loses its special abilities and skirmish events can not be played in those companions' skirmishes.`
 - wiki: `LOTR-EN17S136.0`, GameText: `Fierce. Hunter 4 (While skirmishing a non-hunter character, this character is strength +4.). Each time this minion is assigned to a non-hunter companion, you may heal a hunter.`, TaggedGameText: `Damage +1. Hunter 4. (While skirmishing a non-hunter character, this character is strength +4.) Each time this minion is assigned to a non-hunter companion, you may heal a hunter.`
 - wiki: `LOTR-EN17S143.0`, GameText: `Bearer must be a Nazgul. Bearer is damage +1. When you play this artifact, you may remove two threats to take a [WRAITH] card into hand from your discard pile. Response: If a player reconciles, return bearer to his owner's hand.`, TaggedGameText: `Bearer must be a Nazgûl. Bearer is damage +1 . When you play this artifact, you may remove 2 threats to take a [WRAITH] card into hand from your discard pile. Response: If a player reconciles, return bearer to his owner's hand.`
+- wiki: `LOTR-EN18A010.0`, GameText: `Each the fellowship and minion archery totals are +3. Regroup: Remove (2) to play an [ORC] minion from your discard pile. That minion comes into play exhausted.`, TaggedGameText: `Each the fellowship and minion archery totals are +3. Regroup: Remove (2) to play an [ORC] minion from your discard pile.`
+- wiki: `LOTR-EN18A012.0`, GameText: `Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: If bearer is Erkenbrand, you may add (2) to cancel a fierce skirmish involving him. Response: If a [ROHAN] Man is about to take a wound, spot Gandalf and exert bearer to prevent that wound.`, TaggedGameText: `Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: Add (2) to cancel a fierce skirmish involving bearer. Response: If a [ROHAN] Man is about to take a wound, spot Gandalf and exert bearer to prevent that wound.`
+- wiki: `LOTR-EN18A015.0`, GameText: `While the fellowship is in region 1 and you can spot 2 other [SHIRE] companions, Fredegar Bolger is strength +3.`, TaggedGameText: `While the fellowship in is region 1 and you can spot 2 other [SHIRE] companions, Fredegar Bolger is strength +3.`
+- wiki: `LOTR-EN18A018.0`, GameText: `Remove a burden to choose one: assign a [WRAITH] minion to a companion who has resistance 0; or have a [WRAITH] minion lose fierce and gain hunter 2 until the regroup phase.`, TaggedGameText: `Remove a burden to choose one: assign a [WRAITH] minion to a companion who has resistance 0; or have a [WRAITH] minion lose fierce and gain hunter 2 .`
+- wiki: `LOTR-EN18O007.0`, GameText: `Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: If bearer is Erkenbrand, you may add (2) to cancel a fierce skirmish involving him. Response: If a [ROHAN] Man is about to take a wound, spot Gandalf and exert bearer to prevent that wound.`, TaggedGameText: `Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: Add (2) to cancel a fierce skirmish involving bearer. Response: If a [ROHAN] Man is about to take a wound, spot Gandalf and exert bearer to prevent that wound.`
+- wiki: `LOTR-EN18O009.0`, GameText: `Remove a burden to choose one: assign a [WRAITH] minion to a companion who has resistance 0; or have a [WRAITH] minion lose fierce and gain hunter 2 until the regroup phase.`, TaggedGameText: `Remove a burden to choose one: assign a [WRAITH] minion to a companion who has resistance 0; or have a [WRAITH] minion lose fierce and gain hunter 2 .`
 - wiki: `LOTR-EN18S014.0`, GameText: `Skirmish: Exert Haldir or discard an [ELVEN] card from hand to make a minion skirmishing Haldir strength -2.`, TaggedGameText: `Skirmish: Exert Haldir or discard a [ELVEN] card from hand to make a minion skirmishing Haldir strength -2.`
 - wiki: `LOTR-EN18S031.0`, GameText: `Spot a [GOLLUM] card to play a minion. Its twilight cost is -1 (or -3 if it is roaming).`, TaggedGameText: `Spot a [GOLLUM] card to play a minion. Its twilight cost -1 (or -3 if it is roaming).`
 - wiki: `LOTR-EN18S040.0`, GameText: `Ranger. When you play Boromir (except in your starting fellowship), you may play a possession with a twilight cost of 1 or less on him from your draw deck.`, TaggedGameText: `Ranger. When you play Boromir (except in your starting fellowship), you may play a possession with a twilight cost of 1 or less on him from your draw deck. Reshuffle your draw deck.`
@@ -451,8 +678,12 @@ None.
 - wiki: `LOTR-ENV2S035.0`, GameText: `Machine. Each time an Uruk-hai costingX is about to take a wound (except during a skirmish), prevent that and exert it. X is the number of [isengard] tokens you can spot here. Maneuver: Exert an Uruk-hai to add an[isengard] token here.`, TaggedGameText: `Machine. Each time an Uruk-hai costing X is about to take a wound (except during a skirmish), prevent that and exert it. X is the number of [ISENGARD] tokens you can spot here. Maneuver: Exert an Uruk-hai to add an [ISENGARD] token here.`
 - wiki: `LOTR-ENV3S050.0`, GameText: `Southron. Tracker. When you play this minion, remove (3) or hinder this minion. Each minion with ambush (X) is strength +X.`, TaggedGameText: `Southron . Tracker. When you play this minion, remove (3) or hinder this minion. Each minion with ambush [X] is strength +X.`
 
-## Decipher errata revisions without a release date (3)
+## Decipher errata revisions without a release date (7)
 
+- `LOTR-EN00W014.1`
+- `LOTR-EN00W015.1`
+- `LOTR-EN00W016.1`
+- `LOTR-EN00W016.2`
 - `LOTR-EN01S235.1`
 - `LOTR-EN13S190.1`
 - `LOTR-EN15S081.1`
@@ -461,9 +692,9 @@ None.
 
 None.
 
-## English cards, revisions and alternate printings with no image in the tree (0)
+## English cards, revisions and alternate printings with no image in the tree (1)
 
-None.
+- gempId: `None`, wikiId: `LOTR-DE00T001.0`, file: `None`, what: `card`
 
 ## Two- and three-dot cards: the number of dots is Gemp's, since the wiki records only unique or not (23)
 

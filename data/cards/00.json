@@ -2,6 +2,1520 @@
  "set": "0",
  "cards": [
   {
+   "id": "LOTR-EN00S001",
+   "reprintOf": "LOTR-EN01S324",
+   "gemp_id": "0_1",
+   "set": "0",
+   "number": 1,
+   "wiki": "/The_Prancing_Pony_(0P1)",
+   "collInfo": "0P1",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S001.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S001.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S002",
+   "reprintOf": "LOTR-EN03S106",
+   "gemp_id": "0_2",
+   "set": "0",
+   "number": 2,
+   "wiki": "/Bill_the_Pony_(0P2)",
+   "collInfo": "0P2",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Bearer must be a Hobbit companion. The Shadow number of each site is -1. Discard Bill the Pony if he is at an underground site during the fellowship or regroup phase."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S002.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S002.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S003",
+   "reprintOf": "LOTR-EN03S032",
+   "gemp_id": "0_3",
+   "set": "0",
+   "number": 3,
+   "wiki": "/Fireworks_(0P3)",
+   "collInfo": "0P3",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S003.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S003.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S004",
+   "reprintOf": "LOTR-EN01S337",
+   "gemp_id": "0_4",
+   "set": "0",
+   "number": 4,
+   "wiki": "/Council_Courtyard_(0P4)",
+   "collInfo": "0P4",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S004.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S004.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S005",
+   "reprintOf": "LOTR-EN03S042",
+   "gemp_id": "0_5",
+   "set": "0",
+   "number": 5,
+   "wiki": "/Horn_of_Boromir_(0P5)",
+   "collInfo": "0P5",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S005.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S005.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S006",
+   "reprintOf": "LOTR-EN01S343",
+   "gemp_id": "0_6",
+   "set": "0",
+   "number": 6,
+   "wiki": "/Balin%27s_Tomb_(0P6)",
+   "collInfo": "0P6",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S006.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S006.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S007",
+   "reprintOf": "LOTR-EN03S001",
+   "gemp_id": "0_7",
+   "set": "0",
+   "number": 7,
+   "wiki": "/Book_of_Mazarbul_(0P7)",
+   "collInfo": "0P7",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Tale. Bearer must be a Dwarf. At the start of each of your turns when the fellowship is at site 4 or higher, draw a card for each Dwarf companion."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S007.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S007.0_portrait.jpg"
+     }
+    },
+    {
+     "revision": 1,
+     "issuer": "Decipher",
+     "releaseDate": "2002-09-03",
+     "batch": "decipher-2002-09-03",
+     "fields": {
+      "gameText": "Tale. Bearer must be a Dwarf. At the start of each fellowship phase when the fellowship is at site 4 or higher, you may draw a card for each Dwarf companion."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S007.1_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S008",
+   "reprintOf": "LOTR-EN01S351",
+   "gemp_id": "0_8",
+   "set": "0",
+   "number": 8,
+   "wiki": "/Galadriel%27s_Glade_(0P8)",
+   "collInfo": "0P8",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S008.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S008.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S009",
+   "reprintOf": "LOTR-EN03S024",
+   "gemp_id": "0_9",
+   "set": "0",
+   "number": 9,
+   "wiki": "/Phial_of_Galadriel_(0P9)",
+   "collInfo": "0P9",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S009.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S009.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S010",
+   "reprintOf": "LOTR-EN02S051",
+   "gemp_id": "0_10",
+   "set": "0",
+   "number": 10,
+   "wiki": "/The_Balrog,_Durin%27s_Bane_(0P10)",
+   "collInfo": "0P10",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S010.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S011",
+   "reprintOf": "LOTR-EN03S069",
+   "gemp_id": "0_11",
+   "set": "0",
+   "number": 11,
+   "wiki": "/Saruman,_Servant_of_the_Eye_(0P11)",
+   "collInfo": "0P11",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S011.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S011.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Vasall des Einen Auges",
+      "gameText": "Saruman darf in der Fernkampfphase keine Wunde erleiden und darf keinem Kampf zugewiesen werden. Zuweisung: Strenge Saruman an, um einem Gefährten (außer dem Ringträger) einen [ISENGARD] Diener zuzuweisen. Dieser Gefährte darf sich anstrengen, um dies zu verhindern."
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00S011.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Servidor de El Ojo",
+      "gameText": "Saruman no puede recibir heridas durante la fase de arquería y no puede ser asignado a una escaramuza. Asignación: Esfuerza a Saruman para asignar un siervo [ISENGARD] a un compañero (excepto al Portador del Anillo). Ese compañero se puede esforzar para prevenir eso."
+     },
+     "images": {
+      "1x": "/1X/ES/00/LOTR-ES00S011.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Saroumane",
+      "subtitle": "Serviteur de l'œil",
+      "gameText": "Saroumane ne peut pas prendre de blessure pendant la phase d’archerie et ne peut pas être affecté à un combat. Affectation : Affaiblissez Saroumane pour affecter un séide [ISENGARD] à un compagnon (excepté le Porteur de l’Anneau). Ce compagnon peut s’affaiblir pour empêrche l'affectation."
+     },
+     "images": {
+      "1x": "/1X/FR/00/LOTR-FR00S011.0_card.jpg"
+     }
+    },
+    "HU": {
+     "images": {
+      "1x": "/1X/HU/00/LOTR-HU00S011.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Servitore dell'Occhio",
+      "gameText": "Saruman non può subire ferite durante la fase degli arcieri e non può essere assegnato a una schermaglia. Assegnazione: Sforza Saruman per assegnare un servitore [ISENGARD] a un compagno (tranne il Portatore dell’Anello). Quel compagno può sforzarsi per prevenirlo."
+     },
+     "images": {
+      "1x": "/1X/IT/00/LOTR-IT00S011.0_card.jpg"
+     }
+    },
+    "PL": {
+     "images": {
+      "1x": "/1X/PL/00/LOTR-PL00S011.0_card.jpg"
+     }
+    },
+    "PT": {
+     "images": {
+      "1x": "/1X/PT/00/LOTR-PT00S011.0_card.jpg"
+     }
+    },
+    "ZH": {
+     "images": {
+      "1x": "/1X/ZH/00/LOTR-ZH00S011.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN00S012",
+   "reprintOf": "LOTR-EN01S013",
+   "gemp_id": "0_12",
+   "set": "0",
+   "number": 12,
+   "wiki": "/Gimli,_Son_of_Gloin_(0P12)",
+   "collInfo": "0P12",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“'Then it has all been in vain – the Fellowship has failed.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S012.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F012.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S012.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Sohn des Glóin",
+      "gameText": "Schaden +1. Kampf Strenge Gimli an, um ihm Stärke +2 zu geben.",
+      "lore": "Da war ein jüngerer Zwerg an Glóins Seite: sein Sohn Gimli."
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00S012.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Figlio di Glóin",
+      "gameText": "Danno +1. Schermaglia: Sforza Gimli per aggiungere +2 alla sua forza.",
+      "lore": "“C'era un Nano più giovane al fianco di Glóin: suo figlio Gimli.”"
+     },
+     "images": {
+      "1x": "/1X/IT/00/LOTR-IT00S012.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN00S013",
+   "reprintOf": "LOTR-EN01S050",
+   "gemp_id": "0_13",
+   "set": "0",
+   "number": 13,
+   "wiki": "/Legolas,_Greenleaf_(0P13)",
+   "collInfo": "0P13",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“'If we are quick we shall catch Frodo and Sam before nightfall.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S013.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F013.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Legolas",
+      "subtitle": "Grünblatt",
+      "gameText": "Bogenschütze. FernKampf Strenge Legolas an, um einen Diener zu verwunden; Legolas wird dann nicht zum Fernkampfwert gezählt.",
+      "lore": "\"Und auch ich will mit ihm gehen“, sagte Legolas. \"Es wäre treulos, jetzt Lebewohl zu sagen.“"
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00S013.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Legolas",
+      "subtitle": "Verdefoglia",
+      "gameText": "Arciere. Arcieri: Sforza Legolas per ferire un servitore; Legolas non si aggiunge al totale degli arcieri nella Compagnia.",
+      "lore": "“‘Anch'io andrò con lui,' disse Legolas. ‘Sarebbe sleale dirgli addio adesso.'”"
+     },
+     "images": {
+      "1x": "/1X/IT/00/LOTR-IT00S013.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN00S014",
+   "reprintOf": "LOTR-EN01S089",
+   "gemp_id": "0_14",
+   "set": "0",
+   "number": 14,
+   "wiki": "/Aragorn,_Ranger_of_the_North_(0P14)",
+   "collInfo": "0P14",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“'We travel light. Let's hunt some Orc.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S014.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F014.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S014.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Aragorn",
+      "subtitle": "Waldläufer des Nordens",
+      "gameText": "Waldläufer. Manöver: Strenge Aragorn an, um ihm Verteidiger +1 bis zur Sammelphase zu machen.",
+      "lore": "\"Einsame Männer sind wir, Waldläufer in der Wildnis, Jäger – aber gejagt haben wir immer die Diener des Feindes...“"
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00S014.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Aragorn",
+      "subtitle": "Ramingo del Nord",
+      "gameText": "Ramingo. Manovra: Sforza Aragorn per renderlo Difensore +1 fino alla fase di raccolta.",
+      "lore": "“‘Siamo uomini solitari, Raminghi delle zone selvagge, cacciatori – ma ostinati cacciatori dei servi del Nemico...'”"
+     },
+     "images": {
+      "1x": "/1X/IT/00/LOTR-IT00S014.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN00S015",
+   "reprintOf": "LOTR-EN03S121",
+   "gemp_id": "0_15",
+   "set": "0",
+   "number": 15,
+   "wiki": "/Legolas,_Son_of_Thranduil_(0P15)",
+   "collInfo": "0P15",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S015.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S015.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S016",
+   "reprintOf": "LOTR-EN04S117",
+   "gemp_id": "0_16",
+   "set": "0",
+   "number": 16,
+   "wiki": "/Faramir,_Son_of_Denethor_(0P16)",
+   "collInfo": "0P16",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“'...if you will trust me, it may be that I can advise you in your present quest, whatever that be – yes, and even aid you.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S016.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F016.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S016.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Faramir",
+      "subtitle": "Sohn des Denethor",
+      "gameText": "Ring-verbunden. Waldläufer. Deine Gegenspieler dürfen in Kämpfen, an denen Faramir beteiligt ist, keine Kampfereignisse spielen oder spezielle Kampffähigkeiten benutzen.",
+      "lore": "Er sah Faramirs Gesicht, der jetzt keine Maske trug: es war streng und herrisch, und ein scharfer Verstand sprach aus seinem forschenden Blick."
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00S016.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Faramir",
+      "subtitle": "Fils de Denethor",
+      "gameText": "Associé à l’Anneau. Rôdeur. Un adversaire ne peut pas jouer d’événements de combat ou utiliser des capacités spéciales de combat pendant les combats qui impliquent Faramir.",
+      "lore": "« Il voyait le visage de Faramir, à présent démasqué: il était sévère et imposant; une intelligence aiguë paraissait dans son regard scrutateur. »"
+     },
+     "images": {
+      "1x": "/1X/FR/00/LOTR-FR00S016.0_card.jpg"
+     }
+    },
+    "HU": {
+     "images": {
+      "1x": "/1X/HU/00/LOTR-HU00S016.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Faramir",
+      "subtitle": "Figlio di Denethor",
+      "gameText": "Legato all’Anello. Ramingo. Un avversario non può giocare eventi di schermaglia o usare abilità speciali di schermaglia durante le schermaglie che coinvolgano Faramir.",
+      "lore": "“Vedeva il viso di Faramir, ora senza maschera: era severo ed imperioso, e dietro al suo sguardo investigatore si nascondeva un'intelligenza acuta.”"
+     },
+     "images": {
+      "1x": "/1X/IT/00/LOTR-IT00S016.0_card.jpg"
+     }
+    },
+    "PL": {
+     "images": {
+      "1x": "/1X/PL/00/LOTR-PL00S016.0_card.jpg"
+     }
+    },
+    "PT": {
+     "images": {
+      "1x": "/1X/PT/00/LOTR-PT00S016.0_card.jpg"
+     }
+    },
+    "ZH": {
+     "images": {
+      "1x": "/1X/ZH/00/LOTR-ZH00S016.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN00S017",
+   "reprintOf": "LOTR-EN04S270",
+   "gemp_id": "0_17",
+   "set": "0",
+   "number": 17,
+   "wiki": "/Eowyn,_Lady_of_Rohan_(0P17)",
+   "collInfo": "0P17",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“There is Éowyn, daugher of Éomund.... She is fearless and high-hearted.  All love her.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S017.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F017.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S017.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Éowyn",
+      "subtitle": "Herrin von Rohan",
+      "gameText": "Tapfer. Reaktion: Strenge Éowyn an und erhöhe den Einfluss um (1), wenn ein nicht-verbundener Gefährte verwundet wird, um diese Wunde zu verhindern.",
+      "lore": "So erblickte Aragorn... Éowyn... und fand sie schön, schön und kalt wie ein Morgen im bleichen Frühling, noch nicht zur Fraulichkeit gereift."
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00S017.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Éowyn",
+      "subtitle": "Dame de Rohan",
+      "gameText": "Vaillant. Réponse : Si un compagnon dissocié est sur le point d’être blessé, affaiblissez Éowyn et ajoutez (1) pour empêcher cette blessure.",
+      "lore": "« C'est ainsi qu'Aragorn vit pour la première fois... Éowyn, Dame de Rohan, et il la trouva belle, belle et froide, comme un pâle matin de printemps, non encore parvenue à la plénitude de la femme. »"
+     },
+     "images": {
+      "1x": "/1X/FR/00/LOTR-FR00S017.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Éowyn",
+      "subtitle": "Dama di Rohan",
+      "gameText": "Valoroso. Risposta: Se un compagno Non Legato sta per subire una ferita, sforza Éowyn e aggiungi (1) per prevenire quella ferita.",
+      "lore": "“Così Aragorn... mirò Éowyn... e la trovò bella, bella e fredda, come una mattina di pallida primavera, e non ancora maturata in donna.”"
+     },
+     "images": {
+      "1x": "/1X/IT/00/LOTR-IT00S017.0_card.jpg"
+     }
+    },
+    "PL": {
+     "images": {
+      "1x": "/1X/PL/00/LOTR-PL00S017.0_card.jpg"
+     }
+    },
+    "ZH": {
+     "images": {
+      "1x": "/1X/ZH/00/LOTR-ZH00S017.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN00S018",
+   "reprintOf": "LOTR-EN05S028",
+   "gemp_id": "0_18",
+   "set": "0",
+   "number": 18,
+   "wiki": "/Smeagol,_Old_Noser_(0P18)",
+   "collInfo": "0P18",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Sam liked the new Gollum, Sméagol, less than the old."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S018.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F018.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S018.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Sméagol",
+      "subtitle": "Alter Schnüffler",
+      "gameText": "Ring-verbunden. Lege eine Lastmarke auf den Ringträger, um Sméagol zu spielen. Sammeln: Strenge Sméagol (oder Gollum) zweimal an, um die obersten 4 Karten von deinem Spieldeck aufzudecken. Verwunde einen Diener für jede aufgedeckte Schattenkarte. Lege diese 4 Karten anschließend in einer beliebigen Reihenfolge unter dein Spieldeck."
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00S018.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Sméagol",
+      "subtitle": "Vieux Fouineur",
+      "gameText": "Associé à l’Anneau. Pour jouer, ajoutez un point-fardeau. Ralliement : Affaiblissez Sméagol (ou Gollum) deux fois pour révéler les 4 premières cartes de votre pioche. Blessez un séide pour chaque carte de l’Ombre ainsi révélée. Placez ces 4 cartes sous votre pioche, dans n’importe quel ordre.",
+      "lore": "« Pourriez-vous trouver à manger pour un Hobbit? »"
+     },
+     "images": {
+      "1x": "/1X/FR/00/LOTR-FR00S018.0_card.jpg"
+     }
+    },
+    "HU": {
+     "images": {
+      "1x": "/1X/HU/00/LOTR-HU00S018.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Sméagol",
+      "subtitle": "Vecchio Fiutatore",
+      "gameText": "Legato all’Anello. Per giocarlo, aggiungi un segnalino fardello. Raccolta: Sforza due volte Sméagol (o Gollum) per mostrare le prime 4 carte del tuo mazzo di gioco. Ferisci un servitore per ogni carta Ombra mostrata. Piazza quelle 4 carte sotto il tuo mazzo di gioco in un qualsiasi ordine.",
+      "lore": "“‘Sapresti trovare qualcosa di adatto a un hobbit affamato?'”"
+     },
+     "images": {
+      "1x": "/1X/IT/00/LOTR-IT00S018.0_card.jpg"
+     }
+    },
+    "PL": {
+     "images": {
+      "1x": "/1X/PL/00/LOTR-PL00S018.0_card.jpg"
+     }
+    },
+    "PT": {
+     "images": {
+      "1x": "/1X/PT/00/LOTR-PT00S018.0_card.jpg"
+     }
+    },
+    "SV": {
+     "images": {
+      "1x": "/1X/SV/00/LOTR-SV00S018.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN00S019",
+   "reprintOf": "LOTR-EN05S093",
+   "gemp_id": "0_19",
+   "set": "0",
+   "number": 19,
+   "wiki": "/Theoden,_King_of_the_Golden_Hall_(0P19)",
+   "collInfo": "0P19",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S019.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S019.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S020",
+   "reprintOf": "LOTR-EN12S161",
+   "gemp_id": "0_20",
+   "set": "0",
+   "number": 20,
+   "wiki": "/Black_Rider_(0P20)",
+   "collInfo": "0P20",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S020.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F020.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S020.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Schwarzer Reiter",
+      "gameText": "Erbittert. Dieser Diener erhält Stärke +1 für jeden Gefährten, den du entdecken kannst.",
+      "lore": "\"Die Neun sind wieder unterwegs. Heimlich haben sie den Fluss überschritten und ziehen nach Westen. Sie haben sich als schwarze Reiter verkleidet.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN00S021",
+   "reprintOf": "LOTR-EN06S037",
+   "gemp_id": "0_21",
+   "set": "0",
+   "number": 21,
+   "wiki": "/Treebeard,_Guardian_of_the_Forest_(0P21)",
+   "collInfo": "0P21",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S021.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S021.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S022",
+   "reprintOf": "LOTR-EN06S083",
+   "gemp_id": "0_22",
+   "set": "0",
+   "number": 22,
+   "wiki": "/Fell_Beast_(0P22)",
+   "collInfo": "0P22",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'It scudded across the moon... outrunning the wind in its fell speed.'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S022.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F022.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S022.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Geflügeltes Untier",
+      "gameText": "Lege 2 Karten aus deiner Hand ab, um diese Karte zu spielen. Muss auf einen Nazgûl gespielt werden. Der Reiter ist erbittert.",
+      "lore": "“Und diese geflügelten Wesen, auf denen sie jetzt reiten, können wahrscheinlich mehr sehen als jedes andere Geschöpf. Sie sind wie große Aasvögel.”"
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00S022.0_card.jpg"
+     }
+    },
+    "ES": {
+     "images": {
+      "1x": "/1X/ES/00/LOTR-ES00S022.0_card.jpg"
+     }
+    },
+    "FR": {
+     "images": {
+      "1x": "/1X/FR/00/LOTR-FR00S022.0_card.jpg"
+     }
+    },
+    "HU": {
+     "images": {
+      "1x": "/1X/HU/00/LOTR-HU00S022.0_card.jpg"
+     }
+    },
+    "IT": {},
+    "PT": {
+     "images": {
+      "1x": "/1X/PT/00/LOTR-PT00S022.0_card.jpg"
+     }
+    },
+    "SV": {
+     "images": {
+      "1x": "/1X/SV/00/LOTR-SV00S022.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN00S023",
+   "reprintOf": "LOTR-EN07S081",
+   "gemp_id": "0_23",
+   "set": "0",
+   "number": 23,
+   "wiki": "/Aragorn,_Captain_of_Gondor_(0P23)",
+   "collInfo": "0P23",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "promoText": "THE LORD OF THE RINGS™ ONLINE TCG<BR>lotronline.decipher.com"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S023.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S023.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S024",
+   "reprintOf": "LOTR-EN08S010",
+   "gemp_id": "0_24",
+   "set": "0",
+   "number": 24,
+   "wiki": "/Legolas,_Elven_Stalwart_(0P24)",
+   "collInfo": "0P24",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "THE LORD OF THE RINGS™ ONLINE TCG<BR>lotronline.decipher.com"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S024.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S024.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S025",
+   "reprintOf": "LOTR-EN07S086",
+   "gemp_id": "0_25",
+   "set": "0",
+   "number": 25,
+   "wiki": "/Denethor,_Wizened_Steward_(0P25)",
+   "collInfo": "0P25",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"...his carven face with its proud bones and skin like ivory, and the long curved nose between the dark deep eyes, and he was reminded not so much of Boromir as of Aragorn.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S025.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S025.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S026",
+   "reprintOf": "LOTR-EN07S036",
+   "gemp_id": "0_26",
+   "set": "0",
+   "number": 26,
+   "wiki": "/Gandalf,_Defender_of_the_West_(0P26)",
+   "collInfo": "0P26",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": null,
+      "promoText": "The Return of the King™ Release\nNOVEMBER 2003"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S026.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S026.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S027",
+   "reprintOf": "LOTR-EN10S121",
+   "gemp_id": "0_27",
+   "set": "0",
+   "number": 27,
+   "wiki": "/Frodo,_Resolute_Hobbit_(0P27)",
+   "collInfo": "0P27",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "canBearRing": false,
+      "lore": "Redeem your movie ticket from ''The Return of the King''™ for a free booster pack.<BR>Go to decipher.com/lotrmoviepromo to find a participating store near you.<BR>While supplies last. Limit one per customer."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S027.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S027.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S028",
+   "reprintOf": "LOTR-EN07S016",
+   "gemp_id": "0_28",
+   "set": "0",
+   "number": 28,
+   "wiki": "/Arwen,_Fair_Elf_Maiden_(0P28)",
+   "collInfo": "0P28",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "DGMA Premier Series Qualifier"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S028.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S028.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S029",
+   "reprintOf": "LOTR-EN07S228",
+   "gemp_id": "0_29",
+   "set": "0",
+   "number": 29,
+   "wiki": "/Eowyn,_Dernhelm_(0P29)",
+   "collInfo": "0P29",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "DGMA Territorial Open Championship<BR>2004"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S029.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S029.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S030",
+   "reprintOf": "LOTR-EN06S076",
+   "gemp_id": "0_30",
+   "set": "0",
+   "number": 30,
+   "wiki": "/The_Balrog,_Terror_of_Flame_and_Shadow_(0P30)",
+   "collInfo": "0P30",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"Ai! ai! ... A balrog! A balrog is come!\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S030.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S031",
+   "reprintOf": "LOTR-EN01S221",
+   "gemp_id": "0_31",
+   "set": "0",
+   "number": 31,
+   "wiki": "/The_Pale_Blade_(0P31)",
+   "collInfo": "0P31",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"In one hand he held a long sword...\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S031.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S032",
+   "reprintOf": "LOTR-EN06S030",
+   "gemp_id": "0_32",
+   "set": "0",
+   "number": 32,
+   "wiki": "/Gandalf,_Mithrandir_(0P32)",
+   "collInfo": "0P32",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"... white, shining now as if with some light kindled within... holding a power beyond the strength of kings.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S032.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S033",
+   "reprintOf": "LOTR-EN04S274",
+   "gemp_id": "0_33",
+   "set": "0",
+   "number": 33,
+   "wiki": "/Firefoot_(0P33)",
+   "collInfo": "0P33",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"Many riders on swift steeds are coming toward us!\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S033.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S034",
+   "reprintOf": "LOTR-EN01S015",
+   "gemp_id": "0_34",
+   "set": "0",
+   "number": 34,
+   "wiki": "/Gimli%27s_Helm_(0P34)",
+   "collInfo": "0P34",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"But he chose a cap of iron and leather that fitted well upon his round head...\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S034.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S035",
+   "reprintOf": "LOTR-EN04S116",
+   "gemp_id": "0_35",
+   "set": "0",
+   "number": 35,
+   "wiki": "/Faramir,_Captain_of_Gondor_(0P35)",
+   "collInfo": "0P35",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'We have a work to do, and this is no place for riding or parleying.'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S035.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S036",
+   "reprintOf": "LOTR-EN02S074",
+   "gemp_id": "0_36",
+   "set": "0",
+   "number": 36,
+   "wiki": "/Whip_of_Many_Thongs_(0P36)",
+   "collInfo": "0P36",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"With a bound the Balrog leaped full upon the bridge. Its whip whirled and hissed.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S036.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S037",
+   "reprintOf": "LOTR-EN02S085",
+   "gemp_id": "0_37",
+   "set": "0",
+   "number": 37,
+   "wiki": "/The_Witch-king,_Lord_of_the_Nazgul_(0P37)",
+   "collInfo": "0P37",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"Nine for Mortal Men doomed to die...\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S037.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S038",
+   "reprintOf": "LOTR-EN04S091",
+   "gemp_id": "0_38",
+   "set": "0",
+   "number": 38,
+   "wiki": "/Gandalf%27s_Staff,_Walking_Stick_(0P38)",
+   "collInfo": "0P38",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"He lifted up his staff, and Gimli's axe leaped from his grasp and fell ringing on the ground.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S038.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S039",
+   "reprintOf": "LOTR-EN04S271",
+   "gemp_id": "0_39",
+   "set": "0",
+   "number": 39,
+   "wiki": "/Eowyn,_Sister-daughter_of_Theoden_(0P39)",
+   "collInfo": "0P39",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'A year shall I endure for every day that passes until your return.'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S039.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S040",
+   "reprintOf": "LOTR-EN04S041",
+   "gemp_id": "0_40",
+   "set": "0",
+   "number": 40,
+   "wiki": "/Axe_of_Erebor_(0P40)",
+   "collInfo": "0P40",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'Give me a row of orc-necks and room to swing and all weariness will fall from me!'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S040.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S041",
+   "reprintOf": "LOTR-EN01S090",
+   "gemp_id": "0_41",
+   "set": "0",
+   "number": 41,
+   "wiki": "/Aragorn%27s_Bow_(0P41)",
+   "collInfo": "0P41",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'It would take more than a few ... years of wandering ... to make you look like Strider....'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S041.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S042",
+   "reprintOf": "LOTR-EN02S050",
+   "gemp_id": "0_42",
+   "set": "0",
+   "number": 42,
+   "wiki": "/The_Balrog%27s_Sword_(0P42)",
+   "collInfo": "0P42",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"From out of the shadow a red sword leaped flaming.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S042.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S043",
+   "reprintOf": "LOTR-EN02S084",
+   "gemp_id": "0_43",
+   "set": "0",
+   "number": 43,
+   "wiki": "/Ulaire_Nelya,_Ringwraith_in_Twilight_(0P43)",
+   "collInfo": "0P43",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"Frodo thought he heard a faint hiss as venomous breath and felt a thin piercing chill. Then the shapes slowly advanced.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S043.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S044",
+   "reprintOf": "LOTR-EN06S031",
+   "gemp_id": "0_44",
+   "set": "0",
+   "number": 44,
+   "wiki": "/Glamdring,_Lightning_Brand_(0P44)",
+   "collInfo": "0P44",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"Glamdring glittered white in answer.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S044.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S045",
+   "reprintOf": "LOTR-EN04S267",
+   "gemp_id": "0_45",
+   "set": "0",
+   "number": 45,
+   "wiki": "/Eomer,_Third_Marshal_of_Riddermark_(0P45)",
+   "collInfo": "0P45",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'We shall not forsake our old alliance with Gondor, and while they fight we shall aid them: so say I and all who hold with me.'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S045.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S046",
+   "reprintOf": "LOTR-EN05S007",
+   "gemp_id": "0_46",
+   "set": "0",
+   "number": 46,
+   "wiki": "/Gimli,_Skilled_Defender_(0P46)",
+   "collInfo": "0P46",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'And a Dwarf is no horseman. It is orc-necks I would hew, not shave the scalps of Men....'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S046.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S047",
+   "reprintOf": "LOTR-EN06S050",
+   "gemp_id": "0_47",
+   "set": "0",
+   "number": 47,
+   "wiki": "/Aragorn,_Defender_of_Free_Peoples_(0P47)",
+   "collInfo": "0P47",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"In his eyes gleamed a light....\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S047.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S048",
+   "reprintOf": "LOTR-EN08S026",
+   "gemp_id": "0_48",
+   "set": "0",
+   "number": 48,
+   "wiki": "/Shelob,_Last_Child_of_Ungoliant_(0P48)",
+   "collInfo": "0P48",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"Never yet had any fly escaped Shelob's webs, and the greater now was her rage and hunger.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S048.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S048.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S049",
+   "reprintOf": "LOTR-EN08S087",
+   "gemp_id": "0_49",
+   "set": "0",
+   "number": 49,
+   "wiki": "/Eomer,_Keeper_of_Oaths_(0P49)",
+   "collInfo": "0P49",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Valiant. When you play Eomer (except in your starting fellowship), you may reveal the top 10 cards of your draw deck and play all [ROHAN] possessions revealed. Shuffle your draw deck.",
+      "lore": "Siege of Gondor™ Online Launch Party<BR>February 2004"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S049.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S049.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S050",
+   "reprintOf": "LOTR-EN09S016",
+   "gemp_id": "0_50",
+   "set": "0",
+   "number": 50,
+   "wiki": "/Glorfindel,_Revealed_in_Wrath_(0P50)",
+   "collInfo": "0P50",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S050.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S050.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S051",
+   "reprintOf": "LOTR-EN09S026",
+   "gemp_id": "0_51",
+   "set": "0",
+   "number": 51,
+   "wiki": "/Radagast,_The_Brown_(0P51)",
+   "collInfo": "0P51",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "The move limit is +1. Each time the fellowship moves during the regroup phase, each opponent may discard 2 cards from hand to draw 2 cards."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S051.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S051.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S052",
+   "reprintOf": "LOTR-EN09S051",
+   "gemp_id": "0_52",
+   "set": "0",
+   "number": 52,
+   "wiki": "/Goldberry,_River-daughter_(0P52)",
+   "collInfo": "0P52",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'...my pretty lady is, River-woman's daughter, Slender as the willow-wand, clearer than the water.'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S052.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S052.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S053",
+   "reprintOf": "LOTR-EN09S052",
+   "gemp_id": "0_53",
+   "set": "0",
+   "number": 53,
+   "wiki": "/Tom_Bombadil,_The_Master_(0P53)",
+   "collInfo": "0P53",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "\"'Tom's going home again water-lillies bringing. Hey! Come derry dol! Can you hear me singing?'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S053.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S053.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S054",
+   "reprintOf": "LOTR-EN09S048",
+   "gemp_id": "0_54",
+   "set": "0",
+   "number": 54,
+   "wiki": "/Sauron,_The_Lord_of_the_Rings_(0P54)",
+   "collInfo": "0P54",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Reflections™ Release<br>May 2004"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S054.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S054.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S055",
+   "reprintOf": "LOTR-EN10S087",
+   "gemp_id": "0_55",
+   "set": "0",
+   "number": 55,
+   "wiki": "/Gorgoroth_Swarm_(0P55)",
+   "collInfo": "0P55",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Besieger. When you play this minion, if you can spot another besieger, you may spot 6 companions to play a besieger from your discard pile and control a site.",
+      "lore": "Mount Doom™ Release<br>July 2004"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S055.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S055.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
    "id": "LOTR-EN00S056",
    "gemp_id": "0_56",
    "set": "0",
@@ -166,6 +1680,28 @@
       "2x": "/2X/EN/00/LOTR-EN00S060.0_card.jpg",
       "4x": "/4X/EN/00/LOTR-EN00S060.0_card.jpg",
       "portrait": "/1X/EN/00/LOTR-EN00S060.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S061",
+   "reprintOf": "LOTR-EN08S084",
+   "gemp_id": "0_61",
+   "set": "0",
+   "number": 61,
+   "wiki": "/The_Witch-king,_Black_Captain_(0P61)",
+   "collInfo": "0P61",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "DGMA Premier Series Qualifier"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S061.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S061.0_portrait.jpg"
      }
     }
    ]
@@ -381,6 +1917,3229 @@
       "2x": "/2X/EN/00/LOTR-EN00S067.0_card.jpg",
       "4x": "/4X/EN/00/LOTR-EN00S067.0_card.jpg",
       "portrait": "/1X/EN/00/LOTR-EN00S067.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S068",
+   "reprintOf": "LOTR-EN09S001",
+   "gemp_id": "0_68",
+   "set": "0",
+   "number": 68,
+   "wiki": "/The_One_Ring,_The_Binding_Ring_(0P68)",
+   "collInfo": "0P68",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S068.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S069",
+   "reprintOf": "LOTR-EN11S025",
+   "gemp_id": "0_69",
+   "set": "0",
+   "number": 69,
+   "wiki": "/Nocked_(0P69)",
+   "collInfo": "0P69",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S069.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F069.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S069.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S070",
+   "reprintOf": "LOTR-EN11S033",
+   "gemp_id": "0_70",
+   "set": "0",
+   "number": 70,
+   "wiki": "/Gandalf,_Leader_of_the_Company_(0P70)",
+   "collInfo": "0P70",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S070.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F070.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S070.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S071",
+   "reprintOf": "LOTR-EN11S057",
+   "gemp_id": "0_71",
+   "set": "0",
+   "number": 71,
+   "wiki": "/Boromir,_Hero_of_Osgiliath_(0P71)",
+   "collInfo": "0P71",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S071.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F071.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S071.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S072",
+   "reprintOf": "LOTR-EN11S058",
+   "gemp_id": "0_72",
+   "set": "0",
+   "number": 72,
+   "wiki": "/Bow_of_Minas_Tirith_(0P72)",
+   "collInfo": "0P72",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S072.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F072.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S072.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S073",
+   "reprintOf": "LOTR-EN11S068",
+   "gemp_id": "0_73",
+   "set": "0",
+   "number": 73,
+   "wiki": "/Armored_Easterling_(0P73)",
+   "collInfo": "0P73",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S073.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F073.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S073.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S074",
+   "reprintOf": "LOTR-EN11S095",
+   "gemp_id": "0_74",
+   "set": "0",
+   "number": 74,
+   "wiki": "/Poleaxe_(0P74)",
+   "collInfo": "0P74",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S074.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F074.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S074.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S075",
+   "reprintOf": "LOTR-EN11S111",
+   "gemp_id": "0_75",
+   "set": "0",
+   "number": 75,
+   "wiki": "/Champion_Orc_(0P75)",
+   "collInfo": "0P75",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S075.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F075.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S075.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S076",
+   "reprintOf": "LOTR-EN11S139",
+   "gemp_id": "0_76",
+   "set": "0",
+   "number": 76,
+   "wiki": "/Spurred_to_Battle_(0P76)",
+   "collInfo": "0P76",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S076.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F076.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S076.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S077",
+   "reprintOf": "LOTR-EN11S154",
+   "gemp_id": "0_77",
+   "set": "0",
+   "number": 77,
+   "wiki": "/Riders_of_the_Mark_(0P77)",
+   "collInfo": "0P77",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S077.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F077.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S077.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S078",
+   "reprintOf": "LOTR-EN11S172",
+   "gemp_id": "0_78",
+   "set": "0",
+   "number": 78,
+   "wiki": "/Sam,_Steadfast_Friend_(0P78)",
+   "collInfo": "0P78",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S078.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F078.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S078.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S079",
+   "reprintOf": "LOTR-EN11S015",
+   "gemp_id": "0_79",
+   "set": "0",
+   "number": 79,
+   "wiki": "/Arwen,_Staunch_Defender_(0P79)",
+   "collInfo": "0P79",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Online Shadows Release Event<br> October 2004"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S079.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F079.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S079.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S080",
+   "reprintOf": "LOTR-EN12S112",
+   "gemp_id": "0_80",
+   "set": "0",
+   "number": 80,
+   "wiki": "/Eomer,_Eored_Leader_(0P80)",
+   "collInfo": "0P80",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S080.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F080.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S080.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S081",
+   "reprintOf": "LOTR-EN12S180",
+   "gemp_id": "0_81",
+   "set": "0",
+   "number": 81,
+   "wiki": "/Ulaire_Toldea,_Black_Shadow_(0P81)",
+   "collInfo": "0P81",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S081.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F081.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S081.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S082",
+   "reprintOf": "LOTR-EN12S184",
+   "gemp_id": "0_82",
+   "set": "0",
+   "number": 82,
+   "wiki": "/The_Witch-king%27s_Beast,_Fell_Creature_(0P82)",
+   "collInfo": "0P82",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Online Black Rider Release Event<br> Feburary 2005"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S082.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F082.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S083",
+   "reprintOf": "LOTR-EN11S219",
+   "gemp_id": "0_83",
+   "set": "0",
+   "number": 83,
+   "wiki": "/Ulaire_Attea,_Second_of_the_Nine_Riders_(0P83)",
+   "collInfo": "0P83",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "DGMA Premier Series Qualifier"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S083.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F083.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S083.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S084",
+   "reprintOf": "LOTR-EN11S173",
+   "gemp_id": "0_84",
+   "set": "0",
+   "number": 84,
+   "wiki": "/Sting,_Weapon_of_Heritage_(0P84)",
+   "collInfo": "0P84",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "DGMA Territorial Open Championship<BR>2005"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S084.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F084.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S084.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S085",
+   "reprintOf": "LOTR-EN11S108",
+   "gemp_id": "0_85",
+   "set": "0",
+   "number": 85,
+   "wiki": "/Olog-Hai_Bestial_(0P85)",
+   "collInfo": "0P85",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "title": "Olog-Haï Bestial",
+      "gameText": "Degats +1. Acharne. Pour jouer, designez un seide [ORC]. Affectation : Affaiblissez ce seide pour l'affecter a un compagnon qui detient un artefact. Le joueur des Peuples Libres peut defausser un artefact en jeu pour prevenir ceci."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S085.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F085.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S085.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S086",
+   "reprintOf": "LOTR-EN11S170",
+   "gemp_id": "0_86",
+   "set": "0",
+   "number": 86,
+   "wiki": "/Pippin,_Brave_Decoy_(0P86)",
+   "collInfo": "0P86",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S086.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F086.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S086.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S087",
+   "reprintOf": "LOTR-EN11S021",
+   "gemp_id": "0_87",
+   "set": "0",
+   "number": 87,
+   "wiki": "/Legolas,_Companion_of_the_Ring_(0P87)",
+   "collInfo": "0P87",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S087.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F087.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S087.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S088",
+   "reprintOf": "LOTR-EN11S146",
+   "gemp_id": "0_88",
+   "set": "0",
+   "number": 88,
+   "wiki": "/Eowyn,_Shieldmaiden_of_Rohan_(0P88)",
+   "collInfo": "0P88",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S088.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F088.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S088.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S089",
+   "reprintOf": "LOTR-EN12S030",
+   "gemp_id": "0_89",
+   "set": "0",
+   "number": 89,
+   "wiki": "/Jarnsmid,_Barding_Emissary_(0P89)",
+   "collInfo": "0P89",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S089.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F089.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S089.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S090",
+   "reprintOf": "LOTR-EN13S043",
+   "gemp_id": "0_90",
+   "set": "0",
+   "number": 90,
+   "wiki": "/Vapour_and_Steam_(0P90)",
+   "collInfo": "0P90",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S090.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F090.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S090.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S091",
+   "reprintOf": "LOTR-EN13S111",
+   "gemp_id": "0_91",
+   "set": "0",
+   "number": 91,
+   "wiki": "/Massing_Strength_(0P91)",
+   "collInfo": "0P91",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S091.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F091.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S091.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S092",
+   "reprintOf": "LOTR-EN12S090",
+   "gemp_id": "0_92",
+   "set": "0",
+   "number": 92,
+   "wiki": "/Morgul_Tormentor_(0P92)",
+   "collInfo": "0P92",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S092.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F092.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S092.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S093",
+   "reprintOf": "LOTR-EN11S163",
+   "gemp_id": "0_93",
+   "set": "0",
+   "number": 93,
+   "wiki": "/Farmer_Maggot,_Hobbit_of_the_Marish_(0P93)",
+   "collInfo": "0P93",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S093.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F093.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S093.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S094",
+   "reprintOf": "LOTR-EN13S153",
+   "gemp_id": "0_94",
+   "set": "0",
+   "number": 94,
+   "wiki": "/Mithril-coat,_Dwarf-mail_(0P94)",
+   "collInfo": "0P94",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S094.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F094.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S094.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S095",
+   "reprintOf": "LOTR-EN12S144",
+   "gemp_id": "0_95",
+   "set": "0",
+   "number": 95,
+   "wiki": "/Saruman,_Agent_of_the_Dark_Lord_(0P95)",
+   "collInfo": "0P95",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S095.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F095.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S095.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S096",
+   "reprintOf": "LOTR-EN11S211",
+   "gemp_id": "0_96",
+   "set": "0",
+   "number": 96,
+   "wiki": "/Keening_Wail_(0P96)",
+   "collInfo": "0P96",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S096.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F096.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S096.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S097",
+   "reprintOf": "LOTR-EN11S222",
+   "gemp_id": "0_97",
+   "set": "0",
+   "number": 97,
+   "wiki": "/Ulaire_Nelya,_Third_of_the_Nine_Riders_(0P97)",
+   "collInfo": "0P97",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S097.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F097.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S097.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S098",
+   "reprintOf": "LOTR-EN12S176",
+   "gemp_id": "0_98",
+   "set": "0",
+   "number": 98,
+   "wiki": "/Ulaire_Lemenya,_Black_Enemy_(0P98)",
+   "collInfo": "0P98",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S098.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F098.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S098.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S099",
+   "reprintOf": "LOTR-EN12S177",
+   "gemp_id": "0_99",
+   "set": "0",
+   "number": 99,
+   "wiki": "/Ulaire_Nelya,_Black_Hunter_(0P99)",
+   "collInfo": "0P99",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S099.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F099.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S099.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S100",
+   "reprintOf": "LOTR-EN12S073",
+   "gemp_id": "0_100",
+   "set": "0",
+   "number": 100,
+   "wiki": "/The_Mouth_of_Sauron,_Messenger_of_Mordor_(0P100)",
+   "collInfo": "0P100",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S100.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F100.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S100.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S101",
+   "reprintOf": "LOTR-EN12S020",
+   "gemp_id": "0_101",
+   "set": "0",
+   "number": 101,
+   "wiki": "/Orophin,_Brother_of_Haldir_(0P101)",
+   "collInfo": "0P101",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S101.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F101.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S101.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S102",
+   "reprintOf": "LOTR-EN13S092",
+   "gemp_id": "0_102",
+   "set": "0",
+   "number": 102,
+   "wiki": "/Grima,_Footman_of_Saruman_(0P102)",
+   "collInfo": "0P102",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S102.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F102.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S102.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S103",
+   "reprintOf": "LOTR-EN12S179",
+   "gemp_id": "0_103",
+   "set": "0",
+   "number": 103,
+   "wiki": "/Ulaire_Otsea,_Zwarte_Schim_(0P103)",
+   "collInfo": "0P103",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtitle": "Zwarte Schim"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S103.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F103.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S103.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S104",
+   "reprintOf": "LOTR-EN12S054",
+   "gemp_id": "0_104",
+   "set": "0",
+   "number": 104,
+   "wiki": "/Saruman,_Of_Many_Colours_(0P104)",
+   "collInfo": "0P104",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S104.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F104.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S104.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S105",
+   "reprintOf": "LOTR-EN11S224",
+   "gemp_id": "0_105",
+   "set": "0",
+   "number": 105,
+   "wiki": "/Ulaire_Otsea,_Seventh_of_the_Nine_Riders_(0P105)",
+   "collInfo": "0P105",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S105.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F105.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S105.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S106",
+   "reprintOf": "LOTR-EN13S128",
+   "gemp_id": "0_106",
+   "set": "0",
+   "number": 106,
+   "wiki": "/Hama,_Captain_of_the_King%27s_Guard_(0P106)",
+   "collInfo": "0P106",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S106.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F106.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S106.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S107",
+   "reprintOf": "LOTR-EN13S067",
+   "gemp_id": "0_107",
+   "set": "0",
+   "number": 107,
+   "wiki": "/Guard_of_the_White_Tree_(0P107)",
+   "collInfo": "0P107",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Online Bloodlines Release Event<br> June 2005"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S107.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F107.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S107.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S108",
+   "reprintOf": "LOTR-EN11S226",
+   "gemp_id": "0_108",
+   "set": "0",
+   "number": 108,
+   "wiki": "/The_Witch-king,_Captain_of_the_Nine_Riders_(0P108)",
+   "collInfo": "0P108",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S108.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F108.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S108.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S109",
+   "reprintOf": "LOTR-EN11S219",
+   "gemp_id": "0_109",
+   "set": "0",
+   "number": 109,
+   "wiki": "/Ulaire_Attea,_Second_of_the_Nine_Riders_(0P109)",
+   "collInfo": "0P109",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S109.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F109.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S109.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S110",
+   "reprintOf": "LOTR-EN11S222",
+   "gemp_id": "0_110",
+   "set": "0",
+   "number": 110,
+   "wiki": "/Ulaire_Nelya,_Third_of_the_Nine_Riders_(0P110)",
+   "collInfo": "0P110",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S110.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F110.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S110.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S111",
+   "reprintOf": "LOTR-EN11S220",
+   "gemp_id": "0_111",
+   "set": "0",
+   "number": 111,
+   "wiki": "/Ulaire_Cantea,_Fourth_of_the_Nine_Riders_(0P111)",
+   "collInfo": "0P111",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S111.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F111.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S111.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S112",
+   "reprintOf": "LOTR-EN11S221",
+   "gemp_id": "0_112",
+   "set": "0",
+   "number": 112,
+   "wiki": "/Ulaire_Lemenya,_Fifth_of_the_Nine_Riders_(0P112)",
+   "collInfo": "0P112",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S112.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F112.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S112.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S113",
+   "reprintOf": "LOTR-EN13S182",
+   "gemp_id": "0_113",
+   "set": "0",
+   "number": 113,
+   "wiki": "/Ulaire_Enquea,_Sixth_of_the_Nine_Riders_(0P113)",
+   "collInfo": "0P113",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S113.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F113.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S113.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S114",
+   "reprintOf": "LOTR-EN11S224",
+   "gemp_id": "0_114",
+   "set": "0",
+   "number": 114,
+   "wiki": "/Ulaire_Otsea,_Seventh_of_the_Nine_Riders_(0P114)",
+   "collInfo": "0P114",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S114.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F114.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S114.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S115",
+   "reprintOf": "LOTR-EN11S225",
+   "gemp_id": "0_115",
+   "set": "0",
+   "number": 115,
+   "wiki": "/Ulaire_Toldea,_Eighth_of_the_Nine_Riders_(0P115)",
+   "collInfo": "0P115",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S115.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F115.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S115.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S116",
+   "reprintOf": "LOTR-EN11S223",
+   "gemp_id": "0_116",
+   "set": "0",
+   "number": 116,
+   "wiki": "/Ulaire_Nertea,_Ninth_of_the_Nine_Riders_(0P116)",
+   "collInfo": "0P116",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Nine Riders Collection"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S116.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F116.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S116.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S117",
+   "reprintOf": "LOTR-EN13S066",
+   "gemp_id": "0_117",
+   "set": "0",
+   "number": 117,
+   "wiki": "/Faramir,_Prince_of_Ithilien_(0P117)",
+   "collInfo": "0P117",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S117.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F117.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S117.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S118",
+   "reprintOf": "LOTR-EN13S124",
+   "gemp_id": "0_118",
+   "set": "0",
+   "number": 118,
+   "wiki": "/Eowyn,_Restless_Warrior_(0P118)",
+   "collInfo": "0P118",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S118.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F118.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S118.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S119",
+   "reprintOf": "LOTR-EN13S071",
+   "gemp_id": "0_119",
+   "set": "0",
+   "number": 119,
+   "wiki": "/Isildur,_Heir_of_Elendil_(0P119)",
+   "collInfo": "0P119",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S119.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F119.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S119.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S120",
+   "reprintOf": "LOTR-EN15S110",
+   "gemp_id": "0_120",
+   "set": "0",
+   "number": 120,
+   "wiki": "/Isengard_Marauder_(0P120)",
+   "collInfo": "0P120",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S120.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F120.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S120.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S121",
+   "reprintOf": "LOTR-EN15S158",
+   "gemp_id": "0_121",
+   "set": "0",
+   "number": 121,
+   "wiki": "/Covetous_Uruk_(0P121)",
+   "collInfo": "0P121",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S121.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F121.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S121.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S122",
+   "reprintOf": "LOTR-EN15S017",
+   "gemp_id": "0_122",
+   "set": "0",
+   "number": 122,
+   "wiki": "/Haldir,_Sentry_of_the_Golden_Wood_(0P122)",
+   "collInfo": "0P122",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Online Hunters Release Event<br> October 2005"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S122.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F122.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S122.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S123",
+   "reprintOf": "LOTR-EN15S005",
+   "gemp_id": "0_123",
+   "set": "0",
+   "number": 123,
+   "wiki": "/Gimli,_Eager_Hunter_(0P123)",
+   "collInfo": "0P123",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S123.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F123.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S123.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S124",
+   "reprintOf": "LOTR-EN15S018",
+   "gemp_id": "0_124",
+   "set": "0",
+   "number": 124,
+   "wiki": "/Legolas,_Fleet-footed_Hunter_(0P124)",
+   "collInfo": "0P124",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S124.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F124.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S124.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S125",
+   "reprintOf": "LOTR-EN15S054",
+   "gemp_id": "0_125",
+   "set": "0",
+   "number": 125,
+   "wiki": "/Aragorn,_Swift_Hunter_(0P125)",
+   "collInfo": "0P125",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S125.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F125.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S125.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S126",
+   "reprintOf": "LOTR-EN15S162",
+   "gemp_id": "0_126",
+   "set": "0",
+   "number": 126,
+   "wiki": "/Lurtz,_Now_Perfected_(0P126)",
+   "collInfo": "0P126",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S126.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F126.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00S126.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S127",
+   "reprintOf": "LOTR-EN17S093",
+   "gemp_id": "0_127",
+   "set": "0",
+   "number": 127,
+   "wiki": "/Aragorn,_Defender_of_Rohan_(0P127)",
+   "collInfo": "0P127",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S127.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F127.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S128",
+   "reprintOf": "LOTR-EN17S047",
+   "gemp_id": "0_128",
+   "set": "0",
+   "number": 128,
+   "wiki": "/Primitive_Brand_(0P128)",
+   "collInfo": "0P128",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S128.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F128.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00S129",
+   "reprintOf": "LOTR-EN18S059",
+   "gemp_id": "0_129",
+   "set": "0",
+   "number": 129,
+   "wiki": "/Watcher_at_Sarn_Ford,_Ranger_of_the_North_(0P129)",
+   "collInfo": "0P129",
+   "rarity": "P",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00S129.0_card.jpg",
+      "foil": "/1X/EN/00/LOTR-EN00F129.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D001",
+   "reprintOf": "LOTR-EN11S230",
+   "set": "0",
+   "number": 1,
+   "wiki": "/Buckland_Homestead_(0D1)",
+   "collInfo": "0D1",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "block": "Fellowship"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D001.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D001.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D002",
+   "reprintOf": "LOTR-EN11S231",
+   "set": "0",
+   "number": 2,
+   "wiki": "/Caras_Galadhon_(0D2)",
+   "collInfo": "0D2",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "block": "Fellowship"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D002.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D002.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D003",
+   "reprintOf": "LOTR-EN11S232",
+   "set": "0",
+   "number": 3,
+   "wiki": "/Cavern_Entrance_(0D3)",
+   "collInfo": "0D3",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "block": "Fellowship",
+      "arrowDirection": "Left"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D003.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D003.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D004",
+   "reprintOf": "LOTR-EN11S249",
+   "set": "0",
+   "number": 4,
+   "wiki": "/Neekerbreekers%27_Bog_(0D4)",
+   "collInfo": "0D4",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "block": "Fellowship"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D004.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D004.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D005",
+   "reprintOf": "LOTR-EN13S138",
+   "set": "0",
+   "number": 5,
+   "wiki": "/Theodred,_Second_Marshal_of_the_Mark_(0D5)",
+   "collInfo": "0D5",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "DGMA Online Premiere Series"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D005.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D005.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D006",
+   "reprintOf": "LOTR-EN13S065",
+   "set": "0",
+   "number": 6,
+   "wiki": "/Elendil,_High-King_of_Gondor_(0D6)",
+   "collInfo": "0D6",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtitle": "High-King of Gondor",
+      "gameText": "Knight. To play, spot 2 [GONDOR] knights or exert 2 [GONDOR] men. Each of your [GONDOR] companions is resistance +1. Maneuver: Remove a [GONDOR] token to make an unbound companion resistance +1 until the regroup phase."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D006.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D006.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D007",
+   "reprintOf": "LOTR-EN13S117",
+   "set": "0",
+   "number": 7,
+   "wiki": "/Ordnance_Grunt_(0D7)",
+   "collInfo": "0D7",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D007.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D007.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D008",
+   "reprintOf": "LOTR-EN13S142",
+   "set": "0",
+   "number": 8,
+   "wiki": "/Bilbo,_Aged_Ring-bearer_(0D8)",
+   "collInfo": "0D8",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "unique": 4
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D008.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D008.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D009",
+   "reprintOf": "LOTR-EN15S188",
+   "set": "0",
+   "number": 9,
+   "wiki": "/Breeding_Pit_of_Isengard_(0D9)",
+   "collInfo": "0D9",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D009.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D009.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D010",
+   "reprintOf": "LOTR-EN13S187",
+   "set": "0",
+   "number": 10,
+   "wiki": "/City_of_Kings_(0D10)",
+   "collInfo": "0D10",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D010.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D010.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D011",
+   "reprintOf": "LOTR-EN11S255",
+   "set": "0",
+   "number": 11,
+   "wiki": "/Pinnacle_of_Zirakzigil_(0D11)",
+   "collInfo": "0D11",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D011.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D011.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D012",
+   "reprintOf": "LOTR-EN11S256",
+   "set": "0",
+   "number": 12,
+   "wiki": "/The_Prancing_Pony_(0D12)",
+   "collInfo": "0D12",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D012.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D012.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D013",
+   "reprintOf": "LOTR-EN17S146",
+   "set": "0",
+   "number": 13,
+   "wiki": "/Falls_of_Rauros_(0D13)",
+   "collInfo": "0D13",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "arrowDirection": null,
+      "gameText": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D013.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D013.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00D014",
+   "reprintOf": "LOTR-EN17S147",
+   "set": "0",
+   "number": 14,
+   "wiki": "/Imladris_(0D14)",
+   "collInfo": "0D14",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "arrowDirection": null,
+      "gameText": null
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00D014.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00D014.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00J000",
+   "set": "0",
+   "number": 0,
+   "wiki": "/Faramir,_Captain_of_Ithilien_(AFD)_()",
+   "rarity": "AFD",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Faramir",
+      "subtitle": "Captain of Ithilien (AFD)",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Ranger. Hunter 2. When you play Faramir, Shadow players cannot play minions until the end of the turn. The move limit is +2."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00J000.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00J000.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00J000.0_card.jpg",
+      "portrait": "/1X/EN/18/LOTR-EN18S048.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00J001",
+   "set": "0",
+   "number": 1,
+   "wiki": "/Goblet_of_the_White_City_(SPD)_(0SPD1)",
+   "collInfo": "0SPD1",
+   "rarity": "SPD",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "Goblet of the White City",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "Bearer must be a [GONDOR] companion. Each time you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, discard 2 random cards from hand or discard this possession."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00J001.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00J001.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00J001.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00J001.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00J002",
+   "set": "0",
+   "number": 2,
+   "wiki": "/Green_Dragon_Mug_(SPD)_(0SPD2)",
+   "collInfo": "0SPD2",
+   "rarity": "SPD",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "Green Dragon Mug",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "Bearer must be a Hobbit. Each time you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, exert bearer or discard this possession."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00J002.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00J002.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00J002.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00J002.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00J003",
+   "set": "0",
+   "number": 3,
+   "wiki": "/Rohirrim_Stein_(SPD)_(0SPD3)",
+   "collInfo": "0SPD3",
+   "rarity": "SPD",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Possession",
+      "title": "Rohirrim Stein",
+      "unique": 4,
+      "twilight": 1,
+      "gameText": "Bearer must be a [ROHAN] companion. Each time you move to a site, bearer is strength +1 until the end of the game. At the start of your fellowship phase, add (2) or discard this possession."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00J003.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00J003.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00J003.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00J003.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00L017",
+   "set": "0",
+   "number": 17,
+   "wiki": "/Gandalf,_Stormcrow_(0D17)",
+   "collInfo": "0D17",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gandalf",
+      "subtitle": "Stormcrow",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Damage +3. Defender +3. Skirmish: Exert Gandalf to make a companion strength +1."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00L017.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00L017.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00L020",
+   "set": "0",
+   "number": 20,
+   "wiki": "/Saruman,_Many-coloured_Wizard_(0D20)",
+   "collInfo": "0D20",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Saruman",
+      "subtitle": "Many-coloured Wizard",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "siteNumber": 0,
+      "gameText": "Damage +3. Fierce. Assignment: Exert Saruman to assign him to an unbound companion. Skirmish: Exert Saruman to make him strength +1."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00L020.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00L020.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00L021",
+   "set": "0",
+   "number": 21,
+   "wiki": "/Moria_Skirmishers_(0D21)",
+   "collInfo": "0D21",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Moria Skirmishers",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 3,
+      "siteNumber": 0,
+      "gameText": "Archer. Each time Moria Skirmishers wins a skirmish, you may exert a companion. While skirmishing an Elf or a Dwarf, Moria Skirmishers is strength +2. Shadow: Discard this minion to play a [MORIA] minion. That minion's twilight cost is -10."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00L021.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00L021.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00L023",
+   "set": "0",
+   "number": 23,
+   "wiki": "/Eomer,_Forthwith_Banished_(0D23)",
+   "collInfo": "0D23",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Eomer",
+      "subtitle": "Forthwith Banished",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 2,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Valiant. Damage +3. Fellowship: Exert Eomer to play a mount on him from your draw deck. Eomer is strength +2 for each wound on each minion he is skirmishing. At the start of your turn, you may heal a [ROHAN] ally. While you can spot a [ROHAN] man, Eomer is twilight cost -1."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00L023.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00L023.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00L024",
+   "set": "0",
+   "number": 24,
+   "wiki": "/Morgul_Patrol_(0D24)",
+   "collInfo": "0D24",
+   "rarity": "D",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Morgul Patrol",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 3,
+      "siteNumber": 0,
+      "gameText": "Besieger. Tracker. The site number of each [SAURON] Orc is -3. Response: If Morgul Patrol wins a skirmish, exert it to make it fierce until the regroup phase. Skirmish: Exert Morgul Patrol to wound a character it is skirmishing. Regroup: Exert Morgul Patrol to make the Free Peoples player exert X companions, where X is the number of burdens you can spot."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00L024.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00L024.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00M001",
+   "set": "0",
+   "number": 1,
+   "wiki": "/The_Lord_of_the_Rings,_Trading_Card_Game_(0M1)",
+   "collInfo": "0M1",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "The Lord of the Rings",
+      "subtitle": "Trading Card Game",
+      "unique": 4,
+      "twilight": 0,
+      "resistance": 6,
+      "canBearRing": false
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00M001.0_card.jpg",
+      "portrait": "/1X/EN/01/LOTR-EN01M001.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00M002",
+   "set": "0",
+   "number": 2,
+   "wiki": "/The_Lord_of_the_Rings,_Trading_Card_Game_(0M2)",
+   "collInfo": "0M2",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "The Lord of the Rings",
+      "subtitle": "Trading Card Game",
+      "unique": 4,
+      "twilight": 0,
+      "siteNumber": 0
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00M002.0_card.jpg",
+      "portrait": "/1X/EN/01/LOTR-EN01M002.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-DE00T001",
+   "reprintOf": "LOTR-EN12S045",
+   "set": "0",
+   "number": 1,
+   "wiki": "/Confronting_the_Eye_(12TF1)",
+   "collInfo": "12TF1",
+   "rarity": "TF",
+   "revs": [
+    {
+     "revision": 0
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Dem Feind ins Auge schauen",
+      "gameText": "Gemeinschaft: Entdecke einen [GONDOR] Menschen und erhöhe den Einfluss um (2) um jedem nicht-verbundenen Gefährten bis zur Sammelphase Stärke +1 zu geben (maximal +1).",
+      "lore": "\"Zu erfahren, dass ich lebe und auf der Erde wandele, war ein Schlag für sein Herz, schätze ich....“"
+     },
+     "images": {
+      "1x": "/1X/DE/00/LOTR-DE00T001.0_card.jpg"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN00W001",
+   "set": "0",
+   "number": 1,
+   "wiki": "/Army_of_Dunland_(0W1)",
+   "collInfo": "0W1",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dunland",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Army of Dunland",
+      "unique": 4,
+      "subtypes": "Man",
+      "twilight": 11,
+      "strength": 20,
+      "vitality": 2,
+      "siteNumber": 3,
+      "gameText": "To play, spot a [DUNLAND] Man. Menace - When you play this minion, discard up to 2 Free People's possessions.",
+      "lore": "“There... were mustered... the wild men of the Dunland fells.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W001.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W001.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W001.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W001.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W002",
+   "set": "0",
+   "number": 2,
+   "wiki": "/Dwarven_Escort_(0W2)",
+   "collInfo": "0W2",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Dwarven Escort",
+      "unique": 4,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 5,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Damage +1. Triumph - At the start of the fellowship phase draw 4 cards.",
+      "lore": "“‘And so I have been sent at last by Dáin to warn Bilbo that he is sought by the Enemy.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W002.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W002.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W002.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W002.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W003",
+   "set": "0",
+   "number": 3,
+   "wiki": "/Legolas,_Nimble_Elf_(0W3)",
+   "collInfo": "0W3",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Legolas",
+      "subtitle": "Nimble Elf",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Archer. Triumph - At the start of the archery phase, make the fellowship archery total +1.",
+      "lore": "“...the Elf had no boots, but wore only light shoes, as he always did....”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W003.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W003.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W003.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W003.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W004",
+   "set": "0",
+   "number": 4,
+   "wiki": "/Treebeard,_Enemy_of_the_Hand_(0W4)",
+   "collInfo": "0W4",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Treebeard",
+      "subtitle": "Enemy of the Hand",
+      "unique": 1,
+      "subtypes": "Ent",
+      "twilight": 5,
+      "strength": 12,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Triumph - At the start of a skirmish involving Treebeard discard a minion he is skirmishing.",
+      "lore": "“'He has a mind of metal and wheels; and he does not care for growing things, except as far as they serve him for the moment.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W004.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W004.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W004.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W004.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W005",
+   "set": "0",
+   "number": 5,
+   "wiki": "/Gollum,_Worker_of_Mischief_(0W5)",
+   "collInfo": "0W5",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gollum",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Gollum",
+      "subtitle": "Worker of Mischief",
+      "unique": 1,
+      "twilight": 2,
+      "strength": 5,
+      "vitality": 4,
+      "siteNumber": 4,
+      "gameText": "To play, spot a [GOLLUM] condition. Menace - When you play Gollum make the move limit for this turn -1.",
+      "lore": "“‘...Gollum is cunning, and the spies of the Enemy are many.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W005.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W005.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W005.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W005.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W006",
+   "set": "0",
+   "number": 6,
+   "wiki": "/Aragorn,_The_Dunadan_(0W6)",
+   "collInfo": "0W6",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Aragorn",
+      "subtitle": "The Dunadan",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Ranger. Triumph - At the start of the maneuver phase, you may wound a minion.",
+      "lore": "“‘I see... I look foul and feel fair. Is that it?'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W006.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W006.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W006.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W006.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W007",
+   "set": "0",
+   "number": 7,
+   "wiki": "/Army_of_Isengard_(0W7)",
+   "collInfo": "0W7",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Army of Isengard",
+      "unique": 4,
+      "subtypes": "Uruk-hai",
+      "twilight": 9,
+      "strength": 16,
+      "vitality": 4,
+      "siteNumber": 5,
+      "gameText": "Damage +1. To play, spot an Uruk-hai. Menace - When you play this minion, it becomes fierce.",
+      "lore": "\"Against the Deeping Wall the hosts of Isengard roared like a sea.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W007.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W007.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W007.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W007.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W008",
+   "set": "0",
+   "number": 8,
+   "wiki": "/Cave_Troll_of_Moria,_Menace_of_the_Underdeeps_(0W8)",
+   "collInfo": "0W8",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Cave Troll of Moria",
+      "subtitle": "Menace of the Underdeeps",
+      "unique": 4,
+      "subtypes": "Troll",
+      "twilight": 10,
+      "strength": 15,
+      "vitality": 3,
+      "siteNumber": 4,
+      "gameText": "To play, spot a [MORIA] Orc. Menace - When you play this minion, draw 3 cards.",
+      "lore": "\"Originally bred by Morgoth, Trolls were thought to be imitations of Ents.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W008.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W008.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W008.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W008.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W009",
+   "set": "0",
+   "number": 9,
+   "wiki": "/Army_of_Harad_(0W9)",
+   "collInfo": "0W9",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Raider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Army of Harad",
+      "unique": 4,
+      "subtypes": "Man",
+      "twilight": 11,
+      "strength": 17,
+      "vitality": 4,
+      "siteNumber": 4,
+      "gameText": "Southron. Archer. To play, spot a [RAIDER] Man. Menace - When you play this minion, add ten tokens to the twilight pool.",
+      "lore": "\"The men of the South marched to war.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W009.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W009.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W009.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W009.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W010",
+   "set": "0",
+   "number": 10,
+   "wiki": "/The_Nazgul_(0W10)",
+   "collInfo": "0W10",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "The Nazgûl",
+      "unique": 4,
+      "subtypes": "Nazgul",
+      "twilight": 14,
+      "strength": 20,
+      "vitality": 5,
+      "siteNumber": 3,
+      "gameText": "Fierce. To play, spot a Nazgul. Menace - When you play this minion add 2 burdens.",
+      "lore": "\"So black were they that they seemed like black holes in the deep shade behind them.'\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W010.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W010.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W010.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W010.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W011",
+   "set": "0",
+   "number": 11,
+   "wiki": "/Eowyn,_Daughter_of_Kings_(0W11)",
+   "collInfo": "0W11",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Éowyn",
+      "subtitle": "Daughter of Kings",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Triumph - At the start of the fellowship phase, the move limit for this turn is +1.",
+      "lore": "“Very fair was her face, and her long hair was like a river of gold.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W011.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W011.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W011.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W011.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W012",
+   "set": "0",
+   "number": 12,
+   "wiki": "/Army_of_Sauron_(0W12)",
+   "collInfo": "0W12",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Army of Sauron",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 9,
+      "strength": 17,
+      "vitality": 5,
+      "siteNumber": 6,
+      "gameText": "To play, spot a [SAURON] Orc. Menace - When you play this minion, make it strength +10.",
+      "lore": "\"... long-armed crook-legged Orcs.  They had a red eye painted on their shields.\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W012.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W012.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W012.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W012.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W013",
+   "set": "0",
+   "number": 13,
+   "wiki": "/Sam,_Lover_of_Trees_(0W13)",
+   "collInfo": "0W13",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Sam",
+      "subtitle": "Lover of Trees",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 2,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 5,
+      "canBearRing": false,
+      "gameText": "Triumph - At the start of the fellowship phase remove 3 burdens. Response: If Frodo dies, make Sam the Ring-bearer (Resistance 5).",
+      "lore": "“‘Though you should find all barren and laid waste, there will be few gardens in Middle-earth that will bloom like your garden.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W013.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W013.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W013.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W013.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W014",
+   "set": "0",
+   "number": 14,
+   "wiki": "/Dunlending_Brawler_(0W14)",
+   "collInfo": "0W14",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dunland",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Dunlending Brawler",
+      "unique": 4,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 9,
+      "vitality": 1,
+      "siteNumber": 3,
+      "lore": "“...a secret folk, unfriendly to the Dúnedain, hating the Rohirrim.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W014.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W014.0_portrait.jpg"
+     }
+    },
+    {
+     "revision": 1,
+     "issuer": "Decipher",
+     "fields": {
+      "strength": 12,
+      "gameText": "Fierce. The fellowship archery total is -3. Each time this minion wins a skirmish, you may spot another [DUNLAND] Man to take control of a site and make that Man strength +6 and fierce until the regroup phase. Assignment: Spot an ally to make that ally participate in skirmishes and assign this minion to skirmish that ally.",
+      "homeSites": [
+       "3"
+      ]
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W014.1_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W014.1_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W014.1_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W015",
+   "set": "0",
+   "number": 15,
+   "wiki": "/Gimli,_Dwarven_Delegate_(0W15)",
+   "collInfo": "0W15",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gimli",
+      "subtitle": "Dwarven Delegate",
+      "unique": 1,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "lore": "“‘The ring cannot be destroyed, Gimli, son of Gloin, by any craft that we here possess.’”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W015.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W015.0_portrait.jpg"
+     }
+    },
+    {
+     "revision": 1,
+     "issuer": "Decipher",
+     "fields": {
+      "strength": 9,
+      "gameText": "Damage +3. Gimli may bear an additional hand weapon. At an underground site, Gimli's twilight cost is -2. While skirmishing an Orc, Gimli is strength +2. Response: If Gimli wins a skirmish, exert him to replace an unbound companion assigned to a skirmish."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W015.1_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W015.1_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W015.1_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W016",
+   "set": "0",
+   "number": 16,
+   "wiki": "/Arwen,_Maiden_of_Rivendell_(0W16)",
+   "collInfo": "0W16",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Elven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Arwen",
+      "subtitle": "Maiden of Rivendell",
+      "unique": 1,
+      "subtypes": "Elf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "lore": "“...and she was called Undómiel, for she was the Evenstar of her people.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W016.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W016.0_portrait.jpg"
+     }
+    },
+    {
+     "revision": 1,
+     "issuer": "Decipher",
+     "fields": {
+      "gameText": "Ranger. Archer. Skirmish: Exert Arwen to make a minion skirmishing an Elf strength -2. While you can spot an Elf, Arwen is twilight cost -1. While skirmishing a Nazgul, Arwen is strength +3. Fellowship: Exert an Elf to draw a card."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W016.1_card.jpg"
+     }
+    },
+    {
+     "revision": 2,
+     "issuer": "Decipher",
+     "fields": {
+      "gameText": "Ranger. Archer. While you can spot an Elf, Arwen is twilight cost -1. While skirmishing a Nazgul, Arwen is strength +3. Fellowship: Exert an Elf to draw a card. Skirmish: Exert Arwen to make a minion skirmishing an Elf strength -2."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W016.2_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W016.2_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W016.2_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W017",
+   "set": "0",
+   "number": 17,
+   "wiki": "/Gandalf,_Stormcrow_(0W17)",
+   "collInfo": "0W17",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gandalf",
+      "subtitle": "Stormcrow",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 7,
+      "vitality": 4,
+      "resistance": 6,
+      "canBearRing": false,
+      "lore": "“His real business was far more difficult and dangerous, but the Shire-folk knew nothing about it.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W017.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W017.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W018",
+   "set": "0",
+   "number": 18,
+   "wiki": "/Gollum,_Wretched_Creature_(0W18)",
+   "collInfo": "0W18",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gollum",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Gollum",
+      "subtitle": "Wretched Creature",
+      "unique": 1,
+      "twilight": 2,
+      "strength": 5,
+      "vitality": 4,
+      "siteNumber": 3,
+      "lore": "“‘The thieves, the thieves, the filthy little thieves.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W018.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W018.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W019",
+   "set": "0",
+   "number": 19,
+   "wiki": "/Boromir,_Steward%27s_Heir_(0W19)",
+   "collInfo": "0W19",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Boromir",
+      "subtitle": "Steward's Heir",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "lore": "“...but at once, Boromir stood up, tall and proud before them.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W019.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W019.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W020",
+   "set": "0",
+   "number": 20,
+   "wiki": "/Saruman,_Many-coloured_Wizard_(0W20)",
+   "collInfo": "0W20",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Saruman",
+      "subtitle": "Many-coloured Wizard",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "siteNumber": 4,
+      "lore": "“‘...we must have power, power to order all things as we will, for that good which only the Wise can see.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W020.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W020.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W021",
+   "set": "0",
+   "number": 21,
+   "wiki": "/Moria_Skirmishers_(0W21)",
+   "collInfo": "0W21",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Moria Skirmishers",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 3,
+      "strength": 8,
+      "vitality": 1,
+      "siteNumber": 4,
+      "lore": "“...a harsh laugh and the tread of many feet on the ground below.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W021.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W021.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W022",
+   "set": "0",
+   "number": 22,
+   "wiki": "/Easterling_Herald_(0W22)",
+   "collInfo": "0W22",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Raider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Easterling Herald",
+      "unique": 4,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 8,
+      "vitality": 2,
+      "siteNumber": 4,
+      "lore": "“...armies that had encamped before his Gate by night and now marched in to swell his mounting power.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W022.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W022.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W023",
+   "set": "0",
+   "number": 23,
+   "wiki": "/Eomer,_Forthwith_Banished_(0W23)",
+   "collInfo": "0W23",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Rohan",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Éomer",
+      "subtitle": "Forthwith Banished",
+      "unique": 4,
+      "subtypes": "Man",
+      "twilight": 3,
+      "strength": 7,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "lore": "“‘Do I hope in vain that you have been sent to me for a help in doubt and need?'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W023.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W023.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W024",
+   "set": "0",
+   "number": 24,
+   "wiki": "/Morgul_Patrol_(0W24)",
+   "collInfo": "0W24",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Morgul Patrol",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 3,
+      "strength": 9,
+      "vitality": 3,
+      "siteNumber": 6,
+      "lore": "“‘The nameless enemy has arisen again....'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W024.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W024.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W025",
+   "set": "0",
+   "number": 25,
+   "wiki": "/Frodo,_Mr._Underhill_(0W25)",
+   "collInfo": "0W25",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Shire",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Frodo",
+      "subtitle": "Mr. Underhill",
+      "unique": 1,
+      "subtypes": "Hobbit",
+      "twilight": 0,
+      "strength": 3,
+      "vitality": 4,
+      "resistance": 10,
+      "canBearRing": true,
+      "gameText": "Ring-bearer.",
+      "lore": "“‘...I nearly tried on Bilbo's ring. I longed to disappear.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W025.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W025.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W026",
+   "set": "0",
+   "number": 26,
+   "wiki": "/Ulaire_Toldea,_Relentless_Wraith_(0W26)",
+   "collInfo": "0W26",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Úlairë Toldëa",
+      "subtitle": "Relentless Wraith",
+      "unique": 4,
+      "subtypes": "Nazgul",
+      "twilight": 6,
+      "strength": 12,
+      "vitality": 3,
+      "siteNumber": 3,
+      "lore": "“Soon there could be no doubt: Three or four tall black figures were standing there on the slope, looking down on them.”"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W026.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W026.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W027",
+   "set": "0",
+   "number": 27,
+   "wiki": "/Far_Harad_Mercenary_(0W27)",
+   "collInfo": "0W27",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Raider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Far Harad Mercenary",
+      "unique": 4,
+      "subtypes": "Man",
+      "twilight": 5,
+      "strength": 11,
+      "vitality": 3,
+      "siteNumber": 4,
+      "gameText": "Southron. At the start of a skirmish involving this minion, you may spot another [RAIDER] Man and 6 companions to discard an unbound companion this minion is skirmishing.",
+      "lore": "Mount Doom™ Preview<BR> King Draft Pack"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W027.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W027.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W027.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W027.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W028",
+   "set": "0",
+   "number": 28,
+   "wiki": "/Gorgoroth_Swarm_(0W28)",
+   "collInfo": "0W28",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Sauron",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Gorgoroth Swarm",
+      "unique": 4,
+      "subtypes": "Orc",
+      "twilight": 5,
+      "strength": 12,
+      "vitality": 3,
+      "siteNumber": 5,
+      "gameText": "Besieger. When you play this minion, you may spot another besieger and 6 companions to play a besieger from your discard pile and control a site.",
+      "lore": "Mount Doom™ Preview<BR> King Draft Pack"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W028.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W028.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W028.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W028.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W029",
+   "set": "0",
+   "number": 29,
+   "wiki": "/Easterling_Pillager_(0W29)",
+   "collInfo": "0W29",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Raider",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Easterling Pillager",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 5,
+      "strength": 11,
+      "vitality": 3,
+      "siteNumber": 4,
+      "gameText": "Easterling. Fierce. When you play this minion, you may spot another Easterling to add a burden for each companion over 5.",
+      "lore": "Mount Doom™ Preview<BR> King Draft Pack"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W029.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W029.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W029.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W029.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W030",
+   "set": "0",
+   "number": 30,
+   "wiki": "/A_Shadow_Rises_(0W30)",
+   "collInfo": "0W30",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Condition",
+      "title": "A Shadow Rises",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 0,
+      "gameText": "Maneuver: Remove (5) to make this condition a fierce [WRAITH] minion until the start of the regroup phase that has 10 strength and 3 vitality, and cannot bear other cards. This card is still a condition. At the start of the regroup phase, remove all tokens from here.",
+      "lore": "The Lord of the Rings Online TCG<br> Halloween Party 2004"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W030.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W030.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W030.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W030.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W031",
+   "set": "0",
+   "number": 31,
+   "wiki": "/Ulaire_Otsea,_Seventh_of_the_Nine_Riders_(0W31)",
+   "collInfo": "0W31",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Úlairë Otsëa",
+      "subtitle": "Seventh of the Nine Riders",
+      "unique": 1,
+      "subtypes": "Nazgul",
+      "twilight": 4,
+      "strength": 9,
+      "vitality": 3,
+      "siteNumber": 3,
+      "gameText": "When you play Ulaire Otsea, you may spot a companion who has X wounds to reveal the top X cards of your draw deck. Take each [WRAITH] card revealed this way into hand.",
+      "lore": "The Lord of the Rings Online TCG<br> Holiday Party 2004"
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W031.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W031.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W031.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W031.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W032",
+   "set": "0",
+   "number": 32,
+   "wiki": "/Gandalf,_Returned_(0W32)",
+   "collInfo": "0W32",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gandalf",
+      "subtitle": "Returned",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 7,
+      "vitality": 4,
+      "resistance": 7,
+      "canBearRing": false,
+      "gameText": "When you play Gandalf (except in your starting fellowship), you may play a [GANDALF] possession on him from your draw deck or discard pile. Each time Gandalf wins a skirmish, you may reinforce a Free Peoples token.",
+      "lore": "Hunters Design-a-Card contest entry<br> Submitted by \"menace64\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W032.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W032.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W032.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W032.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W033",
+   "set": "0",
+   "number": 33,
+   "wiki": "/Aragorn,_Heir_to_the_Throne_of_Gondor_(0W33)",
+   "collInfo": "0W33",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gondor",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Aragorn",
+      "subtitle": "Heir to the Throne of Gondor",
+      "unique": 1,
+      "subtypes": "Man",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "resistance": 8,
+      "canBearRing": false,
+      "gameText": "Hunter 2. While you can spot 3 Free Peoples cultures, Aragorn is defender +1. While you can spot 2 Shadow cultures, Aragorn is defender +1.",
+      "lore": "Hunters Design-a-Card contest entry<br> Submitted by \"Deathbymonkeys\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W033.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W033.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W033.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W033.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W034",
+   "set": "0",
+   "number": 34,
+   "wiki": "/Gimli,_Sprinter_(0W34)",
+   "collInfo": "0W34",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gimli",
+      "subtitle": "Sprinter",
+      "unique": 1,
+      "subtypes": "Dwarf",
+      "twilight": 2,
+      "strength": 6,
+      "vitality": 3,
+      "resistance": 6,
+      "canBearRing": false,
+      "gameText": "Damage +1. Hunter 1. (While skirmishing a non-hunter character, this character is strength +1.) Each time Gimli wins a skirmish, you may add a threat to wound a minion (or wound a hunter minion twice).",
+      "lore": "Hunters Design-a-Card contest entry<br> Submitted by \"Bjearid\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W034.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W034.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W034.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W034.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W035",
+   "set": "0",
+   "number": 35,
+   "wiki": "/Lurtz,_Halfling_Hunter_(0W35)",
+   "collInfo": "0W35",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Uruk-hai",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Lurtz",
+      "subtitle": "Halfling Hunter",
+      "unique": 1,
+      "subtypes": "Uruk-hai",
+      "twilight": 7,
+      "strength": 13,
+      "vitality": 3,
+      "siteNumber": 5,
+      "gameText": "Archer. Damage +1. Maneuver: Spot 6 companions to make Lurtz fierce until the regroup phase. Assignment: Exert Lurtz twice to assign it to an unbound companion. The Free Peoples player may exert that companion or add a burden to prevent this.",
+      "lore": "Hunters Design-a-Card contest entry<br> Submitted by \"Eomer_14\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W035.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W035.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W035.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W035.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W036",
+   "set": "0",
+   "number": 36,
+   "wiki": "/Saruman,_Instigator_of_Insurrection_(0W36)",
+   "collInfo": "0W36",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Isengard",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "Saruman",
+      "subtitle": "Instigator of Insurrection",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 3,
+      "strength": 8,
+      "vitality": 4,
+      "siteNumber": 4,
+      "gameText": "Saruman cannot be assigned to a skirmish. While you can spot 6 companions, each minion gains hunter 2. Response: If a hunter minion is about to take a wound, exert Saruman to prevent that.",
+      "lore": "Hunters Design-a-Card contest entry<br> Submitted by \"lyonscc\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W036.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W036.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W036.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W036.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W037",
+   "set": "0",
+   "number": 37,
+   "wiki": "/The_Witch-King,_Conqueror_of_Arthedain_(0W37)",
+   "collInfo": "0W37",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Ringwraith",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "The Witch-king",
+      "subtitle": "Conqueror of Arthedain",
+      "unique": 1,
+      "subtypes": "Nazgul",
+      "twilight": 8,
+      "strength": 14,
+      "vitality": 4,
+      "siteNumber": 3,
+      "gameText": "Fierce. Each time the Witch-king wins a fierce skirmish, you may exert a companion for each companion you can spot over 4.",
+      "lore": "Hunters Design-a-Card contest entry<br> Submitted by \"Roy1991\""
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W037.0_card.jpg",
+      "2x": "/2X/EN/00/LOTR-EN00W037.0_card.jpg",
+      "4x": "/4X/EN/00/LOTR-EN00W037.0_card.jpg",
+      "portrait": "/1X/EN/00/LOTR-EN00W037.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN00W038",
+   "set": "0",
+   "number": 38,
+   "wiki": "/Gandalf,_Powerful_Guide_(0W38)",
+   "collInfo": "0W38",
+   "rarity": "W",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "Gandalf",
+      "subtitle": "Powerful Guide",
+      "unique": 1,
+      "subtypes": "Wizard",
+      "twilight": 4,
+      "strength": 8,
+      "vitality": 4,
+      "resistance": 7,
+      "canBearRing": false,
+      "gameText": "To play, spot 2 Hobbits. Each time you play a spell, you may add a burden to wound a minion. At the start of each skirmish involving Gandalf, you may draw a card and then discard a card from your hand."
+     },
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W038.0_card.jpg",
+      "portrait": "/1X/EN/15/LOTR-EN15S029.0_portrait.jpg"
      }
     }
    ]

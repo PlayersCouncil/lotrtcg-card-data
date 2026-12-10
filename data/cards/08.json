@@ -474,20 +474,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_24"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S024",
-     "wiki": "/Legolas,_Elven_Stalwart_(0P24)",
-     "gemp_id": "0_24",
-     "subset": "S",
-     "collInfo": "0P24",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S024.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S024.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S024"
    ]
   },
   {
@@ -714,10 +701,7 @@
       "1x": "/1X/TW/08/LOTR-TW08S015.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "8_124"
-   ]
+   }
   },
   {
    "id": "LOTR-EN08S016",
@@ -1247,20 +1231,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_48"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S048",
-     "wiki": "/Shelob,_Last_Child_of_Ungoliant_(0P48)",
-     "gemp_id": "0_48",
-     "subset": "S",
-     "collInfo": "0P48",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S048.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S048.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S048"
    ]
   },
   {
@@ -3688,10 +3659,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "8_125"
-   ]
+   }
   },
   {
    "id": "LOTR-EN08S078",
@@ -4006,20 +3974,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_61"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S061",
-     "wiki": "/The_Witch-king,_Black_Captain_(0P61)",
-     "gemp_id": "0_61",
-     "subset": "S",
-     "collInfo": "0P61",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S061.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S061.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S061"
    ]
   },
   {
@@ -4156,20 +4111,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_49"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S049",
-     "wiki": "/Eomer,_Keeper_of_Oaths_(0P49)",
-     "gemp_id": "0_49",
-     "subset": "S",
-     "collInfo": "0P49",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S049.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S049.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S049"
    ]
   },
   {
@@ -4410,10 +4352,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "8_127"
-   ]
+   }
   },
   {
    "id": "LOTR-EN08S093",
@@ -4879,10 +4818,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "8_123"
-   ]
+   }
   },
   {
    "id": "LOTR-EN08S103",
@@ -5377,10 +5313,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "8_126"
-   ]
+   }
   },
   {
    "id": "LOTR-EN08S114",

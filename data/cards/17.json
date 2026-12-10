@@ -122,6 +122,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S004.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A001"
    ]
   },
   {
@@ -644,6 +647,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S018.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A002"
    ]
   },
   {
@@ -711,20 +717,8 @@
     }
    ],
    "reprints": [
-    "17_150"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN17O002",
-     "wiki": "/Gwaihir,_The_Windlord_(17O2)",
-     "gemp_id": "17_150",
-     "subset": "O",
-     "collInfo": "17O2",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O020.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G020.0_card.jpg"
-     }
-    }
+    "LOTR-EN17A004",
+    "LOTR-EN17O002"
    ]
   },
   {
@@ -884,20 +878,8 @@
     }
    ],
    "reprints": [
-    "17_149"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN17O001",
-     "wiki": "/Shadowfax,_Greatest_of_the_Mearas_(17O1)",
-     "gemp_id": "17_149",
-     "subset": "O",
-     "collInfo": "17O1",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O024.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G024.0_card.jpg"
-     }
-    }
+    "LOTR-EN17A003",
+    "LOTR-EN17O001"
    ]
   },
   {
@@ -999,6 +981,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S027.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A005"
    ]
   },
   {
@@ -1035,6 +1020,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S028.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A006"
    ]
   },
   {
@@ -1136,6 +1124,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S031.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A007"
    ]
   },
   {
@@ -1234,40 +1225,6 @@
    ]
   },
   {
-   "id": "LOTR-EN18S058",
-   "gemp_id": "17_35",
-   "set": "17",
-   "number": 35,
-   "wiki": "/Soldier%27s_Cache_(18U58)",
-   "collInfo": "18U58",
-   "rarity": "U",
-   "revs": [
-    {
-     "revision": 0,
-     "fields": {
-      "culture": "Gondor",
-      "side": "Free Peoples",
-      "type": "Condition",
-      "title": "Soldier's Cache",
-      "unique": 4,
-      "subtypes": "Support Area",
-      "twilight": 2,
-      "siteNumberMod": "+3",
-      "gameText": "Fortification. At the start of your maneuver phase, you may spot 3 rangers or exert a [GONDOR] Man to transfer this condition to a minion. Wound that minion. Regroup: Exert a ranger to reinforce a [GONDOR] token."
-     },
-     "images": {
-      "1x": "/1X/EN/18/LOTR-EN18S058.0_card.jpg",
-      "2x": "/2X/EN/18/LOTR-EN18S058.0_card.jpg",
-      "4x": "/4X/EN/18/LOTR-EN18S058.0_card.jpg",
-      "portrait": "/1X/EN/18/LOTR-EN18S058.0_portrait.jpg"
-     }
-    }
-   ],
-   "reprints": [
-    "18_58"
-   ]
-  },
-  {
    "id": "LOTR-EN17S036",
    "gemp_id": "17_36",
    "set": "17",
@@ -1298,20 +1255,8 @@
     }
    ],
    "reprints": [
-    "17_151"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN17O003",
-     "wiki": "/Throne_of_Minas_Tirith_(17O3)",
-     "gemp_id": "17_151",
-     "subset": "O",
-     "collInfo": "17O3",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O036.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G036.0_card.jpg"
-     }
-    }
+    "LOTR-EN17A008",
+    "LOTR-EN17O003"
    ]
   },
   {
@@ -1378,9 +1323,6 @@
       "portrait": "/1X/EN/17/LOTR-EN17S038.0_portrait.jpg"
      }
     }
-   ],
-   "reprints": [
-    "17_158"
    ]
   },
   {
@@ -1413,6 +1355,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S039.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A009"
    ]
   },
   {
@@ -1672,20 +1617,7 @@
     }
    ],
    "reprints": [
-    "0_128"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S128",
-     "wiki": "/Primitive_Brand_(0P128)",
-     "gemp_id": "0_128",
-     "subset": "F",
-     "collInfo": "0P128",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S128.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F128.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S128"
    ]
   },
   {
@@ -1756,6 +1688,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S049.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A010"
    ]
   },
   {
@@ -2762,6 +2697,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S079.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A011"
    ]
   },
   {
@@ -3250,32 +3188,9 @@
     }
    ],
    "reprints": [
-    "0_127",
-    "17_152"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S127",
-     "wiki": "/Aragorn,_Defender_of_Rohan_(0P127)",
-     "gemp_id": "0_127",
-     "subset": "F",
-     "collInfo": "0P127",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S127.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F127.0_card.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN17O004",
-     "wiki": "/Aragorn,_Defender_of_Rohan_(17O4)",
-     "gemp_id": "17_152",
-     "subset": "O",
-     "collInfo": "17O4",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O093.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G093.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S127",
+    "LOTR-EN17A012",
+    "LOTR-EN17O004"
    ]
   },
   {
@@ -3453,20 +3368,8 @@
     }
    ],
    "reprints": [
-    "17_153"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN17O005",
-     "wiki": "/Throne_of_the_Golden_Hall_(17O5)",
-     "gemp_id": "17_153",
-     "subset": "O",
-     "collInfo": "17O5",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O098.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G098.0_card.jpg"
-     }
-    }
+    "LOTR-EN17A013",
+    "LOTR-EN17O005"
    ]
   },
   {
@@ -3608,20 +3511,8 @@
     }
    ],
    "reprints": [
-    "17_154"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN17O006",
-     "wiki": "/Theoden,_Northman,_King_of_Rohan_(17O6)",
-     "gemp_id": "17_154",
-     "subset": "O",
-     "collInfo": "17O6",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O102.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G102.0_card.jpg"
-     }
-    }
+    "LOTR-EN17A014",
+    "LOTR-EN17O006"
    ]
   },
   {
@@ -3720,6 +3611,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S105.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN17A015"
    ]
   },
   {
@@ -4937,20 +4831,8 @@
     }
    ],
    "reprints": [
-    "17_155"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN17O007",
-     "wiki": "/Ulaire_Otsea,_Duplicitous_Specter_(17O7)",
-     "gemp_id": "17_155",
-     "subset": "O",
-     "collInfo": "17O7",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O141.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G141.0_card.jpg"
-     }
-    }
+    "LOTR-EN17A016",
+    "LOTR-EN17O007"
    ]
   },
   {
@@ -4985,20 +4867,8 @@
     }
    ],
    "reprints": [
-    "17_156"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN17O008",
-     "wiki": "/Ring_of_Savagery_(17O8)",
-     "gemp_id": "17_156",
-     "subset": "O",
-     "collInfo": "17O8",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O142.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G142.0_card.jpg"
-     }
-    }
+    "LOTR-EN17A017",
+    "LOTR-EN17O008"
    ]
   },
   {
@@ -5032,20 +4902,8 @@
     }
    ],
    "reprints": [
-    "17_157"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN17O009",
-     "wiki": "/Ring_of_Terror_(17O9)",
-     "gemp_id": "17_157",
-     "subset": "O",
-     "collInfo": "17O9",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17O143.0_card.jpg",
-      "foil": "/1X/EN/17/LOTR-EN17G143.0_card.jpg"
-     }
-    }
+    "LOTR-EN17A018",
+    "LOTR-EN17O009"
    ]
   },
   {
@@ -5142,6 +5000,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S146.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN00D013"
    ]
   },
   {
@@ -5173,6 +5034,9 @@
       "portrait": "/1X/EN/17/LOTR-EN17S147.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN00D014"
    ]
   },
   {
@@ -5202,6 +5066,564 @@
       "2x": "/2X/EN/17/LOTR-EN17S148.0_card.jpg",
       "4x": "/4X/EN/17/LOTR-EN17S148.0_card.jpg",
       "portrait": "/1X/EN/17/LOTR-EN17S148.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A001",
+   "reprintOf": "LOTR-EN17S004",
+   "set": "17",
+   "number": 1,
+   "wiki": "/Ring_of_Artifice_(17RF1)",
+   "collInfo": "17RF1",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S004.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S004.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S004.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F004.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A002",
+   "reprintOf": "LOTR-EN17S018",
+   "set": "17",
+   "number": 2,
+   "wiki": "/Glamdring,_Orc_Beater_(17RF2)",
+   "collInfo": "17RF2",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S018.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S018.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S018.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F018.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A003",
+   "reprintOf": "LOTR-EN17S024",
+   "set": "17",
+   "number": 3,
+   "wiki": "/Shadowfax,_Greatest_of_the_Mearas_(17RF3)",
+   "collInfo": "17RF3",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S024.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S024.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S024.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F024.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A004",
+   "reprintOf": "LOTR-EN17S020",
+   "set": "17",
+   "number": 4,
+   "wiki": "/Gwaihir,_The_Windlord_(17RF4)",
+   "collInfo": "17RF4",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "strengthMod": null,
+      "resistanceMod": null
+     },
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S020.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S020.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S020.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F020.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A005",
+   "reprintOf": "LOTR-EN17S027",
+   "set": "17",
+   "number": 5,
+   "wiki": "/Anduril,_Sword_That_Was_Broken_(17RF5)",
+   "collInfo": "17RF5",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S027.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S027.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S027.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F027.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A006",
+   "reprintOf": "LOTR-EN17S028",
+   "set": "17",
+   "number": 6,
+   "wiki": "/Faramir,_Bearer_of_Quality_(17RF6)",
+   "collInfo": "17RF6",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S028.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S028.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S028.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F028.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A007",
+   "reprintOf": "LOTR-EN17S031",
+   "set": "17",
+   "number": 7,
+   "wiki": "/Narsil,_Forged_by_Telchar_(17RF7)",
+   "collInfo": "17RF7",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "c"
+     },
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S031.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S031.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S031.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F031.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A008",
+   "reprintOf": "LOTR-EN17S036",
+   "set": "17",
+   "number": 8,
+   "wiki": "/Throne_of_Minas_Tirith_(17RF8)",
+   "collInfo": "17RF8",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S036.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S036.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S036.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F036.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A009",
+   "reprintOf": "LOTR-EN17S039",
+   "set": "17",
+   "number": 9,
+   "wiki": "/Throne_of_Isengard_(17RF9)",
+   "collInfo": "17RF9",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S039.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S039.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S039.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F039.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A010",
+   "reprintOf": "LOTR-EN17S049",
+   "set": "17",
+   "number": 10,
+   "wiki": "/Stampeding_Chief_(17RF10)",
+   "collInfo": "17RF10",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S049.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S049.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S049.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F049.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A011",
+   "reprintOf": "LOTR-EN17S079",
+   "set": "17",
+   "number": 11,
+   "wiki": "/Orkish_Invader_(17RF11)",
+   "collInfo": "17RF11",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S079.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S079.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S079.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F079.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A012",
+   "reprintOf": "LOTR-EN17S093",
+   "set": "17",
+   "number": 12,
+   "wiki": "/Aragorn,_Defender_of_Rohan_(17RF12)",
+   "collInfo": "17RF12",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S093.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S093.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S093.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F093.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A013",
+   "reprintOf": "LOTR-EN17S098",
+   "set": "17",
+   "number": 13,
+   "wiki": "/Throne_of_the_Golden_Hall_(17RF13)",
+   "collInfo": "17RF13",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S098.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S098.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S098.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F098.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A014",
+   "reprintOf": "LOTR-EN17S102",
+   "set": "17",
+   "number": 14,
+   "wiki": "/Theoden,_Northman,_King_of_Rohan_(17RF14)",
+   "collInfo": "17RF14",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S102.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S102.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S102.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F102.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A015",
+   "reprintOf": "LOTR-EN17S105",
+   "set": "17",
+   "number": 15,
+   "wiki": "/Throne_of_the_Dark_Lord_(17RF15)",
+   "collInfo": "17RF15",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S105.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S105.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S105.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F105.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A016",
+   "reprintOf": "LOTR-EN17S141",
+   "set": "17",
+   "number": 16,
+   "wiki": "/Ulaire_Otsea,_Duplicitous_Specter_(17RF16)",
+   "collInfo": "17RF16",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S141.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S141.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S141.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F141.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A017",
+   "reprintOf": "LOTR-EN17S142",
+   "set": "17",
+   "number": 17,
+   "wiki": "/Ring_of_Savagery_(17RF17)",
+   "collInfo": "17RF17",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S142.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S142.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S142.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F142.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17A018",
+   "reprintOf": "LOTR-EN17S143",
+   "set": "17",
+   "number": 18,
+   "wiki": "/Ring_of_Terror_(17RF18)",
+   "collInfo": "17RF18",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S143.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S143.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S143.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17F143.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O001",
+   "reprintOf": "LOTR-EN17S024",
+   "gemp_id": "17_149",
+   "set": "17",
+   "number": 1,
+   "wiki": "/Shadowfax,_Greatest_of_the_Mearas_(17O1)",
+   "collInfo": "17O1",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O024.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G024.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O002",
+   "reprintOf": "LOTR-EN17S020",
+   "gemp_id": "17_150",
+   "set": "17",
+   "number": 2,
+   "wiki": "/Gwaihir,_The_Windlord_(17O2)",
+   "collInfo": "17O2",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "strengthMod": null,
+      "resistanceMod": null,
+      "gameText": "Aid - Add a threat. If bearer is a [GANDALF] Wizard, each time bearer wins a skirmish, you may exert a minion (if that minion is a Wizard, wound it instead)."
+     },
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O020.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G020.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O003",
+   "reprintOf": "LOTR-EN17S036",
+   "gemp_id": "17_151",
+   "set": "17",
+   "number": 3,
+   "wiki": "/Throne_of_Minas_Tirith_(17O3)",
+   "collInfo": "17O3",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "To play, spot Denethor (or 2 [GONDOR] companions). Each time a minion is killed or discarded from play during a kirmish, you may reinforce a [GONDOR] token. Maneuver: Remove 3 [GONDOR] tokens to discard a possession."
+     },
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O036.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G036.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O004",
+   "reprintOf": "LOTR-EN17S093",
+   "gemp_id": "17_152",
+   "set": "17",
+   "number": 4,
+   "wiki": "/Aragorn,_Defender_of_Rohan_(17O4)",
+   "collInfo": "17O4",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Valiant. While the Ring-bearer is assigned to a skirmish, each [ROHAN] companion gains hunter 1."
+     },
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O093.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G093.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O005",
+   "reprintOf": "LOTR-EN17S098",
+   "gemp_id": "17_153",
+   "set": "17",
+   "number": 5,
+   "wiki": "/Throne_of_the_Golden_Hall_(17O5)",
+   "collInfo": "17O5",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O098.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G098.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O006",
+   "reprintOf": "LOTR-EN17S102",
+   "gemp_id": "17_154",
+   "set": "17",
+   "number": 6,
+   "wiki": "/Theoden,_Northman,_King_of_Rohan_(17O6)",
+   "collInfo": "17O6",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "While the Ring-bearer is assigned to a skirmish, each [ROHAN] companion is strength +1. Regroup: Spot 2 [ROHAN] followers and exert Theoden to liberate a site."
+     },
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O102.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G102.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O007",
+   "reprintOf": "LOTR-EN17S141",
+   "gemp_id": "17_155",
+   "set": "17",
+   "number": 7,
+   "wiki": "/Ulaire_Otsea,_Duplicitous_Specter_(17O7)",
+   "collInfo": "17O7",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O141.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G141.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O008",
+   "reprintOf": "LOTR-EN17S142",
+   "gemp_id": "17_156",
+   "set": "17",
+   "number": 8,
+   "wiki": "/Ring_of_Savagery_(17O8)",
+   "collInfo": "17O8",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Bearer must be a Nazgul. Each time bearer wins a skirmish, the Free Peoples player must either add a burden or exert a companion. Response: If a player reconciles, return bearer to his owners hand."
+     },
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O142.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G142.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN17O009",
+   "reprintOf": "LOTR-EN17S143",
+   "gemp_id": "17_157",
+   "set": "17",
+   "number": 9,
+   "wiki": "/Ring_of_Terror_(17O9)",
+   "collInfo": "17O9",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Bearer must be a Nazgul. Bearer is damage +1. When you play this artifact, you may remove two threats to take a [WRAITH] card into hand from your discard pile. Response: If a player reconciles, return bearer to his owners hand."
+     },
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17O143.0_card.jpg",
+      "foil": "/1X/EN/17/LOTR-EN17G143.0_card.jpg"
      }
     }
    ]

@@ -294,11 +294,7 @@
       "1x": "/1X/TW/10/LOTR-TW10S006.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "10_125",
-    "10_128"
-   ]
+   }
   },
   {
    "id": "LOTR-EN10S007",
@@ -1211,10 +1207,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "10_123"
-   ]
+   }
   },
   {
    "id": "LOTR-EN10S024",
@@ -1312,19 +1305,7 @@
     }
    },
    "reprints": [
-    "10_127"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN10M001",
-     "wiki": "/Aragorn,_Elessar_Telcontar_(10M1)",
-     "gemp_id": "10_25",
-     "subset": "M",
-     "collInfo": "10M1",
-     "images": {
-      "1x": "/1X/EN/10/LOTR-EN10M001.0_card.jpg"
-     }
-    }
+    "LOTR-EN10M001"
    ]
   },
   {
@@ -3530,10 +3511,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "10_124"
-   ]
+   }
   },
   {
    "id": "LOTR-EN10S073",
@@ -4210,20 +4188,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_55"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S055",
-     "wiki": "/Gorgoroth_Swarm_(0P55)",
-     "gemp_id": "0_55",
-     "subset": "S",
-     "collInfo": "0P55",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S055.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S055.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S055"
    ]
   },
   {
@@ -5520,10 +5485,7 @@
     },
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "10_126"
-   ]
+   }
   },
   {
    "id": "LOTR-EN10S117",
@@ -5754,20 +5716,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_27"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S027",
-     "wiki": "/Frodo,_Resolute_Hobbit_(0P27)",
-     "gemp_id": "0_27",
-     "subset": "S",
-     "collInfo": "0P27",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S027.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S027.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S027"
    ]
   },
   {
@@ -5822,9 +5771,24 @@
       "1x": "/1X/TW/10/LOTR-TW10S122.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "10_129"
+   }
+  },
+  {
+   "id": "LOTR-EN10M001",
+   "reprintOf": "LOTR-EN10S025",
+   "gemp_id": "10_25",
+   "set": "10",
+   "number": 1,
+   "wiki": "/Aragorn,_Elessar_Telcontar_(10M1)",
+   "collInfo": "10M1",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/10/LOTR-EN10M001.0_card.jpg"
+     }
+    }
    ]
   }
  ]

@@ -188,62 +188,10 @@
     }
    },
    "reprints": [
-    "4_2",
-    "7_1",
-    "11_2",
-    "15_2"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN04S002",
-     "wiki": "/The_One_Ring,_The_Ruling_Ring_(4C2)",
-     "gemp_id": "4_2",
-     "subset": "S",
-     "collInfo": "4C2",
-     "images": {
-      "1x": "/1X/EN/04/LOTR-EN04S002.0_card.jpg",
-      "2x": "/2X/EN/04/LOTR-EN04S002.0_card.jpg",
-      "4x": "/4X/EN/04/LOTR-EN04S002.0_card.jpg",
-      "foil": "/1X/EN/04/LOTR-EN04F002.0_card.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN07S001",
-     "wiki": "/The_One_Ring,_The_Ruling_Ring_(7C1)",
-     "gemp_id": "7_1",
-     "subset": "S",
-     "collInfo": "7C1",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S001.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S001.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S001.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F001.0_card.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN11S002",
-     "wiki": "/The_One_Ring,_The_Ruling_Ring_(11S2)",
-     "gemp_id": "11_2",
-     "subset": "S",
-     "collInfo": "11S2",
-     "images": {
-      "1x": "/1X/EN/11/LOTR-EN11S002.0_card.jpg",
-      "2x": "/2X/EN/11/LOTR-EN11S002.0_card.jpg",
-      "4x": "/4X/EN/11/LOTR-EN11S002.0_card.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN15S002",
-     "wiki": "/The_One_Ring,_The_Ruling_Ring_(15S2)",
-     "gemp_id": "15_2",
-     "subset": "S",
-     "collInfo": "15S2",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15S002.0_card.jpg",
-      "2x": "/2X/EN/15/LOTR-EN15S002.0_card.jpg",
-      "4x": "/4X/EN/15/LOTR-EN15S002.0_card.jpg"
-     }
-    }
+    "LOTR-EN04S002",
+    "LOTR-EN07S001",
+    "LOTR-EN11S002",
+    "LOTR-EN15S002"
    ]
   },
   {
@@ -1361,21 +1309,7 @@
     }
    },
    "reprints": [
-    "0_12"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S012",
-     "wiki": "/Gimli,_Son_of_Gloin_(0P12)",
-     "gemp_id": "0_12",
-     "subset": "F",
-     "collInfo": "0P12",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S012.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F012.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S012.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S012"
    ]
   },
   {
@@ -1575,19 +1509,7 @@
     }
    },
    "reprints": [
-    "0_34"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S034",
-     "wiki": "/Gimli%27s_Helm_(0P34)",
-     "gemp_id": "0_34",
-     "subset": "S",
-     "collInfo": "0P34",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S034.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S034"
    ]
   },
   {
@@ -2377,22 +2299,7 @@
     }
    },
    "reprints": [
-    "12_11"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S011",
-     "wiki": "/Nobody_Tosses_a_Dwarf_(12U11)",
-     "gemp_id": "12_11",
-     "subset": "S",
-     "collInfo": "12U11",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S011.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S011.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S011.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S011.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S011"
    ]
   },
   {
@@ -3064,10 +2971,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S030.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_379"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S031",
@@ -3708,23 +3612,7 @@
     }
    },
    "reprints": [
-    "7_20"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S020",
-     "wiki": "/Defiance_(7C20)",
-     "gemp_id": "7_20",
-     "subset": "S",
-     "collInfo": "7C20",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S020.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S020.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S020.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F020.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S020.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S020"
    ]
   },
   {
@@ -4104,37 +3992,8 @@
     }
    },
    "reprints": [
-    "4_62",
-    "15_13"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN04S062",
-     "wiki": "/Elven_Bow_(4U62)",
-     "gemp_id": "4_62",
-     "subset": "S",
-     "collInfo": "4U62",
-     "images": {
-      "1x": "/1X/EN/04/LOTR-EN04S062.0_card.jpg",
-      "2x": "/2X/EN/04/LOTR-EN04S062.0_card.jpg",
-      "4x": "/4X/EN/04/LOTR-EN04S062.0_card.jpg",
-      "foil": "/1X/EN/04/LOTR-EN04F062.0_card.jpg",
-      "portrait": "/1X/EN/04/LOTR-EN04S062.0_portrait.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN15S013",
-     "wiki": "/Elven_Bow_(15C13)",
-     "gemp_id": "15_13",
-     "subset": "S",
-     "collInfo": "15C13",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15S013.0_card.jpg",
-      "2x": "/2X/EN/15/LOTR-EN15S013.0_card.jpg",
-      "4x": "/4X/EN/15/LOTR-EN15S013.0_card.jpg",
-      "portrait": "/1X/EN/15/LOTR-EN15S013.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN04S062",
+    "LOTR-EN15S013"
    ]
   },
   {
@@ -5053,24 +4912,7 @@
     }
    },
    "reprints": [
-    "0_13",
-    "1_372",
-    "1_378",
-    "1_391"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S013",
-     "wiki": "/Legolas,_Greenleaf_(0P13)",
-     "gemp_id": "0_13",
-     "subset": "F",
-     "collInfo": "0P13",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S013.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F013.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S013.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S013"
    ]
   },
   {
@@ -7205,11 +7047,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S072.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_376",
-    "1_403"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S073",
@@ -7562,23 +7400,7 @@
     }
    },
    "reprints": [
-    "7_41"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S041",
-     "wiki": "/Intimidate_(7C41)",
-     "gemp_id": "7_41",
-     "subset": "S",
-     "collInfo": "7C41",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S041.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S041.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S041.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F041.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S041.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S041"
    ]
   },
   {
@@ -7757,22 +7579,7 @@
     }
    },
    "reprints": [
-    "12_31"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S031",
-     "wiki": "/Mysterious_Wizard_(12C31)",
-     "gemp_id": "12_31",
-     "subset": "S",
-     "collInfo": "12C31",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S031.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S031.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S031.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S031.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S031"
    ]
   },
   {
@@ -8256,10 +8063,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S083.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_368"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S084",
@@ -8831,22 +8635,7 @@
     }
    },
    "reprints": [
-    "0_14",
-    "1_371"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S014",
-     "wiki": "/Aragorn,_Ranger_of_the_North_(0P14)",
-     "gemp_id": "0_14",
-     "subset": "F",
-     "collInfo": "0P14",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S014.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F014.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S014.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S014"
    ]
   },
   {
@@ -8938,19 +8727,7 @@
     }
    },
    "reprints": [
-    "0_41"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S041",
-     "wiki": "/Aragorn%27s_Bow_(0P41)",
-     "gemp_id": "0_41",
-     "subset": "S",
-     "collInfo": "0P41",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S041.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S041"
    ]
   },
   {
@@ -9601,10 +9378,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S097.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_370"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S098",
@@ -10079,23 +9853,7 @@
     }
    },
    "reprints": [
-    "7_84"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S084",
-     "wiki": "/Dagger_Strike_(7C84)",
-     "gemp_id": "7_84",
-     "subset": "S",
-     "collInfo": "7C84",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S084.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S084.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S084.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F084.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S084.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S084"
    ]
   },
   {
@@ -10186,22 +9944,7 @@
     }
    },
    "reprints": [
-    "12_46"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S046",
-     "wiki": "/Elendil%27s_Valor_(12C46)",
-     "gemp_id": "12_46",
-     "subset": "S",
-     "collInfo": "12C46",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S046.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S046.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S046.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S046.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S046"
    ]
   },
   {
@@ -10864,23 +10607,7 @@
     }
    },
    "reprints": [
-    "4_129"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN04S129",
-     "wiki": "/Pathfinder_(4C129)",
-     "gemp_id": "4_129",
-     "subset": "S",
-     "collInfo": "4C129",
-     "images": {
-      "1x": "/1X/EN/04/LOTR-EN04S129.0_card.jpg",
-      "2x": "/2X/EN/04/LOTR-EN04S129.0_card.jpg",
-      "4x": "/4X/EN/04/LOTR-EN04S129.0_card.jpg",
-      "foil": "/1X/EN/04/LOTR-EN04F129.0_card.jpg",
-      "portrait": "/1X/EN/04/LOTR-EN04S129.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN04S129"
    ]
   },
   {
@@ -12438,7 +12165,7 @@
     }
    },
    "reprints": [
-    "1_369"
+    "LOTR-EN01M003"
    ]
   },
   {
@@ -13943,10 +13670,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S143.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_389"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S144",
@@ -15388,23 +15112,7 @@
     }
    },
    "reprints": [
-    "4_207"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN04S207",
-     "wiki": "/Uruk-hai_Raiding_Party_(4C207)",
-     "gemp_id": "4_207",
-     "subset": "S",
-     "collInfo": "4C207",
-     "images": {
-      "1x": "/1X/EN/04/LOTR-EN04S207.0_card.jpg",
-      "2x": "/2X/EN/04/LOTR-EN04S207.0_card.jpg",
-      "4x": "/4X/EN/04/LOTR-EN04S207.0_card.jpg",
-      "foil": "/1X/EN/04/LOTR-EN04F207.0_card.jpg",
-      "portrait": "/1X/EN/04/LOTR-EN04S207.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN04S207"
    ]
   },
   {
@@ -16068,10 +15776,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S165.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_380"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S166",
@@ -16815,10 +16520,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S173.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_373"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S174",
@@ -17300,14 +17002,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S178.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_383",
-    "1_384",
-    "1_385",
-    "1_386",
-    "1_392"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S179",
@@ -18936,14 +18631,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S196.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_393",
-    "1_394",
-    "1_395",
-    "1_396",
-    "1_397"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S197",
@@ -20104,10 +19792,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S209.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_381"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S210",
@@ -20297,22 +19982,7 @@
     }
    },
    "reprints": [
-    "11_209"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN11S209",
-     "wiki": "/Drawn_to_its_Power_(11S209)",
-     "gemp_id": "11_209",
-     "subset": "S",
-     "collInfo": "11S209",
-     "images": {
-      "1x": "/1X/EN/11/LOTR-EN11S209.0_card.jpg",
-      "2x": "/2X/EN/11/LOTR-EN11S209.0_card.jpg",
-      "4x": "/4X/EN/11/LOTR-EN11S209.0_card.jpg",
-      "portrait": "/1X/EN/11/LOTR-EN11S209.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN11S209"
    ]
   },
   {
@@ -20579,22 +20249,7 @@
     }
    },
    "reprints": [
-    "12_165"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S165",
-     "wiki": "/In_the_Ringwraith%27s_Wake_(12U165)",
-     "gemp_id": "12_165",
-     "subset": "S",
-     "collInfo": "12U165",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S165.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S165.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S165.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S165.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S165"
    ]
   },
   {
@@ -21227,19 +20882,7 @@
     }
    },
    "reprints": [
-    "0_31"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S031",
-     "wiki": "/The_Pale_Blade_(0P31)",
-     "gemp_id": "0_31",
-     "subset": "S",
-     "collInfo": "0P31",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S031.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S031"
    ]
   },
   {
@@ -21684,23 +21327,7 @@
     }
    },
    "reprints": [
-    "7_207"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S207",
-     "wiki": "/Their_Power_Is_in_Terror_(7U207)",
-     "gemp_id": "7_207",
-     "subset": "S",
-     "collInfo": "7U207",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S207.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S207.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S207.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F207.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S207.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S207"
    ]
   },
   {
@@ -22063,10 +21690,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S230.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_390"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S231",
@@ -22163,10 +21787,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S231.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_382"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S232",
@@ -28343,10 +27964,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S297.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_405"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S298",
@@ -28434,11 +28052,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S298.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_366",
-    "1_404"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S299",
@@ -28530,67 +28144,10 @@
     }
    },
    "reprints": [
-    "1_374",
-    "4_306",
-    "7_319",
-    "11_166",
-    "15_145"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN04S306",
-     "wiki": "/Hobbit_Sword_(4C306)",
-     "gemp_id": "4_306",
-     "subset": "S",
-     "collInfo": "4C306",
-     "images": {
-      "1x": "/1X/EN/04/LOTR-EN04S306.0_card.jpg",
-      "2x": "/2X/EN/04/LOTR-EN04S306.0_card.jpg",
-      "4x": "/4X/EN/04/LOTR-EN04S306.0_card.jpg",
-      "foil": "/1X/EN/04/LOTR-EN04F306.0_card.jpg",
-      "portrait": "/1X/EN/04/LOTR-EN04S306.0_portrait.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN07S319",
-     "wiki": "/Hobbit_Sword_(7C319)",
-     "gemp_id": "7_319",
-     "subset": "S",
-     "collInfo": "7C319",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S319.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S319.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S319.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F319.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S319.0_portrait.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN11S166",
-     "wiki": "/Hobbit_Sword_(11S166)",
-     "gemp_id": "11_166",
-     "subset": "S",
-     "collInfo": "11S166",
-     "images": {
-      "1x": "/1X/EN/11/LOTR-EN11S166.0_card.jpg",
-      "2x": "/2X/EN/11/LOTR-EN11S166.0_card.jpg",
-      "4x": "/4X/EN/11/LOTR-EN11S166.0_card.jpg",
-      "portrait": "/1X/EN/11/LOTR-EN11S166.0_portrait.jpg"
-     }
-    },
-    {
-     "id": "LOTR-EN15S145",
-     "wiki": "/Hobbit_Sword_(15C145)",
-     "gemp_id": "15_145",
-     "subset": "S",
-     "collInfo": "15C145",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15S145.0_card.jpg",
-      "2x": "/2X/EN/15/LOTR-EN15S145.0_card.jpg",
-      "4x": "/4X/EN/15/LOTR-EN15S145.0_card.jpg",
-      "portrait": "/1X/EN/15/LOTR-EN15S145.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN04S306",
+    "LOTR-EN07S319",
+    "LOTR-EN11S166",
+    "LOTR-EN15S145"
    ]
   },
   {
@@ -28875,11 +28432,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S302.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_377",
-    "1_388"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S303",
@@ -29079,23 +28632,7 @@
     }
    },
    "reprints": [
-    "7_322"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S322",
-     "wiki": "/Noble_Intentions_(7C322)",
-     "gemp_id": "7_322",
-     "subset": "S",
-     "collInfo": "7C322",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S322.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S322.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S322.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F322.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S322.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S322"
    ]
   },
   {
@@ -29378,23 +28915,7 @@
     }
    },
    "reprints": [
-    "1_387",
-    "12_127"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S127",
-     "wiki": "/Pippin,_Hobbit_of_Some_Intelligence_(12R127)",
-     "gemp_id": "12_127",
-     "subset": "S",
-     "collInfo": "12R127",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S127.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S127.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S127.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S127.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S127"
    ]
   },
   {
@@ -29594,14 +29115,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S309.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_398",
-    "1_399",
-    "1_400",
-    "1_401",
-    "1_402"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S310",
@@ -31026,20 +30540,7 @@
     }
    },
    "reprints": [
-    "0_1"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S001",
-     "wiki": "/The_Prancing_Pony_(0P1)",
-     "gemp_id": "0_1",
-     "subset": "S",
-     "collInfo": "0P1",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S001.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S001.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S001"
    ]
   },
   {
@@ -32229,20 +31730,7 @@
     }
    },
    "reprints": [
-    "0_4"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S004",
-     "wiki": "/Council_Courtyard_(0P4)",
-     "gemp_id": "0_4",
-     "subset": "S",
-     "collInfo": "0P4",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S004.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S004.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S004"
    ]
   },
   {
@@ -32797,20 +32285,7 @@
     }
    },
    "reprints": [
-    "0_6"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S006",
-     "wiki": "/Balin%27s_Tomb_(0P6)",
-     "gemp_id": "0_6",
-     "subset": "S",
-     "collInfo": "0P6",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S006.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S006.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S006"
    ]
   },
   {
@@ -33339,10 +32814,7 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S349.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_367"
-   ]
+   }
   },
   {
    "id": "LOTR-EN01S350",
@@ -33520,20 +32992,7 @@
     }
    },
    "reprints": [
-    "0_8"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S008",
-     "wiki": "/Galadriel%27s_Glade_(0P8)",
-     "gemp_id": "0_8",
-     "subset": "S",
-     "collInfo": "0P8",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S008.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S008.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S008"
    ]
   },
   {
@@ -34797,10 +34256,131 @@
       "1x": "/1X/ZH/01/LOTR-ZH01S365.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "1_375"
-   ]
+   }
+  },
+  {
+   "id": "LOTR-EN01M001",
+   "set": "1",
+   "number": 1,
+   "wiki": "/The_Lord_of_the_Rings,_Trading_Card_Game_(1M1)",
+   "collInfo": "1M1",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Gandalf",
+      "side": "Free Peoples",
+      "type": "Companion",
+      "title": "The Lord of the Rings",
+      "subtitle": "Trading Card Game",
+      "unique": 4,
+      "twilight": 0,
+      "resistance": 6,
+      "canBearRing": false
+     },
+     "images": {
+      "1x": "/1X/EN/01/LOTR-EN01M001.0_card.jpg",
+      "portrait": "/1X/EN/01/LOTR-EN01M001.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {},
+    "ES": {},
+    "FR": {},
+    "IT": {},
+    "PL": {},
+    "PT": {},
+    "ZH": {}
+   }
+  },
+  {
+   "id": "LOTR-EN01M002",
+   "set": "1",
+   "number": 2,
+   "wiki": "/The_Lord_of_the_Rings,_Trading_Card_Game_(1M2)",
+   "collInfo": "1M2",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Moria",
+      "side": "Shadow",
+      "type": "Minion",
+      "title": "The Lord of the Rings",
+      "subtitle": "Trading Card Game",
+      "unique": 4,
+      "twilight": 0,
+      "siteNumber": 0
+     },
+     "images": {
+      "1x": "/1X/EN/01/LOTR-EN01M002.0_card.jpg",
+      "portrait": "/1X/EN/01/LOTR-EN01M002.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {},
+    "ES": {},
+    "FR": {},
+    "IT": {},
+    "PL": {},
+    "PT": {},
+    "ZH": {}
+   }
+  },
+  {
+   "id": "LOTR-EN01M003",
+   "reprintOf": "LOTR-EN01S127",
+   "set": "1",
+   "number": 3,
+   "wiki": "/Lurtz,_Servant_of_Isengard_(1M3)",
+   "collInfo": "1M3",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/01/LOTR-EN01M003.0_card.jpg",
+      "portrait": "/1X/EN/01/LOTR-EN01M003.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Diener Isengarts",
+      "gameText": "Bogenschütze. Schaden +1. Manöver: Entdecke einen anderen Uruk-hai, um Lurtz bis zur Sammelphase Erbittert zu machen.",
+      "lore": "\"Nun ist er perfekt. Größer als ein Mensch – aufrecht und stark, sich vor nichts und niemandem fürchtend.“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Servidor de Isengard",
+      "gameText": "Arquero. Daño +1. Maniobra: Avista otro Uruk-hai para dar fiero a Lurtz hasta la fase de reagrupación.",
+      "lore": "“Y ahora... Perfeccionado. Mas alto que la estatura de los Hombres – de miembros rectos y fuertes, sin temor a nada.”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "subtitle": "Serviteur d'Isengard",
+      "gameText": "Archer. Dégâts +1. Manœuvre : Désignez un autre Ourouk-Haï pour rendre Lurtz acharné jusqu’à la phase de ralliement.",
+      "lore": "“‘Et maintenant ... parfait. Grandissant plus haut que les Hommes – des membres droits et forts, ne craignant rien.'”"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Servo di Isengard",
+      "gameText": "Arciere. Danno +1. Manovra: Avvista un altro Uruk-hai per rendere Lurtz Feroce fino alla fase di raccolta.",
+      "lore": "“‘E ora... era perfetto. Cresciuto oltre la statura degli Uomini – dalle membra squadrate e forti, non teme niente.'”"
+     }
+    },
+    "PL": {},
+    "PT": {},
+    "ZH": {}
+   }
   }
  ]
 }

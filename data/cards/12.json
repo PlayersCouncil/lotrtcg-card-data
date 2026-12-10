@@ -170,6 +170,38 @@
    }
   },
   {
+   "id": "LOTR-EN12S005",
+   "reprintOf": "LOTR-EN02S003",
+   "gemp_id": "12_5",
+   "set": "12",
+   "number": 5,
+   "wiki": "/Dwarven_Bracers_(12U5)",
+   "collInfo": "12U5",
+   "rarity": "U",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S005.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S005.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S005.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S005.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Zwergenarmschienen",
+      "gameText": "Muss auf einen Zwerg gespielt werden. Reaktion: Wenn der Träger verwundet wird, kannst du diese Ausrüstung ablegen, um die Wunde zu verhindern.",
+      "lore": "Zwergenschmiede fertigen Armschienen, die leicht und doch stark sind."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN12S006",
    "gemp_id": "12_6",
    "set": "12",
@@ -376,6 +408,42 @@
       "title": "Kein Absetzen,kein Verschütten",
       "gameText": "Mühe 2. (Für jeden [DWARVEN] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Entdecke 2 Zwerge, um bis zu 4 Karten zu ziehen.",
       "lore": "\"Und währenddessen kein Gespeie!“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12S011",
+   "reprintOf": "LOTR-EN01S023",
+   "gemp_id": "12_11",
+   "set": "12",
+   "number": 11,
+   "wiki": "/Nobody_Tosses_a_Dwarf_(12U11)",
+   "collInfo": "12U11",
+   "rarity": "U",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Response",
+      "gameText": "If a Dwarf wins a skirmish, make an opponent discard 3 cards from the top of his or her draw deck."
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S011.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S011.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S011.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S011.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Niemand schubst einen Zwerg herum!",
+      "gameText": "Wenn ein Zwerg einen Kampf gewinnt, muss ein Gegenspieler die obersten 3 Karten von seinem Spieldeck ablegen.",
+      "lore": "\"Mein Volk hat niemals mit irgendeinem der Diener des Feindes etwas zu tun gehabt.“"
      }
     },
     "FR": {},
@@ -654,7 +722,10 @@
       "foil": "/1X/TW/12/LOTR-TW12F017.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN12A001"
+   ]
   },
   {
    "id": "LOTR-EN12S018",
@@ -693,6 +764,41 @@
      "fields": {
       "gameText": "Muss auf Arwen oder Elrond gespielt werden. Jedes Mal, wenn der Träger einen Kampf gewinnt, darfst du ihn anstrengen, um einen Effekt aus dem Spiel abzulegen.",
       "lore": "\"Diese Klinge heißt Hadafang. Sie ist ein angemessener Schutz für eine edle Dame.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   },
+   "reprints": [
+    "LOTR-EN12A002"
+   ]
+  },
+  {
+   "id": "LOTR-EN12S019",
+   "reprintOf": "LOTR-EN03S021",
+   "gemp_id": "12_19",
+   "set": "12",
+   "number": 19,
+   "wiki": "/Long-knives_of_Legolas_(12R19)",
+   "collInfo": "12R19",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S019.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S019.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S019.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S019.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Legolas' Langmesser",
+      "gameText": "Muss auf Legolas gespielt werden. Alle Orks oder Uruk-hai, die gegen Legolas kämpfen, erhalten Stärke -2.",
+      "lore": "Scharfe Messer, mit Knochengriffen versehen, schützen die Elben aus dem Dunkelwald im Nahkampf."
      }
     },
     "FR": {},
@@ -746,21 +852,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_101"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S101",
-     "wiki": "/Orophin,_Brother_of_Haldir_(0P101)",
-     "gemp_id": "0_101",
-     "subset": "F",
-     "collInfo": "0P101",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S101.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F101.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S101.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S101"
    ]
   },
   {
@@ -935,6 +1027,42 @@
    }
   },
   {
+   "id": "LOTR-EN12S025",
+   "reprintOf": "LOTR-EN03S029",
+   "gemp_id": "12_25",
+   "set": "12",
+   "number": 25,
+   "wiki": "/Betrayal_of_Isengard_(12U25)",
+   "collInfo": "12U25",
+   "rarity": "U",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Support Area",
+      "gameText": "Each time an opponent draws a card (or takes a card into hand) during the Shadow phase, you may remove (1). Maneuver: Exert Gandalf to wound Saruman twice."
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S025.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S025.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S025.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S025.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Verrat Isengarts",
+      "gameText": "Jedes Mal, wenn ein Gegenspieler in der Schattenphase eine Karte zieht (oder eine Karte auf die Hand nimmt), darfst du den Einfluss um (1) verringern. Manöver: Strenge Gandalf an, um Saruman zweimal zu verwunden.",
+      "lore": "\"Es gibt nur einen Herrn des Ringes.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN12S026",
    "gemp_id": "12_26",
    "set": "12",
@@ -1024,20 +1152,8 @@
     "IT": {}
    },
    "reprints": [
-    "12_195"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O001",
-     "wiki": "/Gandalf,_The_White_Rider_(12O1)",
-     "gemp_id": "12_195",
-     "subset": "O",
-     "collInfo": "12O1",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O027.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G027.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A003",
+    "LOTR-EN12O001"
    ]
   },
   {
@@ -1170,22 +1286,44 @@
     "IT": {}
    },
    "reprints": [
-    "0_89"
-   ],
-   "alts": [
+    "LOTR-EN00S089"
+   ]
+  },
+  {
+   "id": "LOTR-EN12S031",
+   "reprintOf": "LOTR-EN01S078",
+   "gemp_id": "12_31",
+   "set": "12",
+   "number": 31,
+   "wiki": "/Mysterious_Wizard_(12C31)",
+   "collInfo": "12C31",
+   "rarity": "C",
+   "revs": [
     {
-     "id": "LOTR-EN00S089",
-     "wiki": "/Jarnsmid,_Barding_Emissary_(0P89)",
-     "gemp_id": "0_89",
-     "subset": "F",
-     "collInfo": "0P89",
+     "revision": 0,
+     "fields": {
+      "subtypes": "Skirmish",
+      "gameText": "Spell. Make Gandalf strength +2 (or +4 if you cannot spot 5 burdens)."
+     },
      "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S089.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F089.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S089.0_portrait.jpg"
+      "1x": "/1X/EN/12/LOTR-EN12S031.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S031.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S031.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S031.0_portrait.jpg"
      }
     }
-   ]
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Geheimnisvoller Zauberer",
+      "gameText": "Zauberspruch. Gib Gandalf Stärke +2 (oder Stärke +4, wenn du keine 5 Lastmarken entdecken kannst).",
+      "lore": "\"Es gibt in den Tiefen der Welt noch ältere und gemeinere Geschöpfe als Orks.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
   },
   {
    "id": "LOTR-EN12S032",
@@ -1657,6 +1795,38 @@
    }
   },
   {
+   "id": "LOTR-EN12S043",
+   "reprintOf": "LOTR-EN03S122",
+   "gemp_id": "12_43",
+   "set": "12",
+   "number": 43,
+   "wiki": "/Boromir,_Defender_of_Minas_Tirith_(12U43)",
+   "collInfo": "12U43",
+   "rarity": "U",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S043.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S043.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S043.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S043.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Verteidiger Minas Tiriths",
+      "gameText": "Waldläufer. Gemeinschaft: Erhöhe den Einfluss um (2) um Boromir zu heilen.",
+      "lore": "... etwas abseits saß ein hochgewachsener Mann mit einem schönen und edlen Gesicht... und einem stolzen und ernsten Blick."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
    "id": "LOTR-EN12S044",
    "gemp_id": "12_44",
    "set": "12",
@@ -1738,6 +1908,45 @@
     },
     "FR": {},
     "IT": {}
+   },
+   "reprints": [
+    "LOTR-DE00T001"
+   ]
+  },
+  {
+   "id": "LOTR-EN12S046",
+   "reprintOf": "LOTR-EN01S103",
+   "gemp_id": "12_46",
+   "set": "12",
+   "number": 46,
+   "wiki": "/Elendil%27s_Valor_(12C46)",
+   "collInfo": "12C46",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Maneuver",
+      "gameText": "Make a [GONDOR] companion defender +1 until the regroup phase."
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S046.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S046.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S046.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S046.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Elendils Mut",
+      "gameText": "Mache einen [GONDOR] Gefährten bis zur Sammelphase Verteidiger +1.",
+      "lore": "\"Dem alten Königsbrauch gemäß / Legte er Helm und Rüstung an, / Grub Runen in den Silberschild / Zum Schutze gegen Harm und Not....“"
+     }
+    },
+    "FR": {},
+    "IT": {}
    }
   },
   {
@@ -1788,20 +1997,8 @@
     "IT": {}
    },
    "reprints": [
-    "12_196"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O002",
-     "wiki": "/Faramir,_Dunadan_of_Gondor_(12O2)",
-     "gemp_id": "12_196",
-     "subset": "O",
-     "collInfo": "12O2",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O047.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G047.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A004",
+    "LOTR-EN12O002"
    ]
   },
   {
@@ -1848,20 +2045,8 @@
     "IT": {}
    },
    "reprints": [
-    "12_197"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O003",
-     "wiki": "/Faramir%27s_Sword_(12O3)",
-     "gemp_id": "12_197",
-     "subset": "O",
-     "collInfo": "12O3",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O048.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G048.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A005",
+    "LOTR-EN12O003"
    ]
   },
   {
@@ -2131,21 +2316,7 @@
     }
    },
    "reprints": [
-    "0_104"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S104",
-     "wiki": "/Saruman,_Of_Many_Colours_(0P104)",
-     "gemp_id": "0_104",
-     "subset": "F",
-     "collInfo": "0P104",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S104.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F104.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S104.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S104"
    ]
   },
   {
@@ -2239,7 +2410,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN12A006"
+   ]
   },
   {
    "id": "LOTR-EN12S057",
@@ -2769,7 +2943,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN12A007"
+   ]
   },
   {
    "id": "LOTR-EN12S069",
@@ -2999,21 +3176,7 @@
     }
    },
    "reprints": [
-    "0_100"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S100",
-     "wiki": "/The_Mouth_of_Sauron,_Messenger_of_Mordor_(0P100)",
-     "gemp_id": "0_100",
-     "subset": "F",
-     "collInfo": "0P100",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S100.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F100.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S100.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S100"
    ]
   },
   {
@@ -3290,20 +3453,8 @@
     }
    },
    "reprints": [
-    "12_198"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O004",
-     "wiki": "/The_Balrog,_The_Terror_of_Khazad-dum_(12O4)",
-     "gemp_id": "12_198",
-     "subset": "O",
-     "collInfo": "12O4",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O079.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G079.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A008",
+    "LOTR-EN12O004"
    ]
   },
   {
@@ -3565,7 +3716,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN12A009"
+   ]
   },
   {
    "id": "LOTR-EN12S086",
@@ -3787,21 +3941,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_92"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S092",
-     "wiki": "/Morgul_Tormentor_(0P92)",
-     "gemp_id": "0_92",
-     "subset": "F",
-     "collInfo": "0P92",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S092.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F092.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S092.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S092"
    ]
   },
   {
@@ -3848,7 +3988,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN12A010"
+   ]
   },
   {
    "id": "LOTR-EN12S092",
@@ -4775,21 +4918,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_80"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S080",
-     "wiki": "/Eomer,_Eored_Leader_(0P80)",
-     "gemp_id": "0_80",
-     "subset": "F",
-     "collInfo": "0P80",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S080.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F080.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S080.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S080"
    ]
   },
   {
@@ -5062,7 +5191,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN12A011"
+   ]
   },
   {
    "id": "LOTR-EN12S119",
@@ -5110,7 +5242,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN12A012"
+   ]
   },
   {
    "id": "LOTR-EN12S120",
@@ -5399,6 +5534,78 @@
       "title": "Nicht angeschlagen",
       "gameText": "Ein Hobbit kann nur mit dreifacher Stärke überwältigt werden. Du darfst anschließend 2 Karten aus deiner Hand ablegen, wenn sich die Gemienschaft an einer Heimstatt befindet, um dieses Ereignis zurück auf deine Hand zu nehmen.",
       "lore": "\"Das war gut.“\"Holen wir uns noch eine!“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12S127",
+   "reprintOf": "LOTR-EN01S307",
+   "gemp_id": "12_127",
+   "set": "12",
+   "number": 127,
+   "wiki": "/Pippin,_Hobbit_of_Some_Intelligence_(12R127)",
+   "collInfo": "12R127",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "When you play Pippin, remove a burden or heal a companion."
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S127.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S127.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S127.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S127.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Hobbit von gewisser Intelligenz",
+      "gameText": "Entferne eine Lastmarke oder heile einen Gefährten, wenn du Pippin spielst.",
+      "lore": "\"Wie dem auch sei, man braucht Leute mit Verstand für diese Abenteuer... was auch immer... Geschichte.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12S128",
+   "reprintOf": "LOTR-EN02S112",
+   "gemp_id": "12_128",
+   "set": "12",
+   "number": 128,
+   "wiki": "/A_Promise_(12R128)",
+   "collInfo": "12R128",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Support Area",
+      "gameText": "While you can spot Frodo and Sam and neither is exhausted, each is strength +1.",
+      "lore": "“‘But I'm glad, Sam. I cannot tell you how glad. Come along! It is plain that we were meant to go together.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S128.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S128.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S128.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S128.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Ein Versprechen",
+      "gameText": "Solange du Frodo und Sam entdecken kannst und keiner von beiden erschöpft ist, erhalten beide Stärke +1.",
+      "lore": "\"Aber ich bin froh, Sam. Ich kann dir nicht sagen, wie froh. Komm mit! Es ist klar, dass wir dazu ausersehen sind, zusammen zu gehen.“"
      }
     },
     "FR": {},
@@ -6108,21 +6315,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_95"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S095",
-     "wiki": "/Saruman,_Agent_of_the_Dark_Lord_(0P95)",
-     "gemp_id": "0_95",
-     "subset": "F",
-     "collInfo": "0P95",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S095.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F095.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S095.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S095"
    ]
   },
   {
@@ -6607,7 +6800,10 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN12A013"
+   ]
   },
   {
    "id": "LOTR-EN12S156",
@@ -6874,21 +7070,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_20"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S020",
-     "wiki": "/Black_Rider_(0P20)",
-     "gemp_id": "0_20",
-     "subset": "F",
-     "collInfo": "0P20",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S020.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F020.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S020.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S020"
    ]
   },
   {
@@ -6934,20 +7116,8 @@
     "IT": {}
    },
    "reprints": [
-    "12_199"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O005",
-     "wiki": "/Dark_Approach_(12O5)",
-     "gemp_id": "12_199",
-     "subset": "O",
-     "collInfo": "12O5",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O162.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G162.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A014",
+    "LOTR-EN12O005"
    ]
   },
   {
@@ -7028,6 +7198,42 @@
       "title": "Hufgetrappel",
       "gameText": "Mühe 2. Entdecke einen deiner Nazgûl auf einem Schlachtfeld oder in einem Wald, um ein Reittier aus deinem Spieldeck auf ihn zu spielen.",
       "lore": "... stürzten die schwarzen Pferde den Berg hinunter und nahmen die Verfolgung auf, und die Reiter stießen einen furchtbaren Schrei aus...."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12S165",
+   "reprintOf": "LOTR-EN01S214",
+   "gemp_id": "12_165",
+   "set": "12",
+   "number": 165,
+   "wiki": "/In_the_Ringwraith%27s_Wake_(12U165)",
+   "collInfo": "12U165",
+   "rarity": "U",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtypes": "Response",
+      "gameText": "If a Nazgul wins a skirmish, the Free Peoples player chooses to either exert the Ring-bearer or add a burden."
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S165.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S165.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S165.0_card.jpg",
+      "portrait": "/1X/EN/12/LOTR-EN12S165.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Im Bann des Ringgeistes",
+      "gameText": "Wenn ein Nazgûl einen Kampf gewinnt, muss der Freie Völker Spieler entweder den Ringträger anstrengen oder eine Lastmarke auf ihn legen.",
+      "lore": "\"Oh, er schwindet.... Wir müssen ihn zu meinem Vater bringen.“"
      }
     },
     "FR": {},
@@ -7374,20 +7580,8 @@
     "IT": {}
    },
    "reprints": [
-    "12_200"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O006",
-     "wiki": "/Ulaire_Attea,_Black_Predator_(12O6)",
-     "gemp_id": "12_200",
-     "subset": "O",
-     "collInfo": "12O6",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O173.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G173.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A015",
+    "LOTR-EN12O006"
    ]
   },
   {
@@ -7448,20 +7642,8 @@
     }
    },
    "reprints": [
-    "12_201"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O007",
-     "wiki": "/Ulaire_Cantea,_Black_Assassin_(12O7)",
-     "gemp_id": "12_201",
-     "subset": "O",
-     "collInfo": "12O7",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O174.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G174.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A016",
+    "LOTR-EN12O007"
    ]
   },
   {
@@ -7511,20 +7693,8 @@
     "IT": {}
    },
    "reprints": [
-    "12_202"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O008",
-     "wiki": "/Ulaire_Enquea,_Black_Threat_(12O8)",
-     "gemp_id": "12_202",
-     "subset": "O",
-     "collInfo": "12O8",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O175.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G175.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A017",
+    "LOTR-EN12O008"
    ]
   },
   {
@@ -7573,21 +7743,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_98"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S098",
-     "wiki": "/Ulaire_Lemenya,_Black_Enemy_(0P98)",
-     "gemp_id": "0_98",
-     "subset": "F",
-     "collInfo": "0P98",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S098.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F098.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S098.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S098"
    ]
   },
   {
@@ -7636,21 +7792,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_99"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S099",
-     "wiki": "/Ulaire_Nelya,_Black_Hunter_(0P99)",
-     "gemp_id": "0_99",
-     "subset": "F",
-     "collInfo": "0P99",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S099.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F099.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S099.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S099"
    ]
   },
   {
@@ -7745,21 +7887,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_103"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S103",
-     "wiki": "/Ulaire_Otsea,_Zwarte_Schim_(0P103)",
-     "gemp_id": "0_103",
-     "subset": "F",
-     "collInfo": "0P103",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S103.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F103.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S103.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S103"
    ]
   },
   {
@@ -7808,21 +7936,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_81"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S081",
-     "wiki": "/Ulaire_Toldea,_Black_Shadow_(0P81)",
-     "gemp_id": "0_81",
-     "subset": "F",
-     "collInfo": "0P81",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S081.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F081.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S081.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S081"
    ]
   },
   {
@@ -7957,20 +8071,8 @@
     "IT": {}
    },
    "reprints": [
-    "12_203"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12O009",
-     "wiki": "/The_Witch-king,_Black_Lord_(12O9)",
-     "gemp_id": "12_203",
-     "subset": "O",
-     "collInfo": "12O9",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12O183.0_card.jpg",
-      "foil": "/1X/EN/12/LOTR-EN12G183.0_card.jpg"
-     }
-    }
+    "LOTR-EN12A018",
+    "LOTR-EN12O009"
    ]
   },
   {
@@ -8018,20 +8120,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_82"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S082",
-     "wiki": "/The_Witch-king%27s_Beast,_Fell_Creature_(0P82)",
-     "gemp_id": "0_82",
-     "subset": "F",
-     "collInfo": "0P82",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S082.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F082.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S082"
    ]
   },
   {
@@ -8436,6 +8525,847 @@
      "fields": {
       "title": "Schlachtfeld im Ödland",
       "gameText": "Ebene. Kampf: Strenge einen deiner Menschen (außer einen zähen Menschen) an, um ihm Schaden+1 zu geben."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A001",
+   "reprintOf": "LOTR-EN12S017",
+   "set": "12",
+   "number": 1,
+   "wiki": "/Elrond,_Witness_to_History_(12RF1)",
+   "collInfo": "12RF1",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S017.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S017.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S017.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F017.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Zeuge der Geschichte",
+      "gameText": "Entdecke einen Elben, um Elrond zu spielen. Kampf: Strenge Elrond an, um eine [ELVEN] Karte aus deinem Ablagestapel oben auf dein Spieldeck zu legen, wenn er gegen einen Diener kämpft.",
+      "lore": "\"Ich war dort, als die Stärke der Menschen versagte.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A002",
+   "reprintOf": "LOTR-EN12S018",
+   "set": "12",
+   "number": 2,
+   "wiki": "/Hadafang_(12RF2)",
+   "collInfo": "12RF2",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S018.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S018.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S018.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F018.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "gameText": "Muss auf Arwen oder Elrond gespielt werden. Jedes Mal, wenn der Träger einen Kampf gewinnt, darfst du ihn anstrengen, um einen Effekt aus dem Spiel abzulegen.",
+      "lore": "\"Diese Klinge heißt Hadafang. Sie ist ein angemessener Schutz für eine edle Dame.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A003",
+   "reprintOf": "LOTR-EN12S027",
+   "set": "12",
+   "number": 3,
+   "wiki": "/Gandalf,_The_White_Rider_(12RF3)",
+   "collInfo": "12RF3",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S027.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S027.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S027.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F027.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der weiße Reiter",
+      "gameText": "Kampf: Wenn Gandalf keinem Kampf zugewiesen ist, strenge ihn und einen anderen nicht-verbundenen Gefährten, der gegen einen Diener kämpft, an, um Gandalf Stärke +3 zu geben und ihn statt dieses Gefährten kämpfen zu lassen.",
+      "lore": "\"Erwartet mein Kommen beim ersten Licht des fünften Tages.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A004",
+   "reprintOf": "LOTR-EN12S047",
+   "set": "12",
+   "number": 4,
+   "wiki": "/Faramir,_Dunadan_of_Gondor_(12RF4)",
+   "collInfo": "12RF4",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S047.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S047.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S047.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F047.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Dúnadan von Gondor",
+      "gameText": "Waldläufer. Kampf: Strenge Faramir an, um ihm Stärke +1 für jede Wunde auf dem Ringträger zu geben.",
+      "lore": "\"Wir wollen nicht die aus dem Düsterwald entkommenen hier in Ithilien haben.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A005",
+   "reprintOf": "LOTR-EN12S048",
+   "set": "12",
+   "number": 5,
+   "wiki": "/Faramir%27s_Sword_(12RF5)",
+   "collInfo": "12RF5",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S048.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S048.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S048.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F048.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Faramirs Schwert",
+      "gameText": "Muss auf Faramir gespielt werden. Er erhält Schaden +1 . Jeder Diener, der auf einem Schlachtfeld oder in einem Wald gegen Faramir kämpft, gilt als wandernd.",
+      "lore": "\"Es wird hier in der Nähe harte Gefechte geben, ehe der Tag sich vollendet.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A006",
+   "reprintOf": "LOTR-EN12S056",
+   "set": "12",
+   "number": 6,
+   "wiki": "/Castamir_of_Umbar,_Corsair_Vandal_(12RF6)",
+   "collInfo": "12RF6",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S056.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S056.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S056.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F056.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Castamir aus Umbar",
+      "subtitle": "Räuberischer Corsar",
+      "gameText": "Erbittert. Mühe 1. (Für jeden [MEN] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 1.) Jeder verwundete [MEN] Diener erhält Stärke +2.",
+      "lore": "\"... und haben sich mit dem Feind verbündet, und jetzt führen sie einen schweren Schlag für seine Sache.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A007",
+   "reprintOf": "LOTR-EN12S068",
+   "set": "12",
+   "number": 7,
+   "wiki": "/Grima,_Betrayer_of_Rohan_(12RF7)",
+   "collInfo": "12RF7",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S068.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S068.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S068.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F068.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Verräter an Rohan",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Du darfst Gríma jedes Mal anstrengen, wenn ein Gefährte einen Kampf verliert, an dem ein [MEN] Diener beteiligt ist, um einen Gefährten anzustrengen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A008",
+   "reprintOf": "LOTR-EN12S079",
+   "set": "12",
+   "number": 8,
+   "wiki": "/The_Balrog,_The_Terror_of_Khazad-dum_(12RF8)",
+   "collInfo": "12RF8",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S079.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S079.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S079.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F079.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Balrog",
+      "subtitle": "Der Schrecken von Khazad-dûm",
+      "gameText": "Schaden +1 . Der Balrog ist erbittert und kann keine Wunden erleiden oder angestrengt werden, solange er sich an einem unterirdischen Ort befindet.",
+      "lore": "Das Feuer in ihm schien zu ersterben, aber die Finsternis nahm zu."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A009",
+   "reprintOf": "LOTR-EN12S085",
+   "set": "12",
+   "number": 9,
+   "wiki": "/Cave_Troll_of_Moria,_Savage_Menace_(12RF9)",
+   "collInfo": "12RF9",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S085.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S085.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S085.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F085.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Höhlentroll von Moria",
+      "subtitle": "Wilde Bedrohung",
+      "gameText": "Schaden +1. Erbittert. Mühe 2. Jedes Mal, wenn ein [ORC] Schleicher einen Kampf gewinnt, darfst du den FreieVölker Spieler zwingen, die beiden obersten Karten seines Spieldecks abzulegen.",
+      "lore": "\"Auf jenem Weg zu fliehen besteht keine Hoffnung.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A010",
+   "reprintOf": "LOTR-EN12S091",
+   "set": "12",
+   "number": 10,
+   "wiki": "/Orc_Artisan_(12RF10)",
+   "collInfo": "12RF10",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S091.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S091.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S091.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F091.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Ork Handwerker",
+      "gameText": "Jedes Mal, wenn du eine [ORC] Ausrüstung auf einen [ORC] Ork spielst, darfst du den Einfluss um (1) erhöhen (oder um (2) wenn sich der Ork auf einem Schlacht-feld oder an einem unterirdischen Ort befindet).",
+      "lore": "Die meiste Ausrüstung wird vom Feind erbeutet. Es werden Schmiede gebraucht, um sie anzupassen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A011",
+   "reprintOf": "LOTR-EN12S118",
+   "set": "12",
+   "number": 11,
+   "wiki": "/The_Mouth_of_Sauron,_Lieutenant_of_Barad-dur_(12RF11)",
+   "collInfo": "12RF11",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S118.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S118.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S118.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F118.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Saurons Mund",
+      "subtitle": "Leutnant von Barad-dûr",
+      "gameText": "Zuweisung: Weise Saurons Mund dem Gefährten mit der höchsten Stärke zu. (Wenn dies auf mehrere Gefährten zutrifft, entscheide dich für einen.)",
+      "lore": "\"Ist hier irgendeiner in diesem wilden Haufen, der ermächtigt ist, mit mir zu verhandeln?“ fragte er. \"Oder der auch nur Verstand genug hat, um mich zu verstehen?“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A012",
+   "reprintOf": "LOTR-EN12S119",
+   "set": "12",
+   "number": 12,
+   "wiki": "/Bilbo,_Melancholy_Hobbit_(12RF12)",
+   "collInfo": "12RF12",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S119.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S119.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S119.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F119.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Wehmütiger Hobbit",
+      "gameText": "Ring-verbunden. Zu Beginn jedes Kampfes, an dem Bilbo beteiligt ist, darfst du ihn anstrengen, um ein [SHIRE] Kampfereignis aus deinem Ablagestapel auf deine Hand zu nehmen.",
+      "lore": "\"Ich möchte gern wieder das wüste Land sehen, ehe ich sterbe, und das Gebirge....“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A013",
+   "reprintOf": "LOTR-EN12S155",
+   "set": "12",
+   "number": 13,
+   "wiki": "/Uruk_Zealot_(12RF13)",
+   "collInfo": "12RF13",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S155.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S155.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S155.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F155.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Uruk Eiferer",
+      "gameText": "Schaden +1 . Entdecke einen [URUK-HAI] Diener, um den Uruk Eiferer zu spielen. Jeder Gefährte mit Resistenz 0 erhält Stärke -3. Du darfst jedes Mal, wenn der Uruk Eiferer einen Kampf gewinnt, 3 Karten ziehen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A014",
+   "reprintOf": "LOTR-EN12S162",
+   "set": "12",
+   "number": 14,
+   "wiki": "/Dark_Approach_(12RF14)",
+   "collInfo": "12RF14",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S162.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S162.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S162.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F162.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Ein Schatten nähert sich",
+      "gameText": "Spiele einen Nazgûl. Seine Zwielichtkosten reduzieren sich um 1 für jeden Wald, den du entdecken kannst (maximal -4).",
+      "lore": "Frodo zögerte eine Sekunde: Neugier oder irgendeine andere Anwandlung kämpfte gegen seinen Wunsch an, sich zu verbergen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A015",
+   "reprintOf": "LOTR-EN12S173",
+   "set": "12",
+   "number": 15,
+   "wiki": "/Ulaire_Attea,_Black_Predator_(12RF15)",
+   "collInfo": "12RF15",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S173.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S173.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S173.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F173.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Schwarzes Raubtier",
+      "gameText": "Erbittert. Kampf: Verringere den Einfluss um (2) und lege eine [WRAITH] Karte aus deiner Hand ab um Úlairë Attëa Stärke +3 zu geben.",
+      "lore": "Frodo glaubte ein schwaches Zischen wie von giftigem Atem zu hören und hatte ein Gefühl von durchbohrender Kälte."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A016",
+   "reprintOf": "LOTR-EN12S174",
+   "set": "12",
+   "number": 16,
+   "wiki": "/Ulaire_Cantea,_Black_Assassin_(12RF16)",
+   "collInfo": "12RF16",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S174.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S174.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S174.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F174.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Schwarzer Mörder",
+      "gameText": "Erbittert. Zuweisung: Weise Úlairë Cantëa einem Gefährten mit Resistenz 0 zu. Kampf: Entdecke 6 Gefährten und eine andere [WRAITH] Karte, um einen Gefährten, gegen den Úlairë Cantëa kämpft, zu töten.",
+      "lore": "\"Fliehe sie! Sprich kein Wort mit ihnen! Sie sind tödlich.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A017",
+   "reprintOf": "LOTR-EN12S175",
+   "set": "12",
+   "number": 17,
+   "wiki": "/Ulaire_Enquea,_Black_Threat_(12RF17)",
+   "collInfo": "12RF17",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S175.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S175.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S175.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F175.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Schwarze Bedrohung",
+      "gameText": "Erbittert. Mühe 1. Reaktion: Strenge Úlairë Enquëa an, wenn du ein [WRAITH] Ereignis spielst, das Mühe X hat, um die Zwielichtkosten dieses Ereignisses um X zu reduzieren.",
+      "lore": "\"... das Auenland ist nicht länger ein Schutz für dich.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12A018",
+   "reprintOf": "LOTR-EN12S183",
+   "set": "12",
+   "number": 18,
+   "wiki": "/The_Witch-king,_Black_Lord_(12RF18)",
+   "collInfo": "12RF18",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12S183.0_card.jpg",
+      "2x": "/2X/EN/12/LOTR-EN12S183.0_card.jpg",
+      "4x": "/4X/EN/12/LOTR-EN12S183.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12F183.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Hexenkönig",
+      "subtitle": "Schwarzer Herrscher",
+      "gameText": "Erbittert. Die Zwielichtkosten des Hexenkönigs reduzieren sich um 1 für jede Wunde auf dem Ringträger. Jedes Mal, wenn ein Gefährte gespielt wird, darfst du diese Karte aus der Hand aufdecken, um den Ringträger anzustrengen.",
+      "lore": "Er machte einen Satz vorwärts und sprang auf Frodo zu."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O001",
+   "reprintOf": "LOTR-EN12S027",
+   "gemp_id": "12_195",
+   "set": "12",
+   "number": 1,
+   "wiki": "/Gandalf,_The_White_Rider_(12O1)",
+   "collInfo": "12O1",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O027.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G027.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Der weiße Reiter",
+      "gameText": "Kampf: Wenn Gandalf keinem Kampf zugewiesen ist, strenge ihn und einen anderen nicht-verbundenen Gefährten, der gegen einen Diener kämpft, an, um Gandalf Stärke +3 zu geben und ihn statt dieses Gefährten kämpfen zu lassen.",
+      "lore": "\"Erwartet mein Kommen beim ersten Licht des fünften Tages.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O002",
+   "reprintOf": "LOTR-EN12S047",
+   "gemp_id": "12_196",
+   "set": "12",
+   "number": 2,
+   "wiki": "/Faramir,_Dunadan_of_Gondor_(12O2)",
+   "collInfo": "12O2",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O047.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G047.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Dúnadan von Gondor",
+      "gameText": "Waldläufer. Kampf: Strenge Faramir an, um ihm Stärke +1 für jede Wunde auf dem Ringträger zu geben.",
+      "lore": "\"Wir wollen nicht die aus dem Düsterwald entkommenen hier in Ithilien haben.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O003",
+   "reprintOf": "LOTR-EN12S048",
+   "gemp_id": "12_197",
+   "set": "12",
+   "number": 3,
+   "wiki": "/Faramir%27s_Sword_(12O3)",
+   "collInfo": "12O3",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O048.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G048.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Faramirs Schwert",
+      "gameText": "Muss auf Faramir gespielt werden. Er erhält Schaden +1 . Jeder Diener, der auf einem Schlachtfeld oder in einem Wald gegen Faramir kämpft, gilt als wandernd.",
+      "lore": "\"Es wird hier in der Nähe harte Gefechte geben, ehe der Tag sich vollendet.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O004",
+   "reprintOf": "LOTR-EN12S079",
+   "gemp_id": "12_198",
+   "set": "12",
+   "number": 4,
+   "wiki": "/The_Balrog,_The_Terror_of_Khazad-dum_(12O4)",
+   "collInfo": "12O4",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O079.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G079.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Balrog",
+      "subtitle": "Der Schrecken von Khazad-dûm",
+      "gameText": "Schaden +1 . Der Balrog ist erbittert und kann keine Wunden erleiden oder angestrengt werden, solange er sich an einem unterirdischen Ort befindet.",
+      "lore": "Das Feuer in ihm schien zu ersterben, aber die Finsternis nahm zu."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O005",
+   "reprintOf": "LOTR-EN12S162",
+   "gemp_id": "12_199",
+   "set": "12",
+   "number": 5,
+   "wiki": "/Dark_Approach_(12O5)",
+   "collInfo": "12O5",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Play a Nazgul. His twilight cost is -1 for each forest site you can spot (limit +4)."
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O162.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G162.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Ein Schatten nähert sich",
+      "gameText": "Spiele einen Nazgûl. Seine Zwielichtkosten reduzieren sich um 1 für jeden Wald, den du entdecken kannst (maximal -4).",
+      "lore": "Frodo zögerte eine Sekunde: Neugier oder irgendeine andere Anwandlung kämpfte gegen seinen Wunsch an, sich zu verbergen."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O006",
+   "reprintOf": "LOTR-EN12S173",
+   "gemp_id": "12_200",
+   "set": "12",
+   "number": 6,
+   "wiki": "/Ulaire_Attea,_Black_Predator_(12O6)",
+   "collInfo": "12O6",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O173.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G173.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Schwarzes Raubtier",
+      "gameText": "Erbittert. Kampf: Verringere den Einfluss um (2) und lege eine [WRAITH] Karte aus deiner Hand ab um Úlairë Attëa Stärke +3 zu geben.",
+      "lore": "Frodo glaubte ein schwaches Zischen wie von giftigem Atem zu hören und hatte ein Gefühl von durchbohrender Kälte."
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O007",
+   "reprintOf": "LOTR-EN12S174",
+   "gemp_id": "12_201",
+   "set": "12",
+   "number": 7,
+   "wiki": "/Ulaire_Cantea,_Black_Assassin_(12O7)",
+   "collInfo": "12O7",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O174.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G174.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Schwarzer Mörder",
+      "gameText": "Erbittert. Zuweisung: Weise Úlairë Cantëa einem Gefährten mit Resistenz 0 zu. Kampf: Entdecke 6 Gefährten und eine andere [WRAITH] Karte, um einen Gefährten, gegen den Úlairë Cantëa kämpft, zu töten.",
+      "lore": "\"Fliehe sie! Sprich kein Wort mit ihnen! Sie sind tödlich.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O008",
+   "reprintOf": "LOTR-EN12S175",
+   "gemp_id": "12_202",
+   "set": "12",
+   "number": 8,
+   "wiki": "/Ulaire_Enquea,_Black_Threat_(12O8)",
+   "collInfo": "12O8",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Fierce. Toil 1. Response: If you are playing a [WRAITH] event that has toil X, exert Ulaire Enquea to reduce that event's twilight cost by X."
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O175.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G175.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Schwarze Bedrohung",
+      "gameText": "Erbittert. Mühe 1. Reaktion: Strenge Úlairë Enquëa an, wenn du ein [WRAITH] Ereignis spielst, das Mühe X hat, um die Zwielichtkosten dieses Ereignisses um X zu reduzieren.",
+      "lore": "\"... das Auenland ist nicht länger ein Schutz für dich.“"
+     }
+    },
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN12O009",
+   "reprintOf": "LOTR-EN12S183",
+   "gemp_id": "12_203",
+   "set": "12",
+   "number": 9,
+   "wiki": "/The_Witch-king,_Black_Lord_(12O9)",
+   "collInfo": "12O9",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Fierce. The Witch-king is twilight cost-1 for each wound on the Ring-bearer. Each time a companion is played, you may reveal this card from hand to exert the Ring-bearer."
+     },
+     "images": {
+      "1x": "/1X/EN/12/LOTR-EN12O183.0_card.jpg",
+      "foil": "/1X/EN/12/LOTR-EN12G183.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Hexenkönig",
+      "subtitle": "Schwarzer Herrscher",
+      "gameText": "Erbittert. Die Zwielichtkosten des Hexenkönigs reduzieren sich um 1 für jede Wunde auf dem Ringträger. Jedes Mal, wenn ein Gefährte gespielt wird, darfst du diese Karte aus der Hand aufdecken, um den Ringträger anzustrengen.",
+      "lore": "Er machte einen Satz vorwärts und sprang auf Frodo zu."
      }
     },
     "FR": {},

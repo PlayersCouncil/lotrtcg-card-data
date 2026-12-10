@@ -1236,23 +1236,7 @@
     "IT": {}
    },
    "reprints": [
-    "6_123"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN06S123",
-     "wiki": "/Enraged_(AI)_(6R123)",
-     "gemp_id": "6_123",
-     "subset": "S",
-     "collInfo": "6R123",
-     "images": {
-      "1x": "/1X/EN/06/LOTR-EN06S123.0_card.jpg",
-      "2x": "/2X/EN/06/LOTR-EN06S123.0_card.jpg",
-      "4x": "/4X/EN/06/LOTR-EN06S123.0_card.jpg",
-      "foil": "/1X/EN/06/LOTR-EN06F123.0_card.jpg",
-      "portrait": "/1X/EN/06/LOTR-EN06S123.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN06S123"
    ]
   },
   {
@@ -1303,22 +1287,7 @@
     "IT": {}
    },
    "reprints": [
-    "15_28"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15S028",
-     "wiki": "/Ent_Avenger_(15C28)",
-     "gemp_id": "15_28",
-     "subset": "S",
-     "collInfo": "15C28",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15S028.0_card.jpg",
-      "2x": "/2X/EN/15/LOTR-EN15S028.0_card.jpg",
-      "4x": "/4X/EN/15/LOTR-EN15S028.0_card.jpg",
-      "portrait": "/1X/EN/15/LOTR-EN15S028.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN15S028"
    ]
   },
   {
@@ -1367,10 +1336,7 @@
     "ES": {},
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "6_130"
-   ]
+   }
   },
   {
    "id": "LOTR-EN06S029",
@@ -1465,19 +1431,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_32"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S032",
-     "wiki": "/Gandalf,_Mithrandir_(0P32)",
-     "gemp_id": "0_32",
-     "subset": "S",
-     "collInfo": "0P32",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S032.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S032"
    ]
   },
   {
@@ -1526,19 +1480,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_44"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S044",
-     "wiki": "/Glamdring,_Lightning_Brand_(0P44)",
-     "gemp_id": "0_44",
-     "subset": "S",
-     "collInfo": "0P44",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S044.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S044"
    ]
   },
   {
@@ -1730,23 +1672,7 @@
     "IT": {}
    },
    "reprints": [
-    "6_124"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN06S124",
-     "wiki": "/Skinbark,_Fladrif_(AI)_(6R124)",
-     "gemp_id": "6_124",
-     "subset": "S",
-     "collInfo": "6R124",
-     "images": {
-      "1x": "/1X/EN/06/LOTR-EN06S124.0_card.jpg",
-      "2x": "/2X/EN/06/LOTR-EN06S124.0_card.jpg",
-      "4x": "/4X/EN/06/LOTR-EN06S124.0_card.jpg",
-      "foil": "/1X/EN/06/LOTR-EN06F124.0_card.jpg",
-      "portrait": "/1X/EN/06/LOTR-EN06S124.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN06S124"
    ]
   },
   {
@@ -1842,20 +1768,8 @@
     "IT": {}
    },
    "reprints": [
-    "0_21"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S021",
-     "wiki": "/Treebeard,_Guardian_of_the_Forest_(0P21)",
-     "gemp_id": "0_21",
-     "subset": "S",
-     "collInfo": "0P21",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S021.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S021.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S021",
+    "LOTR-EN06M001"
    ]
   },
   {
@@ -1956,23 +1870,7 @@
     "IT": {}
    },
    "reprints": [
-    "6_125"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN06S125",
-     "wiki": "/Don%27t_Look_at_Them_(AI)_(6R125)",
-     "gemp_id": "6_125",
-     "subset": "S",
-     "collInfo": "6R125",
-     "images": {
-      "1x": "/1X/EN/06/LOTR-EN06S125.0_card.jpg",
-      "2x": "/2X/EN/06/LOTR-EN06S125.0_card.jpg",
-      "4x": "/4X/EN/06/LOTR-EN06S125.0_card.jpg",
-      "foil": "/1X/EN/06/LOTR-EN06F125.0_card.jpg",
-      "portrait": "/1X/EN/06/LOTR-EN06S125.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN06S125"
    ]
   },
   {
@@ -2433,23 +2331,7 @@
     "IT": {}
    },
    "reprints": [
-    "6_126"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN06S126",
-     "wiki": "/Ancient_Roads_(AI)_(6R126)",
-     "gemp_id": "6_126",
-     "subset": "S",
-     "collInfo": "6R126",
-     "images": {
-      "1x": "/1X/EN/06/LOTR-EN06S126.0_card.jpg",
-      "2x": "/2X/EN/06/LOTR-EN06S126.0_card.jpg",
-      "4x": "/4X/EN/06/LOTR-EN06S126.0_card.jpg",
-      "foil": "/1X/EN/06/LOTR-EN06F126.0_card.jpg",
-      "portrait": "/1X/EN/06/LOTR-EN06S126.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN06S126"
    ]
   },
   {
@@ -2501,19 +2383,8 @@
     "IT": {}
    },
    "reprints": [
-    "0_47"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S047",
-     "wiki": "/Aragorn,_Defender_of_Free_Peoples_(0P47)",
-     "gemp_id": "0_47",
-     "subset": "S",
-     "collInfo": "0P47",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S047.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S047",
+    "LOTR-EN06M002"
    ]
   },
   {
@@ -3315,23 +3186,7 @@
     "IT": {}
    },
    "reprints": [
-    "6_127"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN06S127",
-     "wiki": "/Isengard_Mechanics_(AI)_(6R127)",
-     "gemp_id": "6_127",
-     "subset": "S",
-     "collInfo": "6R127",
-     "images": {
-      "1x": "/1X/EN/06/LOTR-EN06S127.0_card.jpg",
-      "2x": "/2X/EN/06/LOTR-EN06S127.0_card.jpg",
-      "4x": "/4X/EN/06/LOTR-EN06S127.0_card.jpg",
-      "foil": "/1X/EN/06/LOTR-EN06F127.0_card.jpg",
-      "portrait": "/1X/EN/06/LOTR-EN06S127.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN06S127"
    ]
   },
   {
@@ -3705,19 +3560,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_30"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S030",
-     "wiki": "/The_Balrog,_Terror_of_Flame_and_Shadow_(0P30)",
-     "gemp_id": "0_30",
-     "subset": "S",
-     "collInfo": "0P30",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S030.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S030"
    ]
   },
   {
@@ -4035,21 +3878,7 @@
     "IT": {}
    },
    "reprints": [
-    "0_22"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S022",
-     "wiki": "/Fell_Beast_(0P22)",
-     "gemp_id": "0_22",
-     "subset": "S",
-     "collInfo": "0P22",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S022.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F022.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S022.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S022"
    ]
   },
   {
@@ -4986,23 +4815,7 @@
     "IT": {}
    },
    "reprints": [
-    "6_128"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN06S128",
-     "wiki": "/Gate_Troll_(AI)_(6R128)",
-     "gemp_id": "6_128",
-     "subset": "S",
-     "collInfo": "6R128",
-     "images": {
-      "1x": "/1X/EN/06/LOTR-EN06S128.0_card.jpg",
-      "2x": "/2X/EN/06/LOTR-EN06S128.0_card.jpg",
-      "4x": "/4X/EN/06/LOTR-EN06S128.0_card.jpg",
-      "foil": "/1X/EN/06/LOTR-EN06F128.0_card.jpg",
-      "portrait": "/1X/EN/06/LOTR-EN06S128.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN06S128"
    ]
   },
   {
@@ -5450,7 +5263,10 @@
     "ES": {},
     "FR": {},
     "IT": {}
-   }
+   },
+   "reprints": [
+    "LOTR-EN06M003"
+   ]
   },
   {
    "id": "LOTR-EN06S114",
@@ -5873,10 +5689,317 @@
     "ES": {},
     "FR": {},
     "IT": {}
-   },
-   "reprints": [
-    "6_129"
-   ]
+   }
+  },
+  {
+   "id": "LOTR-EN06S123",
+   "reprintOf": "LOTR-EN06S026",
+   "gemp_id": "6_123",
+   "set": "6",
+   "number": 123,
+   "wiki": "/Enraged_(AI)_(6R123)",
+   "collInfo": "6R123",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“‘They pushed, pulled, tore, shook, and hammered....'”"
+     },
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06S123.0_card.jpg",
+      "2x": "/2X/EN/06/LOTR-EN06S123.0_card.jpg",
+      "4x": "/4X/EN/06/LOTR-EN06S123.0_card.jpg",
+      "foil": "/1X/EN/06/LOTR-EN06F123.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06S123.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Erzürnt",
+      "gameText": "Muss auf einen Ent gespielt werden. Maximal 1 pro Ent. Lege diesen Effekt am Ende des Spielzuges ab.",
+      "lore": "Sie schoben und zogen und rissen und schüttelten..."
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN06S124",
+   "reprintOf": "LOTR-EN06S035",
+   "gemp_id": "6_124",
+   "set": "6",
+   "number": 124,
+   "wiki": "/Skinbark,_Fladrif_(AI)_(6R124)",
+   "collInfo": "6R124",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtitle": "Fladrif (AI)",
+      "lore": "“‘He has gone up into the high places, among the birches that he loves best....'”"
+     },
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06S124.0_card.jpg",
+      "2x": "/2X/EN/06/LOTR-EN06S124.0_card.jpg",
+      "4x": "/4X/EN/06/LOTR-EN06S124.0_card.jpg",
+      "foil": "/1X/EN/06/LOTR-EN06F124.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06S124.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Borkenhaut",
+      "subtitle": "Fladrif",
+      "gameText": "Borkenhauts Kosten reduzieren sich um 1 für jeden Ent und nicht-verbundenen Hobbit, den du entdecken kannst. Reaktion: Strenge Borkenhaut an, wenn ein nicht-verbundener Hobbit eine Wunde erleidet, um diese zu verhindern.",
+      "lore": "“Er ist hinaufgegangen in die hohen Lagen, zu den Birken, die er am liebsten hat....”"
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN06S125",
+   "reprintOf": "LOTR-EN06S039",
+   "gemp_id": "6_125",
+   "set": "6",
+   "number": 125,
+   "wiki": "/Don%27t_Look_at_Them_(AI)_(6R125)",
+   "collInfo": "6R125",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Plays to your support area. Skirmish: Spot Smeagol and discard 3 cards from hand to wound a minion Smeagol is skirmishing once (or twice if that minion is a [WRAITH] minion)."
+     },
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06S125.0_card.jpg",
+      "2x": "/2X/EN/06/LOTR-EN06S125.0_card.jpg",
+      "4x": "/4X/EN/06/LOTR-EN06S125.0_card.jpg",
+      "foil": "/1X/EN/06/LOTR-EN06F125.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06S125.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Sieh sie nicht an",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Kampf Lege 3 Karten aus deiner Hand ab, um einen Diener, der gegen Sméagol kämpft, einmal zu verwunden (oder zweimal, wenn es sich um einen [WRAITH] Diener handelt).",
+      "lore": "“Du solltest nicht hineinsehen, wenn die Kerzen angezündet sind.”"
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN06S126",
+   "reprintOf": "LOTR-EN06S049",
+   "gemp_id": "6_126",
+   "set": "6",
+   "number": 126,
+   "wiki": "/Ancient_Roads_(AI)_(6R126)",
+   "collInfo": "6R126",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“Presently the noise of fighting broke out near at hand, just above their hiding-place.”"
+     },
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06S126.0_card.jpg",
+      "2x": "/2X/EN/06/LOTR-EN06S126.0_card.jpg",
+      "4x": "/4X/EN/06/LOTR-EN06S126.0_card.jpg",
+      "foil": "/1X/EN/06/LOTR-EN06F126.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06S126.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Alte Straßen",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Solange du 3 Waldläufer entdecken kannst, erhöht sich die Ortskennzahl aller Diener, die gegen einen Waldläufer kämpfen, um 2.",
+      "lore": "Dann brach plötzlich ganz in der Nähe Kampflärm aus, genau über ihrem Versteck."
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN06S127",
+   "reprintOf": "LOTR-EN06S068",
+   "gemp_id": "6_127",
+   "set": "6",
+   "number": 127,
+   "wiki": "/Isengard_Mechanics_(AI)_(6R127)",
+   "collInfo": "6R127",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06S127.0_card.jpg",
+      "2x": "/2X/EN/06/LOTR-EN06S127.0_card.jpg",
+      "4x": "/4X/EN/06/LOTR-EN06S127.0_card.jpg",
+      "foil": "/1X/EN/06/LOTR-EN06F127.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06S127.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Isengart Mechaniker",
+      "gameText": "Diener • Ork"
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN06S128",
+   "reprintOf": "LOTR-EN06S103",
+   "gemp_id": "6_128",
+   "set": "6",
+   "number": 128,
+   "wiki": "/Gate_Troll_(AI)_(6R128)",
+   "collInfo": "6R128",
+   "rarity": "R",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“‘...what the plague did you bring us here for?'”"
+     },
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06S128.0_card.jpg",
+      "2x": "/2X/EN/06/LOTR-EN06S128.0_card.jpg",
+      "4x": "/4X/EN/06/LOTR-EN06S128.0_card.jpg",
+      "foil": "/1X/EN/06/LOTR-EN06F128.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06S128.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Morannon-Troll",
+      "gameText": "Erbittert. Solange du einen Troll entdecken kannst, reduzieren sich die Kosten dieses Dieners um 4. Dieser Diener erhält Stärke +1 für jeden weiteren [SAURON] Diener, den du entdecken kannst.",
+      "lore": "“Warum zum Henker hast du uns dann hierher gebracht?”"
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN06M001",
+   "reprintOf": "LOTR-EN06S037",
+   "set": "6",
+   "number": 1,
+   "wiki": "/Treebeard,_Guardian_of_the_Forest_(6M1)",
+   "collInfo": "6M1",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06M001.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06M001.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Baumbart",
+      "subtitle": "Hüter des Waldes",
+      "gameText": "Unhastig. Zuweisung: Strenge einen nicht-verbundenen Hobbit an, damit Baumbart am Kampf teilnehmen darf. Kampf Strenge Baumbart an, um einem Ent Schaden +1 zu geben.",
+      "lore": "...was ich von seiner ... Geschichte weiß, würde eine Erzählung ergeben, für die wir jetzt keine Zeit haben."
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN06M002",
+   "reprintOf": "LOTR-EN06S050",
+   "set": "6",
+   "number": 2,
+   "wiki": "/Aragorn,_Defender_of_Free_Peoples_(6M2)",
+   "collInfo": "6M2",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06M002.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06M002.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Verteidiger der Freien Völker",
+      "gameText": "Kampf Entferne eine [ELVEN] Marke, um einem Diener, der gegen Aragorn kämpft, Stärke –3 zu geben. Kampf Entferne eine [DWARVEN] Marke, um einen Zwerg zu heilen. Sammeln: Entferne eine [ROHAN] Marke, um einen Diener zweimal zu verwunden, wenn Aragorn beritten ist."
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
+  },
+  {
+   "id": "LOTR-EN06M003",
+   "reprintOf": "LOTR-EN06S113",
+   "set": "6",
+   "number": 3,
+   "wiki": "/Merry,_Impatient_Hobbit_(6M3)",
+   "collInfo": "6M3",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06M003.0_card.jpg",
+      "portrait": "/1X/EN/06/LOTR-EN06M003.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Ungeduldiger Hobbit",
+      "gameText": "Sammeln: Lege Merry ab, um einen [GANDALF] Gefährten zu heilen.",
+      "lore": "“Sprich nicht mit ihm, Merry. Fordere ihn nicht heraus.”"
+     }
+    },
+    "ES": {},
+    "FR": {},
+    "IT": {}
+   }
   }
  ]
 }

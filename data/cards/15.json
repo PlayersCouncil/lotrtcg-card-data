@@ -29,6 +29,29 @@
       "portrait": "/1X/EN/15/LOTR-EN15S001.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN15A001"
+   ]
+  },
+  {
+   "id": "LOTR-EN15S002",
+   "reprintOf": "LOTR-EN01S002",
+   "gemp_id": "15_2",
+   "set": "15",
+   "number": 2,
+   "wiki": "/The_One_Ring,_The_Ruling_Ring_(15S2)",
+   "collInfo": "15S2",
+   "rarity": "S",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S002.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S002.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S002.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -128,21 +151,7 @@
     }
    ],
    "reprints": [
-    "0_123"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S123",
-     "wiki": "/Gimli,_Eager_Hunter_(0P123)",
-     "gemp_id": "0_123",
-     "subset": "F",
-     "collInfo": "0P123",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S123.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F123.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S123.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S123"
    ]
   },
   {
@@ -273,6 +282,9 @@
       "portrait": "/1X/EN/15/LOTR-EN15S009.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN15A002"
    ]
   },
   {
@@ -369,6 +381,30 @@
       "2x": "/2X/EN/15/LOTR-EN15S012.0_card.jpg",
       "4x": "/4X/EN/15/LOTR-EN15S012.0_card.jpg",
       "portrait": "/1X/EN/15/LOTR-EN15S012.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15S013",
+   "reprintOf": "LOTR-EN01S041",
+   "gemp_id": "15_13",
+   "set": "15",
+   "number": 13,
+   "wiki": "/Elven_Bow_(15C13)",
+   "collInfo": "15C13",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "No finer bows could defend Helm's Deep than those of the Golden Wood."
+     },
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S013.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S013.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S013.0_card.jpg",
+      "portrait": "/1X/EN/15/LOTR-EN15S013.0_portrait.jpg"
      }
     }
    ]
@@ -551,21 +587,7 @@
     }
    ],
    "reprints": [
-    "0_122"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S122",
-     "wiki": "/Haldir,_Sentry_of_the_Golden_Wood_(0P122)",
-     "gemp_id": "0_122",
-     "subset": "F",
-     "collInfo": "0P122",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S122.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F122.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S122.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S122"
    ]
   },
   {
@@ -604,21 +626,7 @@
     }
    ],
    "reprints": [
-    "0_124"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S124",
-     "wiki": "/Legolas,_Fleet-footed_Hunter_(0P124)",
-     "gemp_id": "0_124",
-     "subset": "F",
-     "collInfo": "0P124",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S124.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F124.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S124.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S124"
    ]
   },
   {
@@ -658,20 +666,8 @@
     }
    ],
    "reprints": [
-    "15_195"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O001",
-     "wiki": "/Legolas,_of_the_Woodland_Realm_(15O1)",
-     "gemp_id": "15_195",
-     "subset": "O",
-     "collInfo": "15O1",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O019.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G019.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A003",
+    "LOTR-EN15O001"
    ]
   },
   {
@@ -766,6 +762,9 @@
       "portrait": "/1X/EN/15/LOTR-EN15S022.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN15A004"
    ]
   },
   {
@@ -924,6 +923,27 @@
    ]
   },
   {
+   "id": "LOTR-EN15S028",
+   "reprintOf": "LOTR-EN06S027",
+   "gemp_id": "15_28",
+   "set": "15",
+   "number": 28,
+   "wiki": "/Ent_Avenger_(15C28)",
+   "collInfo": "15C28",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S028.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S028.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S028.0_card.jpg",
+      "portrait": "/1X/EN/15/LOTR-EN15S028.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
    "id": "LOTR-EN15S029",
    "gemp_id": "15_29",
    "set": "15",
@@ -960,21 +980,8 @@
     }
    ],
    "reprints": [
-    "15_196",
-    "15_207"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O002",
-     "wiki": "/Gandalf,_Powerful_Guide_(15O2)",
-     "gemp_id": "15_196",
-     "subset": "O",
-     "collInfo": "15O2",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O029.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G029.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A005",
+    "LOTR-EN15O002"
    ]
   },
   {
@@ -1104,6 +1111,9 @@
       "portrait": "/1X/EN/15/LOTR-EN15S033.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN15A006"
    ]
   },
   {
@@ -1143,20 +1153,8 @@
     }
    ],
    "reprints": [
-    "15_197"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O003",
-     "wiki": "/Quickbeam,_Hastiest_of_All_Ents_(15O3)",
-     "gemp_id": "15_197",
-     "subset": "O",
-     "collInfo": "15O3",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O034.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G034.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A007",
+    "LOTR-EN15O003"
    ]
   },
   {
@@ -1299,9 +1297,6 @@
       "portrait": "/1X/EN/15/LOTR-EN15S038.0_portrait.jpg"
      }
     }
-   ],
-   "reprints": [
-    "15_209"
    ]
   },
   {
@@ -1660,6 +1655,9 @@
       "portrait": "/1X/EN/15/LOTR-EN15S049.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN15A008"
    ]
   },
   {
@@ -1822,21 +1820,7 @@
     }
    ],
    "reprints": [
-    "0_125"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S125",
-     "wiki": "/Aragorn,_Swift_Hunter_(0P125)",
-     "gemp_id": "0_125",
-     "subset": "F",
-     "collInfo": "0P125",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S125.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F125.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S125.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S125"
    ]
   },
   {
@@ -1876,20 +1860,8 @@
     }
    ],
    "reprints": [
-    "15_198"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O004",
-     "wiki": "/Aragorn,_Thorongil_(15O4)",
-     "gemp_id": "15_198",
-     "subset": "O",
-     "collInfo": "15O4",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O055.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G055.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A009",
+    "LOTR-EN15O004"
    ]
   },
   {
@@ -1922,9 +1894,6 @@
       "portrait": "/1X/EN/15/LOTR-EN15S056.0_portrait.jpg"
      }
     }
-   ],
-   "reprints": [
-    "15_208"
    ]
   },
   {
@@ -2027,6 +1996,36 @@
       "2x": "/2X/EN/15/LOTR-EN15S059.0_card.jpg",
       "4x": "/4X/EN/15/LOTR-EN15S059.0_card.jpg",
       "portrait": "/1X/EN/15/LOTR-EN15S059.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15S060",
+   "gemp_id": "15_204",
+   "set": "15",
+   "number": 60,
+   "wiki": "/Forth_the_Three_Hunters!_(15C60)",
+   "collInfo": "15C60",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "culture": "Dwarven",
+      "side": "Free Peoples",
+      "type": "Condition",
+      "title": "Forth the Three Hunters!",
+      "unique": 4,
+      "subtypes": "Support Area",
+      "twilight": 2,
+      "gameText": "Archery: Exert Legolas and exert Aragorn to wound a minion. Skirmish: Exert Aragorn and spot Gimli to make a minion strength -1 (or -3 if Aragorn and Gimli are hunters). Regroup: Exert Gimli and spot Legolas to draw a card (or 2 cards if Gimli and Legolas are hunters)."
+     },
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S060.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S060.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S060.0_card.jpg",
+      "portrait": "/1X/EN/15/LOTR-EN15S060.0_portrait.jpg"
      }
     }
    ]
@@ -2215,20 +2214,8 @@
     }
    ],
    "reprints": [
-    "15_199"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O005",
-     "wiki": "/Madril,_Defender_of_Osgiliath_(15O5)",
-     "gemp_id": "15_199",
-     "subset": "O",
-     "collInfo": "15O5",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O064.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G064.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A010",
+    "LOTR-EN15O005"
    ]
   },
   {
@@ -2963,9 +2950,6 @@
       "portrait": "/1X/EN/15/LOTR-EN15S086.0_portrait.jpg"
      }
     }
-   ],
-   "reprints": [
-    "15_211"
    ]
   },
   {
@@ -3400,6 +3384,9 @@
       "portrait": "/1X/EN/15/LOTR-EN15S099.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN15A011"
    ]
   },
   {
@@ -3739,6 +3726,9 @@
       "portrait": "/1X/EN/15/LOTR-EN15S109.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN15A012"
    ]
   },
   {
@@ -3775,21 +3765,7 @@
     }
    ],
    "reprints": [
-    "0_120"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S120",
-     "wiki": "/Isengard_Marauder_(0P120)",
-     "gemp_id": "0_120",
-     "subset": "F",
-     "collInfo": "0P120",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S120.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F120.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S120.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S120"
    ]
   },
   {
@@ -4231,20 +4207,8 @@
     }
    ],
    "reprints": [
-    "15_200"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O006",
-     "wiki": "/Eomer,_Horsemaster_(15O6)",
-     "gemp_id": "15_200",
-     "subset": "O",
-     "collInfo": "15O6",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O123.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G123.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A013",
+    "LOTR-EN15O006"
    ]
   },
   {
@@ -4542,6 +4506,27 @@
       "2x": "/2X/EN/15/LOTR-EN15S132.0_card.jpg",
       "4x": "/4X/EN/15/LOTR-EN15S132.0_card.jpg",
       "portrait": "/1X/EN/15/LOTR-EN15S132.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15S133",
+   "reprintOf": "LOTR-EN04S287",
+   "gemp_id": "15_133",
+   "set": "15",
+   "number": 133,
+   "wiki": "/Rider%27s_Mount_(15C133)",
+   "collInfo": "15C133",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S133.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S133.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S133.0_card.jpg",
+      "portrait": "/1X/EN/15/LOTR-EN15S133.0_portrait.jpg"
      }
     }
    ]
@@ -4897,6 +4882,30 @@
       "2x": "/2X/EN/15/LOTR-EN15S144.0_card.jpg",
       "4x": "/4X/EN/15/LOTR-EN15S144.0_card.jpg",
       "portrait": "/1X/EN/15/LOTR-EN15S144.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15S145",
+   "reprintOf": "LOTR-EN01S299",
+   "gemp_id": "15_145",
+   "set": "15",
+   "number": 145,
+   "wiki": "/Hobbit_Sword_(15C145)",
+   "collInfo": "15C145",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“These are for you. Keep them close.”"
+     },
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S145.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S145.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S145.0_card.jpg",
+      "portrait": "/1X/EN/15/LOTR-EN15S145.0_portrait.jpg"
      }
     }
    ]
@@ -5347,21 +5356,7 @@
     }
    ],
    "reprints": [
-    "0_121"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S121",
-     "wiki": "/Covetous_Uruk_(0P121)",
-     "gemp_id": "0_121",
-     "subset": "F",
-     "collInfo": "0P121",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S121.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F121.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S121.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S121"
    ]
   },
   {
@@ -5498,21 +5493,7 @@
     }
    ],
    "reprints": [
-    "0_126"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S126",
-     "wiki": "/Lurtz,_Now_Perfected_(0P126)",
-     "gemp_id": "0_126",
-     "subset": "F",
-     "collInfo": "0P126",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S126.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F126.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S126.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S126"
    ]
   },
   {
@@ -5781,6 +5762,9 @@
       "portrait": "/1X/EN/15/LOTR-EN15S170.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN15A014"
    ]
   },
   {
@@ -6246,20 +6230,8 @@
     }
    ],
    "reprints": [
-    "15_201"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O007",
-     "wiki": "/Ulaire_Attea,_Desirous_of_Power_(15O7)",
-     "gemp_id": "15_201",
-     "subset": "O",
-     "collInfo": "15O7",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O184.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G184.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A015",
+    "LOTR-EN15O007"
    ]
   },
   {
@@ -6298,20 +6270,8 @@
     }
    ],
    "reprints": [
-    "15_202"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O008",
-     "wiki": "/Ulaire_Lemenya,_Eternally_Threatening_(15O8)",
-     "gemp_id": "15_202",
-     "subset": "O",
-     "collInfo": "15O8",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O185.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G185.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A016",
+    "LOTR-EN15O008"
    ]
   },
   {
@@ -6349,20 +6309,8 @@
     }
    ],
    "reprints": [
-    "15_203"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15O009",
-     "wiki": "/Ulaire_Nelya,_Fell_Rider_(15O9)",
-     "gemp_id": "15_203",
-     "subset": "O",
-     "collInfo": "15O9",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15O186.0_card.jpg",
-      "foil": "/1X/EN/15/LOTR-EN15G186.0_card.jpg"
-     }
-    }
+    "LOTR-EN15A017",
+    "LOTR-EN15O009"
    ]
   },
   {
@@ -6425,6 +6373,9 @@
       "portrait": "/1X/EN/15/LOTR-EN15S188.0_portrait.jpg"
      }
     }
+   ],
+   "reprints": [
+    "LOTR-EN00D009"
    ]
   },
   {
@@ -6583,7 +6534,7 @@
     }
    ],
    "reprints": [
-    "15_210"
+    "LOTR-EN15A018"
    ]
   },
   {
@@ -6618,31 +6569,361 @@
    ]
   },
   {
-   "id": "LOTR-EN15S060",
-   "gemp_id": "15_204",
+   "id": "LOTR-EN15A001",
+   "reprintOf": "LOTR-EN15S001",
    "set": "15",
-   "number": 204,
-   "wiki": "/Forth_the_Three_Hunters!_(15C60)",
-   "collInfo": "15C60",
-   "rarity": "C",
+   "number": 1,
+   "wiki": "/The_One_Ring,_The_Ring_of_Doom_(15RF1)",
+   "collInfo": "15RF1",
+   "rarity": "RF",
    "revs": [
     {
      "revision": 0,
-     "fields": {
-      "culture": "Dwarven",
-      "side": "Free Peoples",
-      "type": "Condition",
-      "title": "Forth the Three Hunters!",
-      "unique": 4,
-      "subtypes": "Support Area",
-      "twilight": 2,
-      "gameText": "Archery: Exert Legolas and exert Aragorn to wound a minion. Skirmish: Exert Aragorn and spot Gimli to make a minion strength -1 (or -3 if Aragorn and Gimli are hunters). Regroup: Exert Gimli and spot Legolas to draw a card (or 2 cards if Gimli and Legolas are hunters)."
-     },
      "images": {
-      "1x": "/1X/EN/15/LOTR-EN15S060.0_card.jpg",
-      "2x": "/2X/EN/15/LOTR-EN15S060.0_card.jpg",
-      "4x": "/4X/EN/15/LOTR-EN15S060.0_card.jpg",
-      "portrait": "/1X/EN/15/LOTR-EN15S060.0_portrait.jpg"
+      "1x": "/1X/EN/15/LOTR-EN15S001.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S001.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S001.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F001.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A002",
+   "reprintOf": "LOTR-EN15S009",
+   "set": "15",
+   "number": 2,
+   "wiki": "/Well-crafted_Armor_(15RF2)",
+   "collInfo": "15RF2",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S009.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S009.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S009.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F009.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A003",
+   "reprintOf": "LOTR-EN15S019",
+   "set": "15",
+   "number": 3,
+   "wiki": "/Legolas,_of_the_Woodland_Realm_(15RF3)",
+   "collInfo": "15RF3",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S019.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S019.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S019.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F019.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A004",
+   "reprintOf": "LOTR-EN15S022",
+   "set": "15",
+   "number": 4,
+   "wiki": "/The_Mirror_of_Galadriel,_Dangerous_Guide_(15RF4)",
+   "collInfo": "15RF4",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S022.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S022.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S022.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F022.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A005",
+   "reprintOf": "LOTR-EN15S029",
+   "set": "15",
+   "number": 5,
+   "wiki": "/Gandalf,_Powerful_Guide_(15RF5)",
+   "collInfo": "15RF5",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S029.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S029.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S029.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F029.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A006",
+   "reprintOf": "LOTR-EN15S033",
+   "set": "15",
+   "number": 6,
+   "wiki": "/One_Last_Surprise_(15RF6)",
+   "collInfo": "15RF6",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S033.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S033.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S033.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F033.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A007",
+   "reprintOf": "LOTR-EN15S034",
+   "set": "15",
+   "number": 7,
+   "wiki": "/Quickbeam,_Hastiest_of_All_Ents_(15RF7)",
+   "collInfo": "15RF7",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S034.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S034.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S034.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F034.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A008",
+   "reprintOf": "LOTR-EN15S049",
+   "set": "15",
+   "number": 8,
+   "wiki": "/Smeagol,_Wretched_and_Hungry_(15RF8)",
+   "collInfo": "15RF8",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S049.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S049.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S049.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F049.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A009",
+   "reprintOf": "LOTR-EN15S055",
+   "set": "15",
+   "number": 9,
+   "wiki": "/Aragorn,_Thorongil_(15RF9)",
+   "collInfo": "15RF9",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S055.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S055.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S055.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F055.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A010",
+   "reprintOf": "LOTR-EN15S064",
+   "set": "15",
+   "number": 10,
+   "wiki": "/Madril,_Defender_of_Osgiliath_(15RF10)",
+   "collInfo": "15RF10",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S064.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S064.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S064.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F064.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A011",
+   "reprintOf": "LOTR-EN15S099",
+   "set": "15",
+   "number": 11,
+   "wiki": "/Black_Land_Chieftain_(15RF11)",
+   "collInfo": "15RF11",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S099.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S099.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S099.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F099.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A012",
+   "reprintOf": "LOTR-EN15S109",
+   "set": "15",
+   "number": 12,
+   "wiki": "/Gorbag,_Filthy_Rebel_(15RF12)",
+   "collInfo": "15RF12",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S109.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S109.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S109.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F109.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A013",
+   "reprintOf": "LOTR-EN15S123",
+   "set": "15",
+   "number": 13,
+   "wiki": "/Eomer,_Horsemaster_(15RF13)",
+   "collInfo": "15RF13",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S123.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S123.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S123.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F123.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A014",
+   "reprintOf": "LOTR-EN15S170",
+   "set": "15",
+   "number": 14,
+   "wiki": "/Sentry_Uruk_(15RF14)",
+   "collInfo": "15RF14",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S170.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S170.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S170.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F170.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A015",
+   "reprintOf": "LOTR-EN15S184",
+   "set": "15",
+   "number": 15,
+   "wiki": "/Ulaire_Attea,_Desirous_of_Power_(15RF15)",
+   "collInfo": "15RF15",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S184.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S184.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S184.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F184.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A016",
+   "reprintOf": "LOTR-EN15S185",
+   "set": "15",
+   "number": 16,
+   "wiki": "/Ulaire_Lemenya,_Eternally_Threatening_(15RF16)",
+   "collInfo": "15RF16",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S185.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S185.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S185.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F185.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A017",
+   "reprintOf": "LOTR-EN15S186",
+   "set": "15",
+   "number": 17,
+   "wiki": "/Ulaire_Nelya,_Fell_Rider_(15RF17)",
+   "collInfo": "15RF17",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S186.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S186.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S186.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F186.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15A018",
+   "reprintOf": "LOTR-EN15S193",
+   "set": "15",
+   "number": 18,
+   "wiki": "/Mount_Doom_(15RF18)",
+   "collInfo": "15RF18",
+   "rarity": "RF",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15S193.0_card.jpg",
+      "2x": "/2X/EN/15/LOTR-EN15S193.0_card.jpg",
+      "4x": "/4X/EN/15/LOTR-EN15S193.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15F193.0_card.jpg"
      }
     }
    ]
@@ -6651,7 +6932,7 @@
    "id": "LOTR-EN15E060",
    "gemp_id": "15_205",
    "set": "15",
-   "number": 205,
+   "number": 60,
    "wiki": "/Forth_the_Three_Hunters!_(15C60)",
    "collInfo": "15C60",
    "rarity": "C",
@@ -6681,7 +6962,7 @@
    "id": "LOTR-EN15G060",
    "gemp_id": "15_206",
    "set": "15",
-   "number": 206,
+   "number": 60,
    "wiki": "/Forth_the_Three_Hunters!_(15C60)",
    "collInfo": "15C60",
    "rarity": "C",
@@ -6703,6 +6984,192 @@
       "2x": "/2X/EN/15/LOTR-EN15G060.0_card.jpg",
       "4x": "/4X/EN/15/LOTR-EN15G060.0_card.jpg",
       "portrait": "/1X/EN/15/LOTR-EN15G060.0_portrait.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O001",
+   "reprintOf": "LOTR-EN15S019",
+   "gemp_id": "15_195",
+   "set": "15",
+   "number": 1,
+   "wiki": "/Legolas,_of_the_Woodland_Realm_(15O1)",
+   "collInfo": "15O1",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Archer. Hunter 1. Archery: Exert Legolas to make the fellowship archery total +1 for each hunter minion you can spot (limit +3)."
+     },
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O019.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G019.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O002",
+   "reprintOf": "LOTR-EN15S029",
+   "gemp_id": "15_196",
+   "set": "15",
+   "number": 2,
+   "wiki": "/Gandalf,_Powerful_Guide_(15O2)",
+   "collInfo": "15O2",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "To play, spot 2 Hobbits. Each time you play a spell, you may add a burden to wound a minion. At the start of each skirmish involving Gandalf, you may draw a card, then discard a card from your hand."
+     },
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O029.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G029.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O003",
+   "reprintOf": "LOTR-EN15S034",
+   "gemp_id": "15_197",
+   "set": "15",
+   "number": 3,
+   "wiki": "/Quickbeam,_Hastiest_of_All_Ents_(15O3)",
+   "collInfo": "15O3",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Quickbeam is twilight cost -1 for each Ent you can spot. Maneuver: Discard this companion to place another [Gandalf} companion from your discard pile on the bottom of your draw deck and reinforce a [GANDALF] token."
+     },
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O034.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G034.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O004",
+   "reprintOf": "LOTR-EN15S055",
+   "gemp_id": "15_198",
+   "set": "15",
+   "number": 4,
+   "wiki": "/Aragorn,_Thorongil_(15O4)",
+   "collInfo": "15O4",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Ranger. Hunter 2. Maneuver: Add a threat to exert a non-hunter minion with strength less than Aragorn."
+     },
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O055.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G055.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O005",
+   "reprintOf": "LOTR-EN15S064",
+   "gemp_id": "15_199",
+   "set": "15",
+   "number": 5,
+   "wiki": "/Madril,_Defender_of_Osgiliath_(15O5)",
+   "collInfo": "15O5",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O064.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G064.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O006",
+   "reprintOf": "LOTR-EN15S123",
+   "gemp_id": "15_200",
+   "set": "15",
+   "number": 6,
+   "wiki": "/Eomer,_Horsemaster_(15O6)",
+   "collInfo": "15O6",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "gameText": "Valiant. Hunter 2. While you can spot a [ROHAN] Man, Eomer's twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Eomer strength +2."
+     },
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O123.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G123.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O007",
+   "reprintOf": "LOTR-EN15S184",
+   "gemp_id": "15_201",
+   "set": "15",
+   "number": 7,
+   "wiki": "/Ulaire_Attea,_Desirous_of_Power_(15O7)",
+   "collInfo": "15O7",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O184.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G184.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O008",
+   "reprintOf": "LOTR-EN15S185",
+   "gemp_id": "15_202",
+   "set": "15",
+   "number": 8,
+   "wiki": "/Ulaire_Lemenya,_Eternally_Threatening_(15O8)",
+   "collInfo": "15O8",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O185.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G185.0_card.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "LOTR-EN15O009",
+   "reprintOf": "LOTR-EN15S186",
+   "gemp_id": "15_203",
+   "set": "15",
+   "number": 9,
+   "wiki": "/Ulaire_Nelya,_Fell_Rider_(15O9)",
+   "collInfo": "15O9",
+   "rarity": "O",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O186.0_card.jpg",
+      "foil": "/1X/EN/15/LOTR-EN15G186.0_card.jpg"
      }
     }
    ]

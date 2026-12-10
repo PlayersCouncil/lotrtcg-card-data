@@ -79,20 +79,7 @@
     }
    },
    "reprints": [
-    "0_7"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S007",
-     "wiki": "/Book_of_Mazarbul_(0P7)",
-     "gemp_id": "0_7",
-     "subset": "S",
-     "collInfo": "0P7",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S007.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S007.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S007"
    ]
   },
   {
@@ -642,7 +629,10 @@
       "1x": "/1X/PL/03/LOTR-PL03S007.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN03M001"
+   ]
   },
   {
    "id": "LOTR-EN03S008",
@@ -1926,22 +1916,7 @@
     }
    },
    "reprints": [
-    "12_19"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S019",
-     "wiki": "/Long-knives_of_Legolas_(12R19)",
-     "gemp_id": "12_19",
-     "subset": "S",
-     "collInfo": "12R19",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S019.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S019.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S019.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S019.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S019"
    ]
   },
   {
@@ -2191,20 +2166,7 @@
     }
    },
    "reprints": [
-    "0_9"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S009",
-     "wiki": "/Phial_of_Galadriel_(0P9)",
-     "gemp_id": "0_9",
-     "subset": "S",
-     "collInfo": "0P9",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S009.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S009.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S009"
    ]
   },
   {
@@ -2678,22 +2640,7 @@
     }
    },
    "reprints": [
-    "12_25"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN12S025",
-     "wiki": "/Betrayal_of_Isengard_(12U25)",
-     "gemp_id": "12_25",
-     "subset": "S",
-     "collInfo": "12U25",
-     "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S025.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S025.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S025.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S025.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN12S025"
    ]
   },
   {
@@ -2957,20 +2904,7 @@
     }
    },
    "reprints": [
-    "0_3"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S003",
-     "wiki": "/Fireworks_(0P3)",
-     "gemp_id": "0_3",
-     "subset": "S",
-     "collInfo": "0P3",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S003.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S003.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S003"
    ]
   },
   {
@@ -3806,20 +3740,7 @@
     }
    },
    "reprints": [
-    "0_5"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S005",
-     "wiki": "/Horn_of_Boromir_(0P5)",
-     "gemp_id": "0_5",
-     "subset": "S",
-     "collInfo": "0P5",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S005.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S005.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S005"
    ]
   },
   {
@@ -6147,20 +6068,7 @@
     }
    },
    "reprints": [
-    "0_11"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S011",
-     "wiki": "/Saruman,_Servant_of_the_Eye_(0P11)",
-     "gemp_id": "0_11",
-     "subset": "S",
-     "collInfo": "0P11",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S011.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S011.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S011"
    ]
   },
   {
@@ -8072,7 +7980,10 @@
       "1x": "/1X/PL/03/LOTR-PL03S090.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN03M002"
+   ]
   },
   {
    "id": "LOTR-EN03S091",
@@ -8425,23 +8336,7 @@
     }
    },
    "reprints": [
-    "7_297"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S297",
-     "wiki": "/Orc_Butcher_(7C297)",
-     "gemp_id": "7_297",
-     "subset": "S",
-     "collInfo": "7C297",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S297.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S297.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S297.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F297.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S297.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S297"
    ]
   },
   {
@@ -9530,20 +9425,7 @@
     }
    },
    "reprints": [
-    "0_2"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S002",
-     "wiki": "/Bill_the_Pony_(0P2)",
-     "gemp_id": "0_2",
-     "subset": "S",
-     "collInfo": "0P2",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S002.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S002.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S002"
    ]
   },
   {
@@ -10818,20 +10700,7 @@
     }
    },
    "reprints": [
-    "0_15"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S015",
-     "wiki": "/Legolas,_Son_of_Thranduil_(0P15)",
-     "gemp_id": "0_15",
-     "subset": "S",
-     "collInfo": "0P15",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S015.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S015.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S015"
    ]
   },
   {
@@ -10919,23 +10788,106 @@
     }
    },
    "reprints": [
-    "12_43"
-   ],
-   "alts": [
+    "LOTR-EN12S043"
+   ]
+  },
+  {
+   "id": "LOTR-EN03M001",
+   "reprintOf": "LOTR-EN03S007",
+   "set": "3",
+   "number": 1,
+   "wiki": "/Arwen,_Elven_Rider_(3M1)",
+   "collInfo": "3M1",
+   "rarity": "M",
+   "revs": [
     {
-     "id": "LOTR-EN12S043",
-     "wiki": "/Boromir,_Defender_of_Minas_Tirith_(12U43)",
-     "gemp_id": "12_43",
-     "subset": "S",
-     "collInfo": "12U43",
+     "revision": 0,
      "images": {
-      "1x": "/1X/EN/12/LOTR-EN12S043.0_card.jpg",
-      "2x": "/2X/EN/12/LOTR-EN12S043.0_card.jpg",
-      "4x": "/4X/EN/12/LOTR-EN12S043.0_card.jpg",
-      "portrait": "/1X/EN/12/LOTR-EN12S043.0_portrait.jpg"
+      "1x": "/1X/EN/03/LOTR-EN03M001.0_card.jpg",
+      "portrait": "/1X/EN/03/LOTR-EN03M001.0_portrait.jpg"
      }
     }
-   ]
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Reiterin des Elbenvolks",
+      "gameText": "Waldläufer. Reaktion: Lege 3 Karten aus deiner Hand ab, wenn der Ringträger verwundet wird, um diese Verwundung zu verhindern.",
+      "lore": "\"Wenn ich den Fluss überquere, wird die Macht meines Volkes ihn beschützen.“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Jinete Elfa",
+      "gameText": "Montaraz. Respuesta: Si el Portador del Anillo va a recibir una herida, descarta 3 cartas de la mano para prevenir esa herida.",
+      "lore": "“Si logro cruzar el río, el poder de mi gente le protegerá.”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "subtitle": "Cavalière Elfe",
+      "gameText": "Rôdeur. Réponse : Si le Porteur de l’Anneau est sur le point d’être blessé, défaussez 3 cartes de votre main pour prévenir la blessure.",
+      "lore": "« “Si je peux franchir la rivière, la puissance de mon peuple le préservera.” »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Cavaliere Elfico",
+      "gameText": "Ramingo. Risposta: Se il Portatore dell’Anello sta per subire una ferita, scarta 3 carte dalla tua mano per prevenire quella ferita.",
+      "lore": "“‘Se riesco ad attraversare il fiume, il potere del mio popolo lo proteggerà'”"
+     }
+    },
+    "PL": {}
+   }
+  },
+  {
+   "id": "LOTR-EN03M002",
+   "reprintOf": "LOTR-EN03S090",
+   "set": "3",
+   "number": 2,
+   "wiki": "/Hand_of_Sauron_(3M2)",
+   "collInfo": "3M2",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/03/LOTR-EN03M002.0_card.jpg",
+      "portrait": "/1X/EN/03/LOTR-EN03M002.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Die Hand Saurons",
+      "gameText": "Manöver: Strenge einen [SAURON] Diener an, um den Freie Völker Spieler zu zwingen, eine zufällig bestimmte Karte aus seiner Hand abzuwerfen.",
+      "lore": "\"Doch die Macht des Ringes konnte nicht gebrochen werden.“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Mano de Sauron",
+      "gameText": "Maniobra: Esfuerza un siervo [SAURON] para hacer que el jugador de Gentes Libres descarte una carta al azar de su mano.",
+      "lore": "“El Poder del Anillo no podía ser deshecho.”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "La Main de Sauron",
+      "gameText": "Manœuvre : Affaiblissez un séide [SAURON] pour obliger le joueur des Peuples Libres à défausser une carte au hasard de sa main.",
+      "lore": "« Le pouvoir de l'Anneau ne pouvait être vaincu. »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Mano di Sauron",
+      "gameText": "Manovra: Sforza un servitore [SAURON] per far scartare una carta a caso al giocatore dei Popoli Liberi dalla sua mano .",
+      "lore": "“‘Il potere dell'Anello non può essere annullato.'”"
+     }
+    },
+    "PL": {}
+   }
   }
  ]
 }

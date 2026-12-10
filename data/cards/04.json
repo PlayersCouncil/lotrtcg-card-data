@@ -81,18 +81,80 @@
      }
     }
    },
-   "alts": [
+   "reprints": [
+    "LOTR-EN04M001"
+   ]
+  },
+  {
+   "id": "LOTR-EN04S002",
+   "reprintOf": "LOTR-EN01S002",
+   "gemp_id": "4_2",
+   "set": "4",
+   "number": 2,
+   "wiki": "/The_One_Ring,_The_Ruling_Ring_(4C2)",
+   "collInfo": "4C2",
+   "rarity": "C",
+   "revs": [
     {
-     "id": "LOTR-EN04M001",
-     "wiki": "/The_One_Ring_(4M1)",
-     "gemp_id": "4_1",
-     "subset": "M",
-     "collInfo": "4M1",
+     "revision": 0,
      "images": {
-      "1x": "/1X/EN/04/LOTR-EN04M001.0_card.jpg"
+      "1x": "/1X/EN/04/LOTR-EN04S002.0_card.jpg",
+      "2x": "/2X/EN/04/LOTR-EN04S002.0_card.jpg",
+      "4x": "/4X/EN/04/LOTR-EN04S002.0_card.jpg",
+      "foil": "/1X/EN/04/LOTR-EN04F002.0_card.jpg"
      }
     }
-   ]
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Der Eine Ring",
+      "subtitle": "Der Meisterring",
+      "gameText": "Reaktion: Wenn der Ringträger im Begriff ist, im Kampf eine Wunde zu erleiden, kann er den Ring bis zur Sammelphase benutzen. Solange er den Ring benutzt, erhält der Ringträger für jede Wunde, die ihm im Kampf zugefügt wird, statt dessen 1 Lastmarke.",
+      "lore": "\"Ein Ring, sie zu knechten...“"
+     },
+     "images": {
+      "1x": "/1X/DE/04/LOTR-DE04S002.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04S002.0_portrait.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "El Anillo Único",
+      "subtitle": "El Anillo Soberano",
+      "gameText": "Respuesta: Si el portador va a recibir una herida en una escaramuza, se pone El Anillo Único hasta la fase de reagrupación. Mientras lleve El Anillo Único puesto, cada vez que el Portador del Anillo vaya a recibir una herida en una escaramuza, en vez de e",
+      "lore": "“Un Anillo para gobernarlos a todos...”"
+     },
+     "images": {
+      "1x": "/1X/ES/04/LOTR-ES04S002.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04S002.0_portrait.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "L'Anneau Unique",
+      "subtitle": "L'Anneau Souverain",
+      "gameText": "Réponse : Si le détenteur est sur le point de se faire blesser en combat, il met l’Anneau Unique jusqu’à la phase de ralliement. Tant qu’il a l’Anneau Unique au doigt, chaque fois que le Porteur de l’Anneau est sur le point de se faire blesser pendant un point-fardeau.",
+      "lore": "combat, ajoutez plutôt un point-fardeau. “Un Anneau pour les gouverner tous....”"
+     },
+     "images": {
+      "1x": "/1X/FR/04/LOTR-FR04S002.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04S002.0_portrait.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "L'Unico Anello",
+      "subtitle": "L'Anello Dominante",
+      "gameText": "Risposta: Se il possessore sta per essere ferito in una schermaglia, indossa L’Unico Anello fino alla fase di raccolta. Finché indossa L’Unico Anello, ogni volta che il Portatore dell’Anello subirebbe una ferita durante una schermaglia, aggiungi invece 1",
+      "lore": "“Un Anello per domarli...”"
+     },
+     "images": {
+      "1x": "/1X/IT/04/LOTR-IT04S002.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04S002.0_portrait.jpg"
+     }
+    }
+   }
   },
   {
    "id": "LOTR-EN04S003",
@@ -3006,19 +3068,7 @@
     }
    },
    "reprints": [
-    "0_40"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S040",
-     "wiki": "/Axe_of_Erebor_(0P40)",
-     "gemp_id": "0_40",
-     "subset": "S",
-     "collInfo": "0P40",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S040.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S040"
    ]
   },
   {
@@ -4509,6 +4559,73 @@
    }
   },
   {
+   "id": "LOTR-EN04S062",
+   "reprintOf": "LOTR-EN01S041",
+   "gemp_id": "4_62",
+   "set": "4",
+   "number": 62,
+   "wiki": "/Elven_Bow_(4U62)",
+   "collInfo": "4U62",
+   "rarity": "U",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "No finer bows could defend Helm's Deep than those of the Golden Wood."
+     },
+     "images": {
+      "1x": "/1X/EN/04/LOTR-EN04S062.0_card.jpg",
+      "2x": "/2X/EN/04/LOTR-EN04S062.0_card.jpg",
+      "4x": "/4X/EN/04/LOTR-EN04S062.0_card.jpg",
+      "foil": "/1X/EN/04/LOTR-EN04F062.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04S062.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Elbenbogen",
+      "gameText": "Muss auf einen Elben gespielt werden. Der Träger ist nun Bogenschütze.",
+      "lore": "Es gab keine besseren Bögen, als die des Goldenen Waldes, um Helms Klamm zu verteidigen."
+     },
+     "images": {
+      "1x": "/1X/DE/04/LOTR-DE04S062.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Arco Élfico",
+      "gameText": "El portador debe ser un Elfo. El portador es arquero.",
+      "lore": "Ningún arco podría ser mejor para defender el Abismo de Helm que los del Bosque Dorado."
+     },
+     "images": {
+      "1x": "/1X/ES/04/LOTR-ES04S062.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Arc Elfique",
+      "gameText": "Le détenteur doit être un Elfe. Le détenteur est un archer.",
+      "lore": "Pour la défense du Gouffre de Helm, il était impossible de trouver meilleurs arcs que ceux du Bois Doré."
+     },
+     "images": {
+      "1x": "/1X/FR/04/LOTR-FR04S062.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Arco Elfico",
+      "gameText": "Il possessore deve essere un Elfo. Il possessore è un arciere.",
+      "lore": "Non c'era nessun arco che potesse difendere il Fosso di Helm migliore di quelli provenienti dal Bosco d'Oro."
+     },
+     "images": {
+      "1x": "/1X/IT/04/LOTR-IT04S062.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
    "id": "LOTR-EN04S063",
    "gemp_id": "4_63",
    "set": "4",
@@ -5445,7 +5562,10 @@
       "1x": "/1X/TW/04/LOTR-TW04S073.0_card.jpg"
      }
     }
-   }
+   },
+   "reprints": [
+    "LOTR-EN04M002"
+   ]
   },
   {
    "id": "LOTR-EN04S074",
@@ -6916,19 +7036,7 @@
     }
    },
    "reprints": [
-    "0_38"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S038",
-     "wiki": "/Gandalf%27s_Staff,_Walking_Stick_(0P38)",
-     "gemp_id": "0_38",
-     "subset": "S",
-     "collInfo": "0P38",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S038.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S038"
    ]
   },
   {
@@ -7094,23 +7202,7 @@
     }
    },
    "reprints": [
-    "7_40"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S040",
-     "wiki": "/Have_Patience_(7C40)",
-     "gemp_id": "7_40",
-     "subset": "S",
-     "collInfo": "7C40",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S040.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S040.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S040.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F040.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S040.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S040"
    ]
   },
   {
@@ -8889,19 +8981,7 @@
     }
    },
    "reprints": [
-    "0_35"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S035",
-     "wiki": "/Faramir,_Captain_of_Gondor_(0P35)",
-     "gemp_id": "0_35",
-     "subset": "S",
-     "collInfo": "0P35",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S035.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S035"
    ]
   },
   {
@@ -8984,22 +9064,7 @@
     }
    },
    "reprints": [
-    "0_16",
-    "0_130"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S016",
-     "wiki": "/Faramir,_Son_of_Denethor_(0P16)",
-     "gemp_id": "0_16",
-     "subset": "S",
-     "collInfo": "0P16",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S016.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F016.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S016.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S016"
    ]
   },
   {
@@ -9811,6 +9876,73 @@
      },
      "images": {
       "1x": "/1X/IT/04/LOTR-IT04S128.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN04S129",
+   "reprintOf": "LOTR-EN01S110",
+   "gemp_id": "4_129",
+   "set": "4",
+   "number": 129,
+   "wiki": "/Pathfinder_(4C129)",
+   "collInfo": "4C129",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "“‘If you take my counsel, you will not turn eastward yet. Go straight on, for thus you will have the cover of the woodland for many miles.'”"
+     },
+     "images": {
+      "1x": "/1X/EN/04/LOTR-EN04S129.0_card.jpg",
+      "2x": "/2X/EN/04/LOTR-EN04S129.0_card.jpg",
+      "4x": "/4X/EN/04/LOTR-EN04S129.0_card.jpg",
+      "foil": "/1X/EN/04/LOTR-EN04F129.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04S129.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Pfadfinder",
+      "gameText": "Gemeinschaft oder Sammeln: Entdecke einen Waldläufer, um den nächsten Ort deiner Gemeinschaft auszuspielen (und nötigenfalls die Ortskarte eines Gegenspielers zu ersetzen).",
+      "lore": "\"Wenn Ihr meinem Rat folgt, dann werdet Ihr Euch noch nicht nach Osten wenden. Geht geradeaus weiter, denn so werdet Ihr auf viele Meilen durch den Wald gedeckt sein.“"
+     },
+     "images": {
+      "1x": "/1X/DE/04/LOTR-DE04S129.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Explorador",
+      "gameText": "Comunidad o Reagrupación: Avista un Montaraz para jugar el próximo sitio de la comunidad (reemplazando el sitio del oponente si es necesario).",
+      "lore": "“Si seguís mi consejo, no tomaréis hacia el este. Continuad en línea recta, pues así tendréis el abrigo de los bosques durante muchas millas.”"
+     },
+     "images": {
+      "1x": "/1X/ES/04/LOTR-ES04S129.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Éclaireur",
+      "gameText": "Compagnie ou Ralliement : Désignez un rôdeur pour jouer le prochain site de la compagnie (en remplaçant le site d’un adversaire si nécessaire).",
+      "lore": "« “Si vous suivez mon conseil, vous ne tournerez pas encore vers l'est. Continuez tout droit, car vous aurez ainsi l'abri de la forêt sur de nombreux milles.” »"
+     },
+     "images": {
+      "1x": "/1X/FR/04/LOTR-FR04S129.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Esploratore",
+      "gameText": "Compagnia o Raccolta: Avvista un ramingo per giocare il prossimo sito della compagnia (rimpiazzando il sito dell’avversario, se necessario).",
+      "lore": "“‘Seguite il mio consiglio, e non puntate ancora verso est. Continuate dritti, e potrete percorrere molte miglia al coperto nei boschi.'”"
+     },
+     "images": {
+      "1x": "/1X/IT/04/LOTR-IT04S129.0_card.jpg"
      }
     }
    }
@@ -13155,10 +13287,7 @@
       "1x": "/1X/TW/04/LOTR-TW04S173.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "4_368"
-   ]
+   }
   },
   {
    "id": "LOTR-EN04S174",
@@ -13238,10 +13367,7 @@
       "1x": "/1X/IT/04/LOTR-IT04S174.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "4_369"
-   ]
+   }
   },
   {
    "id": "LOTR-EN04S175",
@@ -15713,6 +15839,73 @@
    }
   },
   {
+   "id": "LOTR-EN04S207",
+   "reprintOf": "LOTR-EN01S158",
+   "gemp_id": "4_207",
+   "set": "4",
+   "number": 207,
+   "wiki": "/Uruk-hai_Raiding_Party_(4C207)",
+   "collInfo": "4C207",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Bands of Uruks crossed the plains of Rohan."
+     },
+     "images": {
+      "1x": "/1X/EN/04/LOTR-EN04S207.0_card.jpg",
+      "2x": "/2X/EN/04/LOTR-EN04S207.0_card.jpg",
+      "4x": "/4X/EN/04/LOTR-EN04S207.0_card.jpg",
+      "foil": "/1X/EN/04/LOTR-EN04F207.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04S207.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Uruk-hai Stoßtrupp",
+      "gameText": "Schaden +1.",
+      "lore": "Banden von Uruks zogen durch die Ebenen von Rohan."
+     },
+     "images": {
+      "1x": "/1X/DE/04/LOTR-DE04S207.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Partida De Asalto Uruk-hai",
+      "gameText": "Daño +1.",
+      "lore": "Bandas de Uruks cruzaron las llanuras de Rohan."
+     },
+     "images": {
+      "1x": "/1X/ES/04/LOTR-ES04S207.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Pillards Ourouk-Haï",
+      "gameText": "Dégâts +1.",
+      "lore": "Des groupes d'Ourouks traversaient les plaines de Rohan."
+     },
+     "images": {
+      "1x": "/1X/FR/04/LOTR-FR04S207.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Predoni Uruk-hai",
+      "gameText": "Danno +1.",
+      "lore": "Le bande di Uruk attraversavano le pianure di Rohan."
+     },
+     "images": {
+      "1x": "/1X/IT/04/LOTR-IT04S207.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
    "id": "LOTR-EN04S208",
    "gemp_id": "4_208",
    "set": "4",
@@ -16597,10 +16790,7 @@
       "1x": "/1X/TW/04/LOTR-TW04S219.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "4_366"
-   ]
+   }
   },
   {
    "id": "LOTR-EN04S220",
@@ -16679,23 +16869,7 @@
     }
    },
    "reprints": [
-    "7_136"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S136",
-     "wiki": "/Desert_Soldier_(7U136)",
-     "gemp_id": "7_136",
-     "subset": "S",
-     "collInfo": "7U136",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S136.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S136.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S136.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F136.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S136.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S136"
    ]
   },
   {
@@ -16775,23 +16949,7 @@
     }
    },
    "reprints": [
-    "7_137"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S137",
-     "wiki": "/Desert_Spearman_(7C137)",
-     "gemp_id": "7_137",
-     "subset": "S",
-     "collInfo": "7C137",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S137.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S137.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S137.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F137.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S137.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S137"
    ]
   },
   {
@@ -17096,10 +17254,7 @@
       "1x": "/1X/TW/04/LOTR-TW04S225.0_card.jpg"
      }
     }
-   },
-   "reprints": [
-    "4_367"
-   ]
+   }
   },
   {
    "id": "LOTR-EN04S226",
@@ -20149,23 +20304,7 @@
     }
    },
    "reprints": [
-    "7_225"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN07S225",
-     "wiki": "/Elite_Rider_(7C225)",
-     "gemp_id": "7_225",
-     "subset": "S",
-     "collInfo": "7C225",
-     "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S225.0_card.jpg",
-      "2x": "/2X/EN/07/LOTR-EN07S225.0_card.jpg",
-      "4x": "/4X/EN/07/LOTR-EN07S225.0_card.jpg",
-      "foil": "/1X/EN/07/LOTR-EN07F225.0_card.jpg",
-      "portrait": "/1X/EN/07/LOTR-EN07S225.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN07S225"
    ]
   },
   {
@@ -20328,20 +20467,7 @@
     }
    },
    "reprints": [
-    "0_45",
-    "4_370"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S045",
-     "wiki": "/Eomer,_Third_Marshal_of_Riddermark_(0P45)",
-     "gemp_id": "0_45",
-     "subset": "S",
-     "collInfo": "0P45",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S045.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S045"
    ]
   },
   {
@@ -20578,22 +20704,7 @@
     }
    },
    "reprints": [
-    "0_17",
-    "0_131"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S017",
-     "wiki": "/Eowyn,_Lady_of_Rohan_(0P17)",
-     "gemp_id": "0_17",
-     "subset": "S",
-     "collInfo": "0P17",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S017.0_card.jpg",
-      "foil": "/1X/EN/00/LOTR-EN00F017.0_card.jpg",
-      "portrait": "/1X/EN/00/LOTR-EN00S017.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN00S017"
    ]
   },
   {
@@ -20676,19 +20787,7 @@
     }
    },
    "reprints": [
-    "0_39"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S039",
-     "wiki": "/Eowyn,_Sister-daughter_of_Theoden_(0P39)",
-     "gemp_id": "0_39",
-     "subset": "S",
-     "collInfo": "0P39",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S039.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S039"
    ]
   },
   {
@@ -20913,19 +21012,7 @@
     }
    },
    "reprints": [
-    "0_33"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN00S033",
-     "wiki": "/Firefoot_(0P33)",
-     "gemp_id": "0_33",
-     "subset": "S",
-     "collInfo": "0P33",
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S033.0_card.jpg"
-     }
-    }
+    "LOTR-EN00S033"
    ]
   },
   {
@@ -21955,22 +22042,7 @@
     }
    },
    "reprints": [
-    "15_133"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN15S133",
-     "wiki": "/Rider%27s_Mount_(15C133)",
-     "gemp_id": "15_133",
-     "subset": "S",
-     "collInfo": "15C133",
-     "images": {
-      "1x": "/1X/EN/15/LOTR-EN15S133.0_card.jpg",
-      "2x": "/2X/EN/15/LOTR-EN15S133.0_card.jpg",
-      "4x": "/4X/EN/15/LOTR-EN15S133.0_card.jpg",
-      "portrait": "/1X/EN/15/LOTR-EN15S133.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN15S133"
    ]
   },
   {
@@ -22048,22 +22120,7 @@
     }
    },
    "reprints": [
-    "11_153"
-   ],
-   "alts": [
-    {
-     "id": "LOTR-EN11S153",
-     "wiki": "/Rider%27s_Spear_(11S153)",
-     "gemp_id": "11_153",
-     "subset": "S",
-     "collInfo": "11S153",
-     "images": {
-      "1x": "/1X/EN/11/LOTR-EN11S153.0_card.jpg",
-      "2x": "/2X/EN/11/LOTR-EN11S153.0_card.jpg",
-      "4x": "/4X/EN/11/LOTR-EN11S153.0_card.jpg",
-      "portrait": "/1X/EN/11/LOTR-EN11S153.0_portrait.jpg"
-     }
-    }
+    "LOTR-EN11S153"
    ]
   },
   {
@@ -23375,6 +23432,73 @@
      },
      "images": {
       "1x": "/1X/IT/04/LOTR-IT04S305.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN04S306",
+   "reprintOf": "LOTR-EN01S299",
+   "gemp_id": "4_306",
+   "set": "4",
+   "number": 306,
+   "wiki": "/Hobbit_Sword_(4C306)",
+   "collInfo": "4C306",
+   "rarity": "C",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "lore": "Although the Ranger had never before seen a Hobbit, he recognized the swords they carried."
+     },
+     "images": {
+      "1x": "/1X/EN/04/LOTR-EN04S306.0_card.jpg",
+      "2x": "/2X/EN/04/LOTR-EN04S306.0_card.jpg",
+      "4x": "/4X/EN/04/LOTR-EN04S306.0_card.jpg",
+      "foil": "/1X/EN/04/LOTR-EN04F306.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04S306.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "title": "Hobbitschwert",
+      "gameText": "Muss auf einen Hobbit gespielt werden.",
+      "lore": "Obwohl der Waldläufer noch nie zuvor einen Hobbit gesehen hatte, erkannte er sehr wohl die Schwerter an ihrer Seite."
+     },
+     "images": {
+      "1x": "/1X/DE/04/LOTR-DE04S306.0_card.jpg"
+     }
+    },
+    "ES": {
+     "fields": {
+      "title": "Espada Hobbit",
+      "gameText": "El portador debe ser un Hobbit.",
+      "lore": "Aunque el Montaraz no había visto nunca antes un Hobbit, reconoció las espadas que llevaban."
+     },
+     "images": {
+      "1x": "/1X/ES/04/LOTR-ES04S306.0_card.jpg"
+     }
+    },
+    "FR": {
+     "fields": {
+      "title": "Épée Hobbite",
+      "gameText": "Le détenteur doit être un Hobbit.",
+      "lore": "Bien que le rôdeur n'eût jamais de sa vie vu un Hobbit, il reconnut les épées qu'ils portaient."
+     },
+     "images": {
+      "1x": "/1X/FR/04/LOTR-FR04S306.0_card.jpg"
+     }
+    },
+    "IT": {
+     "fields": {
+      "title": "Spada degli Hobbit",
+      "gameText": "Il possessore deve essere un Hobbit.",
+      "lore": "Sebbene il Ramingo non avesse mai visto prima un Hobbit, riconobbe le spade che essi cingevano."
+     },
+     "images": {
+      "1x": "/1X/IT/04/LOTR-IT04S306.0_card.jpg"
      }
     }
    }
@@ -27770,6 +27894,99 @@
      },
      "images": {
       "1x": "/1X/IT/04/LOTR-IT04S365.0_card.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN04M001",
+   "reprintOf": "LOTR-EN04S001",
+   "gemp_id": "4_1",
+   "set": "4",
+   "number": 1,
+   "wiki": "/The_One_Ring_(4M1)",
+   "collInfo": "4M1",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "fields": {
+      "subtitle": null,
+      "gameText": null,
+      "lore": null
+     },
+     "images": {
+      "1x": "/1X/EN/04/LOTR-EN04M001.0_card.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "images": {
+      "portrait": "/1X/EN/04/LOTR-EN04M001.0_portrait.jpg"
+     }
+    },
+    "ES": {
+     "images": {
+      "portrait": "/1X/EN/04/LOTR-EN04M001.0_portrait.jpg"
+     }
+    },
+    "FR": {
+     "images": {
+      "portrait": "/1X/EN/04/LOTR-EN04M001.0_portrait.jpg"
+     }
+    },
+    "IT": {
+     "images": {
+      "portrait": "/1X/EN/04/LOTR-EN04M001.0_portrait.jpg"
+     }
+    }
+   }
+  },
+  {
+   "id": "LOTR-EN04M002",
+   "reprintOf": "LOTR-EN04S073",
+   "set": "4",
+   "number": 2,
+   "wiki": "/Legolas,_Dauntless_Hunter_(4M2)",
+   "collInfo": "4M2",
+   "rarity": "M",
+   "revs": [
+    {
+     "revision": 0,
+     "images": {
+      "1x": "/1X/EN/04/LOTR-EN04M002.0_card.jpg",
+      "portrait": "/1X/EN/04/LOTR-EN04M002.0_portrait.jpg"
+     }
+    }
+   ],
+   "lang": {
+    "DE": {
+     "fields": {
+      "subtitle": "Unermüdlicher Jäger",
+      "gameText": "Bogenschütze. Die Zwielichtkosten für alle Schatten-ereignisse und Schatteneffekte erhöhen sich um 1 für jeden nicht-verbundenen Hobbit, den du entdecken kannst.",
+      "lore": "\"Sie sind weit, weit fort.... Ich weiß in meinem Herzen, dass sie in dieser Nacht nicht gerastet haben.“"
+     }
+    },
+    "ES": {
+     "fields": {
+      "subtitle": "Cazador Intrépìdo",
+      "gameText": "Arquero. El coste de penumbra de cada evento de Sombra y de cada condición de Sombra es +1 por cada Hobbit no-vinculado que puedas avistar.",
+      "lore": "“Están de veras muy lejos... El corazón me dice que no han descansado esta noche.”"
+     }
+    },
+    "FR": {
+     "fields": {
+      "subtitle": "Chasseur Intrépide",
+      "gameText": "Archer. Le coût crépusculaire de chaque événement de l’Ombre et situation de l’Ombre est de +1 pour chaque Hobbit dissocié que vous pouvez désigner.",
+      "lore": "« “Ils sont très, très loin... Je sais dans mon c*ur qu'il n'ont pris aucun repos cette nuit.” »"
+     }
+    },
+    "IT": {
+     "fields": {
+      "subtitle": "Cacciatore Intrepido",
+      "gameText": "Arciere. Aggiungi +1 al costo crepuscolo di ogni evento Ombra e di ogni condizione Ombra per ogni Hobbit Non Legato che puoi avvistare.",
+      "lore": "“‘Sono molto molto lontani... il cuore mi dice che non si sono concessi alcun riposo questa notte.'”"
      }
     }
    }
