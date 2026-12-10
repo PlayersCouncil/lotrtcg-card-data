@@ -6,8 +6,8 @@ Every card of the Lord of the Rings Trading Card Game as JSON, built from the [P
 
 | Source | Provides |
 |---|---|
-| The wiki (Cargo tables `Cards`, `CardReleases`, `CardSets`) | The cards: their IDs, facts, game text, lore, every revision with issuer and release date, every language |
-| Gemp (`config.json` → `gemp.branch`) | Which blueprint IDs exist, and the alternate-ID mapping (`blueprintMapping.txt`) |
+| The wiki (Cargo tables `Cards`, `CardReleases`, `CardSets`) | The cards: their IDs, sets and numbers, facts, game text, lore, every revision with issuer and release date, every language, and which card is a printing of which (`ReprintBaseID`) |
+| Gemp (`config.json` → `gemp.branch`) | Which blueprint IDs exist, and which are copies of which (`blueprintMapping.txt`): the `gemp_id` of the cards and revisions Gemp has |
 | The CDN file list (`files.lotrtcgpc.net/_dirindex/manifest.json`) | Where each image the wiki names is in the CDN's image tree (`config.json` → `cdn.tree`), if it's there at all |
 | `data/format-timeline.json` (committed; written by decipher-map's `ru_formats.py`) | The format timeline: the official formats, their micro-formats, what changed at the start of each (errata, lists, cards legal on their own), and each one's nearest Gemp hall format. Published as it is; the build checks it against the cards |
 
@@ -17,15 +17,15 @@ To fix a card, fix the wiki (or Gemp); the next build picks it up. `data/report.
 
 | File | Contents |
 |---|---|
-| `data/cards/*.json` | One file per Gemp set: `01.json` for Decipher sets (and `30.json` to `33.json` for the Hobbit Draft Game), `V01.json` for V-set 1 (Gemp set 101). `sets.json` gives each set's file. Schema: `schema/card-set.schema.json` |
+| `data/cards/*.json` | One file per wiki set: `01.json` for set 1 (`00.json` for the promotional set, `30.json` to `33.json` for the Hobbit Draft Game), `V01.json` for set V1. `sets.json` gives each set's file. Schema: `schema/card-set.schema.json` |
 | `data/locations.json` | Where the wiki's pages and the card images are: the two addresses every `wiki` and `images` path in the card files follows |
-| `data/sets.json` | Set names, wiki set IDs, release dates, data file and `kind` (`decipher`, `fan` for the Hobbit Draft Game, `pc` for V-sets) |
+| `data/sets.json` | The sets by their wiki ID (`set`: `1`, `V1`), each with its number in Gemp (`gemp_set`: `1`, `101`), name, release date, data file and `kind` (`decipher`, `fan` for the Hobbit Draft Game, `pc` for V-sets) |
 | `data/errata-batches.json` | Errata batches (issuer + release date), with names from `errata-batches.json` where given |
 | `data/version.json` | What the data was built from (wiki revision, Gemp commits, CDN manifest hash), a content hash, counts |
 | `data/report.json`, `data/report.md` | Where the wiki, Gemp and the CDN disagree |
 | `data/format-timeline.json` | The format timeline, as decipher-map wrote it. The build checks every card and revision it names against this build (problems are in the report's timeline section). Its schema: decipher-map's `notes/format-timeline-data.md`, Layer 6 |
 
-A card record is a wiki card:
+A card record is a wiki card, whether or not Gemp has it:
 
 ```json
 {
@@ -62,8 +62,9 @@ A card record is a wiki card:
 
   A card's page is `locations.wiki` + its `wiki` (`https://wiki.lotrtcgpc.net/wiki/Elrond,_Lord_of_Rivendell_(1R40)`), and an image is `locations.images` + its path (`https://cdn.lotrtcgpc.net/wiki/1X/EN/01/LOTR-EN01S040.0_card.jpg`).
 - `id` is the card's wiki ID without its revision. A revision's own wiki ID is `id`, a dot and its `revision`: `LOTR-EN01S040.1`.
-- `gemp_id` is the Gemp blueprint the card is played under; `set` and `number` are that blueprint's.
-- **A field is there only when it has a value.** There are no nulls and no empty lists: a card with no signet has no `signet`, one with no reprints has no `reprints`.
+- `gemp_id` is the card's Gemp blueprint ID. A card Gemp doesn't have has none.
+- `set` and `number` are the wiki's: the set's wiki ID (`1`, `V1`; `sets.json` gives each set's number in Gemp) and the card's number among the cards of its subset. In a set's file the standard cards come first, then each other subset (alternate images, masterworks and so on), by number.
+- **A field is there only when it has a value.** There are no empty lists, and no nulls but in a reprint's revision 0 (see "Reprints"): a card with no signet has no `signet`, one with no reprints has no `reprints`.
 - `aka` lists nicknames players call the card by. They come from `aka.json` (by card `id`), kept by hand.
 - **The card itself is in `revs`**, revision by revision in order.
   - Revision 0 is the card as first printed, with every field it has, and that printing's `images`. Every record has it, first.
@@ -80,11 +81,44 @@ A card record is a wiki card:
 - Companions with no printed resistance have resistance 6 (how they're ruled in post-Shadows play); the wiki stores that 6.
 - `lang` holds the card in other languages, by language code: `fields` (only what differs from English) and `images`, each where the wiki has it. `{}` is a language the card is known to be printed in and nothing more. A language's printings (standard, foil) are one entry.
 - `gameText` is one line of plain text, with culture symbols as `[GONDOR]` and twilight as `(2)`. English text is the wiki's `GameText`, with stray spaces and the symbols' spelling tidied; other languages' is its `TaggedGameText` without the markup. The report lists the English cards where those two wiki fields say different things.
-- `reprints` are the Gemp IDs mapped to this card (promos, alternate images, reprints); `alts` are the wiki's other English printings of it, each with its own `id`, `gemp_id`, `wiki` page and `images`.
+- `reprints` are the `id`s of the card's reprints, each a record of its own; `alts` are its printings that were never physical. See "Reprints".
 - `images` are the image files, as paths in the CDN's image tree: `1x` (standard size), `2x` and `4x` (larger renders), `foil` (a scan of the foil printing) and `portrait`. Each is there only if the file is in the tree (its `1X/`, `2X/` and `4X/` folders), found by the file name the wiki gives; with none, `images` is left out.
   - `foil` is found by file name: a foil scan has the clean image's name with only the subset letter changed (`S` to `F`, `O` to `G`; `config.json` → `cdn.tree.foilOf`). Where the wiki's row names the scan itself, as for Masterworks, `1x` is the clean image and the scan is `foil`.
 - `wiki` is the path of the card's page on the wiki, taken from where the wiki stores the card's data (`Data:<page>/Data`), so it is the wiki's own page name.
 - A Gemp blueprint with no wiki card has no record: the report lists it.
+
+### Reprints
+
+A physical printing of another card (a promo, an alternate image, a masterwork, a later set's reprint of the same card) is a record of its own, in the file of its own set:
+
+```json
+{
+ "id": "LOTR-EN00S015",
+ "reprintOf": "LOTR-EN03S121",
+ "gemp_id": "0_15",
+ "set": "0", "number": 15,
+ "wiki": "/Legolas,_Son_of_Thranduil_(0P15)",
+ "collInfo": "0P15", "rarity": "P",
+ "revs": [
+  {"revision": 0,
+   "fields": {"lore": null},
+   "images": {"1x": "/1X/EN/00/LOTR-EN00S015.0_card.jpg", "portrait": "/1X/EN/00/LOTR-EN00S015.0_portrait.jpg"}}
+ ]
+}
+```
+
+- `reprintOf` is the `id` of the card it is a printing of, as the wiki says (`ReprintBaseID`). That card lists it: `LOTR-EN03S121` has `"reprints": ["LOTR-EN00S015"]`. `reprintOf` always names a card in its own right, never another reprint.
+- **A reprint's revision 0 has only what the printing shows otherwise than its original's revision 0**, and the printing's own `images`:
+  - a value in `fields` is the printing's own (another lore, a promo line, a reworded game text);
+  - `null` says the original has a value there and this printing has none (a promo with no lore);
+  - a field that isn't listed is the original's. With no `fields` at all, the printing reads as the original does.
+- So a reprint as printed is its original's revision 0 with the reprint's revision 0 laid over it. Text counts as the same whichever way its quotation marks and spaces are typed on the wiki.
+- The original's later revisions are not laid over a reprint here: which revision is "the card" is for whoever is asking, as with any card.
+- A reprint can have later revisions of its own, each with only what it changes of the reprint as it stood.
+- `gemp_id` on a reprint is the ID of Gemp's copy of the card (`0_15`), where Gemp has one. `lang` is the reprint's own printings in other languages, and its `portrait` is there only where it differs from the original's.
+- A reprint the wiki has no English printing of (a tournament foil printed only in other languages) has a revision 0 with nothing in it, and its printings under `lang`.
+- A printing that was never physical (a prize image made for an online tournament) has no record. It is listed on its card in `alts`, with its own `id`, `wiki` page, `subset`, `collInfo` and `images`, and its `gemp_id` where Gemp has one.
+- Gemp's copies of a card that are no wiki card are not in the data. The report lists each with the picture `blueprintMapping.txt` names for it.
 
 Pin a commit or tag rather than reading `main` if a consumer needs stable data.
 
@@ -124,7 +158,7 @@ rebuild, and with it the report.
 
 `aka.json` holds the cards' nicknames, by card `id`: `{"aka": {"LOTR-EN01S040": ["…"]}}`. An `id` that is no wiki card fails the build; a wiki card with no record in the data is listed in the report. Its hash is one of the sources in `data/version.json`, so committing a change makes the next scheduled check rebuild.
 
-`overrides.json` holds one-off Gemp ID fixes the wiki can't express. Each rule must match exactly one English wiki card or the build fails, so a rule never silently stops applying. Today there's one: Soldier's Cache, which the wiki records as 18_59 and Gemp keeps as 17_35.
+`overrides.json` holds one-off Gemp ID fixes the wiki can't express. Each rule must match exactly one English wiki card or the build fails, so a rule never silently stops applying. Today there's one: Soldier's Cache, which the wiki records as 18_58 and Gemp keeps as 17_35.
 
 `overrides.json` → `titles` lists wiki cards that are a printing of a Gemp card under another title, which the build would otherwise take for a wrong Gemp ID and leave out. Today there's one: `0_85`, the French promo of Beastly Olog-hai, which Gemp maps to `11_108`. Each rule is `{wiki, gempId, note}` and must name a wiki card carrying that Gemp ID, or the build fails.
 
@@ -132,4 +166,4 @@ rebuild, and with it the report.
 
 ## The report
 
-`data/report.md` compares every value the wiki and Gemp both describe: title, subtitle, uniqueness, card type, culture, side, twilight or shadow number, strength, vitality and resistance, ring-bearer, signet, site number and home sites, block, arrow direction, and the printed bonuses on possessions, artifacts, conditions and followers. It also lists Gemp keywords, races, item classes and event phases the wiki shows nowhere, game text whose numbers differ, wiki game text with paragraphs run together or markup left in it, the English cards, versions and alternate printings with no image in the tree, and wiki cards whose data isn't stored on `Data:<card page>/Data`. The comparison is of the card as Gemp plays it under each blueprint ID, revisions applied, so a PC erratum's values are compared with Gemp's errata blueprint; a difference there means the wiki's revision doesn't record what the erratum changed.
+`data/report.md` compares every value the wiki and Gemp both describe: title, subtitle, uniqueness, card type, culture, side, twilight or shadow number, strength, vitality and resistance, ring-bearer, signet, site number and home sites, block, arrow direction, and the printed bonuses on possessions, artifacts, conditions and followers. It also lists Gemp's copies of a card that no wiki card names, printings the wiki and Gemp place under different cards, the reprints with no value where their original has one, Gemp keywords, races, item classes and event phases the wiki shows nowhere, game text whose numbers differ, wiki game text with paragraphs run together or markup left in it, the English cards, versions and alternate printings with no image in the tree, and wiki cards whose data isn't stored on `Data:<card page>/Data`. The comparison is of the card as Gemp plays it under each blueprint ID, revisions applied, so a PC erratum's values are compared with Gemp's errata blueprint; a difference there means the wiki's revision doesn't record what the erratum changed.

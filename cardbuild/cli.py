@@ -15,7 +15,7 @@ from . import assemble, cdn, gemp, report, timeline, wiki
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 
 
 def load_json(path, default=None):
@@ -113,10 +113,11 @@ def cmd_build(args):
     gemp_root = pathlib.Path(args.gemp)
     blueprints = gemp.load_blueprints(gemp_root / config["gemp"]["cardsDir"])
     mapping = gemp.load_mapping(gemp_root / config["gemp"]["mappingFile"])
+    pictures = gemp.load_pictures(gemp_root / config["gemp"]["mappingFile"])
 
     build = assemble.Build(config, pulled, blueprints, mapping, cdn_index,
                            load_json(ROOT / "overrides.json", {}), load_json(ROOT / "errata-batches.json", {}).get("names", {}),
-                           load_aka(ROOT / "aka.json"))
+                           load_aka(ROOT / "aka.json"), pictures)
     records, batches = build.run()
     build.report["akaWithoutRecord"] = [{"wiki": card_id} for card_id in sorted(build.aka) if card_id not in records]
     overrides = load_json(ROOT / "overrides.json", {})
@@ -136,9 +137,9 @@ def cmd_build(args):
         by_set.setdefault(record["set"], []).append(record)
     existing = {p.name for p in (out / "cards").glob("*.json")} if (out / "cards").exists() else set()
     written = set()
-    for set_number in sorted(by_set, key=int):
-        name = assemble.set_file(set_number)
-        texts.append(dump(out / "cards" / name, {"set": set_number, "cards": sorted(by_set[set_number], key=lambda r: r["number"])}))
+    for set_id in sorted(by_set, key=assemble.set_order):
+        name = assemble.set_file(set_id)
+        texts.append(dump(out / "cards" / name, {"set": set_id, "cards": sorted(by_set[set_id], key=assemble.record_order)}))
         written.add(name)
     for stale in existing - written:
         (out / "cards" / stale).unlink()
@@ -160,8 +161,10 @@ def cmd_build(args):
         "contentHash": content_hash,
         "builtAt": previous.get("builtAt") if previous.get("contentHash") == content_hash else now,
         "sources": sources,
-        # errata: the revisions a PC errata blueprint of Gemp's plays (those with a gemp_id of their own)
+        # reprints: the cards that are a printing of another (those with reprintOf). errata: the revisions a PC
+        # errata blueprint of Gemp's plays (those with a gemp_id of their own)
         "counts": {"cards": len(records),
+                   "reprints": sum(1 for r in records.values() if "reprintOf" in r),
                    "errata": sum(1 for r in records.values() for rev in r.get("revs", []) if "gemp_id" in rev),
                    "sets": len(by_set), "errataBatches": len(batches)},
     }

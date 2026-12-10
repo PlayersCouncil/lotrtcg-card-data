@@ -5,6 +5,8 @@ RECORDS = {
     "LOTR-EN01S040": {"id": "LOTR-EN01S040", "revs": [{"revision": 0}, {"revision": 1}], "alts": [{"id": "LOTR-EN00S099"}]},
     "LOTR-EN01S055": {"id": "LOTR-EN01S055", "revs": [{"revision": 0}, {"revision": 1}, {"revision": 2}]},
     "LOTR-EN01S003": {"id": "LOTR-EN01S003", "revs": [{"revision": 0}]},
+    # A reprint of 1S55: a record of its own, with its original's revisions
+    "LOTR-EN00S098": {"id": "LOTR-EN00S098", "reprintOf": "LOTR-EN01S055", "revs": [{"revision": 0}]},
 }
 
 
@@ -40,3 +42,11 @@ def test_a_timeline_of_another_schema_is_not_read():
     assert not timeline.readable(tl)
     (problem,) = timeline.check(tl, RECORDS)
     assert problem["where"] == "schema" and "format-timeline/3" in problem["problem"]
+
+
+def test_a_reprint_is_a_card_with_its_originals_revisions():
+    tl = {"schema": timeline.SCHEMA,
+          "events": [{"id": "errata-x", "kind": "errata", "cards": [{"card": "LOTR-EN00S098", "revision": 2},
+                                                                     {"card": "LOTR-EN00S098", "revision": 3}]}],
+          "microformats": [{"key": "open@2002-11-13", "changes": {"extraCards": {"add": ["LOTR-EN00S098"]}}}]}
+    assert [(p["card"], p["problem"]) for p in timeline.check(tl, RECORDS)] == [("LOTR-EN00S098", "no revision 3")]

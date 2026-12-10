@@ -48,6 +48,17 @@ def load_mapping(path):
     return mapping
 
 
+def load_pictures(path):
+    """blueprintMapping.txt's third value: alternate ID -> the wiki's name for the copy's own picture
+    (LOTR-EN01U298.0), for the copies that have one."""
+    pictures = {}
+    for line in pathlib.Path(path).read_text(encoding="utf-8").splitlines():
+        parts = [part.strip() for part in line.strip().split(",")]
+        if not line.strip().startswith("#") and len(parts) >= 3 and split_id(parts[0]) and parts[2]:
+            pictures[parts[0]] = parts[2]
+    return pictures
+
+
 def latest_commit(repo, branch, path, token=None):
     """SHA of the newest commit on `branch` touching `path` (GitHub API, one request)."""
     url = f"https://api.github.com/repos/{repo}/commits?sha={branch}&path={path}&per_page=1"

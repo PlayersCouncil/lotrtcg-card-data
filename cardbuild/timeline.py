@@ -32,13 +32,15 @@ def check(timeline, records):
     another schema names its cards another way and can't be checked: the one entry says so."""
     if not readable(timeline):
         return [{"card": None, "problem": f"the timeline is {timeline.get('schema')}; this build checks {SCHEMA}", "where": "schema"}]
-    # Every ID a card can be named by, with the revisions it has: its own, and those of its alternate printings
-    revisions = {}
+    # Every ID a card can be named by, with the revisions it has. A printing of another card (a record with
+    # reprintOf, or one of a card's alts) has its original's revisions beside any of its own.
+    revisions = {record["id"]: {rev["revision"] for rev in record.get("revs") or []} for record in records.values()}
     for record in records.values():
-        known = {rev["revision"] for rev in record.get("revs") or []}
-        revisions[record["id"]] = known
         for alt in record.get("alts") or []:
-            revisions.setdefault(alt["id"], known)
+            revisions.setdefault(alt["id"], revisions[record["id"]])
+    for record in records.values():
+        if record.get("reprintOf"):
+            revisions[record["id"]] = revisions[record["id"]] | revisions.get(record["reprintOf"], set())
     problems, seen = [], set()
 
     def card(cid, where, revision=None):
