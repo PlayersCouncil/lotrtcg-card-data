@@ -20,7 +20,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time you play Roäc, you may heal Thorin or Dain Ironfoot. Then, you may remove a doubt. Assignment: If you cannot spot Thorin, [Dwarven] allies may be assigned to skirmishes.",
+      "gameText": "Each time you play Roäc, you may heal Thorin or Dain Ironfoot. Then, you may remove a doubt. Assignment: If you cannot spot Thorin, [DWARVEN] allies may be assigned to skirmishes.",
       "lore": "Dain has crowned their chief with gold, and sworn friendship with them for ever."
      },
      "images": {
@@ -53,7 +53,7 @@
       "vitality": 3,
       "siteNumber": 9,
       "block": "Hobbit",
-      "gameText": "Thorin is strength +1. At the start of the regroup phase, you may discard a [Dwarven] follower to discard a minion (except Smaug).",
+      "gameText": "Thorin is strength +1. At the start of the regroup phase, you may discard a [DWARVEN] follower to discard a minion (except Smaug).",
       "lore": "Good morning. I see we're in a bit of a crowd...",
       "homeSites": [
        "9"
@@ -84,7 +84,7 @@
       "unique": 4,
       "subtypes": "Assignment",
       "twilight": 3,
-      "gameText": "Discard 2 [Dwarven] cards (except companions) in play to discard a minion that has a twilight cost of 4 or less.",
+      "gameText": "Discard 2 [DWARVEN] cards (except companions) in play to discard a minion that has a twilight cost of 4 or less.",
       "lore": "Our forces rallied and drove the Orcs back. And our enemy had been defeated."
      },
      "images": {
@@ -113,7 +113,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 1,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a [Dwarven] character. While skirmishing a mounted minion, bearer is strength +1.",
+      "gameText": "Bearer must be a [DWARVEN] character. While skirmishing a mounted minion, bearer is strength +1.",
       "lore": "Dwarven smiths created weaponry of all sizes and styles."
      },
      "images": {
@@ -145,7 +145,7 @@
       "vitality": 3,
       "siteNumber": 9,
       "block": "Hobbit",
-      "gameText": "Damage +1. Maneuver: If you can spot more minions than companions, exert Iron Hills Army and discard a [Dwarven] follower to make an opponent discard a minion.",
+      "gameText": "Damage +1. Maneuver: If you can spot more minions than companions, exert Iron Hills Army and discard a [DWARVEN] follower to make an opponent discard a minion.",
       "lore": "The Dwarves of the Iron Hills proved crucial in winning the ensuing Battle of Five Armies.",
       "homeSites": [
        "9"
@@ -176,7 +176,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 1,
-      "gameText": "Add a doubt to play a [Dwarven] follower from your draw deck.",
+      "gameText": "Add a doubt to play a [DWARVEN] follower from your draw deck.",
       "lore": "Under the Mountain dark and tall. The King has come unto his hall!"
      },
      "images": {
@@ -205,7 +205,7 @@
       "subtypes": "Ring",
       "twilight": 0,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be a [Dwarven] companion. Bearer is strength +1 for each [Dwarven] possession and [Dwarven] artifact in your discard pile (limit +3). Maneuver: Take a [Dwarven] event into hand from your discard pile. Discard this artifact."
+      "gameText": "Bearer must be a [DWARVEN] companion. Bearer is strength +1 for each [DWARVEN] possession and [DWARVEN] artifact in your discard pile (limit +3). Maneuver: Take a [DWARVEN] event into hand from your discard pile. Discard this artifact."
      },
      "images": {
       "1x": "/1X/EN/32/HDG-EN32S007.0_card.jpg"
@@ -233,7 +233,7 @@
       "unique": 1,
       "subtypes": "Bird",
       "twilight": 1,
-      "gameText": "Aid – Exert Thorin. Maneuver: If Roac is attached, discard him to play a [Dwarven] ally from your draw deck, or to allow a [Dwarven] ally to participate in skirmishes until the regroup phase.",
+      "gameText": "Aid – Exert Thorin. Maneuver: If Roac is attached, discard him to play a [DWARVEN] ally from your draw deck, or to allow a [DWARVEN] ally to participate in skirmishes until the regroup phase.",
       "lore": "The treasure is likely to be your death."
      },
      "images": {
@@ -262,7 +262,7 @@
       "unique": 1,
       "subtypes": "Dwarf",
       "twilight": 2,
-      "gameText": "Aid – Spot Gandalf and add (2). Each time bearer wins a skirmish, you may play a [Dwarven] possession or [Dwarven] artifact from your draw deck on bearer.",
+      "gameText": "Aid – Spot Gandalf and add (2). Each time bearer wins a skirmish, you may play a [DWARVEN] possession or [DWARVEN] artifact from your draw deck on bearer.",
       "lore": "Tell Thorin that I love him! Will you do that?"
      },
      "images": {
@@ -290,7 +290,7 @@
       "unique": 4,
       "subtypes": "Regroup",
       "twilight": 3,
-      "gameText": "Exert a Dwarf companion to play Thráin, a [Dwarven] possession or a [Dwarven] artifact from your draw deck or discard pile.",
+      "gameText": "Exert a Dwarf companion to play Thráin, a [DWARVEN] possession or a [DWARVEN] artifact from your draw deck or discard pile.",
       "lore": "I was blind, but now I begin to see... the Arkenstone! One of them has taken it from me...."
      },
      "images": {
@@ -317,7 +317,7 @@
       "title": "Thrór's Key",
       "unique": 1,
       "twilight": 1,
-      "gameText": "Bearer must be a [Dwarven] companion. Each time the fellowship moves from site 6 or 7, remove (2). Regroup: If the fellowship is at site 6 or lower, exert bearer or discard this possession to discard a minion.",
+      "gameText": "Bearer must be a [DWARVEN] companion. Each time the fellowship moves from site 6 or 7, remove (2). Regroup: If the fellowship is at site 6 or lower, exert bearer or discard this possession to discard a minion.",
       "lore": "I forgot to mention a small key. Here it is!"
      },
      "images": {
@@ -344,7 +344,7 @@
       "title": "Thrór's Map",
       "unique": 1,
       "twilight": 0,
-      "gameText": "Bearer must be a [Dwarven] companion. Fellowship or Regroup: Exert bearer or discard this possession to play the fellowship's next site (replacing opponent's site if necessary). Heal a [Dwarven] companion if you play a mountain site.",
+      "gameText": "Bearer must be a [DWARVEN] companion. Fellowship or Regroup: Exert bearer or discard this possession to play the fellowship's next site (replacing opponent's site if necessary). Heal a [DWARVEN] companion if you play a mountain site.",
       "lore": "Stand by the grey stone when the thrush knocks..."
      },
      "images": {
@@ -408,7 +408,7 @@
       "subtypes": "Ring",
       "twilight": 0,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be Galadriel. At the start of each of your turns, you may heal a Wise ally. Fellowship: Exert Galadriel and add (2) to take a [Gandalf] spell from your draw deck into your hand.",
+      "gameText": "Bearer must be Galadriel. At the start of each of your turns, you may heal a Wise ally. Fellowship: Exert Galadriel and add (2) to take a [GANDALF] spell from your draw deck into your hand.",
       "lore": "The power of the Lady... wields the Elven-ring."
      },
      "images": {
@@ -537,7 +537,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 2,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a Man or a [Dwarven] companion. Skirmish: If bearer is not assigned to a skirmish, discard this possession to wound a minion.",
+      "gameText": "Bearer must be a Man or a [DWARVEN] companion. Skirmish: If bearer is not assigned to a skirmish, discard this possession to wound a minion.",
       "lore": "The weapons of Dale are made by the nearby Dwarves, ensuring only the best quality."
      },
      "images": {
@@ -694,7 +694,7 @@
       "subtypes": "Ring",
       "twilight": 0,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be Gandalf. The twilight cost of each [Gandalf] event is -1. Response: If Gandalf is about to be discarded, exert him to prevent that.",
+      "gameText": "Bearer must be Gandalf. The twilight cost of each [GANDALF] event is -1. Response: If Gandalf is about to be discarded, exert him to prevent that.",
       "lore": "For this is the Ring of Fire, and with it you may rekindle hearts in a world that grows chill."
      },
      "images": {
@@ -762,7 +762,7 @@
       "strength": 4,
       "vitality": 3,
       "siteNumber": 6,
-      "gameText": "Each time a [Esgaroth] ally is assigned to a skirmish, exert a [Dwarven] companion. Maneuver: Heal a [Esgaroth] ally to play Alfrid from your discard pile. Skirmish: Exert Alfrid twice to play a Shadow condition from your draw deck.",
+      "gameText": "Each time a [Esgaroth] ally is assigned to a skirmish, exert a [DWARVEN] companion. Maneuver: Heal a [Esgaroth] ally to play Alfrid from your discard pile. Skirmish: Exert Alfrid twice to play a Shadow condition from your draw deck.",
       "lore": "The Master has his eye on you."
      },
      "images": {
@@ -790,7 +790,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time the fellowship moves, add (1) for each ally you can spot (limit (3)). Maneuver: Discard this condition to wound a [Dwarven] ally (or discard a [Dwarven] possession instead if you cannot spot a [Dwarven] ally).",
+      "gameText": "Each time the fellowship moves, add (1) for each ally you can spot (limit (3)). Maneuver: Discard this condition to wound a [DWARVEN] ally (or discard a [DWARVEN] possession instead if you cannot spot a [DWARVEN] ally).",
       "lore": "It is fruitless to reason with a dwarf."
      },
      "images": {
@@ -853,7 +853,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "Damage +1. Maneuver: Exert Azog at a battleground to play a [Moria] minion from your discard pile. Its twilight cost is -2.",
+      "gameText": "Damage +1. Maneuver: Exert Azog at a battleground to play a [MORIA] minion from your discard pile. Its twilight cost is -2.",
       "lore": "The Mountain will be their tomb! To war!"
      },
      "images": {
@@ -882,7 +882,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 1,
       "strengthMod": "+2",
-      "gameText": "Bearer must be an Orc. If bearer is Azog, he is fierce. Shadow: Exert bearer twice to play an Orc from your discard pile for each [Dwarven] companion over 3.",
+      "gameText": "Bearer must be an Orc. If bearer is Azog, he is fierce. Shadow: Exert bearer twice to play an Orc from your discard pile for each [DWARVEN] companion over 3.",
       "lore": "Azog had sworn to wipe out the line of Durin."
      },
      "images": {
@@ -944,7 +944,7 @@
       "strength": 10,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "Skirmish: Exert this minion to make a [Moria] minion strength +2 (limit +2).",
+      "gameText": "Skirmish: Exert this minion to make a [MORIA] minion strength +2 (limit +2).",
       "lore": "Send in the War Beasts!"
      },
      "images": {
@@ -1002,7 +1002,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Each time a [Moria] minion wins a skirmish, you may place a [Moria] token here. Shadow: If the fellowship is at a battleground, discard this condition to add (2) for each [Moria] token here (limit (8)).",
+      "gameText": "Each time a [MORIA] minion wins a skirmish, you may place a [MORIA] token here. Shadow: If the fellowship is at a battleground, discard this condition to add (2) for each [MORIA] token here (limit (8)).",
       "lore": "...and fight the Were-worms in the Last Desert."
      },
      "images": {
@@ -1033,7 +1033,7 @@
       "strength": 10,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "When you play this minion, you may play a [Moria] card from your draw deck or discard pile.",
+      "gameText": "When you play this minion, you may play a [MORIA] card from your draw deck or discard pile.",
       "lore": "Upon one side were the Goblins and the Wolves, and upon the other were Elves and Men and Dwarves."
      },
      "images": {
@@ -1065,7 +1065,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Damage +1. Each time Azog wins a skirmish, you may exert him to discard a possession or artifact borne by a [Dwarven] companion. Maneuver: Spot 4 minions to make Azog fierce until the regroup phase.",
+      "gameText": "Damage +1. Each time Azog wins a skirmish, you may exert him to discard a possession or artifact borne by a [DWARVEN] companion. Maneuver: Spot 4 minions to make Azog fierce until the regroup phase.",
       "lore": "What of Oakenshield? You promised me his head."
      },
      "images": {
@@ -1125,7 +1125,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Shadow: Remove (2) to play a [Sauron] card from your draw deck or discard pile (limit once per phase). Skirmish: Remove a doubt or exert Sauron to make an Orc strength +1 (limit +3).",
+      "gameText": "Shadow: Remove (2) to play a [SAURON] card from your draw deck or discard pile (limit once per phase). Skirmish: Remove a doubt or exert Sauron to make an Orc strength +1 (limit +3).",
       "lore": "A Dark Power dwells in there..."
      },
      "images": {
@@ -1153,7 +1153,7 @@
       "unique": 4,
       "subtypes": "Regroup",
       "twilight": 0,
-      "gameText": "Spot an Orc to play a [Sauron] Orc (or 2 [Sauron] Orcs if you spot a character in the dead pile) from your discard pile.",
+      "gameText": "Spot an Orc to play a [SAURON] Orc (or 2 [SAURON] Orcs if you spot a character in the dead pile) from your discard pile.",
       "lore": "...the Dwarves are about to be overrun! Thorin must be warned!"
      },
      "images": {
@@ -1241,7 +1241,7 @@
       "subtypes": "Ranged Weapon",
       "twilight": 1,
       "strengthMod": "+1",
-      "gameText": "Bearer must be a [Sauron] Orc. Bearer is an archer. When you play this possession, you may discard a [Dwarven] weapon. The Free Peoples player may exert its bearer to prevent this.",
+      "gameText": "Bearer must be a [SAURON] Orc. Bearer is an archer. When you play this possession, you may discard a [DWARVEN] weapon. The Free Peoples player may exert its bearer to prevent this.",
       "lore": "Arrows fell among them."
      },
      "images": {
@@ -1333,7 +1333,7 @@
       "subtypes": "Ring",
       "twilight": 0,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be Sauron. He is fierce. Skirmish: Remove (2) to make Sauron or a [Ringwraith] minion damage +1 (limit +1).",
+      "gameText": "Bearer must be Sauron. He is fierce. Skirmish: Remove (2) to make Sauron or a [WRAITH] minion damage +1 (limit +1).",
       "lore": "...all his ravings were of that. The last of the Seven..."
      },
      "images": {
@@ -1365,7 +1365,7 @@
       "strength": 13,
       "vitality": 4,
       "siteNumber": 5,
-      "gameText": "Each [Gundabad] Orc is strength +1 and fierce. Assignment: Exert Sauron to assign a [Gundabad] or [Ringwraith] minion to a companion (except Bilbo). The Free Peoples player may add 2 doubts or exert that companion to prevent this.",
+      "gameText": "Each [Gundabad] Orc is strength +1 and fierce. Assignment: Exert Sauron to assign a [Gundabad] or [WRAITH] minion to a companion (except Bilbo). The Free Peoples player may add 2 doubts or exert that companion to prevent this.",
       "lore": "...the Shadow grows once more..."
      },
      "images": {
@@ -1487,7 +1487,7 @@
       "block": "Hobbit",
       "shadowNumber": 9,
       "arrowDirection": "Right",
-      "gameText": "Mountain. Battleground. Shadow: Exert a [Dwarven] character for each Shadow culture you can spot (limit once per turn).",
+      "gameText": "Mountain. Battleground. Shadow: Exert a [DWARVEN] character for each Shadow culture you can spot (limit once per turn).",
       "homeSites": [
        "9"
       ]
@@ -1517,7 +1517,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 2,
-      "gameText": "You may exert Smaug twice to play this event from your discard pile. Spot X doubts to make a [Dwarven] companion strength -X.",
+      "gameText": "You may exert Smaug twice to play this event from your discard pile. Spot X doubts to make a [DWARVEN] companion strength -X.",
       "lore": "A sickness lies on that treasure, a sickness that drove your grandfather mad!"
      },
      "images": {
@@ -1545,7 +1545,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Each time Smaug wins a skirmish, you may add a doubt (or 2 doubts if a [Dwarven] companion he is skirmishing is killed). Smaug cannot wound Bilbo wearing the One Ring.",
+      "gameText": "Each time Smaug wins a skirmish, you may add a doubt (or 2 doubts if a [DWARVEN] companion he is skirmishing is killed). Smaug cannot wound Bilbo wearing the One Ring.",
       "lore": "You care about them, do you?! Good. Then you can watch them die!"
      },
      "images": {
@@ -1686,7 +1686,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 0,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a [Ringwraith] minion. When you play this possession, add (2). Maneuver: Discard an Orc from play to play a [Ringwraith] card from your draw deck or discard pile.",
+      "gameText": "Bearer must be a [WRAITH] minion. When you play this possession, add (2). Maneuver: Discard an Orc from play to play a [WRAITH] card from your draw deck or discard pile.",
       "lore": "That is not from the world of the living."
      },
      "images": {
@@ -1742,7 +1742,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "If you cannot spot 2 Wise characters, each [Ringwraith] minion is strength +2. Shadow: Discard an Orc from hand to play a [Ringwraith] minion from your discard pile.",
+      "gameText": "If you cannot spot 2 Wise characters, each [WRAITH] minion is strength +2. Shadow: Discard an Orc from hand to play a [WRAITH] minion from your discard pile.",
       "lore": "...Who, above all else, desire power."
      },
      "images": {
@@ -1774,7 +1774,7 @@
       "strength": 12,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Fierce. This minion is twilight cost -1 for each Wise character you spot (limit -2). Skirmish: Remove (1) to make another [Ringwraith] minion strength +1 (limit +3).",
+      "gameText": "Fierce. This minion is twilight cost -1 for each Wise character you spot (limit -2). Skirmish: Remove (1) to make another [WRAITH] minion strength +1 (limit +3).",
       "lore": "The Nazgûl were stronger at night."
      },
      "images": {
@@ -1870,7 +1870,7 @@
       "strength": 9,
       "vitality": 2,
       "siteNumber": 5,
-      "gameText": "Fierce. The site number of each [Ringwraith] minion is -3. Each time the Free Peoples player discards a condition, you may discard an ally.",
+      "gameText": "Fierce. The site number of each [WRAITH] minion is -3. Each time the Free Peoples player discards a condition, you may discard an ally.",
       "lore": "Sauron gave to them Nine Rings of Power."
      },
      "images": {
@@ -1934,7 +1934,7 @@
       "strength": 9,
       "vitality": 2,
       "siteNumber": 5,
-      "gameText": "Fierce. The site number of each [Ringwraith] minion is -3. Response: If the Free Peoples player discards a condition, exert Úlairë Nertëa to play a [Ringwraith] minion from your discard pile; its twilight cost is -8.",
+      "gameText": "Fierce. The site number of each [WRAITH] minion is -3. Response: If the Free Peoples player discards a condition, exert Úlairë Nertëa to play a [WRAITH] minion from your discard pile; its twilight cost is -8.",
       "lore": "Some accepted Sauron's gift for glory."
      },
      "images": {
@@ -1966,7 +1966,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Fierce. The site number of each [Ringwraith] minion is -3. While you can spot a companion bearing a follower, each [Ringwraith] minion is strength +1.",
+      "gameText": "Fierce. The site number of each [WRAITH] minion is -3. While you can spot a companion bearing a follower, each [WRAITH] minion is strength +1.",
       "lore": "...in their haggard hands were swords of steel."
      },
      "images": {
@@ -1998,7 +1998,7 @@
       "strength": 12,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Fierce. This minion is twilight cost -1 for each Wise character you spot (limit -2). Skirmish: Remove (3) to make a [Ringwraith] minion strength +2 (limit +4).",
+      "gameText": "Fierce. This minion is twilight cost -1 for each Wise character you spot (limit -2). Skirmish: Remove (3) to make a [WRAITH] minion strength +2 (limit +4).",
       "lore": "They are calling for it. Calling for the precious."
      },
      "images": {
@@ -2030,7 +2030,7 @@
       "strength": 14,
       "vitality": 4,
       "siteNumber": 5,
-      "gameText": "Fierce. The Witch-King is twilight cost -1 for each Wise character you spot. Skirmish: Discard 3 cards from hand to make a [Ringwraith] minion damage +1.",
+      "gameText": "Fierce. The Witch-King is twilight cost -1 for each Wise character you spot. Skirmish: Discard 3 cards from hand to make a [WRAITH] minion damage +1.",
       "lore": "...his hair was long and on his helm was a crown."
      },
      "images": {

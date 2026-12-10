@@ -531,7 +531,7 @@
      "batch": "pc-2023-01-11",
      "gemp_id": "67_15",
      "fields": {
-      "gameText": "Spell. Spot a [gandalf] Wizard to search a Shadow player's discard pile and choose 2 minions, then return those minions to their owner's hand. If you do, reveal that hand and discard a revealed minion."
+      "gameText": "Spell. Spot a [GANDALF] Wizard to search a Shadow player's discard pile and choose 2 minions, then return those minions to their owner's hand. If you do, reveal that hand and discard a revealed minion."
      },
      "images": {
       "1x": "/1X/EN/17/LOTR-EN17S015.2_card.jpg",
@@ -874,7 +874,7 @@
      "batch": "pc-2025-04-18",
      "gemp_id": "67_24",
      "fields": {
-      "gameText": "Bearer must be a [gandalf] Wizard. Discard all other possessions and weapons on bearer. Each time the fellowship moves, you may exert bearer and add a threat to remove a burden."
+      "gameText": "Bearer must be a [GANDALF] Wizard. Discard all other possessions and weapons on bearer. Each time the fellowship moves, you may exert bearer and add a threat to remove a burden."
      },
      "images": {
       "1x": "/1X/EN/17/LOTR-EN17S024.2_card.jpg",

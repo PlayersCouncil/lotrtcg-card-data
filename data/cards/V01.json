@@ -35,7 +35,7 @@
      "releaseDate": "2025-12-13",
      "batch": "pc-2025-12-13",
      "fields": {
-      "gameText": "Maneuver: Spot an unbound Dwarf bearing 2 or more items and hinder this condition to choose one: make that Dwarf damage +1 until the regroup phase, or make that Dwarf take no more than 1 wound until the regroup phase.  If at an underground site, do both."
+      "gameText": "Maneuver: Spot an unbound Dwarf bearing 2 or more items and hinder this condition to choose one: make that Dwarf damage +1 until the regroup phase, or make that Dwarf take no more than 1 wound until the regroup phase. If at an underground site, do both."
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S001.1_card.jpg",
@@ -63,7 +63,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time a [dwarven] card is discarded from the top of your draw deck, you may add (1) to stack that card here. Maneuver: Exert a Dwarf to take a card stacked here into hand.",
+      "gameText": "Each time a [DWARVEN] card is discarded from the top of your draw deck, you may add (1) to stack that card here. Maneuver: Exert a Dwarf to take a card stacked here into hand.",
       "lore": "\"'Far, far below the deepest delvings of the Dwarves, the world is gnawed by nameless things.'\""
      },
      "images": {
@@ -99,7 +99,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Frodo",
-      "gameText": "Damage +1. While Gimli bears 2 items, he is strength +2.While Gimli bears 3 items, he is damage +1.",
+      "gameText": "Damage +1. While Gimli bears 2 items, he is strength +2. While Gimli bears 3 items, he is damage +1.",
       "lore": "\"'...there is one dwarf in Moria who still draws breath!'\""
      },
      "images": {
@@ -114,8 +114,7 @@
      "batch": "pc-2024-12-06",
      "fields": {
       "subtitle": "Vengeful Longbeard",
-      "unique": 1,
-      "gameText": "Damage +1. While Gimli bears 2 items, he is strength +2. While Gimli bears 3 items, he is damage +1."
+      "unique": 1
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S003.1_card.jpg",
@@ -190,7 +189,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 1,
-      "gameText": "Spot a Dwarf bearing 2 or more items to heal that Dwarf.  Return X items on that Dwarf to their owners' hands to wound X minions.",
+      "gameText": "Spot a Dwarf bearing 2 or more items to heal that Dwarf. Return X items on that Dwarf to their owners' hands to wound X minions.",
       "lore": "\"'Let them come...!'\""
      },
      "images": {
@@ -250,7 +249,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 1,
-      "gameText": "Tale. Spot a minion skirmishing an Elf and discard your [elven] tale to wound that minion.",
+      "gameText": "Tale. Spot a minion skirmishing an Elf and discard your [ELVEN] tale to wound that minion.",
       "lore": "\"'...the day the strength of men failed.'\""
      },
      "images": {
@@ -279,7 +278,7 @@
       "title": "Lament for the Fallen",
       "unique": 4,
       "twilight": 1,
-      "gameText": "To play, exert an Elf and spot a unique companion in the dead pile.  Bearer must be an unbound companion. Bearer cannot be exerted, wounded, or assigned to a skirmish. At the start of the regroup phase, discard a condition on bearer (and heal bearer if Gandalf is in the dead pile)."
+      "gameText": "To play, exert an Elf and spot a unique companion in the dead pile. Bearer must be an unbound companion. Bearer cannot be exerted, wounded, or assigned to a skirmish. At the start of the regroup phase, discard a condition on bearer (and heal bearer if Gandalf is in the dead pile)."
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S008.0_card.jpg",
@@ -314,7 +313,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Aragorn",
-      "gameText": "Archer. Archery: Make the fellowship archery total -X (to a minimum of 0) to make Legolas strength +X until the regroup phase.  You cannot use archery special abilities.",
+      "gameText": "Archer. Archery: Make the fellowship archery total -X (to a minimum of 0) to make Legolas strength +X until the regroup phase. You cannot use archery special abilities.",
       "lore": "\"He saw not a shadow, nor a blur, but the small figures of horsemen.\""
      },
      "images": {
@@ -359,7 +358,7 @@
       "title": "Let Fly the Darts of Lindon",
       "unique": 4,
       "twilight": 1,
-      "gameText": "Tale. Bearer must be a unique [elven] companion. Archery: Exert bearer to make all Free Peoples archers lose archer and gain damage +1 until the regroup phase.",
+      "gameText": "Tale. Bearer must be a unique [ELVEN] companion. Archery: Exert bearer to make all Free Peoples archers lose archer and gain damage +1 until the regroup phase.",
       "lore": "\"'It recalled to me the glory of the Elder Days and the hosts of Beleriand, so many great princes and captains were assembled.'\""
      },
      "images": {
@@ -389,7 +388,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 3,
-      "gameText": "Fellowship: Stack your tale or artifact from play or from hand here to draw a card. Regroup: Exert an [elven] ally to draw X cards, exert X minions, and remove up to X wounds from companions, where X is the number of Free Peoples cultures on cards stacked here. Discard this artifact."
+      "gameText": "Fellowship: Stack your tale or artifact from play or from hand here to draw a card. Regroup: Exert an [ELVEN] ally to draw X cards, exert X minions, and remove up to X wounds from companions, where X is the number of Free Peoples cultures on cards stacked here. Discard this artifact."
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S011.0_card.jpg",
@@ -418,7 +417,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Tale. Each time the fellowship moves, you may spot an [elven] or [gandalf] ring to place a card from hand beneath your draw deck and draw a card (and heal a companion if you can spot 3 [elven] or [gandalf] rings).",
+      "gameText": "Tale. Each time the fellowship moves, you may spot an [ELVEN] or [GANDALF] ring to place a card from hand beneath your draw deck and draw a card (and heal a companion if you can spot 3 [ELVEN] or [GANDALF] rings).",
       "lore": "\"'The Three, fairest of all, the Elf-lords hid from him, and his hand never touched them or sullied them.'\""
      },
      "images": {
@@ -448,7 +447,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 0,
-      "gameText": "Spot Gandalf to reveal an [elven] ally from your draw deck.  You may add (X) to take that ally into hand, where X is that ally's twilight cost.",
+      "gameText": "Spot Gandalf to reveal an [ELVEN] ally from your draw deck. You may add (X) to take that ally into hand, where X is that ally's twilight cost.",
       "lore": "\"Beside Glorfindel there were several other counsellors of Elrond's household, of whom Erestor was the chief; and with him was Galdor, an Elf from the Grey Havens...\""
      },
      "images": {
@@ -484,7 +483,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Gandalf",
-      "gameText": "At the start of your fellowship phase, you may spot 2 [elven] allies and exert Gandalf to shuffle a [Gandalf] or [elven] card from your discard pile into your draw deck. While you can spot 3 [elven] allies, Gandalf is strength +2. While you can spot Elrond, Galadriel, and Celeborn, Gandalf is strength +2."
+      "gameText": "At the start of your fellowship phase, you may spot 2 [ELVEN] allies and exert Gandalf to shuffle a [GANDALF] or [ELVEN] card from your discard pile into your draw deck. While you can spot 3 [ELVEN] allies, Gandalf is strength +2. While you can spot Elrond, Galadriel, and Celeborn, Gandalf is strength +2."
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S014.0_card.jpg",
@@ -626,7 +625,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "While you can spot Gandalf and 2 [elven] allies, the first sentence of Saruman's game text does not apply. Regroup: Exert 2 [elven] allies to heal Gandalf or a companion with the Gandalf signet (limit 2 per phase).",
+      "gameText": "While you can spot Gandalf and 2 [ELVEN] allies, the first sentence of Saruman's game text does not apply. Regroup: Exert 2 [ELVEN] allies to heal Gandalf or a companion with the Gandalf signet (limit 2 per phase).",
       "lore": "\"'For even the very wise cannot see all ends.'\""
      },
      "images": {
@@ -662,7 +661,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Gandalf",
-      "gameText": "When you play Aragorn, you may take an [elven] ally with a twilight cost of 2 or less into hand from your draw deck. Skirmish: Discard an [elven] skirmish event from hand to make Aragorn strength +2.",
+      "gameText": "When you play Aragorn, you may take an [ELVEN] ally with a twilight cost of 2 or less into hand from your draw deck. Skirmish: Discard an [ELVEN] skirmish event from hand to make Aragorn strength +2.",
       "lore": "\"'I gave Hope to the Dúnedain, I have kept no hope for myself.'\""
      },
      "images": {
@@ -805,7 +804,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, exert Aragorn. When Aragorn is killed, discard this artifact. Fellowship: Exert a companion with the Aragorn signet to remove a burden.  Then exert Aragorn or discard this artifact.",
+      "gameText": "To play, exert Aragorn. When Aragorn is killed, discard this artifact. Fellowship: Exert a companion with the Aragorn signet to remove a burden. Then exert Aragorn or discard this artifact.",
       "lore": "\"'Ónen i-estel edain, ú-chebin estel anim.'\""
      },
      "images": {
@@ -897,7 +896,7 @@
       "strength": 2,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "This minion is twilight cost -1 for each companion you can spot over 3.Maneuver: Spot 2 wounded companions (or spot Saruman) and discard this minion to place an [isengard] weather from your draw deck or discard pile on top of your draw deck.",
+      "gameText": "This minion is twilight cost -1 for each companion you can spot over 3. Maneuver: Spot 2 wounded companions (or spot Saruman) and discard this minion to place an [ISENGARD] weather from your draw deck or discard pile on top of your draw deck.",
       "lore": "\"'...one harsh croak was heard.'\""
      },
      "images": {
@@ -947,7 +946,7 @@
       "strength": 3,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "When you play this minion, spot a companion to add (1) for each Free Peoples card borne by that companion (limit (3)). Maneuver: Spot 2 Free Peoples items (or spot Saruman) and discard this minion to place an [isengard] item from your draw deck or discard pile on top of your draw deck."
+      "gameText": "When you play this minion, spot a companion to add (1) for each Free Peoples card borne by that companion (limit (3)). Maneuver: Spot 2 Free Peoples items (or spot Saruman) and discard this minion to place an [ISENGARD] item from your draw deck or discard pile on top of your draw deck."
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S026.0_card.jpg",
@@ -992,7 +991,7 @@
       "title": "Frostbite",
       "unique": 4,
       "twilight": 1,
-      "gameText": "To play, spot a weather condition.  Plays on a companion. Limit 1 per bearer. Each time a weather card is played, add (2). When this condition is discarded by a Free Peoples card, wound bearer.",
+      "gameText": "To play, spot a weather condition. Plays on a companion. Limit 1 per bearer. Each time a weather card is played, add (2). When this condition is discarded by a Free Peoples card, wound bearer.",
       "lore": "\"'Gandalf, we must turn back!'\""
      },
      "images": {
@@ -1022,7 +1021,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 1,
-      "gameText": "Spell. Weather. Place Saruman from your draw deck or discard pile on top of your draw deck.  You may discard up to X cards from hand, where X is the number of Crows you can spot.",
+      "gameText": "Spell. Weather. Place Saruman from your draw deck or discard pile on top of your draw deck. You may discard up to X cards from hand, where X is the number of Crows you can spot.",
       "lore": "\"'It is moving fast...and against the wind.'\""
      },
      "images": {
@@ -1071,7 +1070,7 @@
       "strength": 4,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "While you can spot 3 Free Peoples conditions, this minion is twilight cost -3. Maneuver: Spot 3 Free Peoples conditions (or spot Saruman) and discard this minion to place an [isengard] condition from your draw deck or discard pile on top of your draw deck.",
+      "gameText": "While you can spot 3 Free Peoples conditions, this minion is twilight cost -3. Maneuver: Spot 3 Free Peoples conditions (or spot Saruman) and discard this minion to place an [ISENGARD] condition from your draw deck or discard pile on top of your draw deck.",
       "lore": "\"...a whole regiment of birds had broken away...\""
      },
      "images": {
@@ -1123,7 +1122,7 @@
       "strength": 6,
       "vitality": 4,
       "siteNumber": 4,
-      "gameText": "While you cannot spot a weather, Saruman may not take wounds in the archery phase and may not be assigned to a skirmish. While at a site bearing a weather, each [isengard] minion is strength +2.Response: If the fellowship moves from a site bearing a weather, discard this minion to exert each companion."
+      "gameText": "While you cannot spot a weather, Saruman may not take wounds in the archery phase and may not be assigned to a skirmish. While at a site bearing a weather, each [ISENGARD] minion is strength +2. Response: If the fellowship moves from a site bearing a weather, discard this minion to exert each companion."
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S030.0_card.jpg",
@@ -1152,7 +1151,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Each time a tentacle wins a skirmish, you may stack it here. Assignment: Spot 4 tentacles stacked here and discard this condition to assign a [moria] creature to the Ring-bearer. The Free Peoples player may exert the Ring-bearer twice to prevent this."
+      "gameText": "Each time a tentacle wins a skirmish, you may stack it here. Assignment: Spot 4 tentacles stacked here and discard this condition to assign a [MORIA] creature to the Ring-bearer. The Free Peoples player may exert the Ring-bearer twice to prevent this."
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S031.0_card.jpg",
@@ -1231,7 +1230,7 @@
       "strength": 5,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "Tentacle. This minion may not bear possessions and is discarded if not at a marsh. Shadow: Spot 3 [moria] creatures to play this minion from your discard pile.",
+      "gameText": "Tentacle. This minion may not bear possessions and is discarded if not at a marsh. Shadow: Spot 3 [MORIA] creatures to play this minion from your discard pile.",
       "lore": "\"The others swung round and saw the waters of the lake seething...\""
      },
      "images": {
@@ -1323,7 +1322,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Shadow: Stack a [moria] item from hand here. Shadow: Spot The Balrog to take a [moria] card stacked here into hand.",
+      "gameText": "Shadow: Stack a [MORIA] item from hand here. Shadow: Spot The Balrog to take a [MORIA] card stacked here into hand.",
       "lore": "\"... he seemed small, and altogether alone: grey and bent, like a wizened tree before the onset of a storm.\""
      },
      "images": {
@@ -1356,7 +1355,7 @@
       "strength": 7,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "Tentacle. This minion may not bear possessions and is strength -4 while not at a marsh. Shadow: Discard a [moria] card from hand to make the fellowship's current site gain marsh until the end of the turn.",
+      "gameText": "Tentacle. This minion may not bear possessions and is strength -4 while not at a marsh. Shadow: Discard a [MORIA] card from hand to make the fellowship's current site gain marsh until the end of the turn.",
       "lore": "\"...it was pale-green and luminous and wet.\""
      },
      "images": {
@@ -1386,7 +1385,7 @@
       "unique": 4,
       "subtypes": "Shadow",
       "twilight": 0,
-      "gameText": "Play a [ringwraith] item from your draw deck or discard pile.",
+      "gameText": "Play a [WRAITH] item from your draw deck or discard pile.",
       "lore": "\"A breath of deadly cold pierced him like a spear...\""
      },
      "images": {
@@ -1420,7 +1419,7 @@
       "strength": 3,
       "vitality": 1,
       "siteNumber": 2,
-      "gameText": "Nazgul are twilight cost -1.Assignment: Make the Free Peoples player assign a companion with 5 strength or more to skirmish this minion.",
+      "gameText": "Nazgul are twilight cost -1. Assignment: Make the Free Peoples player assign a companion with 5 strength or more to skirmish this minion.",
       "lore": "\"'But you'll find maybe that more folk than old Harry at the gate will be asking you questions.'\""
      },
      "images": {
@@ -1546,7 +1545,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time a twilight Nazgul wins a skirmish, you may exert a twilight Nazgul to shuffle a [ringwraith] card from your discard pile into your draw deck.",
+      "gameText": "Each time a twilight Nazgul wins a skirmish, you may exert a twilight Nazgul to shuffle a [WRAITH] card from your discard pile into your draw deck.",
       "lore": "\"The Riders made straight for you, as soon as you fled.'\""
      },
      "images": {
@@ -1606,7 +1605,7 @@
       "unique": 4,
       "subtypes": "Regroup",
       "twilight": 1,
-      "gameText": "Discard a [Sauron] Orc to add a burden. The Free Peoples player may discard a Free Peoples condition to prevent this.",
+      "gameText": "Discard a [SAURON] Orc to add a burden. The Free Peoples player may discard a Free Peoples condition to prevent this.",
       "lore": "\"'If the Dark Lord knows so much as you say, Mithrandir, will he not rather smile than fear, and with his little finger crush us like a fly that tries to sting him?'\""
      },
      "images": {
@@ -1636,7 +1635,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Response: If your [Sauron] condition is about to be discarded, remove a burden to prevent this.",
+      "gameText": "Response: If your [SAURON] condition is about to be discarded, remove a burden to prevent this.",
       "lore": "\"Then the Eye began to rove, searching this way and that; and Frodo knew with certainty and horror that among the many things that it sought he himself was one.\""
      },
      "images": {
@@ -1666,7 +1665,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "The site number of each [Sauron] minion is -1 for each burden you can spot. Each [sauron] minion with site number of 1 or less is strength +1. When the Ring-bearer takes off The One Ring, discard this condition.",
+      "gameText": "The site number of each [SAURON] minion is -1 for each burden you can spot. Each [SAURON] minion with site number of 1 or less is strength +1. When the Ring-bearer takes off The One Ring, discard this condition.",
       "lore": "\"...to pin you under its deadly gaze, naked, immovable.\""
      },
      "images": {
@@ -1699,7 +1698,7 @@
       "unique": 4,
       "subtypes": "Regroup",
       "twilight": 1,
-      "gameText": "Spot 5 burdens and discard a [Sauron] Orc to choose one: make the move limit for this turn -1; or make the Free Peoples player choose to move again (if the move limit allows).",
+      "gameText": "Spot 5 burdens and discard a [SAURON] Orc to choose one: make the move limit for this turn -1; or make the Free Peoples player choose to move again (if the move limit allows).",
       "lore": "\"'He leaped into the waters, but the Ring slipped from his finger as he swam, and then the Orcs saw him and killed him with arrows.'\""
      },
      "images": {
@@ -1762,7 +1761,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "While you can spot 4 burdens, each [sauron] Orc is fierce. While you can spot 6 burdens, each [Sauron] Orc is damage +1.Discard this condition at the start of the regroup phase.",
+      "gameText": "While you can spot 4 burdens, each [SAURON] Orc is fierce. While you can spot 6 burdens, each [SAURON] Orc is damage +1. Discard this condition at the start of the regroup phase.",
       "lore": "\"'He has indeed arisen again... and returned to his ancient fastness in the Dark Tower of Mordor.'\""
      },
      "images": {
@@ -1779,7 +1778,7 @@
      "batch": "pc-2025-12-13",
      "fields": {
       "unique": 1,
-      "gameText": "While you can spot 4 burdens, each [sauron] Orc is damage +1. While you can spot 6 burdens, each [Sauron] Orc is fierce. At the end of each Shadow phase, exert 2 [sauron] Orcs or hinder this condition."
+      "gameText": "While you can spot 4 burdens, each [SAURON] Orc is damage +1. While you can spot 6 burdens, each [SAURON] Orc is fierce. At the end of each Shadow phase, exert 2 [SAURON] Orcs or hinder this condition."
      },
      "images": {
       "1x": "/1X/EN/V1/LOTR-ENV1S049.1_card.jpg",
@@ -1812,7 +1811,7 @@
       "vitality": 3,
       "siteNumber": 3,
       "block": "Fellowship",
-      "gameText": "To play, spot 2 companions with the Frodo signet. Fellowship: If the fellowship is at a sanctuary, exert Bilbo twice to play 2 items from your draw deck on [shire] companions.",
+      "gameText": "To play, spot 2 companions with the Frodo signet. Fellowship: If the fellowship is at a sanctuary, exert Bilbo twice to play 2 items from your draw deck on [SHIRE] companions.",
       "lore": "\"'There has always been a Baggins in Bag End, and there always will be.'\"",
       "homeSites": [
        "3"
@@ -1850,7 +1849,7 @@
       "vitality": 2,
       "siteNumber": 1,
       "block": "Fellowship",
-      "gameText": "Each time you play a [shire] ally, you may add (1) to draw a card.",
+      "gameText": "Each time you play a [SHIRE] ally, you may add (1) to draw a card.",
       "lore": "\"'Neither are they counted amongst the very wise...'\"",
       "homeSites": [
        "1"
@@ -1889,7 +1888,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Frodo",
-      "gameText": "Assignment: Exert Merry 3 times to prevent a minion from being assigned to a skirmish until the regroup phase.  The Shadow player may exhaust that minion to prevent this.",
+      "gameText": "Assignment: Exert Merry 3 times to prevent a minion from being assigned to a skirmish until the regroup phase. The Shadow player may exhaust that minion to prevent this.",
       "lore": "\"'...we are going to do our best to help you against the Enemy.'\""
      },
      "images": {
@@ -1940,7 +1939,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Frodo",
-      "gameText": "Skirmish: Exert Pippin to prevent a skirmishing [shire] companion from being overwhelmed unless their strength is tripled (and make them strength +1 if you can spot 3 companions with the Frodo signet).",
+      "gameText": "Skirmish: Exert Pippin to prevent a skirmishing [SHIRE] companion from being overwhelmed unless their strength is tripled (and make them strength +1 if you can spot 3 companions with the Frodo signet).",
       "lore": "\"'You must go - and therefore we must, too. Merry and I are coming with you.'\""
      },
      "images": {
@@ -2096,7 +2095,7 @@
       "block": "Fellowship",
       "shadowNumber": 0,
       "arrowDirection": "Left",
-      "gameText": "When the fellowship moves from here, you may exert a [shire] companion to play a [shire] condition from your draw deck.",
+      "gameText": "When the fellowship moves from here, you may exert a [SHIRE] companion to play a [SHIRE] condition from your draw deck.",
       "homeSites": [
        "1"
       ]
@@ -2128,7 +2127,7 @@
       "block": "Fellowship",
       "shadowNumber": 2,
       "arrowDirection": "Left",
-      "gameText": "Each time a minion of strength 6 or less is played, make it strength +3 until the regroup phase (unless you can spot a [gandalf] card).",
+      "gameText": "Each time a minion of strength 6 or less is played, make it strength +3 until the regroup phase (unless you can spot a [GANDALF] card).",
       "homeSites": [
        "2"
       ]
@@ -2207,7 +2206,7 @@
       "block": "Fellowship",
       "shadowNumber": 3,
       "arrowDirection": "Right",
-      "gameText": "Underground. While you can spot a unique [moria] minion, skirmishes involving [moria] minions may not be canceled.",
+      "gameText": "Underground. While you can spot a unique [MORIA] minion, skirmishes involving [MORIA] minions may not be canceled.",
       "homeSites": [
        "4"
       ]
@@ -2239,7 +2238,7 @@
       "block": "Fellowship",
       "shadowNumber": 3,
       "arrowDirection": "Left",
-      "gameText": "Forest. Sanctuary. Each time a companion exerts here, you may exert an [elven] ally to heal that companion.",
+      "gameText": "Forest. Sanctuary. Each time a companion exerts here, you may exert an [ELVEN] ally to heal that companion.",
       "homeSites": [
        "6"
       ]
@@ -2382,7 +2381,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Rivers and sites with no other terrain keywords gain marsh. Companions are defender +1.Skirmish: Remove 2 burdens to have Watcher in the Water replace a tentacle skirmishing an unbound companion.",
+      "gameText": "Rivers and sites with no other terrain keywords gain marsh. Companions are defender +1. Skirmish: Remove 2 burdens to have Watcher in the Water replace a tentacle skirmishing an unbound companion.",
       "lore": "\"But either Gandalf was astray, or else the land had changed in recent years...\""
      },
      "images": {

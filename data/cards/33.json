@@ -20,7 +20,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Fortification. To play, exert a [Dwarven] companion. At sites 7 and 8, Balin is strength +2. Skirmish: At site 8, exert Balin and discard a [Dwarven] fortification to wound a minion twice.",
+      "gameText": "Fortification. To play, exert a [DWARVEN] companion. At sites 7 and 8, Balin is strength +2. Skirmish: At site 8, exert Balin and discard a [DWARVEN] fortification to wound a minion twice.",
       "lore": "'Lead him to the forges. We kill the dragon.'"
      },
      "images": {
@@ -48,7 +48,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 2,
-      "gameText": "Exert Bilbo and add a doubt to play a [Dwarven] possession or a [Dwarven] follower from your draw deck.",
+      "gameText": "Exert Bilbo and add a doubt to play a [DWARVEN] possession or a [DWARVEN] follower from your draw deck.",
       "lore": "'At your service!'"
      },
      "images": {
@@ -77,7 +77,7 @@
       "subtypes": "Armor",
       "twilight": 1,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be Balin. Each time Bilbo wins a skirmish, you may heal Balin. Fellowship: Exert Balin to take a [Dwarven] skirmish event into hand from your draw deck.",
+      "gameText": "Bearer must be Balin. Each time Bilbo wins a skirmish, you may heal Balin. Fellowship: Exert Balin to take a [DWARVEN] skirmish event into hand from your draw deck.",
       "lore": "'...for there was no hauberk...'"
      },
      "images": {
@@ -133,7 +133,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time you play Bifur, Bofur or Bombur, you may place a [Dwarven] token here. Fellowship or Regroup: Remove a [Dwarven] token from here to take a [Dwarven] event with a twilight cost of 1 into hand from your discard pile (limit once per phase).",
+      "gameText": "Each time you play Bifur, Bofur or Bombur, you may place a [DWARVEN] token here. Fellowship or Regroup: Remove a [DWARVEN] token from here to take a [DWARVEN] event with a twilight cost of 1 into hand from your discard pile (limit once per phase).",
       "lore": "'Cheese knife? He eats it by the block...'"
      },
      "images": {
@@ -190,7 +190,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 2,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a [Dwarven] companion. Maneuver: Discard 2 cards from hand to attach a [Dwarven] follower from your support area to bearer (without paying the aid cost).",
+      "gameText": "Bearer must be a [DWARVEN] companion. Maneuver: Discard 2 cards from hand to attach a [DWARVEN] follower from your support area to bearer (without paying the aid cost).",
       "lore": "The dwarves of yore made mighty spells, while hammers fell like ringing bells..."
      },
      "images": {
@@ -218,7 +218,7 @@
       "unique": 4,
       "subtypes": "Response",
       "twilight": 1,
-      "gameText": "If the fellowship moves during the regroup phase, spot a [Dwarven] follower with a twilight cost of X and add (X) to discard up to X minions (except Smaug).",
+      "gameText": "If the fellowship moves during the regroup phase, spot a [DWARVEN] follower with a twilight cost of X and add (X) to discard up to X minions (except Smaug).",
       "lore": "'Go Bombur! Go!'"
      },
      "images": {
@@ -246,7 +246,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Fortification. To play, spot 2 [Dwarven] followers. At sites 7 and 8, each [Dwarven] companion bearing a [Dwarven] follower is strength +2. Fellowship: Discard a [Dwarven] fortification to draw 2 cards.",
+      "gameText": "Fortification. To play, spot 2 [DWARVEN] followers. At sites 7 and 8, each [DWARVEN] companion bearing a [DWARVEN] follower is strength +2. Fellowship: Discard a [DWARVEN] fortification to draw 2 cards.",
       "lore": "'...and from the Gate came a trumpet call.'"
      },
      "images": {
@@ -274,7 +274,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time you exert Balin to play a [Dwarven] event, you may heal him. Skirmish: Exert Balin to make a [Dwarven] companion strength +1 for each skirmish event with a twilight cost of 0 in your discard pile (limit +4).",
+      "gameText": "Each time you exert Balin to play a [DWARVEN] event, you may heal him. Skirmish: Exert Balin to make a [DWARVEN] companion strength +1 for each skirmish event with a twilight cost of 0 in your discard pile (limit +4).",
       "lore": "'Hold tight, lads!'"
      },
      "images": {
@@ -335,7 +335,7 @@
       "vitality": 5,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Each time the fellowship moves, place Thrór in your dead pile. Fellowship: Place 2 [Dwarven] companions in your dead pile to take 3 [Dwarven] cards into hand from your draw deck.",
+      "gameText": "Each time the fellowship moves, place Thrór in your dead pile. Fellowship: Place 2 [DWARVEN] companions in your dead pile to take 3 [DWARVEN] cards into hand from your draw deck.",
       "lore": "'When Thrór came to Moria the Gate was open... and walked proudly in as an heir that returns.'"
      },
      "images": {
@@ -397,7 +397,7 @@
       "vitality": 4,
       "siteNumber": 3,
       "block": "Hobbit",
-      "gameText": "Each time the fellowship moves, you may heal an [Elven] ally. Fellowship: Exert Lindir twice to take an [Elven] event (or Lore of Imladris) into hand from your discard pile.",
+      "gameText": "Each time the fellowship moves, you may heal an [ELVEN] ally. Fellowship: Exert Lindir twice to take an [ELVEN] event (or Lore of Imladris) into hand from your discard pile.",
       "lore": "'But Mortals have not been our study. We have other business. '",
       "homeSites": [
        "3"
@@ -428,7 +428,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 1,
-      "gameText": "Exert a Dwarf companion (or spot a [Dwarven] possession) to take into hand an [Elven] or [Mirkwood] card from your draw deck or discard pile.",
+      "gameText": "Exert a Dwarf companion (or spot a [DWARVEN] possession) to take into hand an [ELVEN] or [Mirkwood] card from your draw deck or discard pile.",
       "lore": "'This was made by Thrór, your grandfather, Thorin... It is a plan of the Mountain.'"
      },
      "images": {
@@ -702,7 +702,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "The site number of each [Men] Man is -3. Shadow: Remove (1) to discard the bottom card of your draw deck. If it is a minion, play a [Men] Man from your discard pile.",
+      "gameText": "The site number of each [MEN] Man is -3. Shadow: Remove (1) to discard the bottom card of your draw deck. If it is a minion, play a [MEN] Man from your discard pile.",
       "lore": "'A desperate bunch of mercenaries, if ever there was, Sire. '"
      },
      "images": {
@@ -733,7 +733,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 6,
-      "gameText": "Fierce. Skirmish: Place an Orc from play beneath your draw deck to make a [Men] Man strength +3 until the regroup phase.",
+      "gameText": "Fierce. Skirmish: Place an Orc from play beneath your draw deck to make a [MEN] Man strength +3 until the regroup phase.",
       "lore": "'What's going on here? Stay where you are.'"
      },
      "images": {
@@ -764,7 +764,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 6,
-      "gameText": "Fierce. The site number of each [Men] Man is -3. Maneuver: Place an Orc from play beneath your draw deck to play a [Men] card from your discard pile.",
+      "gameText": "Fierce. The site number of each [MEN] Man is -3. Maneuver: Place an Orc from play beneath your draw deck to play a [MEN] card from your discard pile.",
       "lore": "'What are dwarves doing in these parts?'"
      },
      "images": {
@@ -795,7 +795,7 @@
       "strength": 10,
       "vitality": 3,
       "siteNumber": 6,
-      "gameText": "Fierce. When you play this minion, you may place an Orc from your discard pile beneath your draw deck. Each [Dwarven] companion loses all strength bonuses from weapons.",
+      "gameText": "Fierce. When you play this minion, you may place an Orc from your discard pile beneath your draw deck. Each [DWARVEN] companion loses all strength bonuses from weapons.",
       "lore": "'If you come in peace lay down your arms.'"
      },
      "images": {
@@ -824,7 +824,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 0,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a [Men] Man. Skirmish: Exert bearer to discard the bottom card of your draw deck. If it is a minion, make bearer damage +1.",
+      "gameText": "Bearer must be a [MEN] Man. Skirmish: Exert bearer to discard the bottom card of your draw deck. If it is a minion, make bearer damage +1.",
       "lore": "'We caught them stealing weapons, Sire.'"
      },
      "images": {
@@ -852,7 +852,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "While you can spot 3 [Mirkwood] conditions, each [Dwarven] character skirmishing a [Gundabad] Orc is strength -2. Skirmish: Remove (3) to make a [Gundabad] Orc strength +2.",
+      "gameText": "While you can spot 3 [Mirkwood] conditions, each [DWARVEN] character skirmishing a [Gundabad] Orc is strength -2. Skirmish: Remove (3) to make a [Gundabad] Orc strength +2.",
       "lore": "'...for they did not love dwarves...'"
      },
      "images": {
@@ -907,7 +907,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time a Free Peoples character loses a skirmish, you may discard a [Gundabad] Orc from play to add a doubt. While a [Dwarven] card is stacked on a [Mirkwood] condition, doubts cannot be removed.",
+      "gameText": "Each time a Free Peoples character loses a skirmish, you may discard a [Gundabad] Orc from play to add a doubt. While a [DWARVEN] card is stacked on a [Mirkwood] condition, doubts cannot be removed.",
       "lore": "'Do not think I won't kill you, Dwarf!'"
      },
      "images": {
@@ -935,7 +935,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "When this condition is discarded, cards stacked here return to their owner's hand. Regroup: Discard a [Gundabad] Orc from play and remove (4) to stack a [Dwarven] companion with the lowest strength here.",
+      "gameText": "When this condition is discarded, cards stacked here return to their owner's hand. Regroup: Discard a [Gundabad] Orc from play and remove (4) to stack a [DWARVEN] companion with the lowest strength here.",
       "lore": "'There is no escape from my magic doors.'"
      },
      "images": {
@@ -963,7 +963,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Skirmish: Remove (3) to make a minion strength +X (limit +3), where X is the number of [Elven] cards you spot. Regroup: Exert a minion and remove (4) to discard a [Dwarven] or [Elven] card borne by a character. Discard this condition.",
+      "gameText": "Skirmish: Remove (3) to make a minion strength +X (limit +3), where X is the number of [ELVEN] cards you spot. Regroup: Exert a minion and remove (4) to discard a [DWARVEN] or [ELVEN] card borne by a character. Discard this condition.",
       "lore": "'It is the legacy of my people; it is mine to protect it...'"
      },
      "images": {
@@ -1050,7 +1050,7 @@
       "strength": 10,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "Skirmish: Exert this minion and discard an Orc to make the Free Peoples player discard a [Dwarven] possession or [Dwarven] artifact.",
+      "gameText": "Skirmish: Exert this minion and discard an Orc to make the Free Peoples player discard a [DWARVEN] possession or [DWARVEN] artifact.",
       "lore": "'Two great trolls appeared; they bore great slabs of stone, and flung them down to serve as gangways...'"
      },
      "images": {
@@ -1112,7 +1112,7 @@
       "strength": 4,
       "vitality": 1,
       "siteNumber": 4,
-      "gameText": "Archer. When you play this minion, you may spot 3 [Dwarven] companions to add a doubt. The Free Peoples player may wound Bilbo to prevent this.",
+      "gameText": "Archer. When you play this minion, you may spot 3 [DWARVEN] companions to add a doubt. The Free Peoples player may wound Bilbo to prevent this.",
       "lore": "They did not halt until they were out of bowshot from the walls."
      },
      "images": {
@@ -1171,7 +1171,7 @@
       "subtypes": "Ranged Weapon",
       "twilight": 0,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be a [Moria] Orc. Bearer is an archer. Allies cannot take archery wounds. Archery: Exert bearer to play a [Moria] archer from your discard pile (limit once per turn).",
+      "gameText": "Bearer must be a [MORIA] Orc. Bearer is an archer. Allies cannot take archery wounds. Archery: Exert bearer to play a [MORIA] archer from your discard pile (limit once per turn).",
       "lore": "'Every moment they expected to feel the bite of black-feathered arrows. Many whined overhead...'"
      },
      "images": {
@@ -1201,7 +1201,7 @@
       "strength": 8,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "Archer. While you can spot a [Dwarven] artifact, the minion archery total is +1.",
+      "gameText": "Archer. While you can spot a [DWARVEN] artifact, the minion archery total is +1.",
       "lore": "Most of the Goblin arrows flew harmlessly into the chasm, but there were so many!"
      },
      "images": {
@@ -1353,7 +1353,7 @@
       "unique": 4,
       "subtypes": "Assignment",
       "twilight": 0,
-      "gameText": "Spot a [Sauron] card to play an Orc from your discard pile. Its twilight cost is -1 (or -3 at a forest).",
+      "gameText": "Spot a [SAURON] card to play an Orc from your discard pile. Its twilight cost is -1 (or -3 at a forest).",
       "lore": "'Wait, Gandalf! What if it's a trap?!'"
      },
      "images": {
@@ -1384,7 +1384,7 @@
       "strength": 7,
       "vitality": 2,
       "siteNumber": 5,
-      "gameText": "At the end of your Shadow phase, you may take a [Gundabad] or [Sauron] event from your discard pile into hand.",
+      "gameText": "At the end of your Shadow phase, you may take a [Gundabad] or [SAURON] event from your discard pile into hand.",
       "lore": "'I saw them with my own eyes. Rank upon rank of Moria Orcs! '"
      },
      "images": {
@@ -1415,7 +1415,7 @@
       "strength": 5,
       "vitality": 2,
       "siteNumber": 5,
-      "gameText": "The site number of each [Sauron] Orc is -1. Shadow: Exert this minion and spot another [Sauron] Orc to draw a card for each ally you spot (limit 3).",
+      "gameText": "The site number of each [SAURON] Orc is -1. Shadow: Exert this minion and spot another [SAURON] Orc to draw a card for each ally you spot (limit 3).",
       "lore": "'Something moves in the shadows unseen... But every day it grows in strength.'"
      },
      "images": {
@@ -1446,7 +1446,7 @@
       "strength": 5,
       "vitality": 2,
       "siteNumber": 5,
-      "gameText": "The site number of each [Sauron] Orc is -1. Shadow: Exert this minion and spot another [Sauron] Orc to draw a card for each unique minion you spot (limit 3).",
+      "gameText": "The site number of each [SAURON] Orc is -1. Shadow: Exert this minion and spot another [SAURON] Orc to draw a card for each unique minion you spot (limit 3).",
       "lore": "'If what you say is true, the world is in danger. The power in that fortress will only grow stronger.'"
      },
      "images": {
@@ -1477,7 +1477,7 @@
       "strength": 5,
       "vitality": 2,
       "siteNumber": 5,
-      "gameText": "The site number of each [Sauron] Orc is -1. Response: If an Orc is about to take a wound, remove (2) to prevent that wound.",
+      "gameText": "The site number of each [SAURON] Orc is -1. Response: If an Orc is about to take a wound, remove (2) to prevent that wound.",
       "lore": "'But still the Enemy made no sign.'"
      },
      "images": {
@@ -1505,7 +1505,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 2,
-      "gameText": "Spot 2 [Sauron] minions to shuffle any number of Orcs from play into your draw deck. Make an Orc strength +3 for each Orc shuffled this way.",
+      "gameText": "Spot 2 [SAURON] minions to shuffle any number of Orcs from play into your draw deck. Make an Orc strength +3 for each Orc shuffled this way.",
       "lore": "'The East will fall... The time of the Elves is over. The Age of the Orc has come.'"
      },
      "images": {
@@ -1534,7 +1534,7 @@
       "subtypes": "Mount",
       "twilight": 1,
       "strengthMod": "+1",
-      "gameText": "Bearer must be Bilbo. Skirmish: If Bilbo is assigned to a skirmish, exert him to make a [Dwarven] companion strength +2 (limit +2).",
+      "gameText": "Bearer must be Bilbo. Skirmish: If Bilbo is assigned to a skirmish, exert him to make a [DWARVEN] companion strength +2 (limit +2).",
       "lore": "'But home is now behind you. The world is ahead.'"
      },
      "images": {
@@ -1567,7 +1567,7 @@
       "vitality": 3,
       "siteNumber": 1,
       "block": "Hobbit",
-      "gameText": "Each time Bilbo wins a skirmish, you may heal a [Dwarven] or [Shire] character. Skirmish: Play a skirmish event to make a minion (except Gollum) skirmishing Bilbo strength -2.",
+      "gameText": "Each time Bilbo wins a skirmish, you may heal a [DWARVEN] or [SHIRE] character. Skirmish: Play a skirmish event to make a minion (except Gollum) skirmishing Bilbo strength -2.",
       "lore": "'Late for what?...'",
       "homeSites": [
        "1"
@@ -1598,7 +1598,7 @@
       "unique": 1,
       "twilight": 1,
       "resistanceMod": "+1",
-      "gameText": "Bearer must be Bilbo. Skirmish: If Bilbo is skirmishing, add a doubt to play a [Dwarven] skirmish event from your discard pile (limit once per phase).",
+      "gameText": "Bearer must be Bilbo. Skirmish: If Bilbo is skirmishing, add a doubt to play a [DWARVEN] skirmish event from your discard pile (limit once per phase).",
       "lore": "'In a hole in the ground there lived a hobbit.'"
      },
      "images": {
@@ -1626,7 +1626,7 @@
       "block": "Hobbit",
       "shadowNumber": 0,
       "arrowDirection": "Right",
-      "gameText": "At the start of your fellowship phase, you may add (2) to take a [Gandalf] or [Shire] card into hand from your draw deck.",
+      "gameText": "At the start of your fellowship phase, you may add (2) to take a [GANDALF] or [SHIRE] card into hand from your draw deck.",
       "homeSites": [
        "1"
       ]
@@ -1719,7 +1719,7 @@
       "block": "Hobbit",
       "shadowNumber": 8,
       "arrowDirection": "Right",
-      "gameText": "Mountain. River. [Dwarven] followers may be attached to [Dwarven] companions without paying the aid cost.",
+      "gameText": "Mountain. River. [DWARVEN] followers may be attached to [DWARVEN] companions without paying the aid cost.",
       "homeSites": [
        "7"
       ]
@@ -1749,7 +1749,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Thorin is strength -1 for each [Dwarven] character in the dead pile. Shadow: Discard this condition to play a minion from your discard pile.",
+      "gameText": "Thorin is strength -1 for each [DWARVEN] character in the dead pile. Shadow: Discard this condition to play a minion from your discard pile.",
       "lore": "'By my life, I will not part with a single coin. Not one piece of it!'"
      },
      "images": {
@@ -1777,7 +1777,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Regroup: At site 7 or 8, remove (4) to make the Free Peoples player choose to move again this turn (if the move limit allows). The Free Peoples player may take a [Dwarven] or [Shire] event into hand from his or her discard pile.",
+      "gameText": "Regroup: At site 7 or 8, remove (4) to make the Free Peoples player choose to move again this turn (if the move limit allows). The Free Peoples player may take a [DWARVEN] or [SHIRE] event into hand from his or her discard pile.",
       "lore": "'It is our one chance to find the hidden door. '"
      },
      "images": {

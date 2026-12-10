@@ -35,6 +35,7 @@
      "fields": {
       "title": "Der Eine Ring",
       "subtitle": "... und ewig zu binden",
+      "gameText": "Gemeinschaft: Lege 2 Lastmarken auf den Ringträger, um einen Ring direkt aus deinem Spieldeck zu spielen. Manöver: Strenge den Träger an, um den Einen Ring bis zur Sammelphase zu benutzen. Solange er den Ring benutzt, erhält der Ringträger für jede Wunde, die ihm zugefügt wird, statt dessen 1 Lastmarke.",
       "lore": "\"Ins Dunkel zu treiben....\""
      }
     },
@@ -96,6 +97,7 @@
     "DE": {
      "fields": {
       "subtitle": "Hungriger Wilder",
+      "gameText": "Du darfst einen anderen [DUNLAND] Menschen entdecken, wenn du Freca spielst, um einen Ort zu kontrollieren. Wenn Freca getötet wird, darf der Freie Völker Spieler einen Ort befreien.",
       "lore": "\"Auf in den Tod für Saruman!\""
      }
     },
@@ -147,6 +149,7 @@
      "fields": {
       "title": "Durin III.",
       "subtitle": "Zwergenkönig",
+      "gameText": "Schaden +1 . Solange du 2 Zwerge entdecken kannst, reduzieren sich die Kosten für Durin III. um 2. Durin III. erhält Stärke +1 für jedes Artefakt und jede Ausrüstung, mit denen er ausgerüstet ist.",
       "lore": "Durin ist der Name, den die Zwerge für den ältesten der Sieben Väter ihrer Rasse... gebrauchten."
      }
     },
@@ -212,6 +215,7 @@
     "DE": {
      "fields": {
       "subtitle": "Grollheger",
+      "gameText": "Schaden +1 . Lege zu Beginn jedes Kampfes, an dem Gimli teilnimmt, 2 Lastmarken auf ihn oder lasse 2 Bedrohungen entstehen, solange er der Ringträger ist. Wenn Gimli Schaden +X hat, erhält er Resistenz +X.",
       "lore": "\"Niemand traut einem Elben!\""
      }
     },
@@ -263,6 +267,7 @@
      "fields": {
       "title": "Frerin",
       "subtitle": "Zwergenkönig",
+      "gameText": "Jedes Mal, wenn ein Zwerg einen erbitterten Kampf gewinnt, darfst du diesen Zwerg heilen. Kampf: Lege eine [DWARVEN] Karte aus der Hand ab, um einem Zwerg Schaden +1 zu geben.",
       "lore": "...und ihnen schlossen sich starke Kräfte an, die von den Häusern der anderen Väter entsandt wurden..."
      }
     },
@@ -304,7 +309,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Der Ring des Wachstums"
+      "title": "Der Ring des Wachstums",
+      "gameText": "Muss auf einen Zwerg gespielt werden. Der Träger erhält Schaden +1 . Manöver: Decke eine Karte für jeden Zwerg, den du entdeckst, von oben von deinem Spieldeck auf. Nimm alle aufgedeckten Karten der Freien Völker auf deine Hand und lege den Rest ab. Lege dieses Artefakt ab."
      }
     },
     "FR": {},
@@ -347,6 +353,7 @@
     "DE": {
      "fields": {
       "title": "Der Ring des Zorns",
+      "gameText": "Muss auf einen Zwerg gespielt werden. Der Träger erhält Schaden +2 . Sammeln: Entdecke einen Zwerg mit Schaden +X, um X Zwerge zu heilen. Lege dieses Artefakt ab.",
       "lore": "\"Azog! Wenn du drinnen bist, komm heraus! Oder ist der Waffengang im Tal zu roh?\""
      }
     },
@@ -390,6 +397,7 @@
     "DE": {
      "fields": {
       "title": "Der Ring der List",
+      "gameText": "Muss auf einen Zwerg gespielt werden. Der Träger erhält Schaden +1 . Manöver: Nimm ein [DWARVEN] Ereignis aus deinem Ablagestapel auf deine Hand. Lege dieses Artefakt ab.",
       "lore": "Doch wie Thrór gesagt hatte: Der Ring brauchte Gold, um Gold zu hecken..."
      }
     },
@@ -434,6 +442,7 @@
     "DE": {
      "fields": {
       "title": "Der Ring der Vergeltung",
+      "gameText": "Muss auf einen Zwerg gespielt werden. Reaktion: Lege dieses Artefakt ab, um jeden Ork anzustrengen, wenn der Träger einen Kampf gewinnt.",
       "lore": "\"Wir führten diesen Krieg um der Rache willen, und Rache haben wir genommen. Aber sie ist nicht süß\""
      }
     },
@@ -482,6 +491,7 @@
      "fields": {
       "title": "Borin",
       "subtitle": "Zwergenkönig",
+      "gameText": "Du darfst [DWARVEN] Ereignisse, die auf [DWARVEN] Effekten gelagert sind, spielen, als wären sie auf deiner Hand.",
       "lore": "Über die Anfänge der Zwerge werden seltsame Geschichten erzählt, sowohl von den Eldar als auch von den Zwergen selbst..."
      }
     },
@@ -530,6 +540,7 @@
      "fields": {
       "title": "Náin",
       "subtitle": "Zwergenkönig",
+      "gameText": "Kampf: Strenge Náin an, wenn er Schaden +X ist, um ihm Stärke +X zu geben.",
       "lore": "Aber die Zwerge waren siegreich durch ihre Stärke, ihre unvergleichlichen Waffen und ihre rasende Wut, als sie in jeder Höhle unter dem Gebirge nach Azog jagten."
      }
     },
@@ -572,6 +583,7 @@
    "lang": {
     "DE": {
      "fields": {
+      "gameText": "Muss auf einen Elben gespielt werden. Wenn Gil-Galad der Träger ist, erhält er Stärke +1 für jedes [ELVEN] Artefakt, dass du entdecken kannst (maximal +6). Sammeln: Lege Aiglos ab, um einen Diener für jeden Elben, den du entdecken kannst, zu verwunden.",
       "lore": "\"Denn dem Speer von Gil-galad... konnte niemand widerstehen.\""
      }
     },
@@ -613,6 +625,7 @@
     "DE": {
      "fields": {
       "title": "Elbenseil",
+      "gameText": "Entdecke einen Elben, um diese Ausrüstung auf einen Elben oder Hobbit zu spielen. Manöver: Lege diesen Effekt ab, um einen Schattenspieler zu zwingen, einen Diener mit Stärke 6 oder weniger wieder auf die Hand zu nehmen.",
       "lore": "\"Es ist eiskalt, es schneidet ein. Elben haben es zusammengedreht, verflucht sollen sie sein!\""
      }
     },
@@ -675,6 +688,7 @@
     "DE": {
      "fields": {
       "subtitle": "Hüterin des Wissens",
+      "gameText": "Solange Galadriel ein Artefakt trägt oder den Einen Ring besitzt, erhält sie Resistenz +1 für jeden [ELVEN] Gefährten, den du entdecken kannst.",
       "lore": "\"...ich werde nicht dunkel sein, sondern schön und entsetzlich wie der Morgen und die Nacht! (...) Grausam wie der Sturm und der Blitz!\""
      }
     },
@@ -725,6 +739,7 @@
     "DE": {
      "fields": {
       "subtitle": "Hoher König der Elben",
+      "gameText": "Entdecke 2 [ELVEN] Gefährten, um Gil-Galad zu spielen. Sammeln: Strenge Gil-Galad an, um jeden verwundeten Diener zu verwunden.",
       "lore": "\"Gil-galad war ein Elbenfürst, / Die Harfe klagt im Liede noch: / Von Berg und Meer umfriedet lag / Sein Reich im Glanz und ohne Joch"
      }
     },
@@ -785,7 +800,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "subtitle": "Im Zorn enthüllt"
+      "subtitle": "Im Zorn enthüllt",
+      "gameText": "Wenn Glorfindel Teil deiner Anfangsgemeinschaft ist, reduzieren sich seine Zwielichtkosten um 2. Kampf: Decke die oberste Karte von deinem Spieldeck auf. Du darfst Glorfindel anstrengen, um einem Nazgûl, gegen den er kämpft, Stärke -X zu geben, wobei X den Zwielichtkosten der aufgedeckten Karte entspricht."
      }
     },
     "FR": {},
@@ -844,6 +860,7 @@
     "DE": {
      "fields": {
       "title": "Messer der Galadrim",
+      "gameText": "Muss auf einen [GONDOR] Menschen gespielt werden. Wenn Aragorn mit dieser Waffe ausgerüstet ist, darf er sie zusätzlich zu einer weiteren Handwaffe tragen. Kampf: Lege diese Waffe ab, um einen Diener zu verwunden, gegen den der Träger kämpft.",
       "lore": "Sie war überzogen mit Flechtwerk aus goldenen und silbernen Blüten und Blättern..."
      }
     },
@@ -887,6 +904,7 @@
     "DE": {
      "fields": {
       "title": "Merrys Dolch",
+      "gameText": "Muss auf Merry gespielt werden. Kampf: Strenge Merry zweimal an oder lege diese Ausrüstung ab, um einen Diener, gegen den er kämpft, zu verwunden. Ein beliebiger Schattenspieler darf den Einfluss um (1) verringern, um dies zu verhindern.",
       "lore": "\"Sie sind bereits in Schlachten getragen worden.\""
      }
     },
@@ -931,6 +949,7 @@
     "DE": {
      "fields": {
       "subtitle": "Der Ring des Feuers",
+      "gameText": "Muss auf Círdan oder Gandalf gespielt werden. Gemeinschaft: Entferne X Kulturmarken, wobei X den Lebenspunkten des Trägers entspricht. Lege dieses Artefakt ab.",
       "lore": "...den Dritten Ring trug; Narya den Großen, und der Stein auf ihm war rot wie Feuer."
      }
     },
@@ -975,6 +994,7 @@
     "DE": {
      "fields": {
       "subtitle": "Der Ring von Adamant",
+      "gameText": "Muss auf Galadriel gespielt. Manöver: Heile 2 Gefährten und lege bis zu 2 Karten aus deiner Hand oben auf dein Spieldeck. Lege dieses Artefakt ab.",
       "lore": "...Nenya, der aus mithril gearbeitete Ring; er hatte einen einzigen weißen Stein, der wie ein frostiger Stern funkelte."
      }
     },
@@ -1018,6 +1038,7 @@
     "DE": {
      "fields": {
       "title": "Pippins Dolch",
+      "gameText": "Muss auf Pippin gespielt werden. Kampf: Strenge Pippin zweimal an oder lege diese Ausrüstung ab, um einen Diener zu verwunden, der gegen einen Elben kämpft. Ein beliebiger Schattenspieler darf den Einfluss um (1) verringern, um dies zu verhindern.",
       "lore": "\"Dies sind Dolche der Noldor.\""
      }
     },
@@ -1058,7 +1079,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Locken aus Elbenhaar"
+      "title": "Locken aus Elbenhaar",
+      "gameText": "Entdecke einen Zwerg, um diese Ausrüstung zu spielen. Lege 2 [ELVEN] Marken auf diese Karte, wenn du sie spielst. Gemeinschaft: Lege diese Ausrüstung ab oder entferne eine [ELVEN] Marke von dieser Karte, um die oberste Karte deines Spieldecks aufzudecken. Wenn es sich dabei um eine [DWARVEN] oder [ELVEN] Karte handelt, darfst du sie spielen."
      }
     },
     "FR": {},
@@ -1102,6 +1124,7 @@
     "DE": {
      "fields": {
       "subtitle": "Der Ring der Luft",
+      "gameText": "Muss auf Elrond oder Gil-Galad gespielt werden. Kampf: Lege die oberste Karte von deinem Spieldeck ab. Gib einem Diener, der gegen einen Elben kämpft, Stärke -X, wobei X den Kosten der abgelegten Karte entspricht. Lege dieses Artefakt ab.",
       "lore": "Ehe er starb, gab Gil-galad seinen Ring an Elrond...."
      }
     },
@@ -1144,6 +1167,7 @@
     "DE": {
      "fields": {
       "title": "Ent-Trunk",
+      "gameText": "Entdecke einen Ent, um diesen Effekt auf einen Gefährten zu spielen. Maximal 1 pro Gefährte. Kampf: Strenge den Träger an, um ihm Schaden +1 zu geben.",
       "lore": "Die Hobbits merkten geradezu, wie sich ihre Haare aufrichteten, sich wellten und kräuselten und wuchsen."
      }
     },
@@ -1189,6 +1213,7 @@
    "lang": {
     "DE": {
      "fields": {
+      "gameText": "Schaden +1 . Dieser Gefährte erhält Stärke +1 für jeden Ent, den du entdeckst. Reaktion: Strenge einen Ent an, wenn dieser Gefährte verwundet wird, um diese Wunde zu verhindern.",
       "lore": "\"...dass der Wald selbst hinter uns herging.\""
      }
     },
@@ -1252,7 +1277,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "subtitle": "Der Braune"
+      "subtitle": "Der Braune",
+      "gameText": "Die Bewegungsweite ist um 1 erhöht. Jedes mal wenn sich die Gemeinschaft während der Sammelphase bewegt, darf jeder Gegenspieler 2 Karten aus der Hand ablegen, um 2 Karten zu ziehen."
      }
     },
     "FR": {},
@@ -1325,6 +1351,7 @@
     "DE": {
      "fields": {
       "title": "Zurück geschickt",
+      "gameText": "Kampf: Lege diesen Effekt ab, um alle Diener, die gegen einen Zauberer kämpfen, abzulegen. Lege den Zauberer dann in deinen Friedhof. Gemeinschaft oder Sammeln: Spiele einen Zauberer (selbst wenn bereits ein Exemplar dieses Zauberers auf deinem Friedhof liegt).",
       "lore": "\"Die Sonne scheint durch dich hindurch.\""
      }
     },
@@ -1368,7 +1395,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "subtitle": "Schwarz wie die Nacht"
+      "subtitle": "Schwarz wie die Nacht",
+      "gameText": "Schatten: Strenge Gollum zweimal an, um den Ringträger anzustrengen. Schatten: Entferne eine Lastmarke, um den Einfluss um (1) zu erhöhen. Kampf: Entferne eine Lastmarke, um den Einfluss um (2) zu erhöhen. Sammeln: Entferne eine Lastmarke, um den Einfluss um (3) zu erhöhen. Sammeln: Strenge Gollum zweimal an, um den Ringträger zu verwunden."
      }
     },
     "FR": {},
@@ -1413,6 +1441,7 @@
     "DE": {
      "fields": {
       "title": "Glitschig wie ein Fisch",
+      "gameText": "Solange sich Gollum in einem Gebirge, an einem Fluss oder einem unterirdischen Ort aufhält, erhält er Stärke +2. Sammeln: Entdecke Gollum, um deine Handkarten aufzudecken. Lege alle aufgedeckten Schattenkarten unter dein Spieldeck. Lege diesen Effekt ab.",
       "lore": "\"Ich hatte gehofft, bei der Flussfahrt könnten wir ihn abhängen, aber er ist ein zu geschickter Wassermann.\""
      }
     },
@@ -1475,6 +1504,7 @@
     "DE": {
      "fields": {
       "subtitle": "Hüter dunkler Geheimnisse",
+      "gameText": "Ring-verbunden. Lege eine Lastmarke auf den Ringträger, um Sméagol zu spielen. Lege, jedes Mal, wenn sich die Gemeinschaft bewegt, einen nicht-verbundenen Gefährten auf deinen Friedhof. Sammeln: Lege 2 Lastmarken auf den Ringträger, um alle Diener abzulegen, wenn Sméagol der Ringträger ist.",
       "lore": "\"...und er benutzte ihn, um Geheimnisse aufzuspüren, und er machte von seinem Wissen auf unredliche und boshafte Weise Gebrauch.\""
      }
     },
@@ -1538,6 +1568,7 @@
     "DE": {
      "fields": {
       "subtitle": "Auserwählter des Rates",
+      "gameText": "Solange Boromir der Ringträger ist, lege zu Beginn jedes Kampfes, an dem er beteiligt ist, 3 Lastmarken auf ihn oder verwunde ihn zweimal. Jedes Mal, wenn Boromir einen Kampf gewinnt, lege alle Diener, die gegen ihn gekämpft haben, ab.",
       "lore": "\"Aufrechte Menschen lassen sich nicht verführen. Wir in Minas Tirith sind in langen Jahren der Prüfung standhaft geblieben.\""
      }
     },
@@ -1600,6 +1631,7 @@
     "DE": {
      "fields": {
       "subtitle": "Der Seemann",
+      "gameText": "Entdecke 2 [GONDOR] Menschen, um Elendil zu spielen. Gemeinschaft: Spiele ein Artefakt auf Elendil, um die Bewegungsweite für diesen Zug um 1 zu erhöhen. Sammeln: Lege ein [GONDOR] Artefakt ab, um einen Ort zu befreien.",
       "lore": "...und sie errichteten das Nordreich in Arnor und das Südreich in Gondor..."
      }
     },
@@ -1662,6 +1694,7 @@
     "DE": {
      "fields": {
       "subtitle": "Träger des Erbstückes",
+      "gameText": "Solange Isildur der Ringträger ist, lege zu Beginn jedes Kampfes, an dem er beteidigt ist, 2 Lastmarken auf den Ringträger, oder strenge 3 Gefährten an. Solange Isildur ein Artefakt trägt oder den Einen Ring besitzt, erhalten alle [GONDOR] Ritter Stärke +1.",
       "lore": "\"Doch ich für mein Teil will es nicht wagen, diesem Ring Schaden zuzufügen: von allen Werken Saurons ist es das einzig schöne.\""
      }
     },
@@ -1709,6 +1742,7 @@
     "DE": {
      "fields": {
       "subtitle": "Klinge der Treuen",
+      "gameText": "Muss auf einen [GONDOR] Menschen gespielt werden. Wenn Elendil oder Isildur der Träger ist, erhält er Stärke +1 für jedes [GONDOR] Artefakt, dass du entdecken kannst (maximal +6). Reaktion: Strenge 2 [GONDOR] Menschen an, wenn der Träger eine Wunde erleidet, um diese Wunde zu verhindern.",
       "lore": "\"...Isildur schnitt den Ring von seiner Hand...\""
      }
     },
@@ -1767,6 +1801,7 @@
     "DE": {
      "fields": {
       "title": "Schössling des weißen Baumes",
+      "gameText": "Entdecke einen nicht-verbundenen [GONDOR] Menschen, um diese Karte zu spielen. Reaktion: Lege dieses [GONDOR] Artefakt ab, wenn ein [GONDOR] Mensche eine Wunde erleidet, um diese Wunde zu verhindern.",
       "lore": "\"Fürwahr, das ist ein Schössling aus dem Stamm von Nimloth dem Schönen; und der war ein Sämling von Galathilion, und dieser wiederum die Frucht von Telperion, dem Vielnamigen, dem Ältesten der Bäume.\""
      }
     },
@@ -1812,6 +1847,7 @@
     "DE": {
      "fields": {
       "title": "Die Schriftrolle des Isildur",
+      "gameText": "Erzählung. Entdecke einen [GONDOR] Menschen, um diese Karte zu spielen. Der Ringträger erhält Resistenz +1 für jedes [GONDOR] Artefakt, das du entdeckst (maximal +3). Gemeinschaft: Lege dieses Artefakt ab, um einen Ring aus deinem Ablagestapel zu spielen.",
       "lore": "\"Was sie Böses besaget, weiß ich nicht; aber ich zeichne hier eine Abschrift auf, falls sie so verblasset, dass sie nicht mehr zu erkennen ist.\""
      }
     },
@@ -1854,6 +1890,7 @@
     "DE": {
      "fields": {
       "title": "Der sehende Stein von Minas Anor",
+      "gameText": "Entdecke einen [GONDOR] Menschen, um diese Karte zu spielen. Lasse dazu 2 Bedrohungen entstehen, wenn dieser Mensch 2 oder weniger Lebenspunkte hat. Sammeln: Strenge einen [GONDOR] Menschen an und lege dieses Artefakt ab, um deine Handkarten abzulegen und 3 Karten zu ziehen.",
       "lore": "\"Glaubtest du, dass die Augen des Weißen Turms blind seien?\""
      }
     },
@@ -1896,6 +1933,7 @@
     "DE": {
      "fields": {
       "title": "Der sehende Stein vom Orthanc",
+      "gameText": "Entdecke einen [GONDOR] Menschen, um diese Karte zu spielen. Lasse dazu 2 Bedrohungen entstehen, wenn dieser Mensch 2 oder weniger Lebenspunkte hat. Sammeln: Lasse eine Bedrohung entstehen oder lege dieses Artefakt ab, um den Einfluss um (2) zu verringern oder eine Karte zu ziehen.",
       "lore": "\"Ich bin der rechtmäßige Herr des Steins, und ich habe das Recht und auch die Kraft, ihn zu gebrauchen, so beurteile ich es jedenfalls.\""
      }
     },
@@ -1936,7 +1974,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Bibliothek des Orthanc"
+      "title": "Bibliothek des Orthanc",
+      "gameText": "Schatten: Spiele einen [ISENGARD] Diener, um die oberste Karte deines Spieldecks hier zu lagern. Kampf: Verringere den Einfluss um (1) und lege eine hier gelagerte Karte der Freien Völker ab, um einem Diener Stärke +1 zu geben. Sammeln: Verringere den Einfluss um (1), um eine hier gelagerte [ISENGARD] Karte auf deine Hand zu nehmen."
      }
     },
     "FR": {},
@@ -1978,6 +2017,7 @@
     "DE": {
      "fields": {
       "title": "Plünderung des Auenlandes",
+      "gameText": "Wenn ein [ISENGARD] Diener einen Kampf gewinnt, gib ihm bis zur Sammelphase Stärke +1 für jeden Ort, den du kontrollierst und er wird erbittert.",
       "lore": "\"Da geht irgendeine Teufelei im Auenland vor sich.\""
      }
     },
@@ -2025,6 +2065,7 @@
      "fields": {
       "title": "Heer von Moria",
       "subtitle": "Legionen des Unterreiches",
+      "gameText": "Du darfst eine [MORIA] Karte aus deinem Ablagestapel spielen, wenn du das Heer von Moria spielst.",
       "lore": "Ein Hornstoß erscholl und ein Getrappel von Füßen war zu hören, und dann sprang ein Ork nach dem anderen in die Kammer."
      }
     },
@@ -2071,6 +2112,7 @@
     "DE": {
      "fields": {
       "title": "Der Ring der Strenge",
+      "gameText": "Muss auf einen Nazgûl gespielt werden. Verwunde einen nicht verwundeten Gefährten, wenn du dieses Artefakt ausspielst. Reaktion: Nimm den Träger wieder auf die Hand, wenn ein Spieler seine Handkarten wieder auffüllt.",
       "lore": "\"Die Neun, die Sieben und die Drei... hatten alle einen eigenen Edelstein.\""
      }
     },
@@ -2114,6 +2156,7 @@
     "DE": {
      "fields": {
       "title": "Der Ring der Wut",
+      "gameText": "Muss auf den Hexenkönig gespielt werden. Kampf: Strenge den Träger zweimal an, um einem [WRAITH] Diener Schaden +1 zu geben. Reaktion: Nimm den Träger wieder auf die Hand, wenn ein Spieler seine Handkarten wieder auffüllt.",
       "lore": "\"Neun gab er den sterblichen Menschen, stolzen und großen Menschen, und so verführte er sie.\""
      }
     },
@@ -2157,6 +2200,7 @@
     "DE": {
      "fields": {
       "title": "Der Ring des Hasses",
+      "gameText": "Muss auf einen Nazgûl gespielt werden. Manöver: Entferne eine Lastmarke, um jeden Nazgûl zu heilen. Reaktion: Nimm den Träger wieder auf die Hand, wenn ein Spieler seine Handkarten wieder auffüllt.",
       "lore": "So steht es also nun: die Neun hat er für sich gewonnen...\""
      }
     },
@@ -2199,6 +2243,7 @@
     "DE": {
      "fields": {
       "title": "Das Horn der Mark",
+      "gameText": "Muss auf Merry oder Pippin gespielt werden. Der Träger erhält das Théodensiegel. Reaktion: Strenge den Träger an, wenn er einen Kampf gewinnt, um alle Diener, die an diesem Kampf beteiligt waren, abzulegen.",
       "lore": "\"Wer es bläst, wenn er in Not ist, erweckt Furcht im Herzen seiner Feinde und Freude im Herzen seiner Freunde...\""
      }
     },
@@ -2257,6 +2302,7 @@
     "DE": {
      "fields": {
       "title": "Der Rote Pfeil",
+      "gameText": "Zuweisung: Strenge einen [GONDOR] Menschen an, um einen [ROHAN] Menschen zu spielen. Du darfst diesen [ROHAN] Menschen anstrengen, um eine Ausrüstung auf ihn zu spielen. Lege dieses Artefakt ab.",
       "lore": "\"Der rote Pfeil ist in all meinen Jahren nicht in der Mark gesehen worden! Ist es wirklich so weit gekommen?\""
      }
     },
@@ -2299,6 +2345,7 @@
     "DE": {
      "fields": {
       "title": "Ithilstein",
+      "gameText": "Strenge einen [WRAITH] oder [SAURON] Diener an, um diese Karte zu spielen. Du darfst zu Beginn jeder deiner Schattenphasen eine Karte ziehen. Schatten: Lege dieses Artefakt ab, um einen [SAURON] Diener mit um 3 reduzierten Kosten zu spielen.",
       "lore": "\"...und in ihm war ein Stein wie der Mond...\""
      }
     },
@@ -2348,6 +2395,7 @@
     "DE": {
      "fields": {
       "subtitle": "Der Herr der Ringe",
+      "gameText": "Schaden +2 . Zäh. Erbittert. Saurons Kosten reduzieren sich um 1 für jede Lastmarke und jede Bedrohung, die du entdeckst und für jeden Ort, den du kontrollierst.",
       "lore": "\"Einer dem Dunklen Herrn auf dunklem Thron / Im Lande Mordor, wo die Schatten drohn.\""
      }
     },
@@ -2426,6 +2474,7 @@
     "DE": {
      "fields": {
       "subtitle": "Träger gestohlener Dinge",
+      "gameText": "Ring-verbunden. Jedes Mal, wenn sich die Gemeinschaft bewegt und der Einfluss 2 oder weniger beträgt, lege 2 Lastmarken auf den Ringträger oder erhöhe den Einfluss um (3). Sammeln: Lege eine Lastmarke auf den Ringträger, um eine [SHIRE] Erzählung zu spielen.",
       "lore": "\"Was hat es in seinen Taschen?\""
      }
     },
@@ -2468,6 +2517,7 @@
     "DE": {
      "fields": {
       "title": "Alle wissen es",
+      "gameText": "Erzählung. Jeder nicht-verbundene Hobbit erhält Stärke +1 für jeden Lebenspunkt über 3. Kampf: Ein nicht-verbundener Hobbit kann nur mit dreifacher Stärke überwältigt werden. Lege diesen Effekt ab.",
       "lore": "\"Ich bin der Große, und du bist der Kleine.\""
      }
     },
@@ -2517,7 +2567,8 @@
     "DE": {
      "fields": {
       "title": "Goldbeere",
-      "subtitle": "Flusstochter"
+      "subtitle": "Flusstochter",
+      "gameText": "Jedes mal, wenn sich die Gemeinschaft zu einem Fluss bewegt, heile Goldbeere und Tom Bombadil. Kampf: Wenn die Geminschaft sich an einem Fluss befindet, strenge Goldbeere an, um einem Gefährten Stärke +1 zu geben."
      }
     },
     "FR": {},
@@ -2581,7 +2632,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "subtitle": "Der Herr"
+      "subtitle": "Der Herr",
+      "gameText": "Entferne 2 Lastmarken oder 2 Bedrohungen, um Tom Bombadil zu spielen. Kampf: Entdecke 2 [SHIRE] Gefährten und Strenge tom Bombadil X mal an, wobei X der Ortszahl der Gemeinschaft entspricht, um einen Kampf, an dem ein [SHIRE] Gefährte beteiligt ist, aufzuheben."
      }
     },
     "FR": {},

@@ -21,7 +21,7 @@
       "subtypes": "Phial",
       "twilight": 1,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be a Ring-bound Hobbit. Discard this if you can spot more than 4 companions. Maneuver: Add 2 burdens to hinder all Shadow support cards with a title you spot. Response: If The One Ring is transferred, play this on the new Ring-bearer.  You may use this ability from your discard pile."
+      "gameText": "Bearer must be a Ring-bound Hobbit. Discard this if you can spot more than 4 companions. Maneuver: Add 2 burdens to hinder all Shadow support cards with a title you spot. Response: If The One Ring is transferred, play this on the new Ring-bearer. You may use this ability from your discard pile."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S001.0_card.jpg",
@@ -79,7 +79,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time you play a spell, you may hinder a [Gandalf] artifact to restore a Free Peoples card. Each time the fellowship moves to or from a sanctuary, you may exert Gandalf to heal another companion.",
+      "gameText": "Each time you play a spell, you may hinder a [GANDALF] artifact to restore a Free Peoples card. Each time the fellowship moves to or from a sanctuary, you may exert Gandalf to heal another companion.",
       "lore": "\"'Indeed I am Saruman, one might almost say, Saruman as he should have been.'\""
      },
      "images": {
@@ -140,7 +140,7 @@
       "unique": 4,
       "subtypes": "Mount",
       "twilight": 2,
-      "gameText": "Bearer must be Gandalf. While you can spot a [gandalf] artifact, minions skirmishing bearer gain no strength or keyword bonuses from Shadow cards they bear. While bearer is unwounded or exhausted, bearer is strength +3."
+      "gameText": "Bearer must be Gandalf. While you can spot a [GANDALF] artifact, minions skirmishing bearer gain no strength or keyword bonuses from Shadow cards they bear. While bearer is unwounded or exhausted, bearer is strength +3."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S005.0_card.jpg",
@@ -169,7 +169,7 @@
       "unique": 4,
       "subtypes": ",",
       "twilight": 3,
-      "gameText": "Maneuver or Skirmish: Exert Gandalf thrice (or spot Shadowfax and exert Gandalf once) to reveal another Free Peoples event from your hand.  Play that event 3 times, then remove it from the game.",
+      "gameText": "Maneuver or Skirmish: Exert Gandalf thrice (or spot Shadowfax and exert Gandalf once) to reveal another Free Peoples event from your hand. Play that event 3 times, then remove it from the game.",
       "lore": "\"Wherever he came men's hearts would lift again, and the winged shadows pass from memory.\""
      },
      "images": {
@@ -199,7 +199,7 @@
       "unique": 1,
       "subtypes": ",",
       "twilight": 2,
-      "gameText": "Pipeweed. Bearer must be a Wizard. Each companion who is bearing a pipe is strength +1.Regroup: Exert bearer and discard this. This phase you may use special abilities on pipes as if it were the Fellowship phase.",
+      "gameText": "Pipeweed. Bearer must be a Wizard. Each companion who is bearing a pipe is strength +1. Regroup: Exert bearer and discard this. This phase you may use special abilities on pipes as if it were the Fellowship phase.",
       "lore": "\"'Hobbits first put it into pipes. Not even the Wizards first thought of that before we did.'\""
      },
      "images": {
@@ -229,7 +229,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 4,
-      "gameText": "Spell. Exhaust your Wizard to reconcile your hand. You may spot a [gandalf] artifact to shuffle this into your draw deck.",
+      "gameText": "Spell. Exhaust your Wizard to reconcile your hand. You may spot a [GANDALF] artifact to shuffle this into your draw deck.",
       "lore": "\"'For this is what your folk would call magic. I believe; though I do not understand clearly what they mean; and they seem also to use the same word of the deceits of the Enemy.'\""
      },
      "images": {
@@ -319,7 +319,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, spot 2 [shire] companions. Each time Gollum loses a skirmish, make another minion strength -1 until the regroup phase. Each time Shelob loses a skirmish, kill Gollum.",
+      "gameText": "To play, spot 2 [SHIRE] companions. Each time Gollum loses a skirmish, make another minion strength -1 until the regroup phase. Each time Shelob loses a skirmish, kill Gollum.",
       "lore": "\"So he thought in an inner chamber of his cunning, which he still hoped to hide from her...\""
      },
      "images": {
@@ -382,7 +382,7 @@
       "strength": 8,
       "vitality": 8,
       "siteNumber": 8,
-      "gameText": "Fierce.  Enduring. Each time a skirmish involving Shelob ends, you may hinder each character she was skirmishing. Skirmish: If Gollum is skirmishing, exert Gollum and Shelob to hinder a character he is skirmishing."
+      "gameText": "Fierce. Enduring. Each time a skirmish involving Shelob ends, you may hinder each character she was skirmishing. Skirmish: If Gollum is skirmishing, exert Gollum and Shelob to hinder a character he is skirmishing."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S013.0_card.jpg",
@@ -412,7 +412,7 @@
       "subtypes": "Support Area",
       "twilight": 2,
       "strengthMod": "-1",
-      "gameText": "At the end of each skirmish involving bearer, make bearer strength -1 until the end of the turn. Skirmish: Spot a companion skirmishing a [Gollum] minion and hinder your [Gollum] card to transfer this to that companion. Limit 1 per bearer unless they are skirmishing Shelob.",
+      "gameText": "At the end of each skirmish involving bearer, make bearer strength -1 until the end of the turn. Skirmish: Spot a companion skirmishing a [GOLLUM] minion and hinder your [GOLLUM] card to transfer this to that companion. Limit 1 per bearer unless they are skirmishing Shelob.",
       "lore": "\"Never yet had any fly escaped from Shelob's webs...\""
      },
      "images": {
@@ -442,7 +442,7 @@
       "unique": 4,
       "subtypes": ",",
       "twilight": 2,
-      "gameText": "Shadow or Maneuver or Skirmish: Restore a [gollum] card.  Then you may spot a [gollum] minion and remove a threat to replace it with another minion from your discard pile with the same title (keep all tokens and borne cards).",
+      "gameText": "Shadow or Maneuver or Skirmish: Restore a [GOLLUM] card. Then you may spot a [GOLLUM] minion and remove a threat to replace it with another minion from your discard pile with the same title (keep all tokens and borne cards).",
       "lore": "\"Too little did he or his master know of the craft of Shelob. She had many exits from her lair.\""
      },
      "images": {
@@ -472,7 +472,7 @@
       "unique": 4,
       "subtypes": ",",
       "twilight": 2,
-      "gameText": "Fellowship or Maneuver or Skirmish: Restore Smeagol.  Then you may spot Smeagol (if he is not the Ring-bearer) and add a threat to replace him with another Smeagol from your discard pile (keep all tokens and borne cards).",
+      "gameText": "Fellowship or Maneuver or Skirmish: Restore Smeagol. Then you may spot Smeagol (if he is not the Ring-bearer) and add a threat to replace him with another Smeagol from your discard pile (keep all tokens and borne cards).",
       "lore": "\"'All the same, I'd rather have him under my eye,' said Sam. 'All the more so, if he's false.'\""
      },
      "images": {
@@ -502,7 +502,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time Shelob loses a skirmish, you may play a [gollum] item from your discard pile. Response: If Shelob wins a skirmish and there are 4 minions stacked on [gollum] items, hinder this to make her relentless until the regroup phase (she participates in 1 extra round of skirmishes after fierce)."
+      "gameText": "Each time Shelob loses a skirmish, you may play a [GOLLUM] item from your discard pile. Response: If Shelob wins a skirmish and there are 4 minions stacked on [GOLLUM] items, hinder this to make her relentless until the regroup phase (she participates in 1 extra round of skirmishes after fierce)."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S017.0_card.jpg",
@@ -533,7 +533,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 3,
       "strengthMod": "+3",
-      "gameText": "Bearer must be Aragorn.  He is damage +1.Response: If an unbound companion (except Aragorn) is about to take a wound,add 2 threats to hinder that companion. Add (2) unless that companion was [gondor] or a Man.",
+      "gameText": "Bearer must be Aragorn. He is damage +1. Response: If an unbound companion (except Aragorn) is about to take a wound,add 2 threats to hinder that companion. Add (2) unless that companion was [GONDOR] or a Man.",
       "lore": "\"'Here is the Sword that was Broken and is forged again! Will you aid me or thwart me? Choose swiftly!'\""
      },
      "images": {
@@ -569,7 +569,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Aragorn",
-      "gameText": "While you can spot another [Gondor] Man, Aragorn is strength +1.While you can spot a [Rohan] Man, Aragorn is strength +2.Each time the fellowship moves, you may hinder another unbound Man to remove a threat or a burden.",
+      "gameText": "While you can spot another [GONDOR] Man, Aragorn is strength +1. While you can spot a [ROHAN] Man, Aragorn is strength +2. Each time the fellowship moves, you may hinder another unbound Man to remove a threat or a burden.",
       "lore": "\"'Stand, Men of the West! This is the hour of doom.'\""
      },
      "images": {
@@ -611,7 +611,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 3,
-      "gameText": "When you play this, spot a [gondor] Wraith to remove a threat. Each time a [gondor] Wraith takes a threat wound, wound a minion. Response: If an exhausted [gondor] Wraith is about to take a wound, add a threat and hinder this artifact to hinder that Wraith."
+      "gameText": "When you play this, spot a [GONDOR] Wraith to remove a threat. Each time a [GONDOR] Wraith takes a threat wound, wound a minion. Response: If an exhausted [GONDOR] Wraith is about to take a wound, add a threat and hinder this artifact to hinder that Wraith."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S020.0_card.jpg",
@@ -641,7 +641,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 1,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be a [gondor] Wraith. Each time bearer wins a skirmish, you may exert a Wraith and a minion it is assigned to skirmish. Response: If bearer overwhelms a minion, discard this possession and remove 2 threats to wound 2 minions."
+      "gameText": "Bearer must be a [GONDOR] Wraith. Each time bearer wins a skirmish, you may exert a Wraith and a minion it is assigned to skirmish. Response: If bearer overwhelms a minion, discard this possession and remove 2 threats to wound 2 minions."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S021.0_card.jpg",
@@ -670,7 +670,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "While you can spot 2 [gondor] Wraiths, the threat limit is +2.While you can spot more threats than companions, each Wraith is strength +1.Each time this condition is hindered or discarded, remove a threat.",
+      "gameText": "While you can spot 2 [GONDOR] Wraiths, the threat limit is +2. While you can spot more threats than companions, each Wraith is strength +1. Each time this condition is hindered or discarded, remove a threat.",
       "lore": "\"'Folk say that Dead Men out of the Dark Years guard the way and will suffer no living man...'\""
      },
      "images": {
@@ -700,7 +700,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 4,
-      "gameText": "Fortification.  To play, exert a [gondor] companion (or spot 3 knights). Each time the special ability of a Shadow support card is used, you may hinder a fortification to hinder that card.  Then you may exert X knights to hinder X other copies of that card with the same title."
+      "gameText": "Fortification. To play, exert a [GONDOR] companion (or spot 3 knights). Each time the special ability of a Shadow support card is used, you may hinder a fortification to hinder that card. Then you may exert X knights to hinder X other copies of that card with the same title."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S023.0_card.jpg",
@@ -760,7 +760,7 @@
       "subtypes": "Support Area",
       "twilight": 2,
       "strengthMod": "-3",
-      "gameText": "Fortification. Maneuver: If this is in your support area, exert and hinder 2 unbound knights to transfer this to a minion.  Hinder that minion.",
+      "gameText": "Fortification. Maneuver: If this is in your support area, exert and hinder 2 unbound knights to transfer this to a minion. Hinder that minion.",
       "lore": "\"'But men are better than gates, and no gate will endure against our Enemy if men desert it.'\""
      },
      "images": {
@@ -825,7 +825,7 @@
       "vitality": 4,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Enduring.  To play, add 2 threats. Each time King of the Dead is killed, heal every Wraith. Assignment: Exert King of the Dead and restore a Wraith to heal that Wraith.",
+      "gameText": "Enduring. To play, add 2 threats. Each time King of the Dead is killed, heal every Wraith. Assignment: Exert King of the Dead and restore a Wraith to heal that Wraith.",
       "lore": "\"'Yet it is said in Harrowdale,' said Éowyn in a low voice. 'that in the moonless nights but little while ago a great host in strange array passed by.'\""
      },
      "images": {
@@ -930,7 +930,7 @@
       "unique": 2,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Beacon. To play, hinder 2 beacons. Archery: Hinder this beacon and discard any number of [Gondor] or [Rohan] conditions or possessions to make the fellowship archery total +1 for each card discarded.",
+      "gameText": "Beacon. To play, hinder 2 beacons. Archery: Hinder this beacon and discard any number of [GONDOR] or [ROHAN] conditions or possessions to make the fellowship archery total +1 for each card discarded.",
       "lore": "\"'What is that?' cried Pippin suddenly, clutching at Gandalf's cloak. 'Look! Fire, red fire! Are there dragons in this land? Look, there is another!'\""
      },
      "images": {
@@ -978,7 +978,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Gandalf",
-      "gameText": "Knight. Enduring. To play, spot a [gondor] companion. Skirmish: Exert Pippin twice to make a minion he is skirmishing lose all keywords until the regroup phase.",
+      "gameText": "Knight. Enduring. To play, spot a [GONDOR] companion. Skirmish: Exert Pippin twice to make a minion he is skirmishing lose all keywords until the regroup phase.",
       "lore": "\"'But now I must do my best...then almost I should draw level with old Merry. Well, I'll smite some of this beastly brood before the end.'\""
      },
      "images": {
@@ -1110,7 +1110,7 @@
       "unique": 3,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Beacon. To play, spot an unbound Man. Fellowship: Add (1) per beacon you can spot to play a beacon from the discard pile. Fellowship: Exert a Man and hinder a beacon to reveal the top 5 cards of your draw deck. You may take any [gondor] or [rohan] cards revealed into hand. Replace the rest in any order."
+      "gameText": "Beacon. To play, spot an unbound Man. Fellowship: Add (1) per beacon you can spot to play a beacon from the discard pile. Fellowship: Exert a Man and hinder a beacon to reveal the top 5 cards of your draw deck. You may take any [GONDOR] or [ROHAN] cards revealed into hand. Replace the rest in any order."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S035.0_card.jpg",
@@ -1151,7 +1151,7 @@
       "unique": 4,
       "subtypes": ",",
       "twilight": 0,
-      "gameText": "Response: If your [gondor] card is about to be discarded by a Shadow card, spot 3 [gondor] Wraiths to hinder that card instead. Skirmish: Make your Wraith strength +1 for each threat you can spot (limit +3).",
+      "gameText": "Response: If your [GONDOR] card is about to be discarded by a Shadow card, spot 3 [GONDOR] Wraiths to hinder that card instead. Skirmish: Make your Wraith strength +1 for each threat you can spot (limit +3).",
       "lore": "\"'Is it then your errand to seek death? For that is all that you will find on that road. They do not suffer the living to pass.'\""
      },
      "images": {
@@ -1194,7 +1194,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "To play, spot 2 [isengard] minions. Response: If a Free Peoples character is played, add (3).  If you can spot 5 or more companions (or if that character is [Gandalf]), you may discard an [isengard] card from hand to hinder that character.  Hinder this condition.",
+      "gameText": "To play, spot 2 [ISENGARD] minions. Response: If a Free Peoples character is played, add (3). If you can spot 5 or more companions (or if that character is [GANDALF]), you may discard an [ISENGARD] card from hand to hinder that character. Hinder this condition.",
       "lore": "...he arrives precisely when he's meant to."
      },
      "images": {
@@ -1224,7 +1224,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, spot 2 [isengard] minions (or Saruman). Each time your minion is hindered or discarded by a Free Peoples card, hinder a companion. Each time your condition is hindered or discarded by a Free Peoples card, hinder a Free Peoples condition.",
+      "gameText": "To play, spot 2 [ISENGARD] minions (or Saruman). Each time your minion is hindered or discarded by a Free Peoples card, hinder a companion. Each time your condition is hindered or discarded by a Free Peoples card, hinder a Free Peoples condition.",
       "lore": "\"'If they're such fools, I will...teach them a lesson.'\""
      },
      "images": {
@@ -1254,7 +1254,7 @@
       "unique": 2,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time your [isengard] minion wins a skirmish, you may discard another Savage Fury to hinder each Free Peoples card on a companion it was skirmishing. Maneuver: Discard a minion to make your [isengard] minion fierce or relentless until the regroup phase (it participates in 1 extra round of skirmishes after fierce)."
+      "gameText": "Each time your [ISENGARD] minion wins a skirmish, you may discard another Savage Fury to hinder each Free Peoples card on a companion it was skirmishing. Maneuver: Discard a minion to make your [ISENGARD] minion fierce or relentless until the regroup phase (it participates in 1 extra round of skirmishes after fierce)."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S039.0_card.jpg",
@@ -1283,7 +1283,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 2,
-      "gameText": "Restore 2 [Isengard] cards.  Then you may exert X [isengard] minions (or spot Saruman and spot X [isengard] minions) to hinder an unbound companion costing up to X.",
+      "gameText": "Restore 2 [ISENGARD] cards. Then you may exert X [ISENGARD] minions (or spot Saruman and spot X [ISENGARD] minions) to hinder an unbound companion costing up to X.",
       "lore": "\"'Despite the injuries that have been done to me, in which the men of Rohan, alas! have had some part, still I would save you, and deliver you from the ruin that draws nigh inevitably...'\""
      },
      "images": {
@@ -1431,7 +1431,7 @@
       "unique": 4,
       "subtypes": "Shadow",
       "twilight": 1,
-      "gameText": "Hinder up to 4 [raider] cards to reinforce the same number of [raider] tokens. Draw a card for each 2 hindered Shadow cards you can spot.",
+      "gameText": "Hinder up to 4 [RAIDER] cards to reinforce the same number of [RAIDER] tokens. Draw a card for each 2 hindered Shadow cards you can spot.",
       "lore": "\"For black against the glittering stream they beheld a fleet borne up on the wind: dromunds, and ships of great draught with many oars, and with black sails bellying in the breeze.\""
      },
      "images": {
@@ -1496,7 +1496,7 @@
       "strength": 8,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "Corsair. Response: If your [raider] card is about to be hindered or discarded by another card, exert or hinder this minion to prevent that.",
+      "gameText": "Corsair. Response: If your [RAIDER] card is about to be hindered or discarded by another card, exert or hinder this minion to prevent that.",
       "lore": "\"They cried. 'Back to the walls! Come back to the City before all are overwhelmed!' But the wind that sped the ships blew all their clamour away.\""
      },
      "images": {
@@ -1529,7 +1529,7 @@
       "strength": 6,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "Southron.  Tracker.  Ambush (3). When you play this minion, remove (3) or hinder this minion.",
+      "gameText": "Southron. Tracker. Ambush (3). When you play this minion, remove (3) or hinder this minion.",
       "lore": "\"'From the North to the field of Dagorlad there is skirmish and rumour of war. In the South the Haradrim are moving, and fear has fallen on all our coastlands, so that little help will come to us thence.'\""
      },
      "images": {
@@ -1575,7 +1575,7 @@
       "strength": 10,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "Southron.  Tracker.  Ambush (2). When you play this minion, remove (3) or hinder this minion. Each time this minion is hindered, you may hinder another [raider] minion.",
+      "gameText": "Southron. Tracker. Ambush (2). When you play this minion, remove (3) or hinder this minion. Each time this minion is hindered, you may hinder another [RAIDER] minion.",
       "lore": "\"All the Southrons had been accounted for...Of the enemy no movement could be seen; not even an orc-spy was abroad.\""
      },
      "images": {
@@ -1620,7 +1620,7 @@
       "strength": 12,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "Southron.  Tracker. When you play this minion, remove (3) or hinder this minion. Southrons gain ambush (1).",
+      "gameText": "Southron. Tracker. When you play this minion, remove (3) or hinder this minion. Southrons gain ambush (1).",
       "lore": "\"They dreaded the dark hours, and kept watch in pairs by night, expecting at any time to see black shapes stalking in the grey night, dimly lit by the cloud-veiled moon...\""
      },
      "images": {
@@ -1695,7 +1695,7 @@
       "unique": 2,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time a [raider] minion dies, you may exert a [raider] minion to exert an unbound companion. If you can spot another Duty No Less Than Yours, you may discard it to also hinder that companion.",
+      "gameText": "Each time a [RAIDER] minion dies, you may exert a [RAIDER] minion to exert an unbound companion. If you can spot another Duty No Less Than Yours, you may discard it to also hinder that companion.",
       "lore": "\"He wondered what the man's name was and where he came from; and if he was really evil of heart, or what lies or threats had led him on the long march...\""
      },
      "images": {
@@ -1725,7 +1725,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time you play a unique Southron, you may exert it to take a non-unique [raider] item or minion into hand from discard. Response: If your mounted Southron wins a skirmish, hinder this condition to make that Southron relentless until the regroup phase (they participate in 1 extra round of skirmishes after fierce)."
+      "gameText": "Each time you play a unique Southron, you may exert it to take a non-unique [RAIDER] item or minion into hand from discard. Response: If your mounted Southron wins a skirmish, hinder this condition to make that Southron relentless until the regroup phase (they participate in 1 extra round of skirmishes after fierce)."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S052.0_card.jpg",
@@ -1754,7 +1754,7 @@
       "unique": 4,
       "subtypes": "Assignment",
       "twilight": 2,
-      "gameText": "Exert a Southron and hinder all other minions to assign that Southron to an unbound companion.  The Free Peoples player may make that Southron strength +3, ambush (4), and fierce until the regroup phase to prevent this.",
+      "gameText": "Exert a Southron and hinder all other minions to assign that Southron to an unbound companion. The Free Peoples player may make that Southron strength +3, ambush (4), and fierce until the regroup phase to prevent this.",
       "lore": "\"To the land of the Haradrim came only a tale from far off: a rumour of the wrath and terror of Gondor.\""
      },
      "images": {
@@ -1814,7 +1814,7 @@
       "unique": 2,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "When you play this, spot a Corsair to add a [raider] token here. Shadow: Remove 2 [raider] tokens from your cards to hinder a Free Peoples possession. Maneuver: Spot a Corsair, hinder another Raiding Schooner, and remove 3 [raider] tokens from your cards to hinder a Free Peoples artifact."
+      "gameText": "When you play this, spot a Corsair to add a [RAIDER] token here. Shadow: Remove 2 [RAIDER] tokens from your cards to hinder a Free Peoples possession. Maneuver: Spot a Corsair, hinder another Raiding Schooner, and remove 3 [RAIDER] tokens from your cards to hinder a Free Peoples artifact."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S055.0_card.jpg",
@@ -1843,7 +1843,7 @@
       "unique": 4,
       "subtypes": "Assignment",
       "twilight": 3,
-      "gameText": "Restore all trackers and minions with ambush.  If you restored any, make each Southron gain ambush (1) until the regroup phase.",
+      "gameText": "Restore all trackers and minions with ambush. If you restored any, make each Southron gain ambush (1) until the regroup phase.",
       "lore": "\"'We were outnumbered, for Mordor has allied itself with the Easterlings and the cruel Haradrim; but it was not by numbers that we were defeated. A power was there that we have not felt before.'\""
      },
      "images": {
@@ -1886,7 +1886,7 @@
       "subtypes": "Support Area",
       "twilight": 2,
       "strengthMod": "-3",
-      "gameText": "Each time the fellowship moves, the Free Peoples player must hinder bearer or a Free Peoples item on bearer. Maneuver: Exert 2 corsairs and remove 2 [raider] tokens from a possession to transfer this from your support area to an unbound companion. Limit 1 per bearer."
+      "gameText": "Each time the fellowship moves, the Free Peoples player must hinder bearer or a Free Peoples item on bearer. Maneuver: Exert 2 corsairs and remove 2 [RAIDER] tokens from a possession to transfer this from your support area to an unbound companion. Limit 1 per bearer."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S057.0_card.jpg",
@@ -1915,7 +1915,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "At the start of each skirmish involving a minion with ambush, you may remove (2) to hinder a Free Peoples condition. Each time your Southron Man dies, you may remove (1) to stack a Southron from your discard pile on a [raider] item that already has a Southron stacked on it.",
+      "gameText": "At the start of each skirmish involving a minion with ambush, you may remove (2) to hinder a Free Peoples condition. Each time your Southron Man dies, you may remove (1) to stack a Southron from your discard pile on a [RAIDER] item that already has a Southron stacked on it.",
       "lore": "\"Soon their case became worse; for new strength came.\""
      },
      "images": {
@@ -1945,7 +1945,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 4,
-      "gameText": "If a [raider] minion wins a skirmish, hinder 2 Free Peoples conditions (or all Free Peoples conditions if you can spot 5 burdens or 10 [raider] cards).",
+      "gameText": "If a [RAIDER] minion wins a skirmish, hinder 2 Free Peoples conditions (or all Free Peoples conditions if you can spot 5 burdens or 10 [RAIDER] cards).",
       "lore": "\"Hard fighting and long labour they had still; for the Southrons were bold men and grim, and fierce in despair; and the Easterlings were strong and war-hardened and asked for no quarter.\""
      },
      "images": {
@@ -2038,7 +2038,7 @@
       "strength": 12,
       "vitality": 3,
       "siteNumber": 3,
-      "gameText": "Easterling.  Fierce. While you can spot 3 burdens, each Easterling is strength +2.While you can spot 5 burdens, each Easterling is damage +1.",
+      "gameText": "Easterling. Fierce. While you can spot 3 burdens, each Easterling is strength +2. While you can spot 5 burdens, each Easterling is damage +1.",
       "lore": "\"The second to the Chief, Khamul the Shadow of the East, abode in Dol Guldur as Sauron's lieutenant.\""
      },
      "images": {
@@ -2080,7 +2080,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Bearer gains archer. Maneuver: If this is in your support area, exert a mounted Southron to transfer this to that Southron.  Limit 1 per bearer. Choose a Man stacked on that Southron.  Until the end of the turn, that Southron gains the game text of that stacked Man."
+      "gameText": "Bearer gains archer. Maneuver: If this is in your support area, exert a mounted Southron to transfer this to that Southron. Limit 1 per bearer. Choose a Man stacked on that Southron. Until the end of the turn, that Southron gains the game text of that stacked Man."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S062.0_card.jpg",
@@ -2110,7 +2110,7 @@
       "unique": 2,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "To play, spot a [ringwraith] card and add a burden. Each time a companion exerts, draw a card (limit once per site). Response: If a companion is exerted by a Free Peoples card, discard another Cirith Ungol Watcher to add (6) and hinder that companion."
+      "gameText": "To play, spot a [WRAITH] card and add a burden. Each time a companion exerts, draw a card (limit once per site). Response: If a companion is exerted by a Free Peoples card, discard another Cirith Ungol Watcher to add (6) and hinder that companion."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S063.0_card.jpg",
@@ -2125,7 +2125,7 @@
      "releaseDate": "2026-03-28",
      "batch": "pc-2026-03-28",
      "fields": {
-      "gameText": "To play, spot a [RINGWRAITH] card. Each time a companion exerts, draw a card (limit once per site). Response: If a companion is exerted by a Free Peoples card, discard another Cirith Ungol Watcher to add (6) and hinder that companion."
+      "gameText": "To play, spot a [WRAITH] card. Each time a companion exerts, draw a card (limit once per site). Response: If a companion is exerted by a Free Peoples card, discard another Cirith Ungol Watcher to add (6) and hinder that companion."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S063.1_card.jpg"
@@ -2152,7 +2152,7 @@
       "unique": 2,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Twilight. To play, hinder 2 twilight conditions. Assignment: Spot 3 [ringwraith] minions, remove a burden, and hinder this condition to spot a [ringwraith] minion and an unbound companion.  Hinder all other characters.",
+      "gameText": "Twilight. To play, hinder 2 twilight conditions. Assignment: Spot 3 [WRAITH] minions, remove a burden, and hinder this condition to spot a [WRAITH] minion and an unbound companion. Hinder all other characters.",
       "lore": "\"So now at last the City was besieged, enclosed in a ring of foes.\""
      },
      "images": {
@@ -2271,7 +2271,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "The second time you play a Nazgul each Shadow phase, you may hinder a wounded companion (except a companion with the highest strength).   If you can spot The Witch-king, exert that companion first.",
+      "gameText": "The second time you play a Nazgul each Shadow phase, you may hinder a wounded companion (except a companion with the highest strength). If you can spot The Witch-king, exert that companion first.",
       "lore": "\"'Alas! For she was pitted against a foe beyond the strength of her mind or body.'\""
      },
      "images": {
@@ -2313,7 +2313,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time you play a [ringwraith] Orc, the Free Peoples player must hinder one of their possessions. Shadow: Spot a Nazgul to play any number of possessions on your [ringwraith] Orcs from your discard pile.  Discard this condition."
+      "gameText": "Each time you play a [WRAITH] Orc, the Free Peoples player must hinder one of their possessions. Shadow: Spot a Nazgul to play any number of possessions on your [WRAITH] Orcs from your discard pile. Discard this condition."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S068.0_card.jpg",
@@ -2328,7 +2328,7 @@
      "releaseDate": "2026-03-28",
      "batch": "pc-2026-03-28",
      "fields": {
-      "gameText": "The second time you play a [RINGWRAITH] Orc each Shadow phase, you may hinder a Free Peoples possession. Shadow: Spot a Nazgul to play any number of possessions on your [RINGWRAITH] Orcs from your discard pile. Discard this condition."
+      "gameText": "The second time you play a [WRAITH] Orc each Shadow phase, you may hinder a Free Peoples possession. Shadow: Spot a Nazgul to play any number of possessions on your [WRAITH] Orcs from your discard pile. Discard this condition."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S068.1_card.jpg"
@@ -2430,7 +2430,7 @@
       "unique": 4,
       "subtypes": "Response",
       "twilight": 4,
-      "gameText": "If your Nazgul wins a skirmish, exert it to reconcile your hand.  You may discard a Nazgul from hand to wound a companion it was skirmishing.",
+      "gameText": "If your Nazgul wins a skirmish, exert it to reconcile your hand. You may discard a Nazgul from hand to wound a companion it was skirmishing.",
       "lore": "\"A great black shape against the fires beyond he loomed up, grown to a vast menace of despair. In rode the Lord of the Nazgûl, under the archway that no enemy ever yet had passed, and all fled before his face.\""
      },
      "images": {
@@ -2497,7 +2497,7 @@
       "strength": 11,
       "vitality": 3,
       "siteNumber": 3,
-      "gameText": "Fierce. Skirmish: Exert this minion to hinder all possessions and conditions borne by a character it is skirmishing.  If you can spot another Nazgul, hinder all other copies of those cards you can spot.",
+      "gameText": "Fierce. Skirmish: Exert this minion to hinder all possessions and conditions borne by a character it is skirmishing. If you can spot another Nazgul, hinder all other copies of those cards you can spot.",
       "lore": "\"'Do you not know Death when you see it? Die now and curse in vain!'\""
      },
      "images": {
@@ -2690,7 +2690,7 @@
       "strength": 10,
       "vitality": 3,
       "siteNumber": 3,
-      "gameText": "Fierce. Each time a Nazgul wins a skirmish, you may exert this minion to play a Shadow condition from your discard pile. Add a threat if it is a [ringwraith] condition.",
+      "gameText": "Fierce. Each time a Nazgul wins a skirmish, you may exert this minion to play a Shadow condition from your discard pile. Add a threat if it is a [WRAITH] condition.",
       "lore": "\"'As their Dark Lord now grew and put forth his strength, so their voices, which uttered only his will and his malice, were filled with evil and horror.'\""
      },
      "images": {
@@ -2706,7 +2706,7 @@
      "releaseDate": "2026-03-28",
      "batch": "pc-2026-03-28",
      "fields": {
-      "gameText": "Fierce. Each time a Nazgul wins a skirmish, you may exert this minion and remove (1) to play a Shadow condition from your discard pile. Add a threat if it is [RINGWRAITH]."
+      "gameText": "Fierce. Each time a Nazgul wins a skirmish, you may exert this minion and remove (1) to play a Shadow condition from your discard pile. Add a threat if it is [WRAITH]."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S078.1_card.jpg"
@@ -2781,7 +2781,7 @@
       "strength": 15,
       "vitality": 4,
       "siteNumber": 3,
-      "gameText": "Fierce. Enduring. Damage +1.When you play this minion, hinder all Free Peoples cards of one type (except companion). The Free Peoples player may restore any number of their cards,and must exert one of their characters for each card restored.",
+      "gameText": "Fierce. Enduring. Damage +1. When you play this minion, hinder all Free Peoples cards of one type (except companion). The Free Peoples player may restore any number of their cards,and must exert one of their characters for each card restored.",
       "lore": "\"From a mouth unseen there came a deadly laughter.\""
      },
      "images": {
@@ -2856,7 +2856,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 3,
-      "gameText": "The Shadow player may hinder any of their own support cards. Spot an unhindered Shadow support card.  Make a [rohan] companion strength +1 for each of the following: that card's twilight cost, cards stacked on that card, culture tokens on that card, copies of that card you can spot."
+      "gameText": "The Shadow player may hinder any of their own support cards. Spot an unhindered Shadow support card. Make a [ROHAN] companion strength +1 for each of the following: that card's twilight cost, cards stacked on that card, culture tokens on that card, copies of that card you can spot."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S082.0_card.jpg",
@@ -2885,7 +2885,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 3,
-      "gameText": "Beacon. To play, hinder 4 beacons. This cannot be discarded or hindered. Your [Gondor] Men are considered [Rohan] Men.  Your [Rohan] Men are considered [Gondor] Men. Maneuver: Hinder X beacons to play X items from your discard pile on your Men.",
+      "gameText": "Beacon. To play, hinder 4 beacons. This cannot be discarded or hindered. Your [GONDOR] Men are considered [ROHAN] Men. Your [ROHAN] Men are considered [GONDOR] Men. Maneuver: Hinder X beacons to play X items from your discard pile on your Men.",
       "lore": "\"And so King Théoden departed from his own realm, and mile by mile the long road wound away...\""
      },
      "images": {
@@ -2963,7 +2963,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Aragorn",
-      "gameText": "Valiant. Enduring. While you can spot 3 [rohan] companions (or Eowyn), Merry is considered a [Rohan] Man. Each time another [rohan] Man exerts, you may exert Merry to heal that Man. Skirmish: If he is not assigned to a skirmish, hinder Merry to end a skirmish involving a [rohan] companion."
+      "gameText": "Valiant. Enduring. While you can spot 3 [ROHAN] companions (or Eowyn), Merry is considered a [ROHAN] Man. Each time another [ROHAN] Man exerts, you may exert Merry to heal that Man. Skirmish: If he is not assigned to a skirmish, hinder Merry to end a skirmish involving a [ROHAN] companion."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S085.0_card.jpg",
@@ -3005,7 +3005,7 @@
       "unique": 2,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Beacon. To play, hinder 2 beacons. Maneuver: Hinder this beacon and exert an unbound Man.  Until the regroup phase, each of your other Men gain each of the unloaded keywords on that Man.",
+      "gameText": "Beacon. To play, hinder 2 beacons. Maneuver: Hinder this beacon and exert an unbound Man. Until the regroup phase, each of your other Men gain each of the unloaded keywords on that Man.",
       "lore": "\"'It is over-late to send for aid when you are already besieged,' answered Beregond. 'But I do not know the counsel of the Lord and his captains.'\""
      },
      "images": {
@@ -3068,7 +3068,7 @@
       "subtypes": "Mount",
       "twilight": 1,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be Theoden. [Rohan] companions are strength +1 (or +2 if mounted) for each wound on Theoden. At the start of the assignment phase, the Shadow player may exhaust a minion of strength 15 or more to hinder Snowmane.",
+      "gameText": "Bearer must be Theoden. [ROHAN] companions are strength +1 (or +2 if mounted) for each wound on Theoden. At the start of the assignment phase, the Shadow player may exhaust a minion of strength 15 or more to hinder Snowmane.",
       "lore": "\"Lightfoot's foal, swift Snowmane.\""
      },
      "images": {
@@ -3098,7 +3098,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 2,
-      "gameText": "Exert Theoden or Eomer to wound a mounted minion twice.  You may then exert X [rohan] companions to discard X stacked Shadow cards.",
+      "gameText": "Exert Theoden or Eomer to wound a mounted minion twice. You may then exert X [ROHAN] companions to discard X stacked Shadow cards.",
       "lore": "\"He let blow the horns to rally all men to his banner that could come thither; for he thought to make a great shield-wall at the last, and stand, and fight there on foot till all fell...\""
      },
      "images": {
@@ -3128,7 +3128,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 2,
-      "gameText": "Play up to 2 pipes from your draw deck.  If you cannot spot Theoden, add a burden for each pipe played.",
+      "gameText": "Play up to 2 pipes from your draw deck. If you cannot spot Theoden, add a burden for each pipe played.",
       "lore": "\"'Live now in blessedness; and when you sit in peace with your pipe, think of me! For never now shall I sit with you in Meduseld, as I promised, or listen to your herb-lore.'\""
      },
      "images": {
@@ -3159,7 +3159,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 1,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a [Rohan] companion. While bearer is mounted, bearer is strength +2 and each time bearer wins a skirmish, you must exert them to wound a minion.",
+      "gameText": "Bearer must be a [ROHAN] companion. While bearer is mounted, bearer is strength +2 and each time bearer wins a skirmish, you must exert them to wound a minion.",
       "lore": "\"South strode Éomer and men fled before his face, and they were caught between the hammer and the anvil.\""
      },
      "images": {
@@ -3203,7 +3203,7 @@
       "unique": 2,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "To play, spot a [sauron] card and add a threat. Each time a companion exerts, draw a card (limit once per site). Response: If a companion is exerted by a Free Peoples card, discard another Cirith Ungol Watcher to add 3 threats and hinder that companion."
+      "gameText": "To play, spot a [SAURON] card and add a threat. Each time a companion exerts, draw a card (limit once per site). Response: If a companion is exerted by a Free Peoples card, discard another Cirith Ungol Watcher to add 3 threats and hinder that companion."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S092.0_card.jpg",
@@ -3477,7 +3477,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Maneuver: Exert a [sauron] minion and remove a companion in the dead pile from the game to exert every character sharing a culture with that companion.  Discard this condition.",
+      "gameText": "Maneuver: Exert a [SAURON] minion and remove a companion in the dead pile from the game to exert every character sharing a culture with that companion. Discard this condition.",
       "lore": "\"It tumbled down, small round shot that did not burn. But when men ran to learn what it might be, they cried aloud or wept.\""
      },
      "images": {
@@ -3523,7 +3523,7 @@
       "strength": 24,
       "vitality": 5,
       "siteNumber": 6,
-      "gameText": "Sauron is twilight cost -1 for each artifact and companion you can spot (limit -6). While you can spot 6 companions, Sauron is fierce.  While you can spot 7 companions, Sauron is relentless (he participates in 1 extra round of skirmishes after fierce.). Each time a companion loses a skirmish to Sauron, kill that companion."
+      "gameText": "Sauron is twilight cost -1 for each artifact and companion you can spot (limit -6). While you can spot 6 companions, Sauron is fierce. While you can spot 7 companions, Sauron is relentless (he participates in 1 extra round of skirmishes after fierce.). Each time a companion loses a skirmish to Sauron, kill that companion."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S100.0_card.jpg",
@@ -3552,7 +3552,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 2,
-      "gameText": "Exert 3 [sauron] minions (or spot Sauron) to hinder all Free Peoples support cards.  For each card hindered, hinder a Shadow support card.",
+      "gameText": "Exert 3 [SAURON] minions (or spot Sauron) to hinder all Free Peoples support cards. For each card hindered, hinder a Shadow support card.",
       "lore": "\"Victory was slipping from his grasp even as he stretched out his hand to seize it. But his arm was long. He was still in command, wielding great powers.\""
      },
      "images": {
@@ -3616,7 +3616,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, spot 2 [sauron] or [ringwraith] cards. Each time a Free Peoples card reveals or discards a card from any draw deck, you may exert an unbound companion or ally to draw a card (limit once per site).",
+      "gameText": "To play, spot 2 [SAURON] or [WRAITH] cards. Each time a Free Peoples card reveals or discards a card from any draw deck, you may exert an unbound companion or ally to draw a card (limit once per site).",
       "lore": "\"'Fëanor himself, maybe, wrought them, in days so long ago...But there is nothing that Sauron cannot turn to evil uses.'\""
      },
      "images": {
@@ -3646,7 +3646,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 3,
-      "gameText": "Exert a unique [sauron] or [ringwraith] minion and hinder the Ring-bearer to make each minion strength +2 until the regroup phase.",
+      "gameText": "Exert a unique [SAURON] or [WRAITH] minion and hinder the Ring-bearer to make each minion strength +2 until the regroup phase.",
       "lore": "\"'And now he shall endure the slow torment of years, as long and slow as our arts in the Great Tower can contrive, and never be released, unless maybe when he is changed and broken...'\""
      },
      "images": {
@@ -3676,7 +3676,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 5,
-      "gameText": "Make a skirmishing Hobbit bearing a hand weapon (except the Ring-bearer) strength +X, where X is the total vitality of all characters in that skirmish.  At the end of that skirmish, hinder a minion involved in that skirmish if you cannot spot more than 4 companions.",
+      "gameText": "Make a skirmishing Hobbit bearing a hand weapon (except the Ring-bearer) strength +X, where X is the total vitality of all characters in that skirmish. At the end of that skirmish, hinder a minion involved in that skirmish if you cannot spot more than 4 companions.",
       "lore": "\"'You've hurt my master, you brute, and you'll pay!'\""
      },
      "images": {
@@ -3748,7 +3748,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 2,
-      "gameText": "Exert a unique [gondor] or [shire] companion (except Frodo) to make that companion strength +1 for each burden on Frodo (limit +3 unless you cannot spot more than 4 companions).  Remove this from the game.",
+      "gameText": "Exert a unique [GONDOR] or [SHIRE] companion (except Frodo) to make that companion strength +1 for each burden on Frodo (limit +3 unless you cannot spot more than 4 companions). Remove this from the game.",
       "lore": "\"'His Eye is now straining towards us, blind almost to all else that is moving....Therein lies all our hope.'\""
      },
      "images": {
@@ -3807,7 +3807,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 1,
-      "gameText": "Spot a Hobbit skirmishing more than 1 minion to resolve skirmishes between that Hobbit and those minions individually.  Until the regroup phase, add a burden each time that Hobbit loses a skirmish and a threat each time that Hobbit wins.",
+      "gameText": "Spot a Hobbit skirmishing more than 1 minion to resolve skirmishes between that Hobbit and those minions individually. Until the regroup phase, add a burden each time that Hobbit loses a skirmish and a threat each time that Hobbit wins.",
       "lore": "\"The orc wheeled round, but before it could make a move Sam slashed its whip-hand from its arm.\""
      },
      "images": {
@@ -3842,7 +3842,7 @@
       "vitality": 4,
       "resistance": 7,
       "canBearRing": true,
-      "gameText": "Ring-bearer (resistance 7).  Ring-bound. Frodo is strength +1 for each burden.",
+      "gameText": "Ring-bearer (resistance 7). Ring-bound. Frodo is strength +1 for each burden.",
       "lore": "\"'Look here, Sam dear lad,' said Frodo: 'I am tired, weary, I haven't a hope left. But I have to go on trying to get to the Mountain, as long as I can move. The Ring is enough. This extra weight is killing me. It must go.'\""
      },
      "images": {
@@ -3872,7 +3872,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 2,
-      "gameText": "Spot Frodo to restore a [shire] card.  If you cannot spot more than 4 companions, you may add (3) to reconcile your hand and heal up to 2 [shire] companions.",
+      "gameText": "Spot Frodo to restore a [SHIRE] card. If you cannot spot more than 4 companions, you may add (3) to reconcile your hand and heal up to 2 [SHIRE] companions.",
       "lore": "\"'I'll get there, if I leave everything but my bones behind,' said Sam. 'And I'll carry Mr. Frodo up myself, if it breaks my back and heart.'\""
      },
      "images": {
@@ -3931,7 +3931,7 @@
       "unique": 1,
       "subtypes": "Pipe",
       "twilight": 1,
-      "gameText": "Bearer must be an unbound Hobbit. Each time a pipeweed is discarded, you may exert bearer to play that pipeweed from your discard pile.  Hinder it and this pipe.",
+      "gameText": "Bearer must be an unbound Hobbit. Each time a pipeweed is discarded, you may exert bearer to play that pipeweed from your discard pile. Hinder it and this pipe.",
       "lore": "\"'But Ents only drink, and drink is not enough for content. Treebeard's draughts may be nourishing, but one feels the need of something solid.'\""
      },
      "images": {
@@ -3997,7 +3997,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Aragorn",
-      "gameText": "Ring-bound. Frodo is resistance +2.Maneuver: If you cannot spot more than 4 companions, add a burden to choose condition or possession, then choose odd or even.  Hinder all Shadow support cards with a type and twilight cost matching your choice. Limit once per turn.",
+      "gameText": "Ring-bound. Frodo is resistance +2. Maneuver: If you cannot spot more than 4 companions, add a burden to choose condition or possession, then choose odd or even. Hinder all Shadow support cards with a type and twilight cost matching your choice. Limit once per turn.",
       "lore": "\"'I can't carry it for you, but I can carry you...!'\""
      },
      "images": {
@@ -4033,7 +4033,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Frodo",
-      "gameText": "Ring-bound. To play, add a burden. Assignment: If you cannot spot a companion with a culture other than [shire], exert Smeagol and hinder him to spot a minion.  Add (2) (and add 2 threats if that minion is twilight cost 5 or more) to hinder that minion.",
+      "gameText": "Ring-bound. To play, add a burden. Assignment: If you cannot spot a companion with a culture other than [SHIRE], exert Smeagol and hinder him to spot a minion. Add (2) (and add 2 threats if that minion is twilight cost 5 or more) to hinder that minion.",
       "lore": "\"...thought that they beheld an old weary hobbit...\""
      },
      "images": {
@@ -4066,7 +4066,7 @@
       "twilight": 1,
       "strengthMod": "+1",
       "resistanceMod": "+1",
-      "gameText": "Bearer must be a Ring-bound Hobbit. Skirmish: If you cannot spot more than 4 companions, add a threat to make bearer strength +1 for each threat you can spot. Response: If The One Ring is transferred, play this on the new Ring-bearer.  You may use this ability from your discard pile.",
+      "gameText": "Bearer must be a Ring-bound Hobbit. Skirmish: If you cannot spot more than 4 companions, add a threat to make bearer strength +1 for each threat you can spot. Response: If The One Ring is transferred, play this on the new Ring-bearer. You may use this ability from your discard pile.",
       "lore": "\"Sting flashed out...but at its edges a blue fire flicked.\""
      },
      "images": {
@@ -4108,7 +4108,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 3,
-      "gameText": "To play, spot 2 Hobbit companions. Skirmish: Exert a companion and hinder each card borne by them to make that companion strength +1 for each card hindered (+3 if that card is a weapon).  Hinder this condition (or discard this if you can spot more than 4 companions)."
+      "gameText": "To play, spot 2 Hobbit companions. Skirmish: Exert a companion and hinder each card borne by them to make that companion strength +1 for each card hindered (+3 if that card is a weapon). Hinder this condition (or discard this if you can spot more than 4 companions)."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S118.0_card.jpg",
@@ -4137,7 +4137,7 @@
       "unique": 4,
       "subtypes": "Pipe",
       "twilight": 1,
-      "gameText": "To play, spot a pipe or an unbound Hobbit. Bearer must be a companion. Fellowship: Discard a pipeweed and spot X pipes to make X companions strength +1 until the regroup phase.  Hinder this pipe.",
+      "gameText": "To play, spot a pipe or an unbound Hobbit. Bearer must be a companion. Fellowship: Discard a pipeweed and spot X pipes to make X companions strength +1 until the regroup phase. Hinder this pipe.",
       "lore": "\"'I keep a treasure or two near my skin, as precious as Rings to me. Here's one: my old wooden pipe.'\""
      },
      "images": {
@@ -4179,7 +4179,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 2,
-      "gameText": "To play, spot a Hobbit companion. Make the Shadow player exhaust 1 of your characters.  For each exertion made, hinder a Shadow support card.  If you cannot spot more than 4 companions, you may make the Shadow player shuffle one of their hindered cards (and all cards stacked on it) into their owner's draw deck."
+      "gameText": "To play, spot a Hobbit companion. Make the Shadow player exhaust 1 of your characters. For each exertion made, hinder a Shadow support card. If you cannot spot more than 4 companions, you may make the Shadow player shuffle one of their hindered cards (and all cards stacked on it) into their owner's draw deck."
      },
      "images": {
       "1x": "/1X/EN/V3/LOTR-ENV3S120.0_card.jpg",
@@ -4410,7 +4410,7 @@
       "block": "King",
       "shadowNumber": 9,
       "arrowDirection": "Left",
-      "gameText": "Mountain.  Underground. Game text on Free Peoples items and The One Ring does not apply.",
+      "gameText": "Mountain. Underground. Game text on Free Peoples items and The One Ring does not apply.",
       "homeSites": [
        "9K"
       ]
@@ -4455,7 +4455,7 @@
       "block": "King",
       "shadowNumber": 9,
       "arrowDirection": "Left",
-      "gameText": "Mountain. Underground. Battleground. Each time a card is hindered, discard it.  Each time a character is exerted, wound it.",
+      "gameText": "Mountain. Underground. Battleground. Each time a card is hindered, discard it. Each time a character is exerted, wound it.",
       "homeSites": [
        "9K"
       ]

@@ -35,6 +35,7 @@
     "DE": {
      "fields": {
       "title": "Etwas Schlagkräftiges bei der Hand haben",
+      "gameText": "Entdecke einen Zwerg, um einen Schattenspieler auszuwählen, der ein Volk entdecken muss. Lege alle Diener aller anderen Völker aus dem Spiel ab.",
       "lore": "\"Und du, Herr Zwerg, nimm bitte die Hand vom Axtgriff, bis ich oben bin. Du wirst keine solchen schlagkräftigen Mittel brauchen.“"
      }
     },
@@ -76,6 +77,7 @@
     "DE": {
      "fields": {
       "title": "Gürtel vom Erebor",
+      "gameText": "Muss auf einen Zwerg gespielt werden. Alle Diener verlieren alle Schadensboni, wenn sie gegen den Träger kämpfen. Kampf: Lege diese Ausrüstung ab, um eine Ausrüstung des Trägers an einen anderen möglichen Träger weiterzugeben.",
       "lore": "\"Wir machen gute Waffen und scharfe Schwerter....“"
      }
     },
@@ -117,6 +119,7 @@
     "DE": {
      "fields": {
       "title": "Ein Geschrei vieler Stimmen",
+      "gameText": "Du darfst jedes Mal, wenn ein Zwerg einen Kampf gewinnt, in dem du ein [DWARVEN] Ereignis gespielt hast, eine Karte ziehen.?",
       "lore": "... die seltsame Neuigkeiten in der Morgendämmerung ausriefen."
      }
     },
@@ -158,6 +161,7 @@
     "DE": {
      "fields": {
       "title": "Durchhaltevermögen",
+      "gameText": "Gib einem Zwerg Stärke +2. Ziehe anschließend eine Karte, wenn sich dieser Zwerg auf einem Schlachtfeld oder in einem Gebirge befindet.",
       "lore": "Gimli musste sich unerwartet einem weiteren Test seiner zwergischen Konstitution stellen."
      }
     },
@@ -199,6 +203,7 @@
     "DE": {
      "fields": {
       "title": "Zwergisches Geschick",
+      "gameText": "Mühe 2. (Für jeden [DWARVEN] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Kampf: Lege diesen Effekt ab, um einem Zwerg Stärke +3 zu geben (oder Stärke +4, wenn er Resistenz 4 oder mehr hat).",
       "lore": "Gimlis Axt hieb eine Schneise durch die Uruk-hai."
      }
     },
@@ -244,6 +249,7 @@
     "DE": {
      "fields": {
       "title": "Zwergenkrieger",
+      "gameText": "Bestimme einen Schattenspieler, der die beiden obersten Karten seines Spieldecks ablegen muss, wenn du diesen Gefährten in der Gemeinschaftsphase spielst.",
       "lore": "Daín herrschte zwar als König unter dem Berg über den Erebor, dennoch lebten viele Zwerge weiter in den Eisenbergen."
      }
     },
@@ -284,7 +290,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Das Erbe seiner Ahnen"
+      "title": "Das Erbe seiner Ahnen",
+      "gameText": "Kampf: Lege diesen Effekt ab, um einem Zwerg für jede folgende Bedingung, die gültig ist, Stärke +1 zu geben: er befindet sich an einem unterirdischen Ort oder in einem Gebirge; er hat Resistenz 3 oder mehr; er trägt eine Ausrüstung; er kämpft gegen einen erbitterten Diener."
      }
     },
     "FR": {},
@@ -325,6 +332,7 @@
     "DE": {
      "fields": {
       "title": "Laut und kräftig",
+      "gameText": "Kampf: Lege eine [DWARVEN] Karte aus deiner Hand ab und entdecke einen Diener, der gegen einen Zwerg kämpft, um diesen Diener bis zur Sammelphase erbittert zu machen.",
       "lore": "\"Leider ist meine Axt jetzt schartig: der zweiund-vierzigste hatte einen eisernen Kragen um den Hals.“"
      }
     },
@@ -366,6 +374,7 @@
     "DE": {
      "fields": {
       "title": "Kein Absetzen,kein Verschütten",
+      "gameText": "Mühe 2. (Für jeden [DWARVEN] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Entdecke 2 Zwerge, um bis zu 4 Karten zu ziehen.",
       "lore": "\"Und währenddessen kein Gespeie!“"
      }
     },
@@ -407,6 +416,7 @@
     "DE": {
      "fields": {
       "title": "Stolz und fähig",
+      "gameText": "Jeder Zwerg erhält für jede Ausrüstung, die er trägt, Schaden +1. Gemeinschaft: Lege diesen Effekt ab, um eine [DWARVEN] Ausrüstung aus deinem Ablagestapel zu spielen.",
       "lore": "\"Die Zungen der Zwerge stehen nicht still, wenn sie von ihren eigenen Werken berichten, heißt es.“"
      }
     },
@@ -448,6 +458,7 @@
     "DE": {
      "fields": {
       "title": "Scharf pariert",
+      "gameText": "Gib einem Zwerg Stärke +2 (oder, wenn er Resistenz 4 oder mehr hat, Stärke +2 für jede Ausrüstung, die er trägt).",
       "lore": "Gimli hieb einem, der auf Balins Grab gesprungen war, die Beine ab."
      }
     },
@@ -489,6 +500,7 @@
     "DE": {
      "fields": {
       "title": "Treuer Rückhalt",
+      "gameText": "Jeder Zwerg erhält Appell . (Zu Beginn der Sammelphase darfst du eine Karte aus deiner Hand ablegen, um eine Karte zu ziehen.) Lege jedes Mal, wenn sich die Gemein-schaft von einer Ebene fortbewegt, eine Handkarte ab.",
       "lore": "\"... ich bin froh, dass du neben mir stehst....“"
      }
     },
@@ -535,6 +547,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schmied vom Erebor",
+      "gameText": "Thrarin erhält Schaden +1 für jedes Artefakt und jede Ausrüstung, mit denen er ausgestattet ist.",
       "lore": "Wie die anderen Gesandten, die nach Bruchtal kamen, brachte Thrarin, der Schmied, beunruhigende Nachricht aus dem Osten."
      }
     },
@@ -576,6 +589,7 @@
     "DE": {
      "fields": {
       "title": "Einstimmigkeit",
+      "gameText": "Entdecke einen Elben, um solange Karten von deinem Spieldeck aufzudecken bis du eine Schattenkarte aufdeckst. Gib einem Elben Stärke +2 für jede so aufgedeckte Karte. Lege die aufgedeckten Karten in beliebiger Reihenfolge unter dein Spieldeck.",
       "lore": "Es gibt keinen unmöglichen Schuss für einen Elben."
      }
     },
@@ -623,6 +637,7 @@
     "DE": {
      "fields": {
       "subtitle": "Zeuge der Geschichte",
+      "gameText": "Entdecke einen Elben, um Elrond zu spielen. Kampf: Strenge Elrond an, um eine [ELVEN] Karte aus deinem Ablagestapel oben auf dein Spieldeck zu legen, wenn er gegen einen Diener kämpft.",
       "lore": "\"Ich war dort, als die Stärke der Menschen versagte.“"
      }
     },
@@ -676,6 +691,7 @@
    "lang": {
     "DE": {
      "fields": {
+      "gameText": "Muss auf Arwen oder Elrond gespielt werden. Jedes Mal, wenn der Träger einen Kampf gewinnt, darfst du ihn anstrengen, um einen Effekt aus dem Spiel abzulegen.",
       "lore": "\"Diese Klinge heißt Hadafang. Sie ist ein angemessener Schutz für eine edle Dame.“"
      }
     },
@@ -722,6 +738,7 @@
     "DE": {
      "fields": {
       "subtitle": "Haldirs Bruder",
+      "gameText": "Orophin ist Bogenschütze , solange er sich in einem Wald befindet und du einen anderen Elben entdecken kannst.",
       "lore": "Wölfe heulten an des Waldes Grenzen. Doch auf dem Lande Lórien lag kein Schatten."
      }
     },
@@ -780,6 +797,7 @@
     "DE": {
      "fields": {
       "title": "Unterschlupf",
+      "gameText": "Entdecke einen Elben, um diesen Effekt zu spielen. Gemeinschaft: Lege einen Gefährten aus deiner Hand ab, um einen Gefährten zu heilen.",
       "lore": "\"Nun sollt ihr ruhen, und wir wollen eine Weile nicht von eurem weiteren Weg sprechen.“"
      }
     },
@@ -826,6 +844,7 @@
     "DE": {
      "fields": {
       "subtitle": "Haldirs Bruder",
+      "gameText": "Manöver: Decke die oberste Karte deines Spieldecks auf. Wenn es sich um eine [ELVEN] Karte handelt, wird Rúmil bis zur Sammelphase Bogenschütze.",
       "lore": "Die Elben fürchteten die Welt draußen und misstrauten ihr...."
      }
     },
@@ -867,6 +886,7 @@
     "DE": {
      "fields": {
       "title": "Abgeschiedenheit",
+      "gameText": "Mühe 2. (Für jeden [ELVEN] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Entdecke einen Elbengefährten, um einen Effekt aus dem Spiel abzulegen.",
       "lore": "\"Wenigen ist es überhaupt je erlaubt worden, den Fuß in dieses Land zu setzen.“"
      }
     },
@@ -906,7 +926,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Erhöhte Position erobern"
+      "title": "Erhöhte Position erobern",
+      "gameText": "Mühe 1. Fernkampf: Lege einen [ELVEN] Charakter aus deiner Hand ab, um der Fernkampfwert der Gemeinschaft um 1 zu erhöhen. Nimm jedes Mal, wenn sich die Gemein-schaft von einem unterirdischen Ort fort-bewegt, einen deiner Elben auf die Hand."
      }
     },
     "FR": {},
@@ -947,6 +968,7 @@
     "DE": {
      "fields": {
       "title": "Entdeckungen",
+      "gameText": "Zauberspruch. Mühe 3. Entdecke einen [GANDALF] Zauberer und X andere Gefährten, um dir die obersten X Karten deines Spieldecks anzuschauen. Lege diese in beliebiger Reihenfolge zurück.",
       "lore": "\"Ich bin zurückgekehrt von dunklen Wanderungen und langer Suche....“"
      }
     },
@@ -994,6 +1016,7 @@
     "DE": {
      "fields": {
       "subtitle": "Der weiße Reiter",
+      "gameText": "Kampf: Wenn Gandalf keinem Kampf zugewiesen ist, strenge ihn und einen anderen nicht-verbundenen Gefährten, der gegen einen Diener kämpft, an, um Gandalf Stärke +3 zu geben und ihn statt dieses Gefährten kämpfen zu lassen.",
       "lore": "\"Erwartet mein Kommen beim ersten Licht des fünften Tages.“"
      }
     },
@@ -1050,6 +1073,7 @@
     "DE": {
      "fields": {
       "title": "Gandalfs Hut",
+      "gameText": "Muss auf Gandalf gespielt werden. Lege jedes Mal, wenn sich die Gemein-schaft von einem Schlachtfeld fortbewegt, eine Lastmarke auf den Ringträger. Sammeln: Lege 2 Lastmarken auf den Ringträger, um die Geisterwelt zu leeren.",
       "lore": "Er trug einen hohen spitzen blauen Hut...."
      }
     },
@@ -1091,6 +1115,7 @@
     "DE": {
      "fields": {
       "title": "Selbsterkenntnis",
+      "gameText": "Zauberspruch. Wähle: Entdecke entweder einen [GANDALF] Zauberer, um einen Gegenspieler auszuwählen, der einen seiner Effekte aus dem Spiel ablegen muss; oder entdecke einen [GANDALF] Zauberer auf einem Schlachtfeld, um einen Effekt aus dem Spiel abzulegen.",
       "lore": "\"... dass ich das Wort nicht weiß - noch nicht weiß.“"
      }
     },
@@ -1137,6 +1162,7 @@
     "DE": {
      "fields": {
       "subtitle": "Gesandter der Bardinger",
+      "gameText": "Du darfst eine Lastmarke zu Beginn jedes Kampfes, an dem Járnsmid beteiligt ist, entfernen (oder 2 Lastmarken, wenn du einen anderen [GANDALF] Gefährten entdecken kannst).",
       "lore": "Die Ostlinge, Saurons Verbündete, waren eine weitere Herausforderung für die Bardinger...."
      }
     },
@@ -1193,7 +1219,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Heilung"
+      "title": "Heilung",
+      "gameText": "Zauberspruch. Entdecke einen [GANDALF] Zauberer, um diesen Effekt auf einen Gefährten zu spielen. Maximal 1 pro Gefährte. Reaktion: Lege diesen Effekt ab, wenn der Träger eine Wunde erleidet, die ihn töten würde, um diese Wunde zu verhindern."
      }
     },
     "FR": {},
@@ -1234,6 +1261,7 @@
     "DE": {
      "fields": {
       "title": "Der Schreckenseiner Ankunft",
+      "gameText": "Gib einem [GANDALF] Gefährten Stärke +2. Nimm anschließend einen ? Effekt aus deinem Ablagestapel auf deine Hand, wenn sich dieser Gefährte auf einem Schlachtfeld oder an einer Heimstatt befindet.",
       "lore": "Die Orks wichen zurück und schrieen und warfen Schwert und Speer beiseite."
      }
     },
@@ -1275,6 +1303,7 @@
     "DE": {
      "fields": {
       "title": "Weit gereister Anführer",
+      "gameText": "Entdecke einen [GANDALF] Zauberer, um einen Ort der Region, in der sich die Gemeinschaft befindet, mit einem Ort aus deinem Abenteuerdeck zu ersetzen.",
       "lore": "\"... die Frage ist: wer wird mir folgen, wenn ich euch dort hinführe?“"
      }
     },
@@ -1314,7 +1343,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Aufpassen und abwarten"
+      "title": "Aufpassen und abwarten",
+      "gameText": "Entdecke einen [GANDALF] Gefährten, um diesen Effekt auf einen Gefährten (außer den Ringträger) zu spielen. Maximal 1 pro Gefährte. Jedes Mal, wenn der Träger einen Kampf gewinnt, darfst du eine Lastmarke entfernen."
      }
     },
     "FR": {},
@@ -1366,6 +1396,7 @@
     "DE": {
      "fields": {
       "title": "Mit Fluch und Bann",
+      "gameText": "Solange sich Gandalf an einem unter-irdischen Ort befindet, erhält er Appell . Solange sich die Gemeinschaft auf einem Schlachtfeld befindet, erhalten alle [GANDALF] Charaktere Appell .",
       "lore": "\"Mit Trommelrollen ziehen wir....“"
      }
     },
@@ -1407,6 +1438,7 @@
     "DE": {
      "fields": {
       "title": "Kommt weg!",
+      "gameText": "Solange du Sméagol entdecken kannst, reduziert sich die Schattenzahl jedesOrtes um 1. Jedes Mal, wenn sich die Gemeinschaft bewegt, verwunde einen Gefährten oder lege diesen Effekt ab.",
       "lore": "\"Alle Wege sind bewacht, ja“, sagte Gollum."
      }
     },
@@ -1448,6 +1480,7 @@
     "DE": {
      "fields": {
       "title": "Aus dem Schatten heraus",
+      "gameText": "Entdecke X [GOLLUM] Karte, um die oberstenX Karten deines Spieldecks aufzudecken. Du darfst einen so aufgedeckten Diener mit um 2 reduzierten Kosten spielen.",
       "lore": "... bewegte sie sich mit entsetzlicher Geschwindigkeit, bald auf ihren knackenden Beinen rennend, baldeinen plötzlichen Satz machend.“"
      }
     },
@@ -1489,6 +1522,7 @@
     "DE": {
      "fields": {
       "title": "Nicht alleine",
+      "gameText": "Du darfst jedes Mal, wenn die Gemeinschaft ein Gebirge oder einen unterirdischen Ort erreicht, ein [GOLLUM] Ereignis aus deiner Hand ablegen, um einen Diener aus deinem Ablagestapelauf die Hand zu nehmen.",
       "lore": "Gollum schlich dem Ringträger viele Meilen weit nach, um eine günstige Gelegenheit abzupassen."
      }
     },
@@ -1530,6 +1564,7 @@
     "DE": {
      "fields": {
       "title": "Es gibt einenanderen Weg",
+      "gameText": "Entdecke Sméagol, um diesen Effekt zu spielen. Sméagol erhält Stärke +1. Sammeln: Lege diesen Effekt ab, um den Ort, an dem sich die Gemeinschaft befindet, mit einem Ort aus deinem Abenteuerdeck zu ersetzen.",
       "lore": "... dass Gollum bei dieser Sache ausnahmsweise nicht so weit von der Wahrheit entfernt war...."
      }
     },
@@ -1569,7 +1604,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Widerlicher kleiner Gauner"
+      "title": "Widerlicher kleiner Gauner",
+      "gameText": "Entdecke eine [GOLLUM] Karte, um diesen Effekt auf einen verwundeten Gefährten zu spielen. Solange du einen [GOLLUM] Charakter oder eine [GOLLUM] Karte in deinem Unterstützungsbereich entdecken kannst, kann der Träger nicht geheilt werden."
      }
     },
     "FR": {},
@@ -1612,7 +1648,8 @@
     "DE": {
      "fields": {
       "title": "Das Schwert von Gondor",
-      "subtitle": "Boromirs Schwert"
+      "subtitle": "Boromirs Schwert",
+      "gameText": "Muss auf Boromir gespielt werden. Er erhält Schaden +1 . Kampf: Lege eine [GONDOR] Karte von Boromir ab, um einen nicht-verbundenen Hobbit, der gegen einen Diener kämpft, in diesem Kampf durch Boromir zu ersetzen, wenn dieser keinem Kampf zugewiesen ist."
      }
     },
     "FR": {},
@@ -1653,6 +1690,7 @@
     "DE": {
      "fields": {
       "title": "Verborgen",
+      "gameText": "Gib einem [GONDOR] Menschen Stärke +1. Wenn dieser Mensch gegen einen wandernden Diener kämpft, dürfen deine Gegenspieler keine speziellen Fähigkeiten einsetzen.",
       "lore": "\"... so ist Eure Zufluchtsstätte so versteckt, dass er vielleicht gar nicht weiß, dass hier Menschen verborgen sind.“"
      }
     },
@@ -1694,6 +1732,7 @@
     "DE": {
      "fields": {
       "title": "Dem Feind ins Auge schauen",
+      "gameText": "Gemeinschaft: Entdecke einen [GONDOR] Menschen und erhöhe den Einfluss um (2) um jedem nicht-verbundenen Gefährten bis zur Sammelphase Stärke +1 zu geben (maximal +1).",
       "lore": "\"Zu erfahren, dass ich lebe und auf der Erde wandele, war ein Schlag für sein Herz, schätze ich....“"
      }
     },
@@ -1741,6 +1780,7 @@
     "DE": {
      "fields": {
       "subtitle": "Dúnadan von Gondor",
+      "gameText": "Waldläufer. Kampf: Strenge Faramir an, um ihm Stärke +1 für jede Wunde auf dem Ringträger zu geben.",
       "lore": "\"Wir wollen nicht die aus dem Düsterwald entkommenen hier in Ithilien haben.“"
      }
     },
@@ -1800,6 +1840,7 @@
     "DE": {
      "fields": {
       "title": "Faramirs Schwert",
+      "gameText": "Muss auf Faramir gespielt werden. Er erhält Schaden +1 . Jeder Diener, der auf einem Schlachtfeld oder in einem Wald gegen Faramir kämpft, gilt als wandernd.",
       "lore": "\"Es wird hier in der Nähe harte Gefechte geben, ehe der Tag sich vollendet.“"
      }
     },
@@ -1859,6 +1900,7 @@
     "DE": {
      "fields": {
       "title": "Gondorross",
+      "gameText": "Muss auf einen Ritter gespielt werden. Er erhält Schaden +1 . Erhöhe den Einfluss jedes Mal um (2) wenn sich die Gemeinschaft von einem Gebirge fortbewegt.",
       "lore": "Eine gut ausgebildete Kavallerie verstärkt die Verteidigungsanlagen von Minas Tirith."
      }
     },
@@ -1899,7 +1941,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Beschützer"
+      "title": "Beschützer",
+      "gameText": "Mühe 2. (Für jeden [GONDOR] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Kampf: Lege diesen Effekt ab, um einen nicht-verbundenen Gefährten, der gegen einen Diener kämpft, durch einen [GONDOR] Gefährten, der keinem Kampf zugewiesen ist, in diesem Kampf zu ersetzen."
      }
     },
     "FR": {},
@@ -1940,6 +1983,7 @@
     "DE": {
      "fields": {
       "title": "Neue Kraft",
+      "gameText": "Kampf: Lege diesen Effekt ab, um einen [GONDOR] Menschen zu heilen (oder 2 [GONDOR] Menschen, wenn du einen wandernden Diener entdecken kannst).",
       "lore": "Er sprang über die Stufen und eilte den Pfad hinunter."
      }
     },
@@ -1981,6 +2025,7 @@
     "DE": {
      "fields": {
       "title": "Unermüdlich",
+      "gameText": "Kampf: Lege diesen Effekt ab, um einem [GONDOR] Menschen für jede folgende Bedingung, die gültig ist, Stärke +1 zu geben: er be-findet sich auf einem Schlachtfeld; er hat Resistenz 4 oder mehr; er ist mit einer Handwaffe ausgerüstet; er kämpft gegen einen wandern Diener.",
       "lore": "Aragorn würde bis zum Ende weiterkämpfen."
      }
     },
@@ -2021,6 +2066,7 @@
     "DE": {
      "fields": {
       "title": "Tapferer Anführer",
+      "gameText": "Musst auf einen [GONDOR] Gefährten gespielt werden. Maximal 1 pro Gefährte. Kampf: Lege diesen Effekt ab, um eine Ausrüstung von einem Diener, der gegen den Träger kämpft, abzulegen.",
       "lore": "Noch bevor er den Thron bestieg, hatte Aragorn dem Volk von Gondor seinen Mut bewiesen."
      }
     },
@@ -2066,6 +2112,7 @@
     "DE": {
      "fields": {
       "subtitle": "Der Vielfarbige",
+      "gameText": "Schaden +1. Erbittert. Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Nenne eine Kultur, wenn du Saruman spielst. Alle Gefährten der genannten Kultur erhalten Stärke -1.",
       "lore": "\"Weiß!“ höhnte er. \"Das ist für den Anfang gut.“"
      }
     },
@@ -2138,6 +2185,7 @@
     "DE": {
      "fields": {
       "title": "Grausamer Ostling",
+      "gameText": "Jedes Mal, wenn dieser Diener einem erschöpften Gefährten zugewiesen wird, wird er bis zur Sammelphase erbittert.",
       "lore": "\"Aus irgendeinem wilden Land im fernen Osten kommen sie, nehmen wir an.“"
      }
     },
@@ -2185,6 +2233,7 @@
      "fields": {
       "title": "Castamir aus Umbar",
       "subtitle": "Räuberischer Corsar",
+      "gameText": "Erbittert. Mühe 1. (Für jeden [MEN] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 1.) Jeder verwundete [MEN] Diener erhält Stärke +2.",
       "lore": "\"... und haben sich mit dem Feind verbündet, und jetzt führen sie einen schweren Schlag für seine Sache.“"
      }
     },
@@ -2227,7 +2276,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Gekaufter Spion"
+      "title": "Gekaufter Spion",
+      "gameText": "Dieser Diener erhält Stärke +1 für jeden anderen Charakter, den du entdecken kannst. Dieser Diener erhält Schaden +1 , solange du einen Gefährten mit Resistenz 3 oder weniger entdecken kannst. Dieser Diener ist erbittert , solange du einen Gefährten mit Resistenz 0 entdecken kannst."
      }
     },
     "FR": {},
@@ -2268,6 +2318,7 @@
     "DE": {
      "fields": {
       "title": "Unzählige Einheiten",
+      "gameText": "Reaktion: Lagere eine [MEN] Ausrüstung hier, wenn diese aus dem Spiel abgelegt wird. Schatten: Verringere den Einfluss um (1) um eine hier gelagerte Ausrüstung zu spielen, als wäre sie auf deiner Hand.",
       "lore": "\"Nicht groß, aber stämmig und zäh... und große Äxte schwingend.“"
      }
     },
@@ -2312,6 +2363,7 @@
     "DE": {
      "fields": {
       "title": "Gieriger Ostling",
+      "gameText": "Dieser Diener erhält er Schaden +2 , solange er gegen einen Menschen kämpft.",
       "lore": "Schon lange dürstet es die Menschen aus Rhûn nach den Reichtümern Gondors, und sie haben bereits viele Male versucht, sie zu erlangen."
      }
     },
@@ -2356,6 +2408,7 @@
     "DE": {
      "fields": {
       "title": "Verrückter Bergbewohner",
+      "gameText": "Erbittert. Solange dieser Diener in einem erbitterten Kampf ist, erhält er Stärke +7 (oder +10, wenn er gegen einen Gefährten mit Resistenz 4 oder weniger kämpft).",
       "lore": "Die Kämpfer aus Dunland verfallen schnell in einen wilden Kampfrausch."
      }
     },
@@ -2400,6 +2453,7 @@
     "DE": {
      "fields": {
       "title": "Betrügerischer Bürger",
+      "gameText": "Dieser Diener erhält Stärke +1 für jeden anderen Charakter, den du entdecken kannst.",
       "lore": "\"... die Reiter bedienen sich der Menschen und anderer Geschöpfe als Späher, wie wir in Bree festgestellt haben.“"
      }
     },
@@ -2444,6 +2498,7 @@
     "DE": {
      "fields": {
       "title": "Dunländischer Eiferer",
+      "gameText": "Jeder nicht-verbundene Gefährte erhält Resistenz -1 (oder -2, wenn sich die Gemeinschaft auf einem Schlachtfeld befindet), solange dieser Diener erschöpft ist.",
       "lore": "... das den Dúnedain nicht wohl wollte und die Rohirrim hasste."
      }
     },
@@ -2488,6 +2543,7 @@
     "DE": {
      "fields": {
       "title": "Ostling-Standartenträger",
+      "gameText": "Dieser Diener erhält Stärke +1 für jede Wunde auf allen Gefährten, gegen die er kämpft (oder +2, wenn dieser Gefährte Resistenz 2 oder weniger besitzt).",
       "lore": "\"Sie haben die Nordstrasse besetzt; und viele sind nach Anórien weitergezogen. Die Rohirrim können nicht kommen.“"
      }
     },
@@ -2532,6 +2588,7 @@
     "DE": {
      "fields": {
       "title": "Aufgebrachter Südländer",
+      "gameText": "Hinterhalt (3). Die Bewegungsweite erhöht sich für diesen Zug um 1.",
       "lore": "Wenn sich der Feind zur Flucht wendet, setzen die Krieger Harads wie wilde Tiere nach."
      }
     },
@@ -2576,6 +2633,7 @@
     "DE": {
      "fields": {
       "title": "Irrer Dunländer",
+      "gameText": "Dieser Diener ist erbittert , solange er ausgerüstet ist.",
       "lore": "Auch wenn viele Dunländer nicht die Fähigkeiten besitzen, wie die ausgebildeten Soldaten, gegen sie kämpfen, so tragen sie zumindest einen wohlgenährten Hass in sich."
      }
     },
@@ -2617,6 +2675,7 @@
     "DE": {
      "fields": {
       "title": "Kräfte sammeln",
+      "gameText": "Mühe 2. (Für jeden [MEN] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Gib einem [MEN] Diener Stärke +6.",
       "lore": "\"Immer mehr Volk kommt nach Mordor. Bald werden alle Völker drinnen sein.“"
      }
     },
@@ -2658,6 +2717,7 @@
     "DE": {
      "fields": {
       "title": "In die Schlacht getrieben",
+      "gameText": "Entdecke einen [MEN] Diener, um diesen Effekt zu spielen. Erhöhe jedes Mal, wenn die Gemein-schaft ein Schlachtfeld oder eine Ebene erreicht, den Einfluss um (1).",
       "lore": "... und die mûmakil brüllten...."
      }
     },
@@ -2703,7 +2763,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "subtitle": "Verräter an Rohan"
+      "subtitle": "Verräter an Rohan",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Du darfst Gríma jedes Mal anstrengen, wenn ein Gefährte einen Kampf verliert, an dem ein [MEN] Diener beteiligt ist, um einen Gefährten anzustrengen."
      }
     },
     "FR": {},
@@ -2747,6 +2808,7 @@
     "DE": {
      "fields": {
       "title": "Plündernder Bergbewohner",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Erhöhe jedes Mal den Einfluss um (2) wenn ein Gefährte einen Kampf verliert, an dem ein [MEN] Diener beteiligt ist.",
       "lore": "Obwohl Dunländer nicht feige sind, scheinen sie mutiger zu sein, wenn ihnen das Kampfglück lacht."
      }
     },
@@ -2786,7 +2848,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Umzingelt"
+      "title": "Umzingelt",
+      "gameText": "Solange du 6 Gefährten entdecken kannst, verlieren alle Gefährten, die gegen einen [MEN] Diener kämpfen, sämtliche Stärkeboni von Ausrüstungen. Manöver: Entdecke einen deiner [MEN] Diener und lege diesen Effekt ab, um eine Ausrüstung der Freien Völker von einem Gefährten an einen anderen möglichen Träger weiterzugeben."
      }
     },
     "FR": {},
@@ -2827,6 +2890,7 @@
     "DE": {
      "fields": {
       "title": "Die letzten Tage",
+      "gameText": "Jedes Mal, wenn ein [MEN] Diener getötet oder aus dem Spiel abgelegt wird (außer in der Sammelphase), darfst du einen [MEN] Diener mit um 2 reduzierten Zwielichtkosten spielen. Dieser Diener ist bis zur Sammel-phase erbittert und erhält Stärke +2.",
       "lore": "\"Nicht lange mehr wird die hohe Halle stehen.... Feuer wird den Thron verzehren.“"
      }
     },
@@ -2869,6 +2933,7 @@
     "DE": {
      "fields": {
       "title": "Pferd des Herolds",
+      "gameText": "Muss auf Saurons Mund gespielt werden. Er wird erbittert . Reaktion: Verringere den Einfluss um (3), wenn ein [MEN] Diener eine Wunde erleidet, um diese zu verhindern.",
       "lore": "... es war riesig und hässlich, und sein Gesicht war eine grässliche Maske...."
      }
     },
@@ -2915,6 +2980,7 @@
      "fields": {
       "title": "Saurons Mund",
       "subtitle": "Herold von Mordor",
+      "gameText": "Manöver: Strenge Saurons Mund an, um einen [MEN] Effekt oder eine [MEN] Ausrüstung aus deinem Spieldeck zu spielen.",
       "lore": "... und er lernte die große Hexerei und wusste viel von Saurons Gedanken; und er war grausamer als jeder Ork."
      }
     },
@@ -2987,6 +3053,7 @@
     "DE": {
      "fields": {
       "title": "Mûmakschütze",
+      "gameText": "Bogenschütze. Du darfst einen anderen [MEN] Diener entdecken, wenn du diesen Diener auf ein Schlachtfeld oder eine Ebene spielst, um eine Ausrüstung aus dem Spiel abzulegen.",
       "lore": "Nur die besten Schützen vermögen auf dem Rückender Bestien ihr Ziel im Auge zu behalten."
      }
     },
@@ -3028,6 +3095,7 @@
     "DE": {
      "fields": {
       "title": "Worte wie Gift",
+      "gameText": "Mühe 2. (Für jeden [MEN] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Erhöhe den Einfluss um (1) für jede [MEN] Karte, die du entdecken kannst.",
       "lore": "\"So schön. So kühl. Wie ein blasser Morgen im Frühling noch durchhaucht von Winterkälte.“"
      }
     },
@@ -3069,6 +3137,7 @@
     "DE": {
      "fields": {
       "title": "Pfad der Verwüstung",
+      "gameText": "Zu Beginn der Manöverphase darfst du 3 [MEN] Diener entdecken und den Einfluss um (1) verringern, um die Resistenz jedes nicht-verbundenen Gefährten um 1 zu reduzieren.",
       "lore": "\"Jetzt ziehen Wilde Menschen durch die Westfold und brennen alles nieder.“"
      }
     },
@@ -3109,7 +3178,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Kriegsdreizack"
+      "title": "Kriegsdreizack",
+      "gameText": "Muss auf einen [MEN] Diener gespielt werden. Solange der Träger gegen einen Gefährten kämpft, der eine Resistenz von 5 oder weniger hat, erhält er Stärke +2. Solange der Träger gegen einen Gefährten kämpft, der eine Resistenz von 3 oder weniger hat, erhält er Stärke +2."
      }
     },
     "FR": {},
@@ -3153,6 +3223,7 @@
     "DE": {
      "fields": {
       "title": "Zorniger Bergbewohner",
+      "gameText": "Jedes Mal, wenn dieser Diener einem Kampf zugewiesen wird, der nicht auf einer Ebene stattfindet, verringere den Einfluss um (2) oder lege diesen Diener ab.",
       "lore": "\"Denn seht! Der Sturm kommt, und jetzt sollten sich alle Freunde zusammenscharen, damit nicht jeder einzeln vernichtet werde.“"
      }
     },
@@ -3200,6 +3271,7 @@
      "fields": {
       "title": "Der Balrog",
       "subtitle": "Der Schrecken von Khazad-dûm",
+      "gameText": "Schaden +1 . Der Balrog ist erbittert und kann keine Wunden erleiden oder angestrengt werden, solange er sich an einem unterirdischen Ort befindet.",
       "lore": "Das Feuer in ihm schien zu ersterben, aber die Finsternis nahm zu."
      }
     },
@@ -3271,6 +3343,7 @@
      "fields": {
       "title": "Peitsche mit vielen Riemen",
       "subtitle": "Waffe aus Feuer und Schatten",
+      "gameText": "Muss auf den Balrog gespielt werden. Er wird erbittert. Der Freie Völker Spieler muss seine Hand aufdecken und alle Karten der Freien Völker mit Zwielichtkosten von 1 oder weniger aus der Hand ablegen, wenn du dieses Artefakt spielst.",
       "lore": "... schwang er seine Peitsche...."
      }
     },
@@ -3312,6 +3385,7 @@
     "DE": {
      "fields": {
       "title": "Beständiges Übel",
+      "gameText": "Entdecke X Lastmarken, um einem Charakter, der gegen einen [ORC] Ork skämpft, Stärke -X zu geben.",
       "lore": "\"Der Schwarze Turm war geschleift, doch seine Grundmauern standen noch; denn sie waren mit der Macht des Ringes gebaut worden, und solange er da ist, bleiben sie erhalten.“"
      }
     },
@@ -3353,6 +3427,7 @@
     "DE": {
      "fields": {
       "title": "Sperrfeuer",
+      "gameText": "Mühe 2. (Für jeden [ORC] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Gib jedem deiner [ORC] Diener bis zur Sammelphase Stärke +2.",
       "lore": "Brände wüteten jetzt ungehindert im ersten Ring der Stadt...."
      }
     },
@@ -3394,6 +3469,7 @@
     "DE": {
      "fields": {
       "title": "Verlockender Schatten",
+      "gameText": "Strenge einen [ORC] Diener an, um diesen Effekt zu spielen. Wenn du 5 Lastmarken entdecken kannst und der Freie Völker Spieler keine Karten mehr in seinem Spieldeck hat, erliegt der Ringträger der Versuchung des Ringes.",
       "lore": "Wieder wurde Frodo von dem Wunsch befallen, den Ring aufzustreifen, der aber stärker war als vorher."
      }
     },
@@ -3435,6 +3511,7 @@
     "DE": {
      "fields": {
       "title": "Blutgetränktes Schlachtfeld",
+      "gameText": "Entdecke einen [ORC] Schleicher, um einen Elben zu verwunden.",
       "lore": "Orks vergießen jedes Blut gerne, doch Elbenblut ist am süßesten."
      }
     },
@@ -3482,6 +3559,7 @@
      "fields": {
       "title": "Der Höhlentroll von Moria",
       "subtitle": "Wilde Bedrohung",
+      "gameText": "Schaden +1. Erbittert. Mühe 2. Jedes Mal, wenn ein [ORC] Schleicher einen Kampf gewinnt, darfst du den FreieVölker Spieler zwingen, die beiden obersten Karten seines Spieldecks abzulegen.",
       "lore": "\"Auf jenem Weg zu fliehen besteht keine Hoffnung.“"
      }
     },
@@ -3526,6 +3604,7 @@
      "fields": {
       "title": "Hammer des Höhlentrolls",
       "subtitle": "Sperrige Keule",
+      "gameText": "Muss auf einen [ORC] Troll gespielt werden. Der Freie Völker Spieler muss einen Gefährten für jeden Schleicher, den du entdeckst, anstrengen, wenn du diese Ausrüstung spielst.",
       "lore": "Sein Gewicht war größer als das jedes Feindes, der ihm zum Opfer fiel."
      }
     },
@@ -3570,6 +3649,7 @@
     "DE": {
      "fields": {
       "title": "Aggressiver Goblin",
+      "gameText": "Solange dieser Diener ausgerüstet ist, erhalten alle [ORC] Diener Stärke +1.",
       "lore": "\"Der Weg mag nach Moria führen, aber wie können wir hoffen, dass er durch Moria führt?“"
      }
     },
@@ -3609,7 +3689,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Ein hoher Preis"
+      "title": "Ein hoher Preis",
+      "gameText": "Zu Beginn jedes Kampfes, an dem ein [ORC] Diener beteiligt ist, darfst du 6 Gefährten entdecken, um einen Gefährten in dem Kampf anzustrengen. Schatten: Lege diesen Effekt ab und entdecke einen [ORC] Diener, um den Freie Völker Spieler zu zwingen, eine Karte aus seiner Hand auf sein Spieldeck zu legen."
      }
     },
     "FR": {},
@@ -3653,6 +3734,7 @@
     "DE": {
      "fields": {
       "title": "Aggressiver Mordorork",
+      "gameText": "Solange dieser Diener ausgerüstet ist, erhalten alle [ORC] Diener Stärke +2.",
       "lore": "\"Der Feind“, murmelten die Männer. \"Der Damm ist gefallen. Hier kommen sie durch die Breschen geströmt!“"
      }
     },
@@ -3697,6 +3779,7 @@
     "DE": {
      "fields": {
       "title": "Morgul Folterknecht",
+      "gameText": "Jedes Mal, wenn der Freie Völker Spieler diesen Diener einem unverwundeten Gefährten zuweist, muss er eine Last-marke auf den Ringträger legen odereine Karte aus der Hand ablegen.",
       "lore": "Einige Orks sind mehr als barbarisch und erfreuen sich am Leid ihrer Feinde."
      }
     },
@@ -3759,6 +3842,7 @@
     "DE": {
      "fields": {
       "title": "Ork Handwerker",
+      "gameText": "Jedes Mal, wenn du eine [ORC] Ausrüstung auf einen [ORC] Ork spielst, darfst du den Einfluss um (1) erhöhen (oder um (2) wenn sich der Ork auf einem Schlacht-feld oder an einem unterirdischen Ort befindet).",
       "lore": "Die meiste Ausrüstung wird vom Feind erbeutet. Es werden Schmiede gebraucht, um sie anzupassen."
      }
     },
@@ -3803,6 +3887,7 @@
     "DE": {
      "fields": {
       "title": "Orkabschaum",
+      "gameText": "Jedes Mal, wenn dieser Diener einem Kampf zugewiesen wird, der nicht an einem unterirdischen Ort stattfindet, verringere den Einfluss um (2) oder lege diesen Diener ab.",
       "lore": "... war es ihrem Heerführer ziemlich gleichgültig, was sie taten oder wie viele erschlagen würden...."
      }
     },
@@ -3847,6 +3932,7 @@
     "DE": {
      "fields": {
       "title": "Ork Fußsoldat",
+      "gameText": "Du darfst einen Gefährten mit Resistenz 4 oder weniger entdecken, wenn dieser Diener aus dem Spiel abgelegt wird, um diesen Diener in dein Spieldeck zu mischen.",
       "lore": "Unbekümmert um die Verluste, die sie beim Vorgehen erlitten...."
      }
     },
@@ -3891,6 +3977,7 @@
     "DE": {
      "fields": {
       "title": "Orkpionier",
+      "gameText": "Du darfst einen Gefährten mit Resistenz 4 oder weniger entdecken, wenn du diesen Diener spielst, um zu verhindern, dass ihm dieser Gefährte bis zur Sammelphase zugewiesen wird.",
       "lore": "... ihr Zweck war nur, die Stärke der Verteidigung aufdie Probe zu stellen und die Männer von Gondor anvielen Stellen in Kämpfe zu verwickeln."
      }
     },
@@ -3935,6 +4022,7 @@
     "DE": {
      "fields": {
       "title": "Orkschleicher",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Jedes Kampfereignis, das du spielst,kostet 1 weniger.",
       "lore": "\"Dass Orks auf Amon Hen waren, habe ich noch nie gehört. Indes, wer weiß, was in diesen bösen Tagen geschehen mag....“"
      }
     },
@@ -3977,6 +4065,7 @@
     "DE": {
      "fields": {
       "title": "Orkspeer",
+      "gameText": "Muss auf einen [ORC] Diener gespielt werden. Erhöhe den Einfluss um (2) wenn du diese Waffe auf einen Diener spielst, der 4 oder mehr kostet.",
       "lore": "Die gezackten Spitzen der Orkspeere waren darauf ausgerichtet, beim Herausziehen weiteren Schaden anzurichten."
      }
     },
@@ -4021,6 +4110,7 @@
     "DE": {
      "fields": {
       "title": "Orkstratege",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Manöver: Ein [ORC] Schleicherdiener verliert bis zur Sammelphase seine Schleicher-Fähigkeit.",
       "lore": "Es braucht einen wahrlich starken Willen, einen Haufen undisziplinierte Orks zu befehligen."
      }
     },
@@ -4065,6 +4155,7 @@
     "DE": {
      "fields": {
       "title": "Ork Folterknecht",
+      "gameText": "Jedes Mal, wenn der Freie Völker Spieler diesen Diener einem unverwundeten Gefährten zuweist, muss er eine Lastmarke auf den Ringträger legen oder eine Karte aus der Hand ablegen.",
       "lore": "... obschon die Orksprache immer nach Hass und Wut klang...."
      }
     },
@@ -4109,6 +4200,7 @@
     "DE": {
      "fields": {
       "title": "Erbarmungsloser Ork",
+      "gameText": "Wenn du diesen Diener spielst, darfst du den Freie Völker Spieler zwingen, einen Gefährten für jeden Gefährten über 4 anzustrengen.",
       "lore": "Flüche beachteten sie nicht oder verstanden die Sprache der westlichen Menschen nicht...."
      }
     },
@@ -4153,6 +4245,7 @@
     "DE": {
      "fields": {
       "title": "Ork Rädelsführer",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Jedes Mal, wenn du einen anderen [ORC] Schleicher auf ein Schlachtfeld oderan einen unterirdischen Ort spielst, darfst du den Freie Völker Spieler zwingen, einen Gefährten anzustrengen.",
       "lore": "Orks springen in verblüffender Zahl aus den Schatten."
      }
     },
@@ -4193,7 +4286,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Bestrafung"
+      "title": "Bestrafung",
+      "gameText": "Lege jedes Mal, wenn ein [ORC] Diener, der mit einer Waffe ausgerüstet ist, einen Kampf gewinnt, eine Lastmarke auf den Ringträger. Schatten: Lege diesen Effekt ab, um eine [ORC] Waffe aus deinem Ablagestapel zu spielen."
      }
     },
     "FR": {},
@@ -4237,6 +4331,7 @@
     "DE": {
      "fields": {
       "title": "Plündernde Goblins",
+      "gameText": "Wenn du diesen Diener spielst, darfst du eine [ORC] Waffe aus deinem Ablagestapel auf einen deiner [ORC] Orks spielen.",
       "lore": "\"Die Orks haben Moria oft geplündert; in den oberen Hallen ist nichts zurückgeblieben.“"
      }
     },
@@ -4278,6 +4373,7 @@
     "DE": {
      "fields": {
       "title": "Den Wall stürmen",
+      "gameText": "Mühe 2. (Für jeden [ORC] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Entdecke einen [ORC] Diener, um den Freie Völker Spieler zu zwingen, einen seiner Effekte aus dem Spiel abzulegen.",
       "lore": "Die Wälle von Minas Tirith waren gewaltig, aber die Maschinen der Orks waren der Aufgabe gewachsen."
      }
     },
@@ -4319,6 +4415,7 @@
     "DE": {
      "fields": {
       "title": "Verhöhnen",
+      "gameText": "Decke die obersten 5 Karten deines Spieldecks auf (oder die obersten 7 Karten, wenn sich die Gemeinschaft auf einem Schlachtfeld befindet). Gib einem [ORC] Diener Stärke +1 für jede so aufgedeckte [ORC] Karte.",
       "lore": "\"Nur zu! Ruft doch um Hilfe! Quiekt! Jetzt wird euch keiner mehr retten können!“"
      }
     },
@@ -4365,6 +4462,7 @@
      "fields": {
       "title": "Troll Schlüsselmeister",
       "subtitle": "Hüter der Bestie",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Schatten: Strenge den Troll Schlüssel-meister an und decke deine Hand auf, um den Einfluss für jeden so aufgedeckten [ORC] Troll um (1) zu erhöhen.",
       "lore": "Höhlentrolle zu hüten ist keine Aufgabe, um die man in Moria beneidet oder für die man respektiert wird."
      }
     },
@@ -4409,6 +4507,7 @@
     "DE": {
      "fields": {
       "title": "Heimtückischer Goblin",
+      "gameText": "Jedes Mal, wenn dieser Diener einem Zwerg zugewiesen wird, wird er bis zur Sammelphase erbittert.",
       "lore": "Die Orks, die Khazad-dûm heimsuchten, plünderten und schändeten die alten Zwergenhallen."
      }
     },
@@ -4455,6 +4554,7 @@
     "DE": {
      "fields": {
       "subtitle": "Soldat der Éored",
+      "gameText": "Zu Beginn jedes Kampfes, an dem Aldred beteiligt ist, darfst du eine Ausrüstung von einem Diener ablegen, gegen den er kämpft.",
       "lore": "\"Wir zählten alle die Erschlagenen und plünderten sie....“"
      }
     },
@@ -4494,7 +4594,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Vertrieben"
+      "title": "Vertrieben",
+      "gameText": "Mühe 2. Manöver: Entdecke einen [ROHAN] Menschen und lege diesen Effekt ab, um einen Diener anzustrengen. Manöver: Entdecke einen berittenen [ROHAN] Menschen und lege diesen Effekt ab, um einen erschöpften Diener auf die Hand des Besitzers zurück zu schicken."
      }
     },
     "FR": {},
@@ -4535,6 +4636,7 @@
     "DE": {
      "fields": {
       "title": "Das Heer der Orks fordern",
+      "gameText": "Gib einem [ROHAN] Gefährten Stärke +2 (oder Stärke +1 für jeden Diener, den du entdecken kannst, wenn dieser Gefährte Resistenz 5 oder mehr hat).",
       "lore": "\"... vor zwei Tagen holten wir die Orks bei Einbruch der Nacht in der Nähe des Entwalds ein. Dort um-zingelten wir sie und lieferten ihnen... eine Schlacht.“"
      }
     },
@@ -4576,6 +4678,7 @@
     "DE": {
      "fields": {
       "title": "Eine Schneise schlagen",
+      "gameText": "Kampf: Lege diesen Effekt ab, um einem [ROHAN] Gefährten für jede folgende Bedingung, die gültig ist, Stärke +1 zu geben: er befindet sich auf einer Ebene; er hat Resistenz 4 oder mehr; er trägt eine Rüstung; er kämpft gegen einen verwundeten Diener.",
       "lore": "Hauptleute und Kämpfer fielen oder flohen vor ihnen."
      }
     },
@@ -4617,7 +4720,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Kettenhaube"
+      "title": "Kettenhaube",
+      "gameText": "Muss auf einen [ROHAN] Menschen gespielt werden. Jedes Mal, wenn eine Schattenkarte den Einfluss erhöht, darfst du den Träger anstrengen, um dies zu verhindern. Strenge, jedes Mal, wenn sich die Gemeinschaft aus einem Wald fortbewegt, einen Gefährten an."
      }
     },
     "FR": {},
@@ -4663,6 +4767,7 @@
     "DE": {
      "fields": {
       "subtitle": "Anführer der Éored",
+      "gameText": "Solange du einen [ROHAN] Menschen ent-decken kannst, reduzieren sich Éomers Zwielichtkosten um 1. Manöver: Strenge Éomer an, wenn du mehr Diener als Gefährten entdecken kannst, um einen [ROHAN] Gefährten aus deinem Spieldeck zu spielen.",
       "lore": "... die erste Éored brauste heran wie eine Sturzwelle...."
      }
     },
@@ -4725,6 +4830,7 @@
     "DE": {
      "fields": {
       "title": "Krieger der Éored",
+      "gameText": "Dieser Gefährte erhält Stärke +3, solange er sich auf einem Schlachtfeld oder einer Ebene befindet.",
       "lore": "\"... da ich argwöhnte, was ich am meisten fürchte, nämlich ein Bündnis zwischen Orthanc und dem Dunklen Turm, zog ich mit meinen Éored, den Angehörigen meiner eigenen Hausmacht, aus....“"
      }
     },
@@ -4766,6 +4872,7 @@
     "DE": {
      "fields": {
       "title": "Für die Mark",
+      "gameText": "Entdecke einen [ROHAN] Menschen, um eine Ausrüstung aus dem Spiel abzulegen. Du darfst einen [ROHAN] Menschen mit Resistenz 3 oder mehr anstrengen, um dieses Ereignis in der Manöverphase zu spielen.",
       "lore": "Nach Süden preschte Éomer, und die Menschen flohen vor seinem Gesicht...."
      }
     },
@@ -4807,6 +4914,7 @@
     "DE": {
      "fields": {
       "title": "Goldener Schein",
+      "gameText": "Reaktion: Entdecke einen [ROHAN] Gefährten und lege 2 Lastmarken auf den Ring-träger, wenn ein Gefährte verwundet wird, um dies zu verhindern.",
       "lore": "\"Dunkel ist die Stunde, dennoch werden wir vielleicht zur Goldenen Halle zurückkehren.“"
      }
     },
@@ -4853,6 +4961,7 @@
     "DE": {
      "fields": {
       "subtitle": "Erfahrener Kämpfer",
+      "gameText": "Haethen kann in erbitterten Kämpfen keine Wunde erleiden. Kampf: Strenge Haethen an, um ihm Stärke +1 zu geben.",
       "lore": "Seine Tage als Reiter von Rohan waren schon lange vorbei, als die Bedrohung für Helms Klamm diesen alten Kämpen wieder zu den Waffen rief."
      }
     },
@@ -4899,6 +5008,7 @@
     "DE": {
      "fields": {
       "subtitle": "Verteidiger der Mark",
+      "gameText": "Kampf: Du darfst Léofric anstrengen, wenn er kämpft, um ein [ROHAN] Kampf-ereignis aus deinem Spieldeck zu spielen.",
       "lore": "\"An all unseren Grenzen gibt es Unruhe, und wir sind bedroht....“"
      }
     },
@@ -4946,6 +5056,7 @@
      "fields": {
       "title": "Saurons Mund",
       "subtitle": "Leutnant von Barad-dûr",
+      "gameText": "Zuweisung: Weise Saurons Mund dem Gefährten mit der höchsten Stärke zu. (Wenn dies auf mehrere Gefährten zutrifft, entscheide dich für einen.)",
       "lore": "\"Ist hier irgendeiner in diesem wilden Haufen, der ermächtigt ist, mit mir zu verhandeln?“ fragte er. \"Oder der auch nur Verstand genug hat, um mich zu verstehen?“"
      }
     },
@@ -4993,6 +5104,7 @@
     "DE": {
      "fields": {
       "subtitle": "Wehmütiger Hobbit",
+      "gameText": "Ring-verbunden. Zu Beginn jedes Kampfes, an dem Bilbo beteiligt ist, darfst du ihn anstrengen, um ein [SHIRE] Kampfereignis aus deinem Ablagestapel auf deine Hand zu nehmen.",
       "lore": "\"Ich möchte gern wieder das wüste Land sehen, ehe ich sterbe, und das Gebirge....“"
      }
     },
@@ -5033,7 +5145,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Ablenkung"
+      "title": "Ablenkung",
+      "gameText": "Lege einen Hobbit, der keinem Kampf zugewiesen ist aus dem Spiel ab, um einen Diener aus dem Spiel abzulegen. Du darfst 2 Lastmarken auf den Ringträger legen, wenn sich die Gemeinschaft auf einem Schlachtfeld befindet, um dieses Ereignis in einem Kampf zu spielen, an dem ein Hobbit beteiligt ist."
      }
     },
     "FR": {},
@@ -5074,6 +5187,7 @@
     "DE": {
      "fields": {
       "title": "Treibgut und Beute",
+      "gameText": "Heile einen Hobbit, wenn ein Gefährte (außer einem Hobbit) einen Kampf gewinnt.",
       "lore": "\"Willkommen, meine Herren, in Isengart!“ sagte er. \"Wir sind die Torwächter.“"
      }
     },
@@ -5115,6 +5229,7 @@
     "DE": {
      "fields": {
       "title": "Heim und Herd",
+      "gameText": "Jedes Mal, wenn du einen Hobbit spielst, darfst du eine Lastmarke entfernen. Heile den Ringträger anschließend, wenn sich die Gemeinschaft an einer Heimstatt befindet.",
       "lore": "Er holte tief Luft. \"Ja, ich bin zurück“, sagte er."
      }
     },
@@ -5156,6 +5271,7 @@
     "DE": {
      "fields": {
       "title": "Ein Funken Hoffnung",
+      "gameText": "Gib einem Hobbit Stärke +2. Wenn dieser Hobbit den Kampf gewinnt, darfst du eine Lastmarke entfernen.",
       "lore": "\"Weich wie Butter können sie sein, und doch bisweilen zäh wie alte Baumwurzeln.“"
      }
     },
@@ -5197,6 +5313,7 @@
     "DE": {
      "fields": {
       "title": "Ein Hoch auf die Halblinge",
+      "gameText": "Entdecke einen Hobbit, um diesen Effekt zu spielen. Kampf: Lege diesen Effekt ab, wenn der Ringträger einem Kampf zugewiesen ist, um allen Gefährten mit Resistenz 7 oder mehr bis zur Sammelphase Stärke +2 zu geben.",
       "lore": "\"Meine Freunde, ihr verneigt euch vor niemandem.“"
      }
     },
@@ -5238,6 +5355,7 @@
     "DE": {
      "fields": {
       "title": "Ein Rückhalt",
+      "gameText": "Solange du einen Hobbit entdecken kannst, erhalten alle nicht-verbundenen Gefährten Resistenz +1.",
       "lore": "Obwohl das Schicksal nicht wollte, dass die Gemeinschaft Frodo auf seinem ganzen Weg begleitete, gab ihm die Tatsache, dass er doch nicht alleine war, Rückhalt."
      }
     },
@@ -5279,6 +5397,7 @@
     "DE": {
      "fields": {
       "title": "Nicht angeschlagen",
+      "gameText": "Ein Hobbit kann nur mit dreifacher Stärke überwältigt werden. Du darfst anschließend 2 Karten aus deiner Hand ablegen, wenn sich die Gemienschaft an einer Heimstatt befindet, um dieses Ereignis zurück auf deine Hand zu nehmen.",
       "lore": "\"Das war gut.“\"Holen wir uns noch eine!“"
      }
     },
@@ -5326,6 +5445,7 @@
      "fields": {
       "title": "Rosie Hüttinger",
       "subtitle": "Schankmaid",
+      "gameText": "Sam kann nur mit dreifacher Stärke überwältigt werden. Lege, jedes Mal, wenn der Freie Völker Spieler Rosie Hüttinger einem Kampf zuweist, 2 Lastmarken auf den Ringträger.",
       "lore": "\"Es scheint ihr gar nicht gefallen zu haben, dass ich überhaupt wegging....“"
      }
     },
@@ -5367,6 +5487,7 @@
     "DE": {
      "fields": {
       "title": "Das einfache Leben",
+      "gameText": "Reaktion: Lege diesen Effekt ab, wenn du ein [SHIRE] Ereignis spielst, um jeden Hobbit zu heilen.",
       "lore": "Kompliziertere Maschinen als einen Schmiede-Blasebalg, eine Wassermühle oder einen Handweb-stuhl verstehen und verstanden oder mochten sie auch nicht...."
      }
     },
@@ -5408,6 +5529,7 @@
     "DE": {
      "fields": {
       "title": "Wir halten zusammen",
+      "gameText": "Jedes Mal, wenn ein Hobbit einen Kampf gewinnt, erhält dieser bis zum Ende des Zuges Appell . (Zu Beginn der Sammelphase darfst du eine Karte aus deiner Hand ablegen, um eine Karte zu ziehen.)",
       "lore": "Eine Zeitlang saßen sie atemlos da, schweigend und wachsam...."
      }
     },
@@ -5449,6 +5571,7 @@
     "DE": {
      "fields": {
       "title": "Plötzliche Wut",
+      "gameText": "Lege jedes Mal, wenn ein [SHIRE] Gefährte einen Kampf verliert, eine [SHIRE] Marke auf diese Karte. Kampf: Entferne hier eine [SHIRE] Marke, um einem [SHIRE] Gefährten Stärke +1 zu geben.",
       "lore": "Er hob eine Peitsche ein zweites Mal, aber der Schlag fiel nie."
      }
     },
@@ -5496,6 +5619,7 @@
      "fields": {
       "title": "Tolman Hüttinger",
       "subtitle": "Bauer aus Wasserau",
+      "gameText": "Reaktion: Entdecke einen anderen Hobbit und strenge Tolman Hüttinger an, wenn eine Schattenkarte eine Lastmarke auf den Ringträger legen würde, um dies zu verhindern.",
       "lore": "Das Land war reich und fruchtbar, und obwohl es vor ihrer Ankunft lange brachgelegen hatte, war es einst gut bestellt gewesen...."
      }
     },
@@ -5540,6 +5664,7 @@
     "DE": {
      "fields": {
       "title": "Vorstoßender Uruk",
+      "gameText": "Schaden +1 . Appell . (Zu Beginn der Sammelphase darfst du eine Karte aus deiner Hand ablegen, um eine Karte zu ziehen.) Lege diesen Diener ab, wenn du keinen anderen [URUK-HAI] Diener entdecken kannst.",
       "lore": "\"Schon erstürmen sie an vielen Punkten die Böschung, in dicken Schwärmen wie Wanderameisen.“"
      }
     },
@@ -5584,6 +5709,7 @@
     "DE": {
      "fields": {
       "title": "Urukbarbar",
+      "gameText": "Schaden +1 . Zuweisung: Zwinge den Freie VölkerSpieler diesem Diener einen unver-wundeten Gefährten zuzuweisen.",
       "lore": "Ihr Hunger nach Menschenfleisch erlaubte es Saruman, die Uruk-hai seinem Willen zu unterwerfen."
      }
     },
@@ -5625,6 +5751,7 @@
     "DE": {
      "fields": {
       "title": "Berserkerfackel",
+      "gameText": "Mühe 1. Muss auf einen [URUK-HAI] Uruk-hai gespielt werden. Der Träger erhält Stärke +2 für jede Wunde auf einem Charakter, der an seinem Kampf beteiligt ist.",
       "lore": "\"... die Orks haben eine Teufelei aus Orthanc mitgebracht....“"
      }
     },
@@ -5669,6 +5796,7 @@
     "DE": {
      "fields": {
       "title": "Brutgrubenrekrut",
+      "gameText": "Schaden +1 . Appell . (Zu Beginn der Sammelphase darfst du eine Karte aus deiner Hand ablegen, um eine Karte zu ziehen.) Wenn du diesen Diener spielst, darfst du eine Karte aus deiner Hand ablegen, um eine Karte zu ziehen.",
       "lore": "Ausgewählte Uruk-hai wurden von Saruman beauf-tragt, Rohstoffe für die Kriegsmaschinen zu besorgen."
      }
     },
@@ -5710,6 +5838,7 @@
     "DE": {
      "fields": {
       "title": "Zerbrochenes Erbstück",
+      "gameText": "Mühe 2. (Für jeden [URUK-HAI] Charakter, den du beim Ausspielen dieser Karte anstrengst, reduzieren sich deren Kosten um 2.) Entdecke einen [URUK-HAI] Diener, um eine Ausrüstung von einem Gefährten mit Resistenz 4 oder weniger abzulegen.",
       "lore": "\"... als er das Horn blies. Aber keine Hilfe kam. Nur noch mehr Orks.“"
      }
     },
@@ -5751,6 +5880,7 @@
     "DE": {
      "fields": {
       "title": "Verzweifelt und besiegt",
+      "gameText": "Gib einem [URUK-HAI] Diener Stärke +2. Du darfst anschließend 6 Gefährten entdecken, um dieses Ereignis wieder auf die Hand zu nehmen.",
       "lore": "\"Die Welt der Menschen wird untergehen, alles versinkt in Dunkelheit und meine Stadt liegt in Trümmern.“"
      }
     },
@@ -5795,6 +5925,7 @@
     "DE": {
      "fields": {
       "title": "Zermalmender Uruk",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Reaktion: Strenge diesen Diener an, wenn ein Gefährte einen Kampf verliert, an dem ein [URUK-HAI] Diener beteiligt ist, um eine Ausrüstung dieses Gefährten abzulegen.",
       "lore": "Uruks schlagen mit vernichtender Kraft zu."
      }
     },
@@ -5836,6 +5967,7 @@
     "DE": {
      "fields": {
       "title": "Ein finsterer Bund",
+      "gameText": "Reaktion: Lege diesen Effekt ab und strenge einen [URUK-HAI] Schleicher an, wenn ein Verbündeter oder Gefährte eine spezielle Fähigkeit einsetzt, um dies zu verhindern.",
       "lore": "\"Die Macht Isengarts steht dir zur Verfügung, Sauron, Herr der Erde.“"
      }
     },
@@ -5880,6 +6012,7 @@
     "DE": {
      "fields": {
       "title": "Gnadenloser Uruk",
+      "gameText": "Schaden +1 . Jedes Mal, wenn dieser Diener einen Kampf gewinnt, darfst du einen Gefährten mit Resistenz 4 oder weniger entdecken, um diesen Diener unter dein Spieldeck zu legen.",
       "lore": "Sie erreichten den Gipfel des Felsens; sie drängten zu den Toren."
      }
     },
@@ -5921,6 +6054,7 @@
     "DE": {
      "fields": {
       "title": "Erdrückende Übermacht",
+      "gameText": "Gib einem [URUK-HAI] Diener Stärke +1 für jeden anderen [URUK-HAI] Diener, den du entdecken kannst.",
       "lore": "Sie erreichten die Tore. Die von starken Armen geschwungenen Stämme prallten mit durchdringendem Dröhnen auf das Holz."
      }
     },
@@ -5966,6 +6100,7 @@
     "DE": {
      "fields": {
       "subtitle": "Im Namen des dunklen Herrschers",
+      "gameText": "Schleicher. (Kämpfe mit Schleichern dürfen erst nach allen anderen abgehandelt werden.) Kampf: Strenge Saruman an, um einem [URUK-HAI] Diener Stärke +2 zu geben. Du darfst Saruman jedes Mal, wenn ein Gefährte getötet wird, heilen.",
       "lore": "\"Es gibt kein Morgen für die Menschheit.“"
      }
     },
@@ -6024,6 +6159,7 @@
     "DE": {
      "fields": {
       "title": "Wie ein Blatt im Wind",
+      "gameText": "Jeder [URUK-HAI] Diener erhält Schaden +1 , solange du 6 Gefährten entdecken kannst. Zuweisung: Lege diesen Effekt ab, um einem Gefährten mit Resistenz 2 oder weniger einen [URUK-HAI] Diener zuzuweisen.",
       "lore": "Wie ein Meer brausten die Heere von Isengart gegen den Klammwall."
      }
     },
@@ -6065,6 +6201,7 @@
     "DE": {
      "fields": {
       "title": "Seltsames Ding",
+      "gameText": "Entdecke einen [URUK-HAI] Diener, um 3 Karten zu ziehen. Lege anschließend 2 Karten oder einen [URUK-HAI] Diener aus deiner Hand ab.",
       "lore": "... eine kleine weiße Hand inmitten eines schwarzen Feldes."
      }
     },
@@ -6109,6 +6246,7 @@
     "DE": {
      "fields": {
       "title": "Uruk Unterdrücker",
+      "gameText": "Schaden +1 . Solange ein Gefährte auf dem Friedhof liegt, erhalten alle nicht-verbundenen Gefährten Resistenz -4.",
       "lore": "Nur wenige Kämpfer sind in der Lage die natürlichen Instinkte der Uruk-hai zu überwinden."
      }
     },
@@ -6148,7 +6286,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Sturm des Krieges"
+      "title": "Sturm des Krieges",
+      "gameText": "Solange du einen [URUK-HAI] Diener entdecken kannst, erhält jeder nicht-verbundene Gefährte Resistenz -1 für jeden Effekt, der auf ihm liegt. Kampf: Entdecke einen [URUK-HAI] Diener und einen Gefährten mit Resistenz 2 oder weniger, um alle Effekte aus allen Unterstützungsbereichen aller Spieler abzulegen."
      }
     },
     "FR": {},
@@ -6192,6 +6331,7 @@
     "DE": {
      "fields": {
       "title": "Einfacher Uruk",
+      "gameText": "Schaden +1 . Jedes Mal, wenn dieser Diener einem Kampf zugewiesen wird, der nicht auf einem Schlachtfeld stattfindet, verringere den Einfluss um (2) oder lege diesen Diener ab.",
       "lore": "Gefallene wurden von der Weißen Hand wedergeehrt noch wurde ihrer gedacht."
      }
     },
@@ -6236,6 +6376,7 @@
     "DE": {
      "fields": {
       "title": "Uruk Zerteiler",
+      "gameText": "Dieser Diener erhält Stärke +2, solange er sich auf einem Schlachtfeld befindet. Dieser Diener erhält Schaden +1 , solange er ausgerüstet ist.",
       "lore": "Die Verrammelung wurde eingerissen, als habe der Blitz hier eingeschlagen."
      }
     },
@@ -6280,6 +6421,7 @@
     "DE": {
      "fields": {
       "title": "Uruk Leichenschänder",
+      "gameText": "Schaden +1 . Jeder nicht-verbundene Gefährte erhält Resistenz -2 für jede Wunde, die er hat.",
       "lore": "Wahnsinn ist für einen Uruk-hai weniger eine Voraussetzung als vielmehr eine Notwendigkeit."
      }
     },
@@ -6324,6 +6466,7 @@
     "DE": {
      "fields": {
       "title": "Herrischer Uruk",
+      "gameText": "Schaden +1 . Kampf: Strenge diesen Diener an, um ihm Stärke +1 für jeden [URUK-HAI] Uruk-hai zu geben, den du entdeckst (oder Stärke +2 für jeden, wenn du einen Gefährten mit Resistenz 3 oder weniger entdecken kannst).",
       "lore": "Das große Volk der Orks erfreut sich an der Tatsache seine Feinde überwältigen zu können."
      }
     },
@@ -6368,6 +6511,7 @@
     "DE": {
      "fields": {
       "title": "Uruk Pikenträger",
+      "gameText": "Schaden +1 . Dieser Diener erhält Stärke +3, solange er gegen einen erschöpften Gefährten kämpft (oder Stärke +5, wenn dieser Gefährte Resistenz 4 oder weniger besitzt).",
       "lore": "Die dunkle Flut stieg von Felsen zu Felsen bis zu den Wällen empor."
      }
     },
@@ -6412,6 +6556,7 @@
     "DE": {
      "fields": {
       "title": "Schlachtenuruk",
+      "gameText": "Schaden +1 . Jedes Mal, wenn ein Gefährte in einem Kampf mit einem [URUK-HAI] Diener getötet wird, darfst du beliebig viele Karten aus deiner Hand ablegen, um dann die gleiche Anzahl an Karten zu ziehen.",
       "lore": "Gefangene werden von den Uruk-hai brutal miss-handelt, wenn sie denn ihre Gefangennahme überleben."
      }
     },
@@ -6456,7 +6601,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Uruk Eiferer"
+      "title": "Uruk Eiferer",
+      "gameText": "Schaden +1 . Entdecke einen [URUK-HAI] Diener, um den Uruk Eiferer zu spielen. Jeder Gefährte mit Resistenz 0 erhält Stärke -3. Du darfst jedes Mal, wenn der Uruk Eiferer einen Kampf gewinnt, 3 Karten ziehen."
      }
     },
     "FR": {},
@@ -6500,6 +6646,7 @@
     "DE": {
      "fields": {
       "title": "Uruk-hai Wache",
+      "gameText": "Schaden +1 . Zuweisung: Strenge diesen Diener an und entdecke einen Gefährten, um zu verhindern, dass der Freie Völker Spieler den Gefährten diesem Diener zuweist.",
       "lore": "\"Wölfe und Orks hausen in Isengart, denn Saruman stellt... eine große Streitmacht auf.“"
      }
     },
@@ -6544,6 +6691,7 @@
     "DE": {
      "fields": {
       "title": "Uruk-hai Trupp",
+      "gameText": "Schaden +1 . Charaktere, die gegen diesen Diener kämpfen, erhalten keinen Stärkebonus durch Waffen.",
       "lore": "Uruk-hai greifen in Horden an und gehen schnell in ein Handgemenge über, um Waffen nutzlos werden zu lassen."
      }
     },
@@ -6588,6 +6736,7 @@
     "DE": {
      "fields": {
       "title": "Bösartiger Uruk",
+      "gameText": "Schaden +1 . Zu Beginn jedes Kampfes, an dem dieser Diener beteiligt ist, darfst du für jede Wunde auf dem Charakter, gegen den er kämpft, eine Karte ziehen.",
       "lore": "\"... das duftige Gras von Rohan war zertreten und schwarz geworden, als sie vorübergingen.“"
      }
     },
@@ -6630,6 +6779,7 @@
     "DE": {
      "fields": {
       "title": "Erbeutete Waffe",
+      "gameText": "Muss auf einen [URUK-HAI] Diener gespielt werden. Ziehe eine Karte, wenn du diese Ausrüstung auf einen Diener mit Zwielichtkosten 4 oder mehr spielst.",
       "lore": "Die kämpfenden Uruk-hai nutzen jede Möglichkeit, die sich ihnen bietet, um Sarumans Willen auszuführen."
      }
     },
@@ -6671,6 +6821,7 @@
     "DE": {
      "fields": {
       "title": "Mordors würdig",
+      "gameText": "Zu Beginn der Sammelphase darfst den Einfluss um (1) verringern, um einem [URUK-HAI] Diener bis zum Ende der Sammelphase Appell zu geben. (Zu Beginn der Sammel-phase darfst du eine Karte aus deiner Hand ablegen, um eine Karte zu ziehen.)",
       "lore": "Saruman eilte sich, Saurons Befehl, eine Armee aufzustellen, nachzukommen."
      }
     },
@@ -6715,6 +6866,7 @@
     "DE": {
      "fields": {
       "title": "Schwarzer Reiter",
+      "gameText": "Erbittert. Dieser Diener erhält Stärke +1 für jeden Gefährten, den du entdecken kannst.",
       "lore": "\"Die Neun sind wieder unterwegs. Heimlich haben sie den Fluss überschritten und ziehen nach Westen. Sie haben sich als schwarze Reiter verkleidet.“"
      }
     },
@@ -6774,6 +6926,7 @@
     "DE": {
      "fields": {
       "title": "Ein Schatten nähert sich",
+      "gameText": "Spiele einen Nazgûl. Seine Zwielichtkosten reduzieren sich um 1 für jeden Wald, den du entdecken kannst (maximal -4).",
       "lore": "Frodo zögerte eine Sekunde: Neugier oder irgendeine andere Anwandlung kämpfte gegen seinen Wunsch an, sich zu verbergen."
      }
     },
@@ -6831,6 +6984,7 @@
     "DE": {
      "fields": {
       "title": "Dunkles Verlangen",
+      "gameText": "Jedes Mal, wenn du einen Nazgûl spielst, darfst du den Ringträger zweimal heilen, um eine Lastmarke auf ihn zu legen.",
       "lore": "Er hatte das Gefühl, dass er ihn bloß aufzustreifen brauchte, dann würde er sicher sein."
      }
     },
@@ -6872,6 +7026,7 @@
     "DE": {
      "fields": {
       "title": "Hufgetrappel",
+      "gameText": "Mühe 2. Entdecke einen deiner Nazgûl auf einem Schlachtfeld oder in einem Wald, um ein Reittier aus deinem Spieldeck auf ihn zu spielen.",
       "lore": "... stürzten die schwarzen Pferde den Berg hinunter und nahmen die Verfolgung auf, und die Reiter stießen einen furchtbaren Schrei aus...."
      }
     },
@@ -6913,6 +7068,7 @@
     "DE": {
      "fields": {
       "title": "Bleibender Schatten",
+      "gameText": "Kampf: Verschiebe diesen Effekt aus deinem Unterstützungsbereich auf einen Charakter, der gegen einen Nazgûl kämpft. Lege jedes Mal, wenn dem Träger eine Wunde geheilt wird, eine Lastmarke auf den Ringträger.",
       "lore": "\"Ich bin verwundet... verwundet, und es wird niemals richtig heilen.“"
      }
     },
@@ -6954,6 +7110,7 @@
     "DE": {
      "fields": {
       "title": "Die Antwort vonMinas Morgul",
+      "gameText": "Mühe 2. Entdecke einen Nazgûl, um einen Effekt der Freien Völker aus dem Spiel abzulegen.",
       "lore": "Fahle Blitze flammten auf: gezackte blaue Flammen schossen vom Turm und den umgebenden Bergen empor in die dunklen Wolken."
      }
     },
@@ -6996,6 +7153,7 @@
     "DE": {
      "fields": {
       "title": "Nazgûlklinge",
+      "gameText": "Muss auf einen Nazgûl gespielt werden. Der Träger erhält Stärke +1, wenn er sich auf einem Schlachtfeld oder in einem Wald befindet.",
       "lore": "Angst und Schrecken mögen die Waffen der Nazgûl sein, aber ihr Stahl ist genauso gefährlich."
      }
     },
@@ -7037,6 +7195,7 @@
     "DE": {
      "fields": {
       "title": "Saurons Blick",
+      "gameText": "Kampf: Verschiebe diesen Effekt aus deinem Unterstützungsbereich auf einen Charakter, der gegen einen Nazgûl kämpft. Der Freie Völker Spieler kann keine speziellen Fähigkeiten des Trägers nutzen.",
       "lore": "\"Dann schien er mich plötzlich zu sehen, und er lachte mich aus. Es war grausam. Es war, als ob ich von Dolchen durchbohrt würde.“"
      }
     },
@@ -7075,7 +7234,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Pflichtgefühl"
+      "title": "Pflichtgefühl",
+      "gameText": "Entdecke einen [WRAITH] Diener, um diesen Effekt auf einen nicht-verbundenen Gefährten zu spielen. Maximal 1 pro Gefährte. Lege eine Lastmarke auf den Ringträger, wenn der Träger am Ende der Zuweisungs-phase keinem Kampf zugewiesen ist und ein anderer Gefährte, auf dem kein [WRAITH] Effekt liegt, ist zugewiesen."
      }
     },
     "FR": {},
@@ -7116,7 +7276,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Schattenross"
+      "title": "Schattenross",
+      "gameText": "Muss auf einen Nazgûl gespielt werden. Der Reiter ist erbittert, solange er sich auf einem Schlachtfeld oder in einem Wald befindet. Zuweisung: Zwinge den Freie Völker Spieler, den Reiter einem nicht-verbundenen Gefährten zuzuweisen, auf dem ein [WRAITH] Effekt liegt."
      }
     },
     "FR": {},
@@ -7158,6 +7319,7 @@
     "DE": {
      "fields": {
       "title": "Mordorross",
+      "gameText": "Muss auf einen Nazgûl gespielt werden. Der Reiter erhält Appell . (Zu Beginn der Sammelphase darfst du eine Karte aus deiner Hand ablegen, um eine Karte zu ziehen.) Jedes Mal, wenn der Reiter einen Kampf gewinnt, darfst du 2 Karten ziehen.",
       "lore": "Aber die Schwarzen Reiter ritten wie der Sturmwind...."
      }
     },
@@ -7204,6 +7366,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schwarzes Raubtier",
+      "gameText": "Erbittert. Kampf: Verringere den Einfluss um (2) und lege eine [WRAITH] Karte aus deiner Hand ab um Úlairë Attëa Stärke +3 zu geben.",
       "lore": "Frodo glaubte ein schwaches Zischen wie von giftigem Atem zu hören und hatte ein Gefühl von durchbohrender Kälte."
      }
     },
@@ -7266,6 +7429,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schwarzer Mörder",
+      "gameText": "Erbittert. Zuweisung: Weise Úlairë Cantëa einem Gefährten mit Resistenz 0 zu. Kampf: Entdecke 6 Gefährten und eine andere [WRAITH] Karte, um einen Gefährten, gegen den Úlairë Cantëa kämpft, zu töten.",
       "lore": "\"Fliehe sie! Sprich kein Wort mit ihnen! Sie sind tödlich.“"
      }
     },
@@ -7339,6 +7503,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schwarze Bedrohung",
+      "gameText": "Erbittert. Mühe 1. Reaktion: Strenge Úlairë Enquëa an, wenn du ein [WRAITH] Ereignis spielst, das Mühe X hat, um die Zwielichtkosten dieses Ereignisses um X zu reduzieren.",
       "lore": "\"... das Auenland ist nicht länger ein Schutz für dich.“"
      }
     },
@@ -7400,6 +7565,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schwarzer Feind",
+      "gameText": "Du darfst ein [WRAITH] Reittier aus deinem Ablagestapel spielen, wenn du Úlairë Lemenya spielst.",
       "lore": "Aus dem Durchstich zwischen den Bäumen, den sie gerade verlassen hatten, ritt ein Schwarzer Reiter.“"
      }
     },
@@ -7462,6 +7628,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schwarzer Jäger",
+      "gameText": "Erbittert. Jedes Mal, wenn Úlairë Nelya einen Kampf gewinnt, darfst du eine Karte ziehen.",
       "lore": "\"... Gefahren liegen jetzt vor dir und hinter dir und auf allen Seiten.“"
      }
     },
@@ -7524,6 +7691,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schwarzer Reiter",
+      "gameText": "Die Zwielichtkosten für Reittiere reduzieren sich um 1. Solange Úlairë Nertëa beritten ist, erhalten alle Nazgûl Stärke +1 und Appell .",
       "lore": "\"Beobachtet jeden Schatten!... Schwarze Reiter sind durch Bree geritten.“"
      }
     },
@@ -7569,6 +7737,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schwarzer Geist",
+      "gameText": "Schatten: Strenge Úlairë Otsëa an und lege einen [WRAITH] Effekt aus deiner Hand ab, um einen Effekt der Freien Völker aus dem Spiel abzulegen.",
       "lore": "\"Wir spüren ihre Gegenwart - wir waren unruhig, sobald wir hierher gekommen waren und ehe wir sie überhaupt gesehen hatten; und sie spüren unsere Gegenwart noch stärker.“"
      }
     },
@@ -7631,6 +7800,7 @@
     "DE": {
      "fields": {
       "subtitle": "Schwarzer Schatten",
+      "gameText": "Erbittert. Du darfst Úlairë Toldëa anstrengen, wenn du ihn spielst, um ein [WRAITH] Ereignis aus deinem Ablagestapel auf deine Hand zu nehmen.",
       "lore": "So schwarz waren sie, dass sie schwarze Löcher in dem tiefen Schatten dahinter zu sein schienen."
      }
     },
@@ -7689,6 +7859,7 @@
     "DE": {
      "fields": {
       "title": "Endloses Dasein",
+      "gameText": "Alle Nazgûl erhalten Stärke +3, solange du 6 Gefährten entdecken kannst. Kampf: Lege diesen Effekt ab, um einen Nazgûl zu heilen.",
       "lore": "\"Die Macht ihres Herrn steckt in ihnen, und durch ihn stehen oder fallen sie.“"
      }
     },
@@ -7730,6 +7901,7 @@
     "DE": {
      "fields": {
       "title": "Ungehindert",
+      "gameText": "Kampf: Lege diesen Effekt ab, um einem Nazgûl für jede folgende Bedingung, die gültig ist, Stärke +1 zu geben: er befindet sich auf einem Schlachtfeld oder in einem Wald; er kämpft gegen einen Gefährten mit Resistenz 4 oder weniger; er ist ausgerüstet; er ist in einem erbitterten Kampf.",
       "lore": "\"Wer ist da?“"
      }
     },
@@ -7777,6 +7949,7 @@
      "fields": {
       "title": "Der Hexenkönig",
       "subtitle": "Schwarzer Herrscher",
+      "gameText": "Erbittert. Die Zwielichtkosten des Hexenkönigs reduzieren sich um 1 für jede Wunde auf dem Ringträger. Jedes Mal, wenn ein Gefährte gespielt wird, darfst du diese Karte aus der Hand aufdecken, um den Ringträger anzustrengen.",
       "lore": "Er machte einen Satz vorwärts und sprang auf Frodo zu."
      }
     },
@@ -7837,6 +8010,7 @@
      "fields": {
       "title": "Die bestie des Hexenkönigs",
       "subtitle": "Gefährliche Kreatur",
+      "gameText": "Muss auf einen Nazgûl gespielt werden. Wenn der Hexenkönig der Reiter ist, darfst du ihn zweimal anstrengen, nachdem alle Kämpfe und alle erbitterten Kämpfe abgehandelt wurden, um ihm eine weitere Zuweisungs- und Kampfphase zu ermöglichen.",
       "lore": "Der große Schatten kam herab...."
      }
     },
@@ -7893,7 +8067,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Der Winkel"
+      "title": "Der Winkel",
+      "gameText": "Wald. Schatten: Spiele einen Nazgûl (oder entdecke 6 Gefährten und lege 2 Karten aus der Hand ab), um eine Karte zu ziehen."
      }
     },
     "FR": {},
@@ -7933,7 +8108,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Die Brücke von Khazad-dûm"
+      "title": "Die Brücke von Khazad-dûm",
+      "gameText": "Schlachtfeld. Unterirdisch. Die Zwielichtkosten des Balrogs reduzieren sich um 3."
      }
     },
     "FR": {},
@@ -7971,7 +8147,11 @@
     }
    ],
    "lang": {
-    "DE": {},
+    "DE": {
+     "fields": {
+      "gameText": "Gebirge. Manöver: Verringere den Einfluss um (2) und strenge deinen nicht-erbitterten Diener an, um ihn bis zur Sammelphase erbittert zu machen."
+     }
+    },
     "FR": {},
     "IT": {}
    }
@@ -8009,7 +8189,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Berg des Auges"
+      "title": "Berg des Auges",
+      "gameText": "Schlachtfeld. Wald. Solange du 3 Diener (oder 6 Gefährten) ent-decken kannst, erhält jeder nicht-verbundene Gefährte Resistenz -2."
      }
     },
     "FR": {},
@@ -8049,7 +8230,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Marktplatz in Hobbingen"
+      "title": "Marktplatz in Hobbingen",
+      "gameText": "Heimstatt. Verwunde jeden Diener, der kein Schleicher ist, wenn sich die Gemeinschaft von hier fortbewegt."
      }
     },
     "FR": {},
@@ -8089,7 +8271,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Nördlicher Pelennor"
+      "title": "Nördlicher Pelennor",
+      "gameText": "Schlachtfeld. Ebene. Schatten: Einer deiner Schleicher-Diener verliert seine Schleicher-Fähigkeit bis zur Sammelphase."
      }
     },
     "FR": {},
@@ -8129,7 +8312,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Die Ufer von Nen Hithoel"
+      "title": "Die Ufer von Nen Hithoel",
+      "gameText": "Fluss. Schatten: Entdecke 5 [ORC] Orks, um zu verhindern, dass die Gemeinschaft in diesem Zug weiterzieht."
      }
     },
     "FR": {},
@@ -8169,7 +8353,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Die Hänge des Orodruin"
+      "title": "Die Hänge des Orodruin",
+      "gameText": "Gebirge. Schatten: Verringere den Einfluss um (2) und lege 2 Freie Völker Karten aus deiner Hand ab, um eine Karte zu ziehen."
      }
     },
     "FR": {},
@@ -8207,7 +8392,11 @@
     }
    ],
    "lang": {
-    "DE": {},
+    "DE": {
+     "fields": {
+      "gameText": "Gebirge. Jedes Mal, wenn einer deiner Zwerge einen Kampf gewinnt, darfst du eine Karte ziehen."
+     }
+    },
     "FR": {},
     "IT": {}
    }
@@ -8245,7 +8434,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Schlachtfeld im Ödland"
+      "title": "Schlachtfeld im Ödland",
+      "gameText": "Ebene. Kampf: Strenge einen deiner Menschen (außer einen zähen Menschen) an, um ihm Schaden+1 zu geben."
      }
     },
     "FR": {},

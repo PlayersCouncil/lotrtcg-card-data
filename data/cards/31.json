@@ -21,7 +21,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 1,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a [Dwarven] character. While bearer is at a mountain site, he is damage +1.",
+      "gameText": "Bearer must be a [DWARVEN] character. While bearer is at a mountain site, he is damage +1.",
       "lore": "'Buckler and corslet, axe and sword / And shining spears were laid in hoard.'"
      },
      "images": {
@@ -49,7 +49,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 3,
-      "gameText": "At sites 1 to 5, discard a [Dwarven] follower with a twilight cost of X to play X [Dwarven] cards (except events) from your draw deck. At any other site, heal Thorin twice.",
+      "gameText": "At sites 1 to 5, discard a [DWARVEN] follower with a twilight cost of X to play X [DWARVEN] cards (except events) from your draw deck. At any other site, heal Thorin twice.",
       "lore": "'Far over the misty mountains cold. To dungeons deep and caverns old...'"
      },
      "images": {
@@ -77,7 +77,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Fellowship: Add (1) to take a card stacked here into hand. Regroup: Exert an [Elven] ally to stack an [Elven] event (or Lore of Imladris) from your discard pile on Emeralds of Girion.",
+      "gameText": "Fellowship: Add (1) to take a card stacked here into hand. Regroup: Exert an [ELVEN] ally to stack an [ELVEN] event (or Lore of Imladris) from your discard pile on Emeralds of Girion.",
       "lore": "'The Necklace of Girion, Lord of Dale, made of five hundred emeralds green as grass...'"
      },
      "images": {
@@ -105,7 +105,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Fortification. To play, exert a [Dwarven] companion. If the fellowship moves during the regroup phase, discard this possession. At sites 7 and 8, each minion skirmishing a [Dwarven] companion is strength -3.",
+      "gameText": "Fortification. To play, exert a [DWARVEN] companion. If the fellowship moves during the regroup phase, discard this possession. At sites 7 and 8, each minion skirmishing a [DWARVEN] companion is strength -3.",
       "lore": "Thorin barricades himself in the mountain."
      },
      "images": {
@@ -163,7 +163,7 @@
       "subtypes": "Shield",
       "twilight": 1,
       "strengthMod": "+1",
-      "gameText": "Bearer must be Thorin. The twilight cost of each [Dwarven] event is -1. Response: If Thorin is about to take a wound, discard this possession to prevent that wound.",
+      "gameText": "Bearer must be Thorin. The twilight cost of each [DWARVEN] event is -1. Response: If Thorin is about to take a wound, discard this possession to prevent that wound.",
       "lore": "'...his armour rent, wielding nothing but an oaken branch as a shield...'"
      },
      "images": {
@@ -191,7 +191,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Fellowship: Add (1) to take a card stacked here into hand. Regroup: Exert a [Dwarven] companion to stack a [Dwarven] event from your draw deck on the Arkenstone (limit once per phase).",
+      "gameText": "Fellowship: Add (1) to take a card stacked here into hand. Regroup: Exert a [DWARVEN] companion to stack a [DWARVEN] event from your draw deck on the Arkenstone (limit once per phase).",
       "lore": "'It was a globe with a thousand facets; it shone like silver in the firelight... like rain upon the Moon!'"
      },
      "images": {
@@ -326,7 +326,7 @@
       "unique": 4,
       "subtypes": "Archery",
       "twilight": 2,
-      "gameText": "Spot an [Elven] archer ally to exert a minion. Until the regroup phase, that ally is strength +2 and participates in archery fire and skirmishes.",
+      "gameText": "Spot an [ELVEN] archer ally to exert a minion. Until the regroup phase, that ally is strength +2 and participates in archery fire and skirmishes.",
       "lore": "'Are we are not part of this world? Tell me, mellon, when did we let evil become stronger than us?'"
      },
      "images": {
@@ -359,7 +359,7 @@
       "vitality": 4,
       "siteNumber": 5,
       "block": "Hobbit",
-      "gameText": "Maneuver: Exert Thorin twice or discard a [Dwarven] artifact to allow Thranduil to participate in skirmishes until the regroup phase.",
+      "gameText": "Maneuver: Exert Thorin twice or discard a [DWARVEN] artifact to allow Thranduil to participate in skirmishes until the regroup phase.",
       "lore": "'I came to reclaim something of mine.'",
       "homeSites": [
        "5"
@@ -391,7 +391,7 @@
       "unique": 1,
       "subtypes": "Man",
       "twilight": 3,
-      "gameText": "Aid – Exert Gandalf. While Beorn is attached, he cannot be discarded by Shadow cards. Each time bearer wins a skirmish, you may take a [Gandalf] card from your discard pile into hand.",
+      "gameText": "Aid – Exert Gandalf. While Beorn is attached, he cannot be discarded by Shadow cards. Each time bearer wins a skirmish, you may take a [GANDALF] card from your discard pile into hand.",
       "lore": "'My people were the first to live in the mountains.'"
      },
      "images": {
@@ -419,7 +419,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 3,
-      "gameText": "Spell. Exert Gandalf to play a [Gandalf] follower from your draw deck or discard pile. You may attach a [Gandalf] follower from your support area to a companion (without paying the aid cost).",
+      "gameText": "Spell. Exert Gandalf to play a [GANDALF] follower from your draw deck or discard pile. You may attach a [GANDALF] follower from your support area to a companion (without paying the aid cost).",
       "lore": "'...the rush of their wide wings was like a gale...'"
      },
      "images": {
@@ -448,7 +448,7 @@
       "unique": 1,
       "subtypes": "Eagle",
       "twilight": 1,
-      "gameText": "Aid – Discard a [Gandalf] card from hand. Skirmish: Transfer Gwaihir to your support area to cancel a skirmish involving bearer and a mounted Orc.",
+      "gameText": "Aid – Discard a [GANDALF] card from hand. Skirmish: Transfer Gwaihir to your support area to cancel a skirmish involving bearer and a mounted Orc.",
       "lore": "'The Lord of the Eagles hears this as he looks down from the mountains.'"
      },
      "images": {
@@ -476,7 +476,7 @@
       "unique": 4,
       "subtypes": "Assignment",
       "twilight": 3,
-      "gameText": "Spell. Each [Dwarven] companion bearing a follower is strength +2 (and defender +1 if it is a [Gandalf] follower) until the regroup phase.",
+      "gameText": "Spell. Each [DWARVEN] companion bearing a follower is strength +2 (and defender +1 if it is a [GANDALF] follower) until the regroup phase.",
       "lore": "'The roar of his voice was like drums... he tossed wolves and goblins from his path like straws and feathers.'"
      },
      "images": {
@@ -541,7 +541,7 @@
       "subtypes": "Staff",
       "twilight": 2,
       "vitalityMod": "+1",
-      "gameText": "Bearer must be a Wizard. At the start of each of your turns, you may exert bearer to take a [Gandalf] spell from your draw deck into your hand.",
+      "gameText": "Bearer must be a Wizard. At the start of each of your turns, you may exert bearer to take a [GANDALF] spell from your draw deck into your hand.",
       "lore": "'The staff in the hand of a Wizard may be more than a prop for age...'"
      },
      "images": {
@@ -569,7 +569,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "While you can spot Gollum, each [Gandalf] event gains this cost: \"add a doubt.\" At the end of your Shadow phase, you may discard an Orc from play to play Gollum from your draw deck or discard pile.",
+      "gameText": "While you can spot Gollum, each [GANDALF] event gains this cost: \"add a doubt.\" At the end of your Shadow phase, you may discard an Orc from play to play Gollum from your draw deck or discard pile.",
       "lore": "'Nasty goblinses are better than old bones, precious. Better than nothing!'"
      },
      "images": {
@@ -656,7 +656,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time the fellowship moves, add (2). Response: If Bilbo exerts or takes a wound, exert a minion and discard a card from hand to discard a [Shire] card (except Bilbo). The Free Peoples player may discard 2 cards from hand to prevent this.",
+      "gameText": "Each time the fellowship moves, add (2). Response: If Bilbo exerts or takes a wound, exert a minion and discard a card from hand to discard a [SHIRE] card (except Bilbo). The Free Peoples player may discard 2 cards from hand to prevent this.",
       "lore": "'It like riddles, praps it does, does it?'"
      },
      "images": {
@@ -688,7 +688,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 3,
-      "gameText": "Damage +1. Each time you play a mount, you may make the Free Peoples player exert a [Dwarven] companion.",
+      "gameText": "Damage +1. Each time you play a mount, you may make the Free Peoples player exert a [DWARVEN] companion.",
       "lore": "'Do you smell it? The scent of fear? I remember your father reeked of it... Thorin, son of Thrain.'"
      },
      "images": {
@@ -750,7 +750,7 @@
       "twilight": 3,
       "strengthMod": "+2",
       "vitalityMod": "+1",
-      "gameText": "Bearer must be an Orc. Bearer is fierce. Each time bearer wins a skirmish, the Free Peoples player must exert a [Dwarven] companion for each 2 [Gandalf] cards you spot.",
+      "gameText": "Bearer must be an Orc. Bearer is fierce. Each time bearer wins a skirmish, the Free Peoples player must exert a [DWARVEN] companion for each 2 [GANDALF] cards you spot.",
       "lore": "'The Dwarf-scum are over there! After them!'"
      },
      "images": {
@@ -868,7 +868,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time the fellowship moves to site 5, discard each weapon borne by a [Dwarven] companion. Skirmish: Remove (3) to make a [Dwarven] character strength -X (limit -3), where X is the number of [Elven] allies you spot.",
+      "gameText": "Each time the fellowship moves to site 5, discard each weapon borne by a [DWARVEN] companion. Skirmish: Remove (3) to make a [DWARVEN] character strength -X (limit -3), where X is the number of [ELVEN] allies you spot.",
       "lore": "'Stay here if you will, and rot.'"
      },
      "images": {
@@ -899,7 +899,7 @@
       "strength": 5,
       "vitality": 1,
       "siteNumber": 4,
-      "gameText": "When you play this minion, you may spot another [Moria] card to add (2).",
+      "gameText": "When you play this minion, you may spot another [MORIA] card to add (2).",
       "lore": "'Dwarves, your Malevolence. We found them on the front porch.'"
      },
      "images": {
@@ -928,7 +928,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 0,
       "strengthMod": "+2",
-      "gameText": "To play, spot a [Moria] card. Bearer must be an Orc. When you play this possession, you may draw a card.",
+      "gameText": "To play, spot a [MORIA] card. Bearer must be an Orc. When you play this possession, you may draw a card.",
       "lore": "'You'll be beaten and battered, from racks you'll be hung!'"
      },
      "images": {
@@ -987,7 +987,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 1,
-      "gameText": "You may exert The Great Goblin twice to play this event from your discard pile. Exert 2 Orcs to discard a [Dwarven] possession or [Dwarven] artifact borne by a companion.",
+      "gameText": "You may exert The Great Goblin twice to play this event from your discard pile. Exert 2 Orcs to discard a [DWARVEN] possession or [DWARVEN] artifact borne by a companion.",
       "lore": "'That's not a song. It's an abomination!'"
      },
      "images": {
@@ -1015,7 +1015,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, spot a [Moria] card. Response: If your Orc wins a skirmish, discard cards and wounds on that Orc and stack that Orc on this condition. Shadow: Play an Orc stacked here as if played from hand.",
+      "gameText": "To play, spot a [MORIA] card. Response: If your Orc wins a skirmish, discard cards and wounds on that Orc and stack that Orc on this condition. Shadow: Play an Orc stacked here as if played from hand.",
       "lore": "'Bones will be shattered, necks will be wrung!'"
      },
      "images": {
@@ -1043,7 +1043,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "To play, spot a [Moria] card. Each time you play a weapon, add (1). Response: If an Orc is about to take a wound, discard this condition or remove (3) to prevent that wound.",
+      "gameText": "To play, spot a [MORIA] card. Each time you play a weapon, add (1). Response: If an Orc is about to take a wound, discard this condition or remove (3) to prevent that wound.",
       "lore": "'You will die down here and never be found, down in the deep of Goblin town.'"
      },
      "images": {
@@ -1075,7 +1075,7 @@
       "strength": 10,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "Fierce. Maneuver: Exert The Great Goblin twice to reveal the Free Peoples player's hand. Choose and discard a revealed [Dwarven] event.",
+      "gameText": "Fierce. Maneuver: Exert The Great Goblin twice to reveal the Free Peoples player's hand. Choose and discard a revealed [DWARVEN] event.",
       "lore": "'Well, well, well! Look who it is! Thorin, son of Thrain, son of Thror, king under the mountain.'"
      },
      "images": {
@@ -1107,7 +1107,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Damage +1. When you play Bolg, you may play an Orc from your discard pile for each [Dwarven] companion over 3. Maneuver: Spot an [Elven] archer to make Bolg fierce until the regroup phase.",
+      "gameText": "Damage +1. When you play Bolg, you may play an Orc from your discard pile for each [DWARVEN] companion over 3. Maneuver: Spot an [ELVEN] archer to make Bolg fierce until the regroup phase.",
       "lore": "'Woodland Elves! The King's son and a She-elf.'"
      },
      "images": {
@@ -1190,7 +1190,7 @@
       "unique": 4,
       "subtypes": "Regroup",
       "twilight": 1,
-      "gameText": "Exert 2 [Dwarven] companions to discard up to 2 minions (except Smaug) and draw 3 cards. If the fellowship is at a river, make the move limit +1 for this turn.",
+      "gameText": "Exert 2 [DWARVEN] companions to discard up to 2 minions (except Smaug) and draw 3 cards. If the fellowship is at a river, make the move limit +1 for this turn.",
       "lore": "'I am the friend of bears and the guest of eagles. I am Ringwinner and Luckwearer; and I am Barrel-rider.'"
      },
      "images": {
@@ -1247,7 +1247,7 @@
       "unique": 1,
       "subtypes": "Bird",
       "twilight": 1,
-      "gameText": "Aid – Exert Bilbo. Maneuver: If Old Thrush is attached, discard him to take into hand a Free Peoples card (except [Gandalf] or [Elven]) from your draw deck or discard pile.",
+      "gameText": "Aid – Exert Bilbo. Maneuver: If Old Thrush is attached, discard him to take into hand a Free Peoples card (except [GANDALF] or [ELVEN]) from your draw deck or discard pile.",
       "lore": "The Men of Dale understand the language of birds."
      },
      "images": {
@@ -1304,7 +1304,7 @@
       "block": "Hobbit",
       "shadowNumber": 4,
       "arrowDirection": "Right",
-      "gameText": "Fellowship: Spot a [Gandalf] staff or play it from your draw deck to prevent Gandalf from being discarded until the end of turn.",
+      "gameText": "Fellowship: Spot a [GANDALF] staff or play it from your draw deck to prevent Gandalf from being discarded until the end of turn.",
       "homeSites": [
        "4"
       ]
@@ -1366,7 +1366,7 @@
       "block": "Hobbit",
       "shadowNumber": 7,
       "arrowDirection": "Right",
-      "gameText": "Forest. River. Assignment: Exert your Orc to prevent Gandalf or an [Elven] ally from being assigned to a skirmish.",
+      "gameText": "Forest. River. Assignment: Exert your Orc to prevent Gandalf or an [ELVEN] ally from being assigned to a skirmish.",
       "homeSites": [
        "5"
       ]
@@ -1397,7 +1397,7 @@
       "block": "Hobbit",
       "shadowNumber": 9,
       "arrowDirection": "Right",
-      "gameText": "Mountain. Underground. If you cannot spot the [Dwarven] Arkenstone, the twilight cost of each minion is -1.",
+      "gameText": "Mountain. Underground. If you cannot spot the [DWARVEN] Arkenstone, the twilight cost of each minion is -1.",
       "homeSites": [
        "9"
       ]
@@ -1486,7 +1486,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Each time a companion or a follower is played at site 5, the Free Peoples player must exert 2 [Dwarven] companions. Shadow: Discard this condition or exert 3 Spiders to draw 3 cards.",
+      "gameText": "Each time a companion or a follower is played at site 5, the Free Peoples player must exert 2 [DWARVEN] companions. Shadow: Discard this condition or exert 3 Spiders to draw 3 cards.",
       "lore": "'Bombur has fallen in! Bombur is drowning!'"
      },
      "images": {
@@ -1698,7 +1698,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Discard this condition if Bilbo wins a skirmish. Regroup: Discard a minion (or exert a Troll) to transfer this condition to a [Dwarven] companion. Bearer cannot be assigned to a skirmish by any player.",
+      "gameText": "Discard this condition if Bilbo wins a skirmish. Regroup: Discard a minion (or exert a Troll) to transfer this condition to a [DWARVEN] companion. Bearer cannot be assigned to a skirmish by any player.",
       "lore": "'...a nasty smelly sack over his head.'"
      },
      "images": {

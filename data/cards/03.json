@@ -35,6 +35,7 @@
     "DE": {
      "fields": {
       "title": "Das Buch von Mazarbul",
+      "gameText": "Erzählung. Muss auf einen Zwerg gespielt werden. Ziehe zu Beginn deiner Gemeinschaftsphase eine Karte für jeden Zwergengefährten, wenn sich die Gemeinschaft an Ort 4 oder höher befindet.",
       "lore": "\"Es scheint eine Chronik über das Schicksal von Balins Leuten zu sein...“"
      },
      "images": {
@@ -44,6 +45,7 @@
     "ES": {
      "fields": {
       "title": "Libro de Mazarbul",
+      "gameText": "Cuento. El portador debe ser un Enano. Al principio de cada fase de comunidad cuando la comunidad esta en el sitio 4 o superior, puedes robar una carta por cada compañero Enano.",
       "lore": "“Parece ser un registro de los azares y fortunas que cayeron sobre el pueblo de Balin...”"
      },
      "images": {
@@ -53,6 +55,7 @@
     "FR": {
      "fields": {
       "title": "Le Livre de Mazarbul",
+      "gameText": "Récit. Le détenteur doit être un Nain. Au début de chaque phase de compagnie, si la compagnie est au site 4 ou plus, vous pouvez piochez une carte pour chaque compagnon Nain.",
       "lore": "« “Ce semble être un registre des fortunes des gens de Balin...” »"
      },
      "images": {
@@ -62,6 +65,7 @@
     "IT": {
      "fields": {
       "title": "Libro di Mazarbul",
+      "gameText": "Racconto. Il possessore deve essere un Nano. All’inizio di ogni fase della Compagnia, quando la compagnia è al sito 4 o successivo, puoi pescare una carta per ogni compagno Nano.",
       "lore": "“‘Parrebbe essere l'epopea del popolo di Balin...'”"
      },
      "images": {
@@ -126,6 +130,7 @@
     "DE": {
      "fields": {
       "title": "Gimlis Pfeife",
+      "gameText": "Muss auf Gimli gespielt werden. Gemeinschaft. Strenge Gimli an, um die Zahl der Pfeifen, die du entdecken kannst, um 1 zu erhöhen.",
       "lore": "\"Und sicherlich hat sich die Kunst, das echte Kraut zu rauchen, in den letzten Jahrhunderten von Bree aus unter den Zwergen und anderem Volk... verbreitet.“"
      },
      "images": {
@@ -135,6 +140,7 @@
     "ES": {
      "fields": {
       "title": "La Pipa de Gimli",
+      "gameText": "El portador debe ser Gimli. Comunidad: Esfuerza a Gimli para añadir 1 al número de pipas que puedes avistar.",
       "lore": "“...fue en Bree donde nació el arte de fumar la verdadera hierba, y desde allí se extendió en el curso de los últimos siglos entre los Enanos y algunos otros pueblos...”"
      },
      "images": {
@@ -144,6 +150,7 @@
     "FR": {
      "fields": {
       "title": "La Pipe de Gimli",
+      "gameText": "Le détenteur doit être Gimli. Compagnie : Affaiblissez Gimli pour ajouter 1 au nombre de pipes que vous désignez.",
       "lore": "« “Et c'est certainement de Bree que l'art de fumer l'herbe véritable se répandit au cours des siècles récents parmi les Nains et autres gens...” »"
      },
      "images": {
@@ -153,6 +160,7 @@
     "IT": {
      "fields": {
       "title": "La Pipa di Gimli",
+      "gameText": "Il possessore deve essere Gimli. Compagnia: Sforza Gimli per aggiungere 1 al numero di pipe che puoi avvistare.",
       "lore": "“‘Fu certo da Brea che l'arte di fumare l'autentica erba pipa si è diffusa recentemente fra i Nani e fra altre genti ancora...'”"
      },
      "images": {
@@ -200,6 +208,7 @@
     "DE": {
      "fields": {
       "title": "Die Minen von Khazad-Dûm",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Jedes Mal, wenn du eine [DWARVEN] Erzählung spielst, darfst du einen Zwergengefährten heilen.",
       "lore": "\"Moria! Moria! Das Wunder der Nördlichen Welt!“"
      },
      "images": {
@@ -209,6 +218,7 @@
     "ES": {
      "fields": {
       "title": "Minas de Khazad-Dûm",
+      "gameText": "Cada vez que juegas un cuento [DWARVEN], puedes curar un compañero Enano.",
       "lore": "“¡Moria! ¡Moria! ¡Maravilla del mundo del norte!”"
      },
      "images": {
@@ -218,6 +228,7 @@
     "FR": {
      "fields": {
       "title": "Les Mines de Khazad-dûm",
+      "gameText": "Chaque fois que vous jouez un récit [DWARVEN], vous pouvez guérir un compagnon Nain.",
       "lore": "« “La Moria! La Moria! Merveille du monde septentrional!” »"
      },
      "images": {
@@ -227,6 +238,7 @@
     "IT": {
      "fields": {
       "title": "Le Miniere di Khazad-Dûm",
+      "gameText": "Giocala nella tua area di supporto. Ogni volta che giochi un racconto [DWARVEN], puoi curare un compagno Nano.",
       "lore": "“‘Moria! Moria! Meraviglia del Mondo Nordico!'”"
      },
      "images": {
@@ -290,7 +302,7 @@
      "batch": "pc-2025-12-13",
      "fields": {
       "subtypes": "Support Area",
-      "gameText": "Fellowship: Exert a [dwarven] companion to heal a [dwarven] ally. Skirmish: Exert a [dwarven] ally to add that ally's strength and damage bonuses to an unbound [dwarven] companion. Regroup: Exert a [dwarven] ally to heal a [dwarven] companion."
+      "gameText": "Fellowship: Exert a [DWARVEN] companion to heal a [DWARVEN] ally. Skirmish: Exert a [DWARVEN] ally to add that ally's strength and damage bonuses to an unbound [DWARVEN] companion. Regroup: Exert a [DWARVEN] ally to heal a [DWARVEN] companion."
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S004.2_card.jpg",
@@ -316,6 +328,7 @@
     "DE": {
      "fields": {
       "title": "Ein königlicher Empfang",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Sammeln: Strenge einen Zwergenverbündeten an, um einen Zwergengefährten zu heilen.",
       "lore": "\"Es könnte sogar sein, dass Zwerge dort sind und wir Balin, Fundins Sohn, in irgendeiner tiefen Halle seines Vaters finden.“"
      },
      "images": {
@@ -325,6 +338,7 @@
     "ES": {
      "fields": {
       "title": "Una Bienvenida Real",
+      "gameText": "Reagrupación: Esfuerza un aliado Enano para curar un compañero Enano.",
       "lore": "“Incluso hay una oportunidad de que haya Enanos, y que en los profundos salones de sus padres, se pueda encontrar a Balin hijo de Fundin.”"
      },
      "images": {
@@ -334,6 +348,7 @@
     "FR": {
      "fields": {
       "title": "Un Accueil Royal",
+      "gameText": "Ralliement : Affaiblissez un allié Nain pour guérir un compagnon Nain.",
       "lore": "« “Il y a même une chance qu'il y ait des Nains et que l'on puisse y trouver, dans quelque salle profonde de ses ancêtres, Balin fils de Fundin.” »"
      },
      "images": {
@@ -343,6 +358,7 @@
     "IT": {
      "fields": {
       "title": "Un Benvenuto Reale",
+      "gameText": "Raccolta: Sforza un alleato Nano per curare un compagno Nano.",
       "lore": "“‘E' persino possibile che vi abitino ancora i Nani, e che in qualche profonda dimora dei suoi padri si trovi Balin figlio di Fundin.'”"
      },
      "images": {
@@ -393,7 +409,7 @@
      "gemp_id": "53_5",
      "fields": {
       "subtypes": "Support Area",
-      "gameText": "Tale. To play, exert a Dwarf. The twilight cost of each [moria] weapon is +1. Fellowship: Discard this condition to hinder a Shadow condition (or discard up to 2 [moria] conditions)."
+      "gameText": "Tale. To play, exert a Dwarf. The twilight cost of each [MORIA] weapon is +1. Fellowship: Discard this condition to hinder a Shadow condition (or discard up to 2 [MORIA] conditions)."
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S005.1_card.jpg",
@@ -406,6 +422,7 @@
     "DE": {
      "fields": {
       "title": "Durins Lied",
+      "gameText": "Erzählung. Strenge einen Zwerg an, um diese Karte in deinen Unterstützungsbereich zu spielen. Die Zwielichtkosten aller [MORIA] Waffen erhöhen sich um 2. Gemeinschaft. Lege diesen Effekt ab, um bis zu 2 [MORIA] Effekte abzulegen.",
       "lore": "\"Kein Harfner sang, kein Hammer fällt / Das Dunkle herrscht in Durins Welt...“"
      },
      "images": {
@@ -415,6 +432,7 @@
     "ES": {
      "fields": {
       "title": "Canción de Dúrin",
+      "gameText": "Cuento. Para jugarla, esfuerza un Enano. El coste de penumbra de cada arma [MORIA] es +2. Comunidad: Descarta esta condición para descartar hasta 2 condiciones [MORIA].",
       "lore": "“El arpa ya no suena, el martillo no cae; / la sombra habita en las salas de Durin...”"
      },
      "images": {
@@ -424,6 +442,7 @@
     "FR": {
      "fields": {
       "title": "Chanson de Durin",
+      "gameText": "Récit. Pour jouer, affaiblissez un Nain. Le coût crépusculaire de chaque arme [MORIA] est de +2. Compagnie : Défaussez cette situation pour défausser jusqu’à 2 situations [MORIA].",
       "lore": "« Nulle harpe n'est pincée, nul marteau ne frappe / Les ténèbres règnent dans les salles de Durin...»"
      },
      "images": {
@@ -433,6 +452,7 @@
     "IT": {
      "fields": {
       "title": "La Canzone di Durin",
+      "gameText": "Racconto. Per giocarla, sforza un Nano. Il costo crepuscolo di ogni arma [MORIA] aumenta di +2. Compagnia: Scarta questa condizione per scartare fino a 2 condizioni [MORIA].",
       "lore": "“Nessun'arpa vibrante, nessun ritmo di martelli: / Regna l'oscurità su miniere e castelli...”"
      },
      "images": {
@@ -480,6 +500,7 @@
     "DE": {
      "fields": {
       "title": "Tumult im Rat",
+      "gameText": "Gemeinschaft. Decke eine zufällig bestimmte Karte aus der Hand eines Gegenspielers auf. Mische bis zu X [DWARVEN] Karten aus deinem Ablagestapel in dein Spieldeck, wobei X den Zwielichtkosten der aufgedeckten Karte entspricht.",
       "lore": "\"Eher will ich sterben, als dass ich den Ring in den Händen eines Elben sehe!“"
      },
      "images": {
@@ -489,6 +510,7 @@
     "ES": {
      "fields": {
       "title": "Tormenta de Discusiones",
+      "gameText": "Comunidad: Revela una carta al azar de la mano de un oponente. Mezcla hasta X cartas [DWARVEN] de tu pila de descartes en tu mazo de robar, donde X es el coste de penumbra de la carta revelada.",
       "lore": "“¡Antes muerto que ver el Anillo en manos de un Elfo!”"
      },
      "images": {
@@ -498,6 +520,7 @@
     "FR": {
      "fields": {
       "title": "Querelle Orageuse",
+      "gameText": "Compagnie : Révélez une carte au hasard de la main de votre adversaire. Mélangez jusqu’à X cartes [DWARVEN] de votre pile de défausse dans votre pioche, où X est le coût crépusculaire de la carte révélée.",
       "lore": "« “Je serai mort avant de voir l'Anneau entre les mains d'un Elfe!” »"
      },
      "images": {
@@ -507,6 +530,7 @@
     "IT": {
      "fields": {
       "title": "Discussione Tempestosa",
+      "gameText": "Compagnia: Mostra una carta a caso della mano dell’avversario. Mescola fino a X carte [DWARVEN] dalla tua pila degli scarti nel tuo mazzo di gioco, dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“‘Sarò morto prima di vedere l'Anello nelle mani di un Elfo!'”"
      },
      "images": {
@@ -576,6 +600,7 @@
     "DE": {
      "fields": {
       "subtitle": "Reiterin des Elbenvolks",
+      "gameText": "Waldläufer. Reaktion: Lege 3 Karten aus deiner Hand ab, wenn der Ringträger verwundet wird, um diese Verwundung zu verhindern.",
       "lore": "\"Wenn ich den Fluss überquere, wird die Macht meines Volkes ihn beschützen.“"
      },
      "images": {
@@ -585,6 +610,7 @@
     "ES": {
      "fields": {
       "subtitle": "Jinete Elfa",
+      "gameText": "Montaraz. Respuesta: Si el Portador del Anillo va a recibir una herida, descarta 3 cartas de la mano para prevenir esa herida.",
       "lore": "“Si logro cruzar el río, el poder de mi gente le protegerá.”"
      },
      "images": {
@@ -594,6 +620,7 @@
     "FR": {
      "fields": {
       "subtitle": "Cavalière Elfe",
+      "gameText": "Rôdeur. Réponse : Si le Porteur de l’Anneau est sur le point d’être blessé, défaussez 3 cartes de votre main pour prévenir la blessure.",
       "lore": "« “Si je peux franchir la rivière, la puissance de mon peuple le préservera.” »"
      },
      "images": {
@@ -603,6 +630,7 @@
     "IT": {
      "fields": {
       "subtitle": "Cavaliere Elfico",
+      "gameText": "Ramingo. Risposta: Se il Portatore dell’Anello sta per subire una ferita, scarta 3 carte dalla tua mano per prevenire quella ferita.",
       "lore": "“‘Se riesco ad attraversare il fiume, il potere del mio popolo lo proteggerà'”"
      },
      "images": {
@@ -672,6 +700,7 @@
     "DE": {
      "fields": {
       "subtitle": "Dame Undómiel",
+      "gameText": "Solange du 3 [ELVEN] Verbündete mit Heimatort 3 entdecken kannst, erhalten alle Diener, die gegen Arwen kämpfen Stärke -3.",
       "lore": "...doch sah sie königlich aus, und in ihrem nachdenklichen Blick lag Weisheit wie bei jemandem, der viele Dinge kennt, die die Jahre bringen."
      },
      "images": {
@@ -681,6 +710,7 @@
     "ES": {
      "fields": {
       "subtitle": "Dama Undómiel",
+      "gameText": "Mientras puedas avistar 3 aliados [ELVEN] cuyo hogar sea el sitio 3, cada siervo en una escaramuza contra Arwen es fuerza -3.",
       "lore": "“...y la mirada revelaba conocimiento y sabiduría, como si hubiera visto todas las cosas que traen los años.”"
      },
      "images": {
@@ -690,6 +720,7 @@
     "FR": {
      "fields": {
       "subtitle": "Dame Undómiel",
+      "gameText": "Tant que vous pouvez désigner 3 alliés [Œ] dont la demeure est un site 3, chaque séide combattant Arwen a -3 en force.",
       "lore": "« ...elle avait de plus un port de reine, la pensée et le savoir se révélaient dans son regard comme dans celui de quelqu'un qui a connu maintes choses qu'apportent les années. »"
      },
      "images": {
@@ -699,6 +730,7 @@
     "IT": {
      "fields": {
       "subtitle": "Dama Undómiel",
+      "gameText": "Mentre puoi avvistare 3 alleati [ELVEN] la cui casa è il sito 3, ogni servitore che sta schermagliando con Arwen sottrae -3 alla forza.",
       "lore": "“Il portamento era regale e lo sguardo rivelava riflessione e saggezza, apprese attraverso anni di esperienza.”"
      },
      "images": {
@@ -746,6 +778,7 @@
     "DE": {
      "fields": {
       "title": "Beren und Lúthien",
+      "gameText": "Erzählung. Kampf: Strenge einen [ELVEN] Verbündeten an, um die unterste Karte deines Spieldecks abzulegen. Wenn diese Karte eine [ELVEN] Karte ist, dann gib einem Diener, der gegen einen Elben kämpft, Stärke -1.",
       "lore": "\"Mit Elbenlaut rief er sie an: / Tinúviel! Tinúviel! / Da hielt sie ein im raschen Lauf / Die Stimme schlug sie in den Bann.“"
      },
      "images": {
@@ -755,6 +788,7 @@
     "ES": {
      "fields": {
       "title": "Beren y Lúthien",
+      "gameText": "Cuento. Escaramuza: Esfuerza un aliado [ELVEN] para descartar la carta inferior de tu mazo de robar. Si esa carta es una carta [ELVEN], da a un siervo en una escaramuza contra un Elfo fuerza -1.",
       "lore": "“¡Tinúviel! ¡Tinúviel! / La llamó por su nombre élfico / y ella se detuvo entonces, escuchando.”"
      },
      "images": {
@@ -764,6 +798,7 @@
     "FR": {
      "fields": {
       "title": "Beren et Lúthien",
+      "gameText": "Récit. Combat : Affaiblissez un allié [Œ] pour défausser la dernière carte de votre pioche. Si celle-ci est une carte [Œ], donnez -1 en force à un séide combattant un Elfe.",
       "lore": "« “Tinúviel! Tinúviel! Il l'appela par son nom elfique, / Et alors elle s'arrêta, écoutant.” »"
      },
      "images": {
@@ -773,6 +808,7 @@
     "IT": {
      "fields": {
       "title": "Beren e Lúthien",
+      "gameText": "Racconto. Schermaglia: Sforza un alleato [ELVEN] per scartare l’ultima carta del tuo mazzo di gioco. Se quella carta è una carta [ELVEN], sottrai -1 alla forza di un servitore che stia schermagliando con un Elfo.",
       "lore": "“‘Tinúviel! Tinúviel! / Il suo nome elfico era poesia, / Ed ella si fermò un attimo ad ascoltare.'”"
      },
      "images": {
@@ -829,6 +865,7 @@
     "DE": {
      "fields": {
       "subtitle": "Elb aus Lórien",
+      "gameText": "Bogenschütze. Sammeln: Strenge Calaglin an, um einen Diener zu verwunden.",
       "lore": "\"Wir haben die ganze Zeit Wache gehalten an den Flüssen, seit wir vor vielen Tagen eine große Schar Orks... nach Norden ziehen sahen, nach Moria.“"
      },
      "images": {
@@ -838,6 +875,7 @@
     "ES": {
      "fields": {
       "subtitle": "Elfo de Lórien",
+      "gameText": "Arquero. Reagrupación: Esfuerza a Calaglin para herir un siervo.",
       "lore": "“Hemos estado vigilando los ríos, desde que vimos una gran tropa de Orcos dirigiéndose al norte hacia Moria, junto las laderas de las montañas, hace varios días.”"
      },
      "images": {
@@ -847,6 +885,7 @@
     "FR": {
      "fields": {
       "subtitle": "Elfe de Lorien",
+      "gameText": "Archer. Ralliement : Affaiblissez Calaglin pour blesser un séide.",
       "lore": "« “Nous n'avons cessé d'observer les rivières depuis que nous avons vu une grande troupe d'orques qui se dirigeaient vers la Moria au nord...” »"
      },
      "images": {
@@ -856,6 +895,7 @@
     "IT": {
      "fields": {
       "subtitle": "Elfo di Lórien",
+      "gameText": "Arciere. Raccolta: Sforza Calaglin per ferire un servitore.",
       "lore": "“‘Stiamo sorvegliando i fiumi da quando vedemmo una frotta di Orchi dirigersi a nord verso Moria, lungo le falde delle montagne, molti giorni or sono.'”"
      },
      "images": {
@@ -903,6 +943,7 @@
     "DE": {
      "fields": {
       "title": "Wirf ihn in das Feuer!",
+      "gameText": "Manöver: Entdecke einen Elben, um jeden Gegenspieler zu zwingen, eine Karte aus seiner Hand abzulegen. Ziehe eine Karte für jede auf diese Weise abgelegte Karte.",
       "lore": "\"Er hätte damals in das Feuer des nahe gelegenen Orodruin geworfen werden sollen, wo er gemacht worden war.“"
      },
      "images": {
@@ -912,6 +953,7 @@
     "ES": {
      "fields": {
       "title": "¡Lánzalo Al Fuego!",
+      "gameText": "Maniobra: Avista un Elfo para hacer que cada oponente descarte una carta de su mano. Roba una carta por cada carta descartada de esta forma.",
       "lore": "“Debería haber sido arrojado al fuego del Orodruin donde fue hecho.”"
      },
      "images": {
@@ -921,6 +963,7 @@
     "FR": {
      "fields": {
       "title": "Jetez-le au Feu!",
+      "gameText": "Manœuvre : Désignez un Elfe pour obliger chaque adversaire à défausser une carte de sa main. Piochez une carte pour chaque carte défaussée ainsi.",
       "lore": "« “L'Anneau eût dû être jeté au feu d'Orodruin, tout près de l'endroit où il fut fabriqué.” »"
      },
      "images": {
@@ -930,6 +973,7 @@
     "IT": {
      "fields": {
       "title": "Lancialo nel Fuoco!",
+      "gameText": "Manovra: Avvista un Elfo per far scartare a ogni avversario una carta dalla sua mano. Pesca una carta per ogni carta scartata in questo modo.",
       "lore": "“‘L'Anello doveva allora essere gettato nel vicino fuoco dell'Orodruin dove era stato fabbricato.'”"
      },
      "images": {
@@ -986,6 +1030,7 @@
     "DE": {
      "fields": {
       "subtitle": "Lautloser Kundschafter",
+      "gameText": "Bogenschütze. Sammeln: Strenge Dínendal an, um den Einfluss um (2) zu verringern.",
       "lore": "Er war fast sicher, dass er... hörte, wie sich etwas leise bewegte. Nicht Elben waren das; denn das Waldvolk war völlig geräuschlos in seinen Bewegungen."
      },
      "images": {
@@ -995,6 +1040,7 @@
     "ES": {
      "fields": {
       "subtitle": "Explorador Silencioso",
+      "gameText": "Arquero. Reagrupación: Esfuerza a Dínendal para quitar (2).",
       "lore": "“Creía que podía oír movimientos sigilosos... Pero no a los Elfos; ya que la gente de los bosques eran completamente silenciosos en sus movimientos.”"
      },
      "images": {
@@ -1004,6 +1050,7 @@
     "FR": {
      "fields": {
       "subtitle": "Éclaireur Silencieux",
+      "gameText": "Archer. Ralliement : Affaiblissez Dínendal pour retirer (2).",
       "lore": "« “Il était presque sûr de percevoir des mouvements furtifs... Ce n'étaient pas des Elfes; car ceux de la forêt étaient absolument silencieux dans leurs mouvements. »"
      },
      "images": {
@@ -1013,6 +1060,7 @@
     "IT": {
      "fields": {
       "subtitle": "Guida Silenziosa",
+      "gameText": "Arciere. Raccolta: Sforza Dínendal per rimuovere (2).",
       "lore": "“Era quasi certo di udire movimenti furtivi ai piedi dell'albero. Non erano Elfi; la gente silvestre era assolutamente silenziosa in ogni movimento.”"
      },
      "images": {
@@ -1084,6 +1132,7 @@
     "DE": {
      "fields": {
       "subtitle": "Gil-galads Herold",
+      "gameText": "Zu Beginn eines jeden deiner Spielzüge darfst du einen Verbündeten mit Heimatort 3 entdecken, um diesen zweimal zu heilen. Sammeln: Strenge Elrond zweimal an, um einen Gefährten zu heilen.",
       "lore": "Verehrungswürdig erschien er wie ein König, der viele Winter erlebt hat, und doch rüstig wie ein kampferfahrener Krieger..."
      },
      "images": {
@@ -1093,6 +1142,7 @@
     "ES": {
      "fields": {
       "subtitle": "Heraldo de Gil-galad",
+      "gameText": "Al principio de cada uno de tus turnos, puedes avistar un aliado cuyo hogar sea el sitio 3 y curar a ese aliado dos veces. Reagrupación: Esfuerza a Elrond dos veces para curar un compañero.",
       "lore": "“Parecía venerable como un rey coronado por muchos inviernos, y vigoroso sin embargo como un guerrero probado en la plenitud de sus fuerzas.”"
      },
      "images": {
@@ -1102,6 +1152,7 @@
     "FR": {
      "fields": {
       "subtitle": "Héraut de Gil-galad",
+      "gameText": "Au début de chacun de vos tours, vous pouvez désigner un allié dont la demeure est un site 3 pour guérir cet allié deux fois. Ralliement : Affaiblissez Elrond deux fois pour guérir un compagnon.",
       "lore": "« Il paraissait aussi vénérable qu'un roi couronné de maints hivers, et pourtant aussi vigoureux qu'un guerrier éprouvé... »"
      },
      "images": {
@@ -1111,6 +1162,7 @@
     "IT": {
      "fields": {
       "subtitle": "Araldo di Gil-galad",
+      "gameText": "All’inizio di ognuno dei tuoi turni, puoi avvistare un alleato la cui casa sia il sito 3 per curare quell’alleato due volte. Raccolta: Sforza Elrond due volte per curare un compagno.",
       "lore": "“Venerabile come un re coronato da molti inverni, eppur vigoroso come un eroico guerriero nelle pienezza delle sue forze.”"
      },
      "images": {
@@ -1169,7 +1221,7 @@
      "batch": "pc-2024-12-06",
      "fields": {
       "vitality": 3,
-      "gameText": "To play, spot an Elf. Response: If an Elf is about to take a wound from a [SAURON] or [RINGWRAITH] card, exert Erestor to prevent that wound."
+      "gameText": "To play, spot an Elf. Response: If an Elf is about to take a wound from a [SAURON] or [WRAITH] card, exert Erestor to prevent that wound."
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S014.1_card.jpg",
@@ -1184,8 +1236,7 @@
      "batch": "pc-2025-04-18",
      "gemp_id": "53_14",
      "fields": {
-      "vitality": 2,
-      "gameText": "To play, spot an Elf. Response: If an Elf is about to take a wound from a [sauron] or [ringwraith] card, exert Erestor to prevent that wound."
+      "vitality": 2
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S014.2_card.jpg",
@@ -1198,6 +1249,7 @@
     "DE": {
      "fields": {
       "subtitle": "Oberster Berater Elronds",
+      "gameText": "Entdecke einen Elben, um Erestor zu spielen. Reaktion: Strenge Erestor an, wenn ein Elb durch einen [SAURON] Diener oder ein [SAURON] Ereignis verwundet wird, um diese Wunde zu verhindern.",
       "lore": "\"Dann gibt es nur zwei Möglichkeiten... den Ring für immer zu verbergen; oder ihn zu zerstören.“"
      },
      "images": {
@@ -1207,6 +1259,7 @@
     "ES": {
      "fields": {
       "subtitle": "Consejero en Jefe de Elrond",
+      "gameText": "Para jugarlo, avista un Elfo. Respuesta: Si un Elfo va a recibir una herida de un siervo [SAURON] o un evento [SAURON], esfuerza a Erestor para prevenir esa herida.",
       "lore": "“Entonces sólo hay dos caminos... esconder el Anillo para siempre, o destruirlo.”"
      },
      "images": {
@@ -1216,6 +1269,7 @@
     "FR": {
      "fields": {
       "subtitle": "Conseiller Principal d'Elrond",
+      "gameText": "Pour jouer, désignez un Elfe. Réponse : Si un Elfe est sur le point d’être blessé par un séide [SAURON] ou un événement [SAURON], affaiblissez Erestor pour prévenir la blessure.",
       "lore": "« “Dans ce cas, il n'y a que deux solutions... cacher l'Anneau pour toujours; ou le détruire.” »"
      },
      "images": {
@@ -1225,6 +1279,7 @@
     "IT": {
      "fields": {
       "subtitle": "Capo Consigliere di Elrond",
+      "gameText": "Per giocarlo, avvista un Elfo. Risposta: Se un Elfo sta per subire una ferita da un servitore [SAURON] o da un evento [SAURON], sforza Erestor per prevenire quella ferita.",
       "lore": "“'Quindi, non vi sono che due direzioni da prendere... nascondere per sempre l'Anello, o distruggerlo.'”"
      },
      "images": {
@@ -1272,6 +1327,7 @@
     "DE": {
      "fields": {
       "title": "Die Bäume Lothlóriens",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Jedes Mal, wenn sich die Gemeinschaft bewegt, darfst du 3 [ELVEN] Verbündete entdecken, um einen Diener zu verwunden.",
       "lore": "\"Ach, welch ein Jammer um Lothlórien, das ich liebe! Es wäre ein armseliges Leben in einem Lande, wo kein Mallorn wächst.“"
      },
      "images": {
@@ -1281,6 +1337,7 @@
     "ES": {
      "fields": {
       "title": "Bosques de Lothlórien",
+      "gameText": "Cada vez que la comunidad se mueve, puedes avistar 3 aliados [ELVEN] para herir un siervo.",
       "lore": "“¡Ay por el Lórien que yo amo! Sería un vida triste en una tierra donde no crecieran los mallorn.”"
      },
      "images": {
@@ -1290,6 +1347,7 @@
     "FR": {
      "fields": {
       "title": "Les Forêts de la Lothlórien",
+      "gameText": "Chaque fois que la compagnie se déplace, vous pouvez désigner 3 alliés [Œ] pour blesser un séide.",
       "lore": "« “Hélas pour la Lothlórien que j'aime! Ce serait une pauvre existence dans un pays où ne pousserait aucun mallorne.” »"
      },
      "images": {
@@ -1299,6 +1357,7 @@
     "IT": {
      "fields": {
       "title": "Foreste di Lothlórien",
+      "gameText": "Ogni volta che la compagnia si muove, puoi avvistare 3 alleati [ELVEN] per ferire un servitore.",
       "lore": "“‘Ahimè, la mia amata Lothlórien! Qual vita infelice in una terra ove non crescono i nostri alberi d'oro!'”"
      },
      "images": {
@@ -1346,6 +1405,7 @@
     "DE": {
      "fields": {
       "title": "Freunde aus alten Tagen",
+      "gameText": "Gemeinschaft. Decke eine zufällig bestimmte Karte aus der Hand eines Gegenspielers auf. Heile X [ELVEN] Verbündete, wobei X den Zwielichtkosten der aufgedeckten Karte entspricht.",
       "lore": "\"Ihr seid hierher gerufen worden, um euch der Bedrohung aus Mordor zu stellen.“"
      },
      "images": {
@@ -1355,6 +1415,7 @@
     "ES": {
      "fields": {
       "title": "Amigos de Antaño",
+      "gameText": "Comunidad: Revela una carta al azar de la mano de un oponente. Cura X aliados [ELVEN], donde X es el coste de penumbra de la carta revelada.",
       "lore": "“Habéis sido llamados para responder a la amenaza de Mordor.”"
      },
      "images": {
@@ -1364,6 +1425,7 @@
     "FR": {
      "fields": {
       "title": "Amis de Toujours",
+      "gameText": "Compagnie : Révélez une carte au hasard de la main de votre adversaire. Guérissez X alliés [Œ], où X est le coût crépusculaire de la carte révélée.",
       "lore": "« “Vous avez été convoqués ici pour répondre à la menace de Mordor.” »"
      },
      "images": {
@@ -1373,6 +1435,7 @@
     "IT": {
      "fields": {
       "title": "Amici di Antica Data",
+      "gameText": "Compagnia: Mostra una carta a caso dalla mano dell’avversario. Cura X alleati [ELVEN], dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“‘Siete stati convocati qui per rispondere alla minaccia di Mordor.'”"
      },
      "images": {
@@ -1458,6 +1521,7 @@
     "DE": {
      "fields": {
       "subtitle": "Herrin des Goldenen Waldes",
+      "gameText": "Zu Beginn eines jeden deiner Spielzüge darfst du einen Elben heilen. Gemeinschaft. Strenge Galadriel an, um die nächste Ortskarte deiner Gemeinschaft zu spielen, wenn es ein Wald ist (und nötigenfalls die Ortskarte eines Gegenspielers zu ersetzen).",
       "lore": "\"... doch nur Böse müssen das Land fürchten, oder jene, die irgend etwas Böses mit sich bringen.“"
      },
      "images": {
@@ -1467,6 +1531,7 @@
     "ES": {
      "fields": {
       "subtitle": "Dama del Bosque Dorado",
+      "gameText": "Al principio de cada uno de tus turnos, puedes curar un Elfo. Comunidad: Esfuerza a Galadriel para jugar el sitio siguiente de la comunidad si es un bosque (reemplazando el del oponente si es necesario).",
       "lore": "“En ella y en esta tierra no hay ningún mal, a no ser que un hombre lo traiga aquí él mismo. Y entonces ¡que él se cuide!”"
      },
      "images": {
@@ -1476,6 +1541,7 @@
     "FR": {
      "fields": {
       "subtitle": "Dame du Bois d'Or",
+      "gameText": "Au début de chaque tour, vous pouvez guérir un Elfe. Compagnie : Affaiblissez Galadriel pour jouer le prochain site de la compagnie si c’est une forêt (remplacant le site de l’adversaire si nécessaire).",
       "lore": "« “Il n'y a en elle ni dans ce pays nul mal, autre que celui qu'y apporterait un homme lui-même. Et alors, qu'il prenne garde!” »"
      },
      "images": {
@@ -1485,6 +1551,7 @@
     "IT": {
      "fields": {
       "subtitle": "Dama del Bosco d'Oro",
+      "gameText": "All’inizio di ognuno dei tuoi turni, puoi curare un Elfo. Compagnia: Sforza Galadriel per giocare il prossimo sito della compagnia se è una foresta (rimpiazzando il sito dell’avversario se necessario).",
       "lore": "“‘Non vi è in lei e in questa terra alcun male, salvo che un uomo non ve lo porti lui stesso. E allora guai a lui!'”"
      },
      "images": {
@@ -1541,6 +1608,7 @@
     "DE": {
      "fields": {
       "subtitle": "Ratsmitglied aus dem Westen",
+      "gameText": "Entdecke einen Elben, um Galdor zu spielen. Sammeln: Strenge Galdor an und entdecke einen Diener, um diesen Diener auf die Hand seines Besitzers zurück zu schicken.",
       "lore": "\"Mein Herz sagt mir, dass, sobald Sauron erfährt, was geschehen ist, und das wird er bald erfahren, er annehmen wird, dass wir den Weg nach Westen einschlagen.“"
      },
      "images": {
@@ -1550,6 +1618,7 @@
     "ES": {
      "fields": {
       "subtitle": "Concejal del Oeste",
+      "gameText": "Para jugarlo, avista un Elfo. Reagrupación: Esfuerza a Galdor y avista un siervo para devolver ese siervo a la mano de su propietario.",
       "lore": "“El poder que aún nos queda está aquí en Imladris, o con Círdan en los Puertos, o en Lórien.”"
      },
      "images": {
@@ -1559,6 +1628,7 @@
     "FR": {
      "fields": {
       "subtitle": "Conseiller de l'Ouest",
+      "gameText": "Pour jouer, désignez un Elfe. Ralliement : Affaiblissez Galdor et désignez un séide pour renvoyer ce séide à la main de son propriétaire.",
       "lore": "« “Mon coeur me dit qu'en apprenant ce qui est arrivé, Sauron s'attendra que nous prenions la route de l'Ouest. Et il ne tardera pas à le savoir.” »"
      },
      "images": {
@@ -1568,6 +1638,7 @@
     "IT": {
      "fields": {
       "subtitle": "Consigliere dall'Ovest",
+      "gameText": "Per giocarlo, avvista un Elfo. Raccolta: Sforza Galdor e avvista un servitore per rimandare quel servitore in mano al suo possessore.",
       "lore": "“‘Il cuore mi dice che Sauron prevederà una nostra eventuale corsa ad occidente, quando sarà al corrente dell'accaduto; e presto lo sarà.'”"
      },
      "images": {
@@ -1615,6 +1686,7 @@
     "DE": {
      "fields": {
       "title": "Gabe des Abendsterns",
+      "gameText": "Entdecke Arwen, um diesen Effekt zu spielen. Muss auf Aragorn gespielt werden. Kampf Strenge Aragorn an oder lege 2 Karten aus deiner Hand ab, um einem Diener, der gegen Aragorn kämpft, Stärke -1 zu geben.",
       "lore": "\"Es gehört mir und ich schenke es, wem ich will... wie mein Herz.“"
      },
      "images": {
@@ -1624,6 +1696,7 @@
     "ES": {
      "fields": {
       "title": "Don de la Estrella de la Tarde",
+      "gameText": "Para jugarla, avista a Arwen. El portador debe ser Aragorn. Escaramuza: Esfuerza a Aragorn o descarta 2 cartas de la mano para dar a un siervo que este en una escaramuza contra Aragorn fuerza -1.",
       "lore": "“Es mío para dárselo a quien yo quiera... Como mi corazón.”"
      },
      "images": {
@@ -1633,6 +1706,7 @@
     "FR": {
      "fields": {
       "title": "Don de l'Étoile du Soir",
+      "gameText": "Pour jouer, désignez Arwen. Le détenteur doit être Aragorn. Combat : Affaiblissez Aragorn ou défaussez 2 cartes de votre main pour donner -1 en force à un séide combattant Aragorn.",
       "lore": "« “Il me revient de le donner à qui je le désire... tout comme mon coeur.” »"
      },
      "images": {
@@ -1642,6 +1716,7 @@
     "IT": {
      "fields": {
       "title": "Dono della Stella del Vespro",
+      "gameText": "Per giocarla, avvista Arwen. Il possessore deve essere Aragorn. Schermaglia: Sforza Aragorn o scarta 2 carte dalla mano per sottrarre -1 alla forza di un servitore che stia schermagliando con Aragorn.",
       "lore": "“‘Sta a me donarla a colui che desidero... Come il mio cuore.'”"
      },
      "images": {
@@ -1727,6 +1802,7 @@
     "DE": {
      "fields": {
       "subtitle": "Ratsherr von Imladris",
+      "gameText": "Entdecke einen Elben, um Golradir zu spielen. Kampf: Strenge Golradir an, um einem Ork Stärke -1 zu geben.",
       "lore": "Ihr Aufenthalt in Bruchtal brachte der Gemeinschaft gute Ratschläge von allen Seiten ein."
      },
      "images": {
@@ -1736,6 +1812,7 @@
     "ES": {
      "fields": {
       "subtitle": "Concejal de Imladris",
+      "gameText": "Para jugarlo, avista un Elfo. Escaramuza: Esfuerza a Golradir para darle a un Orco fuerza -1.",
       "lore": "Su estancia en Rivendel proporcionó a la comunidad consejo de diversas fuentes."
      },
      "images": {
@@ -1745,6 +1822,7 @@
     "FR": {
      "fields": {
       "subtitle": "Conseiller d'Imladris",
+      "gameText": "Pour jouer, désignez un Elfe. Combat : Affaiblissez Golradir pour donner -1 en force à un Orque.",
       "lore": "Le séjour à Fondcombe leur offra plus que du repos; des conseillers de toutes parts apportèrent leur savoir."
      },
      "images": {
@@ -1754,6 +1832,7 @@
     "IT": {
      "fields": {
       "subtitle": "Consigliere di Imladris",
+      "gameText": "Per giocarlo, avvista un Elfo. Schermaglia: Sforza Golradir per sottrarre -1 alla forza di un Orco.",
       "lore": "La sosta a Gran Burrone procurò alla Compagnia consigli da molte parti."
      },
      "images": {
@@ -1803,6 +1882,7 @@
     "DE": {
      "fields": {
       "title": "Legolas' Langmesser",
+      "gameText": "Muss auf Legolas gespielt werden. Alle Orks oder Uruk-hai, die gegen Legolas kämpfen, erhalten Stärke -2.",
       "lore": "Scharfe Messer, mit Knochengriffen versehen, schützen die Elben aus dem Düsterwald im Nahkampf."
      },
      "images": {
@@ -1812,6 +1892,7 @@
     "ES": {
      "fields": {
       "title": "Cuchillos Largos de Legolas",
+      "gameText": "El portador debe ser Legolas. Cada Orco o Uruk-hai en una escaramuza contra Legolas es fuerza -2.",
       "lore": "Cuchillos afilados, con empuñaduras de hueso defienden a los Elfos del Bosque Negro en el cuerpo a cuerpo."
      },
      "images": {
@@ -1821,6 +1902,7 @@
     "FR": {
      "fields": {
       "title": "Les Longs Couteaux de Legolas",
+      "gameText": "Le détenteur doit être Legolas. Chaque Orque ou Ourouk-Haï combattant Legolas a -2 en force.",
       "lore": "Au corps à corps, les Elfes de la Forêt Noire se servent de leur longs couteaux affutées pour se défendre."
      },
      "images": {
@@ -1830,6 +1912,7 @@
     "IT": {
      "fields": {
       "title": "I Lunghi Pugnali di Legolas",
+      "gameText": "Il possessore deve essere Legolas. Sottrai -2 alla forza di ogni Orco o Uruk-hai che schermagli con Legolas.",
       "lore": "Gli affilati pugnali dal manico d'osso proteggono gli Elfi di Bosco Atro negli scontri ravvicinati."
      },
      "images": {
@@ -1895,6 +1978,7 @@
     "DE": {
      "fields": {
       "title": "Meister der Heilkünste",
+      "gameText": "Gemeinschaft oder Sammeln: Entdecke Elrond (oder 2 [ELVEN] Verbündete), um einen Gefährten oder Verbündeten zu heilen.",
       "lore": "\"Elrond hat dich geheilt: tagelang hat er dich gepflegt, seit du hergebracht wurdest.“"
      },
      "images": {
@@ -1904,6 +1988,7 @@
     "ES": {
      "fields": {
       "title": "Maestro de la Curación",
+      "gameText": "Comunidad o Reagrupación: Avista a Elrond (o a 2 aliados [ELVEN]) para curar un compañero o un aliado.",
       "lore": "“Elrond te ha curado: te ha atendido durante días, desde el momento en el que te trajeron.”"
      },
      "images": {
@@ -1913,6 +1998,7 @@
     "FR": {
      "fields": {
       "title": "Maître Guérisseur",
+      "gameText": "Compagnie ou Ralliement : Désignez Elrond (ou 2 alliés [Œ]) pour guérir un compagnon ou un allié.",
       "lore": "« “Elrond vous a guéri: il vous a soigné plusieurs jours durant, depuis le moment où on vous a apporté ici.” »"
      },
      "images": {
@@ -1922,6 +2008,7 @@
     "IT": {
      "fields": {
       "title": "Maestro della Guarigione",
+      "gameText": "Compagnia o Raccolta: Avvista Elrond (o 2 alleati [ELVEN]) per curare un compagno o un alleato.",
       "lore": "“‘Fu Elrond a curarti, in questi giorni, da quando fosti portato qui.'”"
      },
      "images": {
@@ -1970,6 +2057,7 @@
    "lang": {
     "DE": {
      "fields": {
+      "gameText": "Muss auf Galadriel gespielt werden. Zu Beginn jeder Sammelphase darfst du bis zu 2 Karten aus deiner Hand ablegen, um eine gleiche Anzahl an Karten zu ziehen.",
       "lore": "\"Wahrlich, einer der Drei ist in dem Land Lórien und auf Galadriels Finger. Es ist Nenya, der Ring aus Adamant, und ich bin sein Hüter.“"
      },
      "images": {
@@ -1978,6 +2066,7 @@
     },
     "ES": {
      "fields": {
+      "gameText": "El portador debe ser Galadriel. Al principio de cada fase de reagrupación, puedes descartar de hasta dos cartas de la mano para robar un número igual de cartas.",
       "lore": "“En verdad, en el país de Lórien y en el dedo de Galadriel está uno de los Tres. Éste es Nenya, el Anillo de Diamante, y yo soy quien lo guarda.”"
      },
      "images": {
@@ -1986,6 +2075,7 @@
     },
     "FR": {
      "fields": {
+      "gameText": "Le détenteur doit être Galadriel. Au début de chaque phase de ralliement, vous pouvez défaussez jusqu’à 2 cartes de votre main pour piocher le même nombre de cartes.",
       "lore": "« “En vérité, c'est dans le pays de Lorien, au doigt de Galadriel, que reste l'un des Trois. Celui qui est Nenya, l'Anneau de Diamant, et j'en suis la gardienne.” »"
      },
      "images": {
@@ -1994,6 +2084,7 @@
     },
     "IT": {
      "fields": {
+      "gameText": "Il possessore deve essere Galadriel. All’inizio di ogni fase di raccolta, puoi scartare fino a 2 carte dalla mano per pescare lo stesso numero di carte.",
       "lore": "“‘In verità, nella terra di Lórien, al dito di Galadriel, si trova uno dei Tre. Questo è Nenya, l'Anello di Adamant, e io ne sono la custode.'”"
      },
      "images": {
@@ -2056,6 +2147,7 @@
     "DE": {
      "fields": {
       "title": "Galadriels Phiole",
+      "gameText": "Strenge einen Elben an, um diese Karte zu spielen. Muss auf den Ringträger gespielt werden. Die Resistenz des Ringträgers erhöht sich um 2.",
       "lore": "\"Möge es dir ein Licht sein an dunklen Orten, wenn alle anderen Lichter ausgehen. Erinnere dich Galadriels und ihres Spiegels!“"
      },
      "images": {
@@ -2065,6 +2157,7 @@
     "ES": {
      "fields": {
       "title": "Vial de Galadriel",
+      "gameText": "Para jugarlo, esfuerza un Elfo. El portador debe ser el Portador del Anillo. La resistencia del Portador es +2.",
       "lore": "“Que sea para ti una luz en los sitios oscuros, cuando todas las otras luces se hayan extinguido. ¡Recuerda a Galadriel y el Espejo!”"
      },
      "images": {
@@ -2074,6 +2167,7 @@
     "FR": {
      "fields": {
       "title": "Fiole de Galadriel",
+      "gameText": "Pour jouer, affaiblissez un Elfe. Le détenteur doit être le Porteur de l’Anneau. Le détenteur a +2 en résistance.",
       "lore": "« “Qu'elle vous soit une lumière dans les endroits ténébreux, quand toutes les autres lumières s'éteindront. Souvenez-vous de Galadriel et de son Miroir!” »"
      },
      "images": {
@@ -2083,6 +2177,7 @@
     "IT": {
      "fields": {
       "title": "Fiala di Galadriel",
+      "gameText": "Per giocarlo, sforza un Elfo. Il possessore deve essere il Portatore dell’Anello. Aggiungi +2 alla resistenza del Portatore.",
       "lore": "“‘Possano i suoi raggi guidarti nei luoghi oscuri, ove tutte le altre luci si spegnessero. Ricorda Galadriel e il suo Specchio!'”"
      },
      "images": {
@@ -2184,6 +2279,7 @@
     "DE": {
      "fields": {
       "subtitle": "Elbischer Berater",
+      "gameText": "Entdecke einen Elben, um Saelbeth zu spielen. Kampf Strenge Saelbeth an, um einem Uruk-hai Stärke -1 zu geben.",
       "lore": "Die weisen Ratschläge Saelbeths bereiteten die Gemeinschaft auf die Gefahren ihrer Reise vor."
      },
      "images": {
@@ -2193,6 +2289,7 @@
     "ES": {
      "fields": {
       "subtitle": "Concejal Elfo",
+      "gameText": "Para jugarlo, avista un Elfo. Escaramuza: Esfuerza a Saelbeth para darle a un Uruk-hai fuerza -1.",
       "lore": "La sabiduría de Saelbeth preparó a la Compañía para los peligros a los que se tenían que enfrentar."
      },
      "images": {
@@ -2202,6 +2299,7 @@
     "FR": {
      "fields": {
       "subtitle": "Conseiller Elfe",
+      "gameText": "Pour jouer, désignez un Elfe. Combat : Affaiblissez Saelbeth pour donner -1 en force à un Ourouk-Haï.",
       "lore": "La sagesse de Saelbeth aida la Compagnie à se préparer aux dangers qui la guettaient."
      },
      "images": {
@@ -2211,6 +2309,7 @@
     "IT": {
      "fields": {
       "subtitle": "Consigliere Elfico",
+      "gameText": "Per giocarlo, avvista un Elfo. Schermaglia: Sforza Saelbeth per sottrarre -1 alla forza di un Uruk-hai.",
       "lore": "La saggezza di Saelbeth preparò la Compagnia ai pericoli che avrebbe dovuto affrontare."
      },
      "images": {
@@ -2258,6 +2357,7 @@
     "DE": {
      "fields": {
       "title": "Irgendetwas zieht herauf",
+      "gameText": "Gemeinschaft oder Manöver: Strenge einen Elben an, um eine [ISENGARD] Ausrüstung oder ein [ISENGARD] Artefakt abzulegen.",
       "lore": "\"Wir haben im Wald viele Orks gejagt und erschlagen....“"
      },
      "images": {
@@ -2267,6 +2367,7 @@
     "ES": {
      "fields": {
       "title": "Algo Se Acerca",
+      "gameText": "Comunidad o Maniobra: Esfuerza un Elfo para descartar una posesión [ISENGARD] o un artefacto [ISENGARD].",
       "lore": "“Hemos cazado y exterminado a muchos Orcos en los bosques...”"
      },
      "images": {
@@ -2276,6 +2377,7 @@
     "FR": {
      "fields": {
       "title": "Quelque Chose Approche",
+      "gameText": "Compagnie ou Manœuvre : Affaiblissez un Elfe pour défausser une possession [ISENGARD] ou un artefact [ISENGARD].",
       "lore": "« “...nous avons rattrapé les Orques à la nuit tombante... nous les avons cernés et nous leur avons livré bataille hier à l'aube...” »"
      },
      "images": {
@@ -2285,6 +2387,7 @@
     "IT": {
      "fields": {
       "title": "Qualcosa si Avvicina",
+      "gameText": "Compagnia o Manovra: Sforza un Elfo per scartare un bene [ISENGARD] o un artefatto [ISENGARD].",
       "lore": "“‘Abbiamo inseguito e ucciso molti Orchi nel bosco...'”"
      },
      "images": {
@@ -2378,6 +2481,7 @@
    "lang": {
     "DE": {
      "fields": {
+      "gameText": "Muss auf Elrond gespielt werden. Manöver: Strenge Elrond zweimal an und entdecke einen Schatteneffekt, um diesen Effekt auf die Hand des Besitzers zurück zu schicken.",
       "lore": "... und auf seinem Finger war ein goldener Ring mit einem großen blauen Stein, Vilya, der Mächtigste der Drei."
      },
      "images": {
@@ -2386,6 +2490,7 @@
     },
     "ES": {
      "fields": {
+      "gameText": "El portador debe ser Elrond. Maniobra: Esfuerza a Elrond dos veces y avista una condición de Sombra para devolver esa condición a la mano de su propietario.",
       "lore": "“Y en el dedo un anillo de oro con una gran piedra azul: Vilya, el más poderoso de los Tres.”"
      },
      "images": {
@@ -2394,6 +2499,7 @@
     },
     "FR": {
      "fields": {
+      "gameText": "Le détenteur doit être Elrond. Manœuvre : Affaiblissez Elrond deux fois et désignez une situation de l’Ombre pour renvoyer cette situation à la main de son propriétaire.",
       "lore": "“... et à son doigt brillait un anneau d'or avec une grande pierre bleue, Vilya, le plus puissant des Trois.”"
      },
      "images": {
@@ -2402,6 +2508,7 @@
     },
     "IT": {
      "fields": {
+      "gameText": "Il possessore deve essere Elrond. Manovra: Sforza Elrond due volte e avvista una condizione Ombra per rimandare quella condizione in mano al possessore.",
       "lore": "“Al suo dito brillava un anello d'oro con una grande pietra blu, Vilya, il più potente dei Tre.”"
      },
      "images": {
@@ -2449,6 +2556,7 @@
     "DE": {
      "fields": {
       "title": "Die Stimme des Nimrodel",
+      "gameText": "Erzählung. Kampf Strenge einen Elben an einem Fluss oder Wald an, um einen Kampf, an dem dieser Elb beteiligt ist, aufzuheben.",
       "lore": "\"Am Wasserfall von Nimrodel / Der klar und kühl versprüht / Fiel sie mit ein wie Silber hell / Ins helle Wasserlied.“"
      },
      "images": {
@@ -2458,6 +2566,7 @@
     "ES": {
      "fields": {
       "title": "Voz del Nimrodel",
+      "gameText": "Cuento. Escaramuza: Esfuerza un Elfo en un río o en un bosque para cancelar una escaramuza en la que esté ese Elfo.",
       "lore": "“Junto a los saltos del Nimrodel, / cerca del agua clara y fresca, / la voz caía como plata que cae / en el agua brillante.”"
      },
      "images": {
@@ -2467,6 +2576,7 @@
     "FR": {
      "fields": {
       "title": "Voix de Nimrodel",
+      "gameText": "Récit. Combat : Affaiblissez un Elfe à une rivière ou une forêt pour annuler un combat l’impliquant.",
       "lore": "« “Au bord des cascades de la Nimrodel, / Belle et libre était-elle; / Et dans le vent elle allait aussi légère / Que la feuille de tilleul.” »"
      },
      "images": {
@@ -2476,6 +2586,7 @@
     "IT": {
      "fields": {
       "title": "La Voce di Nimrodel",
+      "gameText": "Racconto. Schermaglia: Sforza un Elfo a un fiume o in una foresta per cancellare una schermaglia che coinvolga quell’Elfo.",
       "lore": "“‘Nel Nimrodel fra le cascate / Dalle acque chiare e spumeggianti / La sua voce come gocce argentate / Squillava tra i flutti scintillanti.'”"
      },
      "images": {
@@ -2523,6 +2634,7 @@
     "DE": {
      "fields": {
       "title": "Der Verrat Isengarts",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Jedes Mal, wenn ein Gegenspieler in der Schattenphase eine Karte zieht (oder eine Karte auf die Hand nimmt), darfst du den Einfluss um (1) verringern. Manöver: Strenge Gandalf an, um Saruman zweimal zu verwunden.",
       "lore": "\"Es gibt nur einen Herrn des Ringes.“"
      },
      "images": {
@@ -2532,6 +2644,7 @@
     "ES": {
      "fields": {
       "title": "Traición de Isengard",
+      "gameText": "Se juega en tu área de apoyo Cada vez que un oponente roba una carta (o toma una carta en su mano) durante la fase de sombra, puedes quitar (1). Maniobra: Esfuerza a Gandalf para herir a Saruman dos veces.",
       "lore": "“Sólo hay un Señor del Anillo.”"
      },
      "images": {
@@ -2541,6 +2654,7 @@
     "FR": {
      "fields": {
       "title": "La Trahison de l'Isengard",
+      "gameText": "Chaque fois qu’un adversaire pioche une carte (ou prend une carte dans sa main) pendant la phase de l’Ombre, vous pouvez retirer (1). Manœuvre : Affaiblissez Gandalf pour blesser Saroumane deux fois.",
       "lore": "« “Il n'y a qu'un seul Seigneur des Anneaux.” »"
      },
      "images": {
@@ -2550,6 +2664,7 @@
     "IT": {
      "fields": {
       "title": "Il Tradimento di Isengard",
+      "gameText": "Ogni volta che un avversario pesca una carta (o aggiunge una carta alla sua mano) durante la fase Ombra, puoi rimuovere (1). Manovra: Sforza Gandalf per ferire due volte Saruman.",
       "lore": "“‘Esiste un solo Signore dell'Anello.'”"
      },
      "images": {
@@ -2631,6 +2746,7 @@
     "DE": {
      "fields": {
       "title": "In Gedanken versunken",
+      "gameText": "Zauberspruch. Manöver: Entdecke Gandalf und einen Einfluss von mindestens 4, um alle Schatteneffekte abzulegen.",
       "lore": "Er... versuchte, sich alle Erinnerungen an seine frühere Wanderung in den Minen ins Gedächtnis zurückzurufen und überlegte sich besorgt, welchen Weg er nun einschlagen sollte..."
      },
      "images": {
@@ -2640,6 +2756,7 @@
     "ES": {
      "fields": {
       "title": "Profundo en el Pensamiento",
+      "gameText": "Hechizo. Maniobra: Avista a Gandalf y 4 contadores de penumbra para descartar todas las condiciones de Sombra.",
       "lore": "“Estaba... Trataba de recordar todos los detalles de su viaje anterior a las Minas, considerando ansiosamente el camino a seguir...”"
      },
      "images": {
@@ -2649,6 +2766,7 @@
     "FR": {
      "fields": {
       "title": "Plongé dans ses Pensées",
+      "gameText": "Sort. Manœuvre : Désignez Gandalf et 4 jetons-crépuscule pour défausser toutes les situations de l’ Ombre.",
       "lore": "“Il était plongé dans une profonde réflexion, essayant de rappeler le moindre souvenir de son précédent voyage dans les Mines et considérant avec anxiété quel chemin prendre...”"
      },
      "images": {
@@ -2658,6 +2776,7 @@
     "IT": {
      "fields": {
       "title": "Immerso nei Pensieri",
+      "gameText": "Magia. Manovra: Avvista Gandalf e 4 segnalini Crepuscolo per scartare tutte le condizioni Ombra.",
       "lore": "“Cercava di rammentare ogni momento del suo precedente viaggio nelle Miniere; rifletteva inoltre ansiosamente per trovare la via da scegliere...”"
      },
      "images": {
@@ -2716,6 +2835,7 @@
     "DE": {
      "fields": {
       "title": "Heimlicher Aufbruch",
+      "gameText": "Heimlichkeit. Manöver: Entdecke Gandalf, um die Zuweisung von Hobbits bis zur Sammelphase zu verhindern, wenn sich deine Gemeinschaft an Ort 1 bis 5 befindet. Ansonsten entdecke Gandalf, um einem Hobbit Stärke +3 bis zur Sammelphase zu geben.",
       "lore": "\"Seid vorsichtig... alle beide.“"
      },
      "images": {
@@ -2725,6 +2845,7 @@
     "ES": {
      "fields": {
       "title": "Partir Silenciosamente",
+      "gameText": "Sigilo. Maniobra: En los sitios 1 al 5, avista a Gandalf para prevenir que los Hobbits sean asignados a escaramuzas hasta la fase de reagrupación. En cualquier otro sitio, avista Gandalf para darle a un Hobbit fuerza +3 hasta la fase de reagrupación.",
       "lore": "“Id con cuidado, los dos.”"
      },
      "images": {
@@ -2734,6 +2855,7 @@
     "FR": {
      "fields": {
       "title": "Partez Sans Bruit",
+      "gameText": "Dissimulation. Manœuvre : Aux sites 1 à 5, désignez Gandalf pour empêcher les Hobbits d’être affectés au combat jusqu’à la fin de la phase de ralliement. À tout autre site, désignez Gandalf pour donner +3 en force à un Hobbit.",
       "lore": "« “Soyez prudents, vous deux.” »"
      },
      "images": {
@@ -2743,6 +2865,7 @@
     "IT": {
      "fields": {
       "title": "Parti in Silenzio",
+      "gameText": "Segretezza. Manovra: Nei siti da 1 a 5, avvista Gandalf per prevenire che gli Hobbit siano assegnati alle schermaglie fino alla fase di raccolta. Negli altri siti, avvista Gandalf per aggiungere +3 alla forza di un Hobbit fino alla fase di raccolta.",
       "lore": "“‘Siate prudenti, tutti e due.'”"
      },
      "images": {
@@ -2790,6 +2913,7 @@
     "DE": {
      "fields": {
       "title": "Feuerwerk",
+      "gameText": "Zauberspruch. Gemeinschaft. Entdecke Gandalf, um bis zu 2 [GANDALF] oder bis zu 2 [SHIRE] Karten aus deinem Ablagestapel in dein Deck zu mischen.",
       "lore": "\"Raketen spieen alle Pracht / Und bunte Sterne in die Nacht...“"
      },
      "images": {
@@ -2799,6 +2923,7 @@
     "ES": {
      "fields": {
       "title": "Fuegos Artificiales",
+      "gameText": "Hechizo. Comunidad: Avista a Gandalf para mezclar hasta 2 cartas [GANDALF] o hasta 2 cartas [SHIRE] de tu pila de descartes en tu mazo de robar.",
       "lore": "“Los mas hermosos fuegos nunca vistos: / estallaban en estrellas azules y verdes...”"
      },
      "images": {
@@ -2808,6 +2933,7 @@
     "FR": {
      "fields": {
       "title": "Feux d'Artifice",
+      "gameText": "Sort. Compagnie : Désignez Gandalf pour mélanger jusqu’à 2 cartes [GANDALF] ou 2 cartes [SHIRE] de votre pile de défausse dans votre pioche.",
       "lore": "« “Les plus belles fusées jamais vues, / En étoiles bleues et vertes, elles éclataient...” »"
      },
      "images": {
@@ -2817,6 +2943,7 @@
     "IT": {
      "fields": {
       "title": "Fuochi d'Artificio",
+      "gameText": "Magia. Compagnia: Avvista Gandalf per rimescolare nel tuo mazzo di gioco fino a 2 carte [GANDALF] o fino a 2 carte [SHIRE] dalla tua pila degli scarti.",
       "lore": "“‘I razzi ed i fuochi più belli del mondo, / Le stelle dal verde e dal blu più giocondo...'”"
      },
      "images": {
@@ -2880,6 +3007,7 @@
     "DE": {
      "fields": {
       "title": "Das erste ernstliche Hindernis",
+      "gameText": "Manöver: Entdecke Gandalf, um eine zufällig bestimmte Karte aus der Hand eines Gegenspielers aufzudecken. Du darfst den Einfluss um (X) erhöhen, um diese Karte abzulegen, wobei X den Zwielichtkosten der aufgedeckten Karte entspricht.",
       "lore": "... eine falsche Richtung könnte jetzt verhängnisvoll sein."
      },
      "images": {
@@ -2889,6 +3017,7 @@
     "ES": {
      "fields": {
       "title": "Su Primera Prueba Seria",
+      "gameText": "Maniobra: Avista a Gandalf para revelar una carta al azar de la mano de un oponente. Puedes añadir (X) para descartar esa carta, donde X es el coste de penumbra de la carta revelada.",
       "lore": "“...un giro en falso ahora sería desastroso.”"
      },
      "images": {
@@ -2898,6 +3027,7 @@
     "FR": {
      "fields": {
       "title": "Sa Première Difficulté Sérieuse",
+      "gameText": "Manœuvre : Désignez Gandalf pour révéler une carte au hasard de la main de votre adversaire. Vous pouvez ajouter (X) pour défausser cette carte, où X est le coût crépusculaire de la carte révélée.",
       "lore": "« ... un détour erroné pourrait être à présent désastreux.»"
      },
      "images": {
@@ -2907,6 +3037,7 @@
     "IT": {
      "fields": {
       "title": "La Sua Prima Prova Seria",
+      "gameText": "Manovra: Avvista Gandalf per mostrare una carta a caso dalla mano dell’avversario. Puoi aggiungere (X) per scartare quella carta, dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“...una semplice svolta sbagliata poteva ora avere conseguenze disastrose.”"
      },
      "images": {
@@ -2955,6 +3086,7 @@
    "lang": {
     "DE": {
      "fields": {
+      "gameText": "Muss auf Gandalf gespielt werden. Zu Beginn eines jeden deiner Spielzüge darfst du den Einfluss um (3) erhöhen, um eine Lastmarke vom Ringträger zu entfernen.",
       "lore": "\"Denn dies ist der Ring des Feuers, und mit ihm entfachst du wieder die Hoffnung in den Herzen, in einer Welt, die kalt und leer geworden ist.“"
      },
      "images": {
@@ -2963,6 +3095,7 @@
     },
     "ES": {
      "fields": {
+      "gameText": "El portador debe ser Gandalf. Al principio de cada uno de tus turnos, puedes añadir (3) para quitar una carga.",
       "lore": "“Porque este es el Anillo del Fuego, y con él puedes reavivar los corazones en un mundo en el que crece el frío.”"
      },
      "images": {
@@ -2971,6 +3104,7 @@
     },
     "FR": {
      "fields": {
+      "gameText": "Le détenteur doit être Gandalf. Au début de chaque tour, vous pouvez ajouter (3) pour retirer un point-fardeau.",
       "lore": "« “Car voici l'Anneau de Feu, et grâce à Lui, tu pourras raviver la flamme dans les coeurs en ce monde que gagne le froid.” »"
      },
      "images": {
@@ -2979,6 +3113,7 @@
     },
     "IT": {
      "fields": {
+      "gameText": "Il possessore deve essere Gandalf. All’inizio di ognuno dei tuoi turni, puoi aggiungere (3) per rimuovere un segnalino fardello.",
       "lore": "“‘Questo infatti è l'Anello di Fuoco e con esso potrai riscaldare i cuori in un mondo che diventa sempre più freddo.'”"
      },
      "images": {
@@ -3026,6 +3161,7 @@
     "DE": {
      "fields": {
       "title": "Vertrau mir, so wie früher",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Kampf Strenge Gandalf an, um einem Gefährten Stärke +1 zu geben für jeden Gefährten mit dem Gandalfsiegel, den du entdecken kannst (maximal +3).",
       "lore": "\"Halte mich nicht für jemanden, der mit faulem Zauber arbeitet. Ich will dich nicht berauben. Ich will dir helfen.“"
      },
      "images": {
@@ -3035,6 +3171,7 @@
     "ES": {
      "fields": {
       "title": "Confía en mi como hiciste una vez",
+      "gameText": "Escaramuza: Esfuerza a Gandalf para darle a un compañero fuerza +1 por cada compañero con el sello de Gandalf que puedas avistar (límite +3).",
       "lore": "“¡No me tomes por un hechicero de feria! No estoy intentando robarte. Estoy intentando ayudarte.”"
      },
      "images": {
@@ -3044,6 +3181,7 @@
     "FR": {
      "fields": {
       "title": "Faites-Moi Confiance Tout Comme Jadis",
+      "gameText": "Combat : Affaiblissez Gandalf pour donner +1 en force à un compagnon pour chaque compagnon possédant le sceau de Gandalf (limite de +3).",
       "lore": "« “Ne me prenez pas pour un illusionniste de pacotilles! Je n'essaie pas de vous voler. J'essaie de vous aider.” »"
      },
      "images": {
@@ -3053,6 +3191,7 @@
     "IT": {
      "fields": {
       "title": "Fidati come Facevi Una Volta",
+      "gameText": "Schermaglia: Sforza Gandalf per aggiungere +1 alla forza di un compagno per ogni compagno con il sigillo di Gandalf che puoi avvistare (massimo +3).",
       "lore": "“‘Non prendermi per un qualche prestigiatore da due soldi! Non sto cercando di derubarti, sto cercando di aiutarti.'”"
      },
      "images": {
@@ -3100,6 +3239,7 @@
     "DE": {
      "fields": {
       "title": "Unbekannte Gefahren",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Reaktion: Wenn ein Gefährte eine Wunde erleidet, dann entdecke einen Einfluss von mindestens 4 und strenge Gandalf an, um diese Wunde zu verhindern.",
       "lore": "Plötzlich brach er ab, als ob er horche. Frodo merkte mit einem Mal, dass alles sehr still war, drinnen und draußen."
      },
      "images": {
@@ -3109,6 +3249,7 @@
     "ES": {
      "fields": {
       "title": "Peligros Desconocidos",
+      "gameText": "Respuesta: Si un compañero va a recibir una herida, avista 4 contadores de penumbra y esfuerza a Gandalf para prevenir esa herida.",
       "lore": "“De repente se detuvo como escuchando. Frodo fue consciente de que todo estaba muy calmado, tanto dentro como fuera.”"
      },
      "images": {
@@ -3118,6 +3259,7 @@
     "FR": {
      "fields": {
       "title": "Périls Inconnus",
+      "gameText": "Réponse : Si un compagnon est sur le point d’être blessé, affaiblissez Gandalf pour prévenir la blessure.",
       "lore": "« “Il s'arrêta soudain, comme pour écouter. Frodon s'aperçut que tout était très silencieux, tant à l'intérieur qu'à l'extérieur. “ »"
      },
      "images": {
@@ -3127,6 +3269,7 @@
     "IT": {
      "fields": {
       "title": "Pericoli Sconosciuti",
+      "gameText": "Giocala nella tua area di supporto. Risposta: Se un compagno sta per subire una ferita, avvista 4 segnalini crepuscolo e sforza Gandalf per prevenire quella ferita.",
       "lore": "“S'interruppe d'un tratto come per ascoltare. Frodo notò come tutto fosse calmo, in casa e fuori.”"
      },
      "images": {
@@ -3174,6 +3317,7 @@
     "DE": {
      "fields": {
       "title": "Den Rufen folgen",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Kampf Lege eine [GONDOR] Erzählung aus deiner Hand ab, um einem [GONDOR] Gefährten Stärke +2 zu geben.",
       "lore": "Er zog sein blankes Schwert und brach mit dem Ruf Elendil! Elendil! zwischen den Bäumen hindurch."
      },
      "images": {
@@ -3183,6 +3327,7 @@
     "ES": {
      "fields": {
       "title": "Respondiendo a los gritos",
+      "gameText": "Escaramuza: Descarta un cuento [GONDOR] de la mano para darle a un compañero [GONDOR] fuerza +2.",
       "lore": "“Desenvainando su brillante espada y gritando ¡Elendil! ¡Elendil! se precipitó a través de los árboles.”"
      },
      "images": {
@@ -3192,6 +3337,7 @@
     "FR": {
      "fields": {
       "title": "Répondant aux Appels",
+      "gameText": "Combat : Défaussez un récit [GONDOR] de votre main pour donner +2 en force à un compagnon.",
       "lore": "« “Tirant sa brillante épée, il s'enfonça parmi les arbres au cri d'Elendil! Elendil!” »"
      },
      "images": {
@@ -3201,6 +3347,7 @@
     "IT": {
      "fields": {
       "title": "Rispondere alle Grida",
+      "gameText": "Schermaglia: Scarta un racconto [GONDOR] dalla mano per aggiungere +2 alla forza di un compagno [GONDOR].",
       "lore": "“Sguainando la spada splendente, si precipitò tra gli alberi gridando: Elendil! Elendil!”"
      },
      "images": {
@@ -3270,6 +3417,7 @@
     "DE": {
      "fields": {
       "subtitle": "Thronerbe der Weißen Stadt",
+      "gameText": "Waldläufer. Jedes Mal, wenn sich die Gemeinschaft in der Gemeinschaftsphase bewegt, verringere den Einfluss um (2).",
       "lore": "...seine Kapuze war zurückgeworfen, und sein dunkles Haar flatterte im Wind, und ein Licht schimmerte in seinen Augen: ein König, der aus der Verbannung in sein eigenes Land zurückkehrte."
      },
      "images": {
@@ -3279,6 +3427,7 @@
     "ES": {
      "fields": {
       "subtitle": "Heredero de la Ciudad Blanca",
+      "gameText": "Montaraz. Cada vez que la comunidad se mueve durante la fase de comunidad, quita (2).",
       "lore": "“...su capucha echada atrás, su pelo oscuro agitándose al viento, una luz en sus ojos: un rey volviendo desde el exilio a su propia tierra.”"
      },
      "images": {
@@ -3288,6 +3437,7 @@
     "FR": {
      "fields": {
       "subtitle": "Héritier de la Cité Blanche",
+      "gameText": "Rôdeur. Chaque fois que la compagnie se déplace pendant la phase de compagnie, retirez (2).",
       "lore": "« ... son capuchon était rejeté en arrière, et ses cheveux noirs flottaient au vent; une lumière brillait dans ses yeux: un roi rentrait d'exil dans son pays .»"
      },
      "images": {
@@ -3297,6 +3447,7 @@
     "IT": {
      "fields": {
       "subtitle": "Erede della Città Bianca",
+      "gameText": "Ramingo. Ogni volta che la compagnia si muove durante la fase della Compagnia, rimuovi (2).",
       "lore": "“...il cappuccio gli ricadeva sulle spalle; il vento gli moveva i neri capelli e una luce brillava nei suoi occhi: un re tornava al suo paese dopo un lungo esilio.”"
      },
      "images": {
@@ -3344,6 +3495,7 @@
     "DE": {
      "fields": {
       "title": "Das Banner des weißen Baumes",
+      "gameText": "Erzählung. Manöver: Strenge einen [GONDOR] Gefährten an, um diesem Stärke +3 zu geben und ihn Verteidiger +1 zu machen.",
       "lore": "\"Viele Elben und viele mächtige Menschen und viele ihrer Freunde gingen im Krieg zugrunde.“"
      },
      "images": {
@@ -3353,6 +3505,7 @@
     "ES": {
      "fields": {
       "title": "Estandarte del Árbol Blanco",
+      "gameText": "Cuento. Maniobra: Esfuerza un compañero [GONDOR] para darle a ese compañero, hasta la fase de reagrupación, fuerza +3 y defensor +1.",
       "lore": "“Muchos Elfos y muchos poderosos Hombres, y muchos de sus amigos, han perecido en la guerra.”"
      },
      "images": {
@@ -3362,6 +3515,7 @@
     "FR": {
      "fields": {
       "title": "La Bannière de l'Arbre Blanc",
+      "gameText": "Récit Manœuvre : Affaiblissez un compagnon [GONDOR] pour donner à ce compagnon +3 en force et le rendre défenseur +1 jusqu’à la phase de ralliement.",
       "lore": "« “Un grand nombre d'Elfes, ainsi que beaucoup d'hommes puissants et de leurs amis avait péri à la guerre.” »"
      },
      "images": {
@@ -3371,6 +3525,7 @@
     "IT": {
      "fields": {
       "title": "Stendardo dell'Albero Bianco",
+      "gameText": "Racconto. Manovra: Sforza un compagno [GONDOR] per aggiungere a quel compagno +3 alla forza e Difensore +1 fino alla fase di raccolta.",
       "lore": "“‘Molti Elfi e molti Uomini valorosi e molti amici di entrambi perirono nella guerra.'”"
      },
      "images": {
@@ -3418,6 +3573,7 @@
     "DE": {
      "fields": {
       "title": "Die Feste Minas Tirith",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Du darfst einen [GONDOR] Gefährten am Ende jedes Spielzugs heilen, in dem kein Gefährte oder Verbündeter einen Kampf verloren hat.",
       "lore": "\"Eines Tages wird uns unser Weg dorthin geleiten und von den Turmwachen wird der Ruf erschallen: Die Herren Gondors sind zurückgekehrt.“"
      },
      "images": {
@@ -3427,6 +3583,7 @@
     "ES": {
      "fields": {
       "title": "Ciudadela de Minas Tirith",
+      "gameText": "Puedes curar un compañero [GONDOR] al final de cada turno en el que ningún compañero o aliado haya perdido una escaramuza.",
       "lore": "“Un día nuestros caminos nos llevaran allí, y los guardias de la Torre llamarán – Los Señores de Gondor han regresado.”"
      },
      "images": {
@@ -3436,6 +3593,7 @@
     "FR": {
      "fields": {
       "title": "La Citadelle de Minas Tirith",
+      "gameText": "Vous pouvez guérir un compagnon [GONDOR] à la fin de chaque tour durant lequel aucun compagnon ou allié n’a perdu de combat.",
       "lore": "« “Un jour notre voie nous mènera ici, et les gardes de la Tour reprendront le cri – les Seigneurs du Gondor sont revenus.” »"
      },
      "images": {
@@ -3445,6 +3603,7 @@
     "IT": {
      "fields": {
       "title": "Cittadella di Minas Tirith",
+      "gameText": "Puoi curare un compagno [GONDOR] alla fine di ogni turno durante il quale nessun compagno o alleato abbia perso una schermaglia.",
       "lore": "“‘Un giorno le nostre strade ci porteranno là, e le guardie della Torre diffonderanno la voce - i Signori di Gondor sono tornati.'”"
      },
      "images": {
@@ -3509,6 +3668,7 @@
     "DE": {
      "fields": {
       "title": "Bogenschützen aus Gondor",
+      "gameText": "Erzählung. Spiele diese Karte in deinen Unterstützungsbereich. FernKampf Strenge einen [GONDOR] Gefährten an und lege diesen Effekt ab, um den Fernkampfwert der Gemeinschaft um 2 zu erhöhen.",
       "lore": "Die Pfeile des Letzten Bündnisses säten Tod und Verderben unter Saurons Heer."
      },
      "images": {
@@ -3518,6 +3678,7 @@
     "ES": {
      "fields": {
       "title": "Arqueros de Gondor",
+      "gameText": "Cuento. Arquería: Esfuerza un compañero [GONDOR] y descarta esta condición para dar +2 al total de arquería de la comunidad.",
       "lore": "Los campos de Dagorlad estaban cubiertos de cuerpos de Orcos y flechas de La Última Alianza."
      },
      "images": {
@@ -3527,6 +3688,7 @@
     "FR": {
      "fields": {
       "title": "Archers du Gondor",
+      "gameText": "Récit. Archerie : Affaiblissez un compagnon [GONDOR] et défaussez cette situation pour donner +2 au total d’archerie de la compagnie.",
       "lore": "Les flèches de la Dernière Alliance décimèrent les forces de Sauron."
      },
      "images": {
@@ -3536,6 +3698,7 @@
     "IT": {
      "fields": {
       "title": "Arcieri di Gondor",
+      "gameText": "Racconto. Arcieri: Sforza un compagno [GONDOR] e scarta questa condizione per aggiungere +2 al totale degli arcieri della Compagnia.",
       "lore": "Le frecce dell'Ultima Alleanza portavano la morte nelle forze di Sauron."
      },
      "images": {
@@ -3599,6 +3762,7 @@
     "DE": {
      "fields": {
       "title": "Boromirs Horn",
+      "gameText": "Muss auf Boromir gespielt werden. Manöver: Strenge Boromir an und entdecke einen Verbündeten. Bis zur Sammelphase erhält dieser Verbündete Stärke +3 und kann am Fernkampf und Kampf teilnehmen.",
       "lore": "\"An einem Gehenk trug er ein großes, silberbeschlagenes Horn...“"
      },
      "images": {
@@ -3608,6 +3772,7 @@
     "ES": {
      "fields": {
       "title": "Cuerno de Boromir",
+      "gameText": "El portador debe ser Boromir. Maniobra: Esfuerza a Boromir y avista un aliado. Hasta la fase de reagrupación, ese aliado es fuerza +3 y participa en disparos de arquería y escaramuzas.",
       "lore": "“Sujeto a un tahalí llevaba un cuerno grande guarnecido de plata...”"
      },
      "images": {
@@ -3617,6 +3782,7 @@
     "FR": {
      "fields": {
       "title": "Cor de Boromir",
+      "gameText": "Le détenteur doit être Boromir. Manœuvre : Affaiblissez Boromir et désignez un allié. Jusqu’à la phase de ralliement, cet allié a +3 en force et peut participer à la phase d’archerie et au combat.",
       "lore": "« Sur un baudrier, il portait un grand cor à bordure d'argent... »"
      },
      "images": {
@@ -3626,6 +3792,7 @@
     "IT": {
      "fields": {
       "title": "Corno di Boromir",
+      "gameText": "Il possessore deve essere Boromir. Manovra: Sforza Boromir e avvista un alleato. Fino alla fase di raccolta, quell’alleato aggiunge +3 alla forza e partecipa al tiro degli arcieri e alle schermaglie.",
       "lore": "“Appeso al balteo portava un grande corno dalla punta d'argento...”"
      },
      "images": {
@@ -3689,6 +3856,7 @@
     "DE": {
      "fields": {
       "title": "Die Macht von Númenor",
+      "gameText": "Erzählung. Entdecke einen [GONDOR] Gefährten, um eine zufällig bestimmte Karte aus der Hand eines Gegenspielers aufzudecken. Heile X Gefährten, wobei X den Zwielichtkosten der aufgedeckten Karte entspricht.",
       "lore": "\"Doch die Herrscher von Minas Tirith kämpfen immer noch....“"
      },
      "images": {
@@ -3698,6 +3866,7 @@
     "ES": {
      "fields": {
       "title": "Poder de Númenor",
+      "gameText": "Cuento. Maniobra: Avista un compañero [GONDOR] para revelar una carta al azar de la mano de un oponente. Cura X compañeros, donde X es el coste de penumbra de la carta revelada.",
       "lore": "“Pero los señores de Minas Tirith todavía luchan...”"
      },
      "images": {
@@ -3707,6 +3876,7 @@
     "FR": {
      "fields": {
       "title": "La Puissance de Númenor",
+      "gameText": "Récit. Manœuvre : Désignez un compagnon [GONDOR] pour révéler une carte au hasard de la main d’un adversaire. Guérissez X compagnons, où X est le coût crépusculaire de la carte révélée.",
       "lore": "« “Mais les Seigneurs de Minas Tirith continuent de se battre....” »"
      },
      "images": {
@@ -3716,6 +3886,7 @@
     "IT": {
      "fields": {
       "title": "Potere di Númenor",
+      "gameText": "Racconto. Manovra: Avvista un compagno [GONDOR] per mostrare una carta a caso dalla mano di un avversario. Cura X compagni, dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“‘Ma i Signori di Minas Tirith continuano a combattere...'”"
      },
      "images": {
@@ -3763,6 +3934,7 @@
     "DE": {
      "fields": {
       "title": "Die Bruchstücke von Narsil",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Gemeinschaft. Lagere hier eine [GONDOR] Karte aus deiner Hand. Gemeinschaft. Erhöhe den Einfluss um (1), um eine hier gelagerte Karte zurück auf deine Hand zu nehmen.",
       "lore": "\"Aber Narsil war geborsten und sein Licht war ausgelöscht, und es ist bisher nicht wieder geschmiedet worden.“"
      },
      "images": {
@@ -3772,6 +3944,7 @@
     "ES": {
      "fields": {
       "title": "Los Fragmentos de Narsil",
+      "gameText": "Comunidad: Apila una carta [GONDOR] aquí de tu mano. Comunidad: Añade (1) para tomar una carta aquí apilada en tu mano.",
       "lore": "“...Narsil fue rota y su luz extinguida, y todavía no ha sido forjada de nuevo.”"
      },
      "images": {
@@ -3781,6 +3954,7 @@
     "FR": {
      "fields": {
       "title": "Les Fragments de Narsil",
+      "gameText": "Compagnie : Empilez une carte [GONDOR] de votre main ici. Compagnie : Ajoutez (1) pour prendre en main une carte empilée ici.",
       "lore": "« “... Narsil était brisée et sa lumière éteinte, et elle n'a point encore été reforgée.” »"
      },
      "images": {
@@ -3790,6 +3964,7 @@
     "IT": {
      "fields": {
       "title": "I Frammenti di Narsil",
+      "gameText": "Giocalo nella tua area di supporto. Compagnia: Impila qui una carta [GONDOR] dalla mano. Compagnia: Aggiungi (1) per aggiungere alla mano una carta impilata qui.",
       "lore": "“‘... Narsil era spezzata e la sua luce era spenta, e non era stata ancora riforgiata.'”"
      },
      "images": {
@@ -3837,6 +4012,7 @@
     "DE": {
      "fields": {
       "title": "Einige leisteten Widerstand",
+      "gameText": "Erzählung. Manöver: Entdecke einen [GONDOR] Gefährten, um die Zwielichtkosten für alle Manöverereignisse um 2 zu erhöhen.",
       "lore": "\"Im Süden hielt sich das Reich Gondor lange; und eine Zeitlang nahm sein Glanz zu....“"
      },
      "images": {
@@ -3846,6 +4022,7 @@
     "ES": {
      "fields": {
       "title": "Algunos Que Resistieron",
+      "gameText": "Cuento. Maniobra: Avista un compañero [GONDOR] para hacer que el coste de penumbra de cada evento de maniobra sea +2.",
       "lore": "“En el sur el reino de Gondor duró mucho tiempo, y acrecentó su esplendor durante una cierta época, recordando en algún modo el poderío de Númenor, antes de la caída.”"
      },
      "images": {
@@ -3855,6 +4032,7 @@
     "FR": {
      "fields": {
       "title": "Ceux Qui Résistèrent",
+      "gameText": "Récit. Combat : Désignez un compagnon [GONDOR] pour ajouter 2 au coût crépusculaire de chaque événement de manœuvre.",
       "lore": "« “Dans le sud, le royaume de Gondor dura longtemps; et sa splendeur s'accrut pendant une période...” »"
      },
      "images": {
@@ -3864,6 +4042,7 @@
     "IT": {
      "fields": {
       "title": "Alcuni che Hanno Resistito",
+      "gameText": "Racconto. Manovra: Avvista un compagno [GONDOR] per aggiungere +2 al costo crepuscolo di ogni evento manovra.",
       "lore": "“‘A sud il reame di Gondor durò a lungo; per un certo tempo il suo splendore crebbe...'”"
      },
      "images": {
@@ -3911,6 +4090,7 @@
     "DE": {
      "fields": {
       "title": "Sie ist noch scharf",
+      "gameText": "Kampf Entdecke Die Bruchstücke von Narsil, um einem [GONDOR] Gefährten Stärke +3 und Schaden +1 zu geben.",
       "lore": "\"Die Bruchstücke von Narsil... die Klinge, die den Ring von Saurons Hand schnitt.“"
      },
      "images": {
@@ -3920,6 +4100,7 @@
     "ES": {
      "fields": {
       "title": "Todavía Afilada",
+      "gameText": "Escaramuza: Avista Los Fragmentos de Narsil para darle a un compañero [GONDOR] fuerza +3 y Daño +1.",
       "lore": "“Los fragmentos de Narsil... La hoja que cortó el Anillo de la mano de Sauron.”"
      },
      "images": {
@@ -3929,6 +4110,7 @@
     "FR": {
      "fields": {
       "title": "Toujours Tranchante",
+      "gameText": "Combat : Désignez Les Fragments de Narsil pour donner à un compagnon [GONDOR] +3 en force et des dégâts +1.",
       "lore": "« “Les Fragments de Narsil... la lame qui coupa l'Anneau de la main de Sauron.” »"
      },
      "images": {
@@ -3938,6 +4120,7 @@
     "IT": {
      "fields": {
       "title": "Ancora Affilata",
+      "gameText": "Schermaglia: Avvista I Frammenti di Narsil per aggiungere a un compagno [GONDOR] +3 alla forza e Danno +1.",
       "lore": "“‘I frammenti di Narsil... la lama che tagliò l'Anello dalla mano di Sauron.'”"
      },
      "images": {
@@ -3985,6 +4168,7 @@
     "DE": {
      "fields": {
       "title": "Die Stimme des Rauros",
+      "gameText": "Manöver: Strenge Aragorn an, um jedem Gefährten mit dem Aragornsiegel Schaden +1 bis zur Sammelphase zu geben.",
       "lore": "Während er rannte, waren die Schreie erst lauter geworden und dann leiser, und das Horn blies verzweifelt."
      },
      "images": {
@@ -3994,6 +4178,7 @@
     "ES": {
      "fields": {
       "title": "Voz del Rauros",
+      "gameText": "Maniobra: Esfuerza a Aragorn para hacer que cada compañero con el sello de Aragorn sea daño +1 hasta la fase de reagrupación.",
       "lore": "“Mientras corría los gritos aumentaron, pero la llamada del cuerno era ahora mas débil y desesperada.”"
      },
      "images": {
@@ -4003,6 +4188,7 @@
     "FR": {
      "fields": {
       "title": "La Voix du Rauros",
+      "gameText": "Manœuvre : Affaiblissez Aragorn pour donner à chaque compagnon possédant le sceau d’Aragorn des dégâts +1 jusqu’à la phase de ralliement.",
       "lore": "« Tandis qu'il courait, les appels croissaient, mais plus faibles à présent, et le cor sonnait désespérément. »"
      },
      "images": {
@@ -4012,6 +4198,7 @@
     "IT": {
      "fields": {
       "title": "Voce di Rauros",
+      "gameText": "Manovra: Sforza Aragorn per aggiungere Danno +1 a ogni compagno con il sigillo di Aragorn fino alla fase di raccolta.",
       "lore": "“Mentre correva, le grida si fecero più forti, e poi nuovamente fioche. Il corno suonava disperatamente.”"
      },
      "images": {
@@ -4071,6 +4258,7 @@
     "DE": {
      "fields": {
       "title": "Wir müssen vorsichtig sein",
+      "gameText": "Reaktion: Strenge einen [GONDOR] Gefährten an, wenn sich die Gemeinschaft in der Sammelphase bewegt, um die Zwielichtkosten für jeden Diener bis zur nächsten Sammelphase um 1 zu erhöhen.",
       "lore": "\"Das ist die Wiese Parth Galen: ein schöner Ort einstmals in Sommertagen. Lasst uns hoffen, dass noch nichts Böses hierher gekommen ist.“"
      },
      "images": {
@@ -4080,6 +4268,7 @@
     "ES": {
      "fields": {
       "title": "Debemos ir con cautela",
+      "gameText": "Respuesta: Si la comunidad se mueve durante la fase de reagrupación, esfuerza un compañero [GONDOR] para hacer que el coste de penumbra de cada siervo sea +2 hasta la próxima fase de reagrupación.",
       "lore": "“Esta es la pradera de Parth Galen: un sitio hermoso en los días de verano de antaño. Esperemos que el mal todavía no haya llegado aquí.”"
      },
      "images": {
@@ -4089,6 +4278,7 @@
     "FR": {
      "fields": {
       "title": "Il Faut Avancer avec Circonspection",
+      "gameText": "Réponse : Si la compagnie se déplace durant la phase de ralliement, affaiblissez un compagnon [GONDOR] duex fois pour que le coût crépusculaire de chaque séide soit de +1 jusqu’à la prochaine phase de ralliement.",
       "lore": "« “Cette pelouse est celle de Parth Galen: un bel endroit les jours d'été dans l'ancien temps. Espérons qu'aucun mal n'est encore parvenu jusqu'ici. “ »"
      },
      "images": {
@@ -4098,6 +4288,7 @@
     "IT": {
      "fields": {
       "title": "Dovremo Avanzare con Cautela",
+      "gameText": "Risposta: Se la compagnia si muove durante e fase di raccolta, sforza un compagno [GONDOR] per aggiungere +1 al costo crepuscolo di ogni servitore fino alla prossima fase di raccolta.",
       "lore": "“‘Ecco il prato di Parth Galen: un bel posto nei giorni estivi dei tempi che furono. Speriamo che il male non vi sia ancora giunto.'”"
      },
      "images": {
@@ -4145,6 +4336,7 @@
     "DE": {
      "fields": {
       "title": "Wahnsinn Vorzug vor Vernunft geben",
+      "gameText": "Schatten: Entdecke einen [ISENGARD] Diener, um bis zu 3 Karten aus deiner Hand abzulegen und eine gleiche Anzahl von Karten zu ziehen.",
       "lore": "\"Und warum nicht, Gandalf?... Warum nicht? Der Beherrschende Ring? Wenn wir über ihn verfügen, würde die Macht auf uns übergehen.“"
      },
      "images": {
@@ -4154,6 +4346,7 @@
     "ES": {
      "fields": {
       "title": "Abandonando la Razón por la Locura",
+      "gameText": "Sombra: Avista un siervo [ISENGARD] para descartar hasta 3 cartas de tu mano y robar un número igual de cartas.",
       "lore": "“¿Y por qué no Gandalf?... ¿Por qué no? ¿El Anillo Soberano? Si pudiéramos tenerlo, el poder pasaría a nosotros.”"
      },
      "images": {
@@ -4163,6 +4356,7 @@
     "FR": {
      "fields": {
       "title": "Abandonnant la Raison pour la Folie",
+      "gameText": "Ombre : Désignez un séide [ISENGARD] pour défausser jusqu’à 3 cartes de votre main et piocher un nombre égal de cartes.",
       "lore": "« “Et pourquoi pas, Gandalf?... Pourquoi pas? L'Anneau Souverain? Si nous pouvions en disposer, le Pouvoir nous passerait, à nous.” »"
      },
      "images": {
@@ -4172,6 +4366,7 @@
     "IT": {
      "fields": {
       "title": "Abbandonare la Ragione per la Follia",
+      "gameText": "Ombra: Avvista un servitore [ISENGARD] per scartare fino a 3 carte dalla mano e pescare un pari numero di carte.",
       "lore": "“‘E perché no, Gandalf?... Perché no? L'Anello Dominante? Se potessimo comandarlo, la Potenza, passerebbe nelle nostre mani.'”"
      },
      "images": {
@@ -4267,6 +4462,7 @@
     "DE": {
      "fields": {
       "title": "Kannst du mich auch vor dir selbst schützen?",
+      "gameText": "Manöver: Entdecke einen [ISENGARD] Diener, um Aragorn zu erschöpfen. Der Freie Völker Spieler darf 2 Lastmarken auf den Ringträger legen, um dies zu verhindern.",
       "lore": "\"Wo ist der Ring?“"
      },
      "images": {
@@ -4276,6 +4472,7 @@
     "ES": {
      "fields": {
       "title": "¿Me Puedes Proteger de ti mismo?",
+      "gameText": "Maniobra: Avista un siervo [ISENGARD] para dejar exhausto a Aragorn. El jugador de Gentes Libres puede añadir dos cargas para prevenir esto.",
       "lore": "“¿Dónde está el Anillo?”"
      },
      "images": {
@@ -4285,6 +4482,7 @@
     "FR": {
      "fields": {
       "title": "Pouvez-Vous Me Protéger de Vous-Même?",
+      "gameText": "Manœuvre : Désignez un séide [ISENGARD] pour épuiser Aragorn. Le joueur des Peuples Libres peut ajouter 2 points-fardeau pour prévenir ceci.",
       "lore": "« “Où est l'Anneau?” »"
      },
      "images": {
@@ -4294,6 +4492,7 @@
     "IT": {
      "fields": {
       "title": "Puoi Proteggermi da Te Stesso?",
+      "gameText": "Manovra: Avvista un servitore [ISENGARD] per rendere esausto Aragorn. Il giocatore dei Popoli Liberi può aggiungere 2 segnalini fardello per prevenirlo.",
       "lore": "“‘Dove si trova l'anello?'”"
      },
      "images": {
@@ -4341,6 +4540,7 @@
     "DE": {
      "fields": {
       "title": "Sie wollen den Ring",
+      "gameText": "Sammeln: Decke eine zufällig bestimmte Karte aus der Hand des Freie Völker Spielers auf. Heile X [ISENGARD] Diener, wobei X den Zwielichtkosten der aufgedeckten Karte entspricht.",
       "lore": "\"Selbst das Reich der Elben ist der Macht des Bösen nicht gewachsen.“"
      },
      "images": {
@@ -4350,6 +4550,7 @@
     "ES": {
      "fields": {
       "title": "Viniendo a por el Anillo",
+      "gameText": "Reagrupación: Revela una carta al azar de la mano del jugador de Gentes Libres. Cura X siervos [ISENGARD], donde X es el coste de penumbra de la carta revelada.",
       "lore": "“Este mal no puede ser ocultado mediante el poder de los Elfos...”"
      },
      "images": {
@@ -4359,6 +4560,7 @@
     "FR": {
      "fields": {
       "title": "Ils Viennent pour l'Anneau",
+      "gameText": "Ralliement : Révélez une carte au hasard de la main du joueur des Peuples Libres. Guérissez X séides [ISENGARD], où X est le coût crépusculaire de la carte révélée.",
       "lore": "« “Ce mal ne peut pas être caché par la puissance des Elfes.” »"
      },
      "images": {
@@ -4368,6 +4570,7 @@
     "IT": {
      "fields": {
       "title": "Vengono per l'Anello",
+      "gameText": "Raccolta: Mostra una carta a caso dalla mano del giocatore dei Popoli Liberi. Cura X servitori [ISENGARD], dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“‘Questa forza malvagia non può essere nascosta dal potere degli Elfi...'”"
      },
      "images": {
@@ -4415,6 +4618,7 @@
     "DE": {
      "fields": {
       "title": "Grausame Stimmen in der Luft",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Schatten: Strenge Saruman an, um einen [ISENGARD] Wettereffekt aus deinem Ablagestapel zu spielen. Die Zwielichtkosten reduzieren sich um 2.",
       "lore": "\"Er versucht, den Berg zum Einsturz zu bringen!“"
      },
      "images": {
@@ -4424,6 +4628,7 @@
     "ES": {
      "fields": {
       "title": "Una voz cruel en el aire",
+      "gameText": "Sombra: Esfuerza a Saruman para jugar una condición de clima [ISENGARD] de tu pila de descartes. Su coste de penumbra es -2.",
       "lore": "“¡Está intentando derrumbar la montaña!”"
      },
      "images": {
@@ -4433,6 +4638,7 @@
     "FR": {
      "fields": {
       "title": "Une Vile Voix Dans l'Air",
+      "gameText": "Ombre : Affaiblissez Saroumane pour jouer une situation de climat [ISENGARD] de votre pile de défausse. Son coût crépusculaire est de -2.",
       "lore": "« “Il essaie de faire tomber la montagne!” »"
      },
      "images": {
@@ -4442,6 +4648,7 @@
     "IT": {
      "fields": {
       "title": "Una Voce Funesta nell'Aria",
+      "gameText": "Ombra: Sforza Saruman per giocare una condizione atmosferica [ISENGARD] dalla tua pila degli scarti. Sottrai -2 al suo costo Crepuscolo.",
       "lore": "“‘Sta cercando di far crollare la montagna!'”"
      },
      "images": {
@@ -4503,6 +4710,7 @@
     "DE": {
      "fields": {
       "title": "Hass und Wut",
+      "gameText": "Schatten: Entdecke einen Uruk-hai und einen [MORIA] Diener, um 3 Karten zu ziehen.",
       "lore": "Die Raserei der Uruks ist auf der Furcht der Bilwisse begründet, die in den Gruben schuften."
      },
      "images": {
@@ -4512,6 +4720,7 @@
     "ES": {
      "fields": {
       "title": "Ira y Odio",
+      "gameText": "Sombra: Avista un Uruk-hai y un siervo [MORIA] para robar 3 cartas.",
       "lore": "El frenesí de los Uruks nace del propio miedo de los Goblins que trabajan el los pozos."
      },
      "images": {
@@ -4521,6 +4730,7 @@
     "FR": {
      "fields": {
       "title": "Haine et Colère",
+      "gameText": "Ombre : Désignez un Ourouk-Haï et un séide [MORIA] pour piocher 3 cartes.",
       "lore": "La frénésie des Ourouks est née de la peur des Goblins mêmes qui travaillent dans les fosses."
      },
      "images": {
@@ -4530,6 +4740,7 @@
     "IT": {
      "fields": {
       "title": "Odio e Collera",
+      "gameText": "Ombra: Avvista un Uruk-hai e un servitore [MORIA] per pescare 3 carte.",
       "lore": "La ferocia degli Uruk nasce dalla paura degli stessi Goblin che lavorano nei pozzi."
      },
      "images": {
@@ -4594,6 +4805,7 @@
     "DE": {
      "fields": {
       "title": "Die Gruben von Isengart",
+      "gameText": "Entdecke einen [ISENGARD] Ork, um diese Karte in deinen Unterstützungsbereich zu spielen. Schatten: Lege diesen Effekt ab, um den Einfluss um (3) zu erhöhen.",
       "lore": "\"Reißt alle Bäume heraus!“"
      },
      "images": {
@@ -4603,6 +4815,7 @@
     "ES": {
      "fields": {
       "title": "Horadamiento de Isengard",
+      "gameText": "Para jugarla, avista un Orco [ISENGARD]. Sombra: Descarta esta condición para añadir (3).",
       "lore": "“Derribadlos todos!”"
      },
      "images": {
@@ -4612,6 +4825,7 @@
     "FR": {
      "fields": {
       "title": "L'Excavation de l'Isengard",
+      "gameText": "Pour jouer, désignez un Orque [ISENGARD]. Ombre : Défaussez cette situation pour ajouter (3).",
       "lore": "« “Arrachez-les tous!” »"
      },
      "images": {
@@ -4621,6 +4835,7 @@
     "IT": {
      "fields": {
       "title": "Voragine di Isengard",
+      "gameText": "Per giocarla, avvista un Orco [ISENGARD]. Ombra: Scarta questa condizione per aggiungere (3).",
       "lore": "“‘Sradicateli tutti!'”"
      },
      "images": {
@@ -4670,6 +4885,7 @@
     "DE": {
      "fields": {
       "title": "Isengart Axt",
+      "gameText": "Muss auf einen [ISENGARD] Ork gespielt werden. Erhöhe den Einfluss um (1), wenn du diese Waffe spielst.",
       "lore": "Die Äxte fraßen sich sowohl in die Bäume Isengarts als auch in die Opfer von Sarumans Orks."
      },
      "images": {
@@ -4679,6 +4895,7 @@
     "ES": {
      "fields": {
       "title": "Hacha de Isengard",
+      "gameText": "El portador debe ser un Orco [ISENGARD]. Cuando juegas este arma, añade (1).",
       "lore": "Sus hachas no solo se alimentan en los bosques de Isengard, sino también en la carne de sus victimas."
      },
      "images": {
@@ -4688,6 +4905,7 @@
     "FR": {
      "fields": {
       "title": "Hache de l'Isengard",
+      "gameText": "Le détenteur doit être un Orque [ISENGARD]. Quand vous jouez cette arme, ajoutez (1).",
       "lore": "Les haches s'enfoncent aussi bien dans les forêts de l'Isengard que dans les victimes des Orques de Saroumane."
      },
      "images": {
@@ -4697,6 +4915,7 @@
     "IT": {
      "fields": {
       "title": "Ascia di Isengard",
+      "gameText": "Il possessore deve essere un Orco [ISENGARD]. Quando giochi quest’arma, aggiungi (1).",
       "lore": "Le loro asce penetrano nelle foreste di Isengard come nelle vittime degli Orchi di Saruman."
      },
      "images": {
@@ -4748,6 +4967,7 @@
     "DE": {
      "fields": {
       "title": "Isengart Schmied",
+      "gameText": "Schatten: Strenge diesen Diener an, um den Einfluss um (1) zu erhöhen.",
       "lore": "\"Ich schaute hinunter und sah, dass es, während es früher grün und schön gewesen war, jetzt voller Gruben und Schmieden war.“"
      },
      "images": {
@@ -4757,6 +4977,7 @@
     "ES": {
      "fields": {
       "title": "Forjador de Isengard",
+      "gameText": "Sombra: Esfuerza este siervo para añadir (1).",
       "lore": "“Miré en él y vi eso, donde antes era verde y hermoso, ahora estaba lleno de pozos y forjas.”"
      },
      "images": {
@@ -4766,6 +4987,7 @@
     "FR": {
      "fields": {
       "title": "Forgeur de l'Isengard",
+      "gameText": "Ombre : Affaiblissez ce séide pour ajouter (1).",
       "lore": "« “La contemplant, je vis qu'alors qu'autrefois elle était verte et belle, elle était à présent remplie de puits et de forges.” »"
      },
      "images": {
@@ -4775,6 +4997,7 @@
     "IT": {
      "fields": {
       "title": "Forgiatore di Isengard",
+      "gameText": "Ombra: Sforza questo servitore per aggiungere (1).",
       "lore": "“‘In passato era verde e bella, ma ora guardando vidi che era piena di pozzi e di fucine.'”"
      },
      "images": {
@@ -4826,6 +5049,7 @@
     "DE": {
      "fields": {
       "title": "Isengart Gefolgsmann",
+      "gameText": "Sammeln: Strenge diesen Diener an, um den Freie Völker Spieler zu zwingen, einen Gefährten zu verwunden.",
       "lore": "\"Und die Adler des Gebirges flogen überallhin und sahen viele Dinge: das Sammeln der Wölfe und die Anwerbung der Orks....“"
      },
      "images": {
@@ -4835,6 +5059,7 @@
     "ES": {
      "fields": {
       "title": "Criado de Isengard",
+      "gameText": "Reagrupación: Esfuerza este siervo para hacer que el jugador de Gentes Libres hiera un compañero.",
       "lore": "“... Las Águilas de la montaña fueron a lo largo y a lo ancho, y vieron muchas cosas: la agrupación de los lobos y la asamblea de los Orcos...”"
      },
      "images": {
@@ -4844,6 +5069,7 @@
     "FR": {
      "fields": {
       "title": "Vassal de l'Isengard",
+      "gameText": "Ralliement : Affaiblissez ce séide pour obliger le joueur des Peuples Libres à blesser un compagnon.",
       "lore": "« “...les Aigles des Montagnes allèrent de tous côtés et virent bien des choses: le rassemblement des loups et le rappel des orques...” »"
      },
      "images": {
@@ -4853,6 +5079,7 @@
     "IT": {
      "fields": {
       "title": "Seguace di Isengard",
+      "gameText": "Raccolta: Sforza questo servitore per far ferire al giocatore dei Popoli Liberi un compagno.",
       "lore": "“‘...le Aquile delle Montagne volarono in lungo e in largo, e videro molte cose: il riunirsi dei lupi e il radunarsi degli Orchi...'”"
      },
      "images": {
@@ -4904,6 +5131,7 @@
     "DE": {
      "fields": {
       "title": "Isengart Sklave",
+      "gameText": "Sammeln: Strenge diesen Diener an, um den Freie Völker Spieler zu zwingen, einen Gefährten zu verwunden.",
       "lore": "Die Sklaven Isengarts schufteten unermüdlich, um den Einfluss ihres Meisters zu vergrößern."
      },
      "images": {
@@ -4913,6 +5141,7 @@
     "ES": {
      "fields": {
       "title": "Servidor de Isengard",
+      "gameText": "Reagrupación: Esfuerza este siervo para hacer que el jugador de Gentes Libres hiera un compañero.",
       "lore": "Los servidores de Isengard trabajaron sin descanso para expandir el poder de su amo."
      },
      "images": {
@@ -4922,6 +5151,7 @@
     "FR": {
      "fields": {
       "title": "Serviteur de l'Isengard",
+      "gameText": "Ralliement : Affaiblissez ce séide pour obliger le joueur des Peuples Libres à blesser un compagnon.",
       "lore": "Les serviteurs de l'Isengard travaillaient sans répit pour étendre l'influence de leur maître."
      },
      "images": {
@@ -4931,6 +5161,7 @@
     "IT": {
      "fields": {
       "title": "Servo di Isengard",
+      "gameText": "Raccolta: Sforza questo servitore per far ferire al giocatore dei Popoli Liberi un compagno.",
       "lore": "I servitori di Isengard lavoravano senza fermarsi per diffondere l'influenza del loro signore."
      },
      "images": {
@@ -4982,6 +5213,7 @@
     "DE": {
      "fields": {
       "title": "Isengart Schamane",
+      "gameText": "Reaktion: Wenn ein [ISENGARD] Ork verwundet wird, verringere den Einfluss um (2), um diese Wunde zu verhindern.",
       "lore": "\"Über seinen ganzen Werkstätten lagerte ein dichter Rauch und hüllte sogar die Flanken des Orthanc ein.“"
      },
      "images": {
@@ -4991,6 +5223,7 @@
     "ES": {
      "fields": {
       "title": "Chamán de Isengard",
+      "gameText": "Respuesta: Si un Orco [ISENGARD] va a recibir una herida, quita (2) para prevenir esa herida.",
       "lore": "“Sobre todas aquellas fraguas flotaba un humo oscuro que se apretaba contra los flancos de Orthanc.”"
      },
      "images": {
@@ -5000,6 +5233,7 @@
     "FR": {
      "fields": {
       "title": "Chaman de l'Isengard",
+      "gameText": "Réponse : Si un Orque [ISENGARD] est sur le point d’être blessé, retirez (2) pour prévenir la blessure.",
       "lore": "« “Sur tous ses ouvrages était suspendue une fumée sombre qui enveloppait les flancs de l'Orthanc.” »"
      },
      "images": {
@@ -5009,6 +5243,7 @@
     "IT": {
      "fields": {
       "title": "Sciamano di Isengard",
+      "gameText": "Risposta: Se un Orco [ISENGARD] sta per subire una ferita, rimuovi (2) per prevenire quella ferita.",
       "lore": "“‘Un fumo scuro stagnava in basso e si avvolgeva intorno ai fianchi di Orthanc.'”"
      },
      "images": {
@@ -5060,6 +5295,7 @@
     "DE": {
      "fields": {
       "title": "Isengart Waffenschmied",
+      "gameText": "Sammeln: Strenge diesen Diener an, um eine Waffe abzulegen (oder alle Ausrüstungskarten der Freien Völker, wenn du 5 Gefährten entdecken kannst).",
       "lore": "\"Kein anderes Volk trampelt derartig herum....“"
      },
      "images": {
@@ -5069,6 +5305,7 @@
     "ES": {
      "fields": {
       "title": "Herrero de Isengard",
+      "gameText": "Reagrupación: Esfuerza este siervo para descartar un arma (o todas las posesiones de Gentes Libres si puedes avistar 5 compañeros).",
       "lore": "“Ningún otro pueblo hizo tal caminata..”"
      },
      "images": {
@@ -5078,6 +5315,7 @@
     "FR": {
      "fields": {
       "title": "Forgeron de l'Isengard",
+      "gameText": "Ralliement : Affaiblissez ce séide pour défausser une arme (ou toutes les possessions des Peuples Libres si vous pouvez désigner 5 compagnons).",
       "lore": "« “Nuls autres ne font pareil piétinement...” »"
      },
      "images": {
@@ -5087,6 +5325,7 @@
     "IT": {
      "fields": {
       "title": "Fabbro di Isengard",
+      "gameText": "Raccolta: Sforza questo servitore per scartare un’arma (o tutti i beni dei Popoli Liberi se avvisti 5 compagni).",
       "lore": "“‘Nessuno calpesta e distrugge come loro...'”"
      },
      "images": {
@@ -5138,6 +5377,7 @@
     "DE": {
      "fields": {
       "title": "Isengart Krieger",
+      "gameText": "Solange du einen anderen [ISENGARD] Ork entdecken kannst, darf kein Spieler spezielle Fernkampffähigkeiten einsetzen. Sammeln: Entdecke 3 Wunden auf dem Ringträger und strenge diesen Diener an, um jeden Gefährten einmal anzustrengen.",
       "lore": "\"Da ist Böses im Gange in Isengart, und der Westen ist nicht länger sicher.“"
      },
      "images": {
@@ -5147,6 +5387,7 @@
     "ES": {
      "fields": {
       "title": "Guerrero de Isengard",
+      "gameText": "Mientras puedas avistar otro Orco [ISENGARD], ningún jugador puede usar habilidades especiales de arquería. Reagrupación: Esfuerza este siervo y avista 3 heridas en el Portador del Anillo para esforzar cada compañero.",
       "lore": "“El mal está en marcha en Isengard, y el Oeste ya no está a salvo.”"
      },
      "images": {
@@ -5156,6 +5397,7 @@
     "FR": {
      "fields": {
       "title": "Guerrier de l'Isengard",
+      "gameText": "Tant que vous pouvez désignez un autre Orque [ISENGARD], aucun joueur ne peut utiliser de capacités spéciales d’archerie. Ralliement : Affaiblissez ce séide et désignez 3 blessures sur le Porteur de l’Anneau pour affaiblir tous les compagnons.",
       "lore": "« “Il se trame du mal en Isengard, et l'Ouest n'est plus en sécurité.” »"
      },
      "images": {
@@ -5165,6 +5407,7 @@
     "IT": {
      "fields": {
       "title": "Guerriero di Isengard",
+      "gameText": "Mentre puoi avvistare un altro Orco [ISENGARD], nessun giocatore può usare le abilità speciali degli Arcieri. Raccolta: Sforza questo servitore e avvista 3 ferite sul Portatore dell’Anello per sforzare ogni compagno.",
       "lore": "“‘Le forze del male si sono destate a Isengard, e l'Occidente ormai non è più sicuro.'”"
      },
      "images": {
@@ -5216,6 +5459,7 @@
     "DE": {
      "fields": {
       "title": "Isengart Arbeiter",
+      "gameText": "Sammeln: Strenge diesen Diener an, um den Freie Völker Spieler zu zwingen, einen Gefährten zu verwunden.",
       "lore": "\"Einst waren sie Elben. Doch wurden sie vom dunklen Herrscher unterjocht, gefoltert und verstümmelt.“"
      },
      "images": {
@@ -5225,6 +5469,7 @@
     "ES": {
      "fields": {
       "title": "Trabajador de Isengard",
+      "gameText": "Reagrupación: Esfuerza este siervo para hacer que el jugador de Gentes Libres hiera un compañero.",
       "lore": "“Fueron Elfos, una vez. Tomados por los poderes oscuros, torturados y mutilados...”"
      },
      "images": {
@@ -5234,6 +5479,7 @@
     "FR": {
      "fields": {
       "title": "Travailleur de l'Isengard",
+      "gameText": "Ralliement : Affaiblissez ce séide pour obliger le joueur des Peuples Libres à blesser un compagnon.",
       "lore": "« “Ils étaient jadis des Elfes. Capturés par de sombres forces – torturés et mutilés...” »"
      },
      "images": {
@@ -5243,6 +5489,7 @@
     "IT": {
      "fields": {
       "title": "Lavoratore di Isengard",
+      "gameText": "Raccolta: Sforza questo servitore per far ferire al giocatore dei Popoli Liberi un compagno.",
       "lore": "“‘Erano Elfi un tempo. Poi furono catturati dalle forze oscure, torturati e mutilati...'”"
      },
      "images": {
@@ -5290,6 +5537,7 @@
     "DE": {
      "fields": {
       "title": "Einer von euch muss das tun",
+      "gameText": "Manöver: Strenge einen [ISENGARD] Diener an, um den Freie Völker Spieler zu zwingen, einen Gefährten für jedes dieser Völker, die du in der Gemeinschaft entdecken kannst, anzustrengen: Elb, Mensch, Zauberer und Zwerg.",
       "lore": "\"Und wenn es uns misslingt, was dann? Was geschieht, wenn Sauron sich zurücknimmt, was ihm gehört?“"
      },
      "images": {
@@ -5299,6 +5547,7 @@
     "ES": {
      "fields": {
       "title": "Uno de Vosotros debe Hacer Esto",
+      "gameText": "Maniobra: Esfuerza un siervo [ISENGARD] para hacer que el jugador de Gentes Libres esfuerce X compañeros, donde X es el número de estas razas que puedas avistar en la comunidad: Enano, Elfo, Hombre y Mago.",
       "lore": "“¿Y qué pasará si fallamos? ¿Qué pasa si Sauron recupera lo que es suyo?”"
      },
      "images": {
@@ -5308,6 +5557,7 @@
     "FR": {
      "fields": {
       "title": "L'Un de Vous Doit Faire Ceci",
+      "gameText": "Manœuvre : Affaiblissez un séide [ISENGARD] pour obliger le joueur des Peuples Libres à affaiblir X compagnons, où X est le nombre des races suivantes que vous pouvez désigner dans la Compagnie : Nain, Elfe, Homme et Magicien.",
       "lore": "« “Et si nous échouons? Que se passera-t-il lorsque Sauron reprendra ce qui lui appartient?” »"
      },
      "images": {
@@ -5317,6 +5567,7 @@
     "IT": {
      "fields": {
       "title": "Uno di Voi deve Fare Questo",
+      "gameText": "Manovra: Sforza un servitore [ISENGARD] per far sforzare al giocatore dei Popoli Liberi X compagni, dove X è il numero di queste razze che puoi avvistare nella Compagnia: Nano, Elfo, Uomo, e Stregone.",
       "lore": "“‘E se noi fallissimo, che accadrebbe? Cosa succederebbe se Sauron si riprendesse ciò che è suo?'”"
      },
      "images": {
@@ -5368,6 +5619,7 @@
     "DE": {
      "fields": {
       "title": "Orkkommandant",
+      "gameText": "Alle anderen [ISENGARD] Orks erhalten Stärke +1. Sammeln: Strenge den Orkkommandanten an, um den Freie Völker Spieler zu zwingen, einen Gefährten zu verwunden.",
       "lore": "\"Es scheint ihnen Freude zu machen, Pflanzen, die ihnen nicht einmal im Weg sind, zu zerstören und abzuhauen.“"
      },
      "images": {
@@ -5377,6 +5629,7 @@
     "ES": {
      "fields": {
       "title": "Comandante Orco",
+      "gameText": "Cada otro Orco [ISENGARD] es fuerza +1. Reagrupación: Esfuerza el Comandante Orco para hacer que el jugador de Gentes Libres hiera un compañero.",
       "lore": "“Parece que disfrutan cortando y tumbando cosas vivientes que ni siquiera están en su camino.”"
      },
      "images": {
@@ -5386,6 +5639,7 @@
     "FR": {
      "fields": {
       "title": "Commandant Orque",
+      "gameText": "Chaque autre Orque [ISENGARD] a +1 en force. Ralliement : Affaiblissez le Commandant Orque pour obliger le joueur des Peuples Libres à blesser un compagnon.",
       "lore": "« “Il semble qu'ils fassent leurs délices de taillader et d'écraser tout ce qui pousse, même si ce n'est pas sur leur chemin.” »"
      },
      "images": {
@@ -5395,6 +5649,7 @@
     "IT": {
      "fields": {
       "title": "Comandante degli Orchi",
+      "gameText": "Ogni altro Orco [ISENGARD] aggiunge +1 alla forza. Raccolta: Sforza Comandante degli Orchi per per far ferire al giocatore dei Popoli Liberi un compagno.",
       "lore": "“‘Sembra che provino gioia nel falciare e abbattere ogni cosa che ostacoli loro la via.'”"
      },
      "images": {
@@ -5446,6 +5701,7 @@
     "DE": {
      "fields": {
       "title": "Ork Aufseher",
+      "gameText": "Sammeln: Strenge den Ork Aufseher zweimal an, um einen Gefährten (außer den Ringträger) zu erschöpfen.",
       "lore": "\"Gibt es Anweisungen aus Mordor? Was befiehlt das Auge?“"
      },
      "images": {
@@ -5455,6 +5711,7 @@
     "ES": {
      "fields": {
       "title": "Supervisor Orco",
+      "gameText": "Reagrupación: Esfuerza el Supervisor Orco dos veces para dejar exhausto un compañero (excepto el Portador del Anillo).",
       "lore": "“¿Hay órdenes de Mordor, mi señor? ¿Qué ordena el Ojo?”"
      },
      "images": {
@@ -5464,6 +5721,7 @@
     "FR": {
      "fields": {
       "title": "Surveillant Orque",
+      "gameText": "Ralliement : Affaiblissez le Surveillant Orque deux fois pour épuiser un compagnon (excepté le Porteur de l’Anneau).",
       "lore": "« “Quels sont les ordres du Mordor, Maître? Que commande l'*il? “»"
      },
      "images": {
@@ -5473,6 +5731,7 @@
     "IT": {
      "fields": {
       "title": "Sovrintendente degli Orchi",
+      "gameText": "Raccolta: Sforza due volte Capo Squadra degli Orchi per rendere esausto un compagno (tranne il Portatore dell’Anello).",
       "lore": "“‘Quali ordini da Mordor, mio Signore? Cosa comanda l'Occhio?'”"
      },
      "images": {
@@ -5548,6 +5807,7 @@
    "lang": {
     "DE": {
      "fields": {
+      "gameText": "Schaden +1. Manöver: Entdecke 5 Lastmarken und strenge den Orthanc Berserker zweimal an, um einen Gefährten (außer den Ringträger) zu erschöpfen.",
       "lore": "Sarumans Stimme verlangt von seinen Dienern, alles zu tun, um seine Gunst zu erlangen."
      },
      "images": {
@@ -5557,6 +5817,7 @@
     "ES": {
      "fields": {
       "title": "Berserker de Orthanc",
+      "gameText": "Daño +1. Maniobra: Avista 5 cargas y esfuerza el Berserker de Orthanc dos veces para dejar exhausto un compañero (excepto el Portador del Anillo).",
       "lore": "Se conoce a los Uruk-hai por no parar por nada para complacer a su comandante, Saruman."
      },
      "images": {
@@ -5566,6 +5827,7 @@
     "FR": {
      "fields": {
       "title": "Fou Furieux d'Orthanc",
+      "gameText": "Dégâts +1. Manœuvre : Désignez 5 points-fardeau et affaiblissez Fou Furieux d’Orthanc deux fois pour épuiser un compagnon (excepté le Porteur de l’Anneau).",
       "lore": "La voix de Saroumane astreint ses séides à ne s'arrêter pour aucune raison afin d'obtenir sa faveur."
      },
      "images": {
@@ -5575,6 +5837,7 @@
     "IT": {
      "fields": {
       "title": "Berserker di Orthanc",
+      "gameText": "Danno +1. Manovra: Avvista 5 segnalini fardello e sforza due volte Berserker di Orthanc per rendere esausto un compagno (tranne il Portatore dell’Anello).",
       "lore": "La voce di Saruman costringe i suoi servitori a non fermarsi davanti a nulla pur di guadagnarsi il suo favore."
      },
      "images": {
@@ -5640,7 +5903,7 @@
      "gemp_id": "53_67",
      "fields": {
       "title": "The Palantir of Orthanc",
-      "gameText": "Plays to your support area. Shadow: Exert an [isengard] minion. The Free Peoples player may place any number of cards from hand on top of their draw deck, then reveals their hand. For each Free Peoples card revealed, make that minion strength +1 until the regroup phase. Limit once per phase."
+      "gameText": "Plays to your support area. Shadow: Exert an [ISENGARD] minion. The Free Peoples player may place any number of cards from hand on top of their draw deck, then reveals their hand. For each Free Peoples card revealed, make that minion strength +1 until the regroup phase. Limit once per phase."
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S067.2_card.jpg",
@@ -5653,6 +5916,7 @@
     "DE": {
      "fields": {
       "title": "Der Palantír von Orthanc",
+      "gameText": "Entdecke einen [ISENGARD] Diener, um diese Karte in deinen Unterstützungsbereich zu spielen. Schatten: Entdecke einen [ISENGARD] Diener und verringere den Einfluss um (1), um eine zufällig ausgewählte Karte von der Hand des Freie Völker Spielers aufzudecken. Lege diese Karte oben auf das Spieldeck des Spielers.",
       "lore": "\"... Sieben Sterne und sieben Steine...“"
      },
      "images": {
@@ -5662,6 +5926,7 @@
     "ES": {
      "fields": {
       "title": "El Palantír de Orthanc",
+      "gameText": "Para jugarlo, avista un siervo [ISENGARD]. Sombra: Avista un siervo [ISENGARD] y quita (1) para revelar una carta al azar de la mano del jugador de Gentes Libres. Pon esa carta sobre el mazo de robar de ese jugador.",
       "lore": "“Siete estrellas y siete piedras...”"
      },
      "images": {
@@ -5671,6 +5936,7 @@
     "FR": {
      "fields": {
       "title": "Le Palantír d'Orthanc",
+      "gameText": "Pour jouer, désignez un séide [ISENGARD]. Ombre : Désignez un séide [ISENGARD] et retirez (1) pour révéler une carte au hasard de la main du joueur des Peuples Libres. Placez cette carte sur le dessus de la pioche de ce joueur.",
       "lore": "« “Sept étoiles et sept pierres...” »"
      },
      "images": {
@@ -5680,6 +5946,7 @@
     "IT": {
      "fields": {
       "title": "Il Palantír di Orthanc",
+      "gameText": "Per giocarlo, avvista un servitore [ISENGARD]. Giocalo nella tua area di supporto. Ombra: Avvista un servitore [ISENGARD] e rimuovi (1) per mostrare una carta a caso dalla mano del giocatore dei Popoli Liberi. Piazza quella carta in cima al mazzo di gioco di quel giocatore.",
       "lore": "“‘Sette stelle e sette pietre...'”"
      },
      "images": {
@@ -5759,7 +6026,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "subtitle": "Hüter Isengarts"
+      "subtitle": "Hüter Isengarts",
+      "gameText": "Saruman darf in der Fernkampfphase keine Wunde erleiden und darf keinem Kampf zugewiesen werden. Alle Uruk-hai sind erbittert. Reaktion: Wenn ein Uruk-hai verwundet wird, strenge Saruman an, um diese Wunde zu verhindern."
      },
      "images": {
       "1x": "/1X/DE/03/LOTR-DE03S068.0_card.jpg"
@@ -5767,7 +6035,8 @@
     },
     "ES": {
      "fields": {
-      "subtitle": "Guardián de Isengard"
+      "subtitle": "Guardián de Isengard",
+      "gameText": "Saruman no puede recibir heridas durante la fase de arquería y no puede ser asignado a una escaramuza. Los Uruk-hai son fieros. Respuesta: Si un Uruk-hai va a recibir una herida, esfuerza a Saruman para prevenir esa herida."
      },
      "images": {
       "1x": "/1X/ES/03/LOTR-ES03S068.0_card.jpg"
@@ -5776,7 +6045,8 @@
     "FR": {
      "fields": {
       "title": "Saroumane",
-      "subtitle": "Gardien de l'Isengard"
+      "subtitle": "Gardien de l'Isengard",
+      "gameText": "Saroumane ne peut pas prendre de blessure pendant la phase d’archerie et ne peut pas être affecté à un combat. Les Ourouk-Haï sont acharnés. Réponse : Si un Ourouk-Haï est sur le point d’être blessé, affaiblissez Saroumane pour prévenir la blessure."
      },
      "images": {
       "1x": "/1X/FR/03/LOTR-FR03S068.0_card.jpg"
@@ -5784,7 +6054,8 @@
     },
     "IT": {
      "fields": {
-      "subtitle": "Guardiano di Isengard"
+      "subtitle": "Guardiano di Isengard",
+      "gameText": "Saruman non può subire ferite durante la fase degli arcieri e non può essere assegnato a una schermaglia. Gli Uruk-hai sono Feroci. Risposta: Se un Uruk-hai sta per subire una ferita, sforza Saruman per prevenire quella ferita."
      },
      "images": {
       "1x": "/1X/IT/03/LOTR-IT03S068.0_card.jpg"
@@ -5834,7 +6105,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "subtitle": "Vasall des Einen Auges"
+      "subtitle": "Vasall des Einen Auges",
+      "gameText": "Saruman darf in der Fernkampfphase keine Wunde erleiden und darf keinem Kampf zugewiesen werden. Zuweisung: Strenge Saruman an, um einem Gefährten (außer dem Ringträger) einen [ISENGARD] Diener zuzuweisen. Dieser Gefährte darf sich anstrengen, um dies zu verhindern."
      },
      "images": {
       "1x": "/1X/DE/03/LOTR-DE03S069.0_card.jpg"
@@ -5842,7 +6114,8 @@
     },
     "ES": {
      "fields": {
-      "subtitle": "Servidor de El Ojo"
+      "subtitle": "Servidor de El Ojo",
+      "gameText": "Saruman no puede recibir heridas durante la fase de arquería y no puede ser asignado a una escaramuza. Asignación: Esfuerza a Saruman para asignar un siervo [ISENGARD] a un compañero (excepto al Portador del Anillo). Ese compañero se puede esforzar para prevenir eso."
      },
      "images": {
       "1x": "/1X/ES/03/LOTR-ES03S069.0_card.jpg"
@@ -5851,7 +6124,8 @@
     "FR": {
      "fields": {
       "title": "Saroumane",
-      "subtitle": "Serviteur de l'œil"
+      "subtitle": "Serviteur de l'œil",
+      "gameText": "Saroumane ne peut pas prendre de blessure pendant la phase d’archerie et ne peut pas être affecté à un combat. Affectation : Affaiblissez Saroumane pour affecter un séide [ISENGARD] à un compagnon (excepté le Porteur de l’Anneau). Ce compagnon peut s’affaiblir pour empêrche l'affectation."
      },
      "images": {
       "1x": "/1X/FR/03/LOTR-FR03S069.0_card.jpg"
@@ -5859,7 +6133,8 @@
     },
     "IT": {
      "fields": {
-      "subtitle": "Servitore dell'Occhio"
+      "subtitle": "Servitore dell'Occhio",
+      "gameText": "Saruman non può subire ferite durante la fase degli arcieri e non può essere assegnato a una schermaglia. Assegnazione: Sforza Saruman per assegnare un servitore [ISENGARD] a un compagno (tranne il Portatore dell’Anello). Quel compagno può sforzarsi per prevenirlo."
      },
      "images": {
       "1x": "/1X/IT/03/LOTR-IT03S069.0_card.jpg"
@@ -5935,6 +6210,7 @@
     "DE": {
      "fields": {
       "title": "Sarumans Diener",
+      "gameText": "Kampf Gib einem [ISENGARD] Ork Stärke +2 (oder Stärke +3, wenn du weniger als 3 Karten auf deiner Hand hast).",
       "lore": "\"Die Nachricht über Saruman ist betrüblich.... Denn wir vertrauten ihm, und er ist in all unsere Ratschlüsse eingeweiht.“"
      },
      "images": {
@@ -5944,6 +6220,7 @@
     "ES": {
      "fields": {
       "title": "Servidores de Saruman",
+      "gameText": "Escaramuza: Da a un Orco [ISENGARD] fuerza +2 (o +3 si tienes menos de 3 cartas en tu mano).",
       "lore": "“Las noticias que conciernen a Saruman son graves... Pues confiamos en él, y está muy enterado de lo que pasa en los concilios.”"
      },
      "images": {
@@ -5953,6 +6230,7 @@
     "FR": {
      "fields": {
       "title": "Serviteurs de Saroumane",
+      "gameText": "Combat : Donner à un Orque [ISENGARD] +2 en force (ou +3 si vous avez moins de 3 cartes dans votre main).",
       "lore": "« “Cette nouvelle au sujet de Saroumane est grave... car nous avions confiance en lui, et il est très au courant de tous nos conseils.” »"
      },
      "images": {
@@ -5962,6 +6240,7 @@
     "IT": {
      "fields": {
       "title": "Asserviti a Saruman",
+      "gameText": "Schermaglia: Aggiungi +2 alla forza di un Orco [ISENGARD] (o +3 se hai meno di 3 carte in mano).",
       "lore": "“‘Penoso è ciò che apprendiamo sul conto di Saruman... noi avevamo fiducia in lui, ed egli conosce in profondità tutti i nostri segreti.'”"
      },
      "images": {
@@ -6009,6 +6288,7 @@
     "DE": {
      "fields": {
       "title": "Der Turm Orthanc",
+      "gameText": "Entdecke einen [ISENGARD] Diener, um diese Karte in deinen Unterstützungsbereich zu spielen. Jedes Mal, wenn sich die Gemeinschaft bewegt, entdecke einen erschöpften Gefährten, um den Einfluss um (3) zu erhöhen.",
       "lore": "\"Er ist nicht von Saruman erbaut worden, sondern vor langer Zeit von den Menschen von Númenor; und er ist sehr hoch und hat viele Geheimnisse.“"
      },
      "images": {
@@ -6018,6 +6298,7 @@
     "ES": {
      "fields": {
       "title": "Torre de Orthanc",
+      "gameText": "Para jugarla, avista un siervo [ISENGARD]. Cada vez que la comunidad se mueve, puedes avistar un compañero exhausto para añadir (3).",
       "lore": "“No fue edificada por Saruman, sino por los Hombres de Númenor, en otra época; y es muy elevada y tiene muchos secretos; sin embargo no parece ser obra de verdaderos artesanos.”"
      },
      "images": {
@@ -6027,6 +6308,7 @@
     "FR": {
      "fields": {
       "title": "La Tour d'Orthanc",
+      "gameText": "Pour jouer, désignez un séide [ISENGARD]. Chaque fois que la compagnie se déplace, vous pouvez désigner un compagnon épuisé pour ajouter (3).",
       "lore": "« “Elle ne fut pas édifiée par Saroumane, mais, il y a bien longtemps, par les Hommes de Númenor; elle est très élevée et contient maint secrets; elle n'a cependant pas l'air d'un ouvrage habile.” »"
      },
      "images": {
@@ -6036,6 +6318,7 @@
     "IT": {
      "fields": {
       "title": "La Torre di Orthanc",
+      "gameText": "Per giocarla, avvista un servitore [ISENGARD]. Ogni volta che la compagnia si muove, puoi avvistare un compagno esausto per aggiungere (3).",
       "lore": "“‘Non fu costruita da Saruman, bensì dagli Uomini di Númenor tanto tempo fa; è molto alta e custodisce numerosi segreti, eppure non ha l'apparenza di un'opera d'arte.'”"
      },
      "images": {
@@ -6096,6 +6379,7 @@
     "DE": {
      "fields": {
       "title": "Gefangen und allein",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Alle Charaktere, die gegen einen [ISENGARD] Ork kämpfen, verlieren alle Schadensboni durch Waffen.",
       "lore": "\"... ich hatte keine Fluchtmöglichkeit, und meine Tage waren bitter.“"
      },
      "images": {
@@ -6105,6 +6389,7 @@
     "ES": {
      "fields": {
       "title": "Solo y Atrapado",
+      "gameText": "Cada personaje en una escaramuza contra un Orco [ISENGARD] pierde todos los bonos al daño por armas.",
       "lore": "“...no tenía ninguna posibilidad de escapar, y mis días eran de amargura.”"
      },
      "images": {
@@ -6114,6 +6399,7 @@
     "FR": {
      "fields": {
       "title": "Seul et Pris au Piège",
+      "gameText": "Chaque personnage combattant un Orque [ISENGARD] perd tout ses bonus de dégâts provenants d’armes.",
       "lore": "« “... je n'avais aucune chance de m'échapper, et mes jours furent amers.” »"
      },
      "images": {
@@ -6123,6 +6409,7 @@
     "IT": {
      "fields": {
       "title": "Solo e Intrappolato",
+      "gameText": "Ogni personaggio che schermaglia con un Orco [ISENGARD] perde tutti i bonus ai danni assegnati dalle armi.",
       "lore": "“‘...ero senza via di scampo; ed amari erano i miei giorni.'”"
      },
      "images": {
@@ -6170,6 +6457,7 @@
     "DE": {
      "fields": {
       "title": "Die Bäume sind stark",
+      "gameText": "Sammeln: Lege X [ISENGARD] Orks ab, um den Freie Völker Spieler zu zwingen, X Gefährten zu verwunden.",
       "lore": "\"Ihre Wurzeln dringen tief.“"
      },
      "images": {
@@ -6179,6 +6467,7 @@
     "ES": {
      "fields": {
       "title": "Los Árboles Son Fuertes",
+      "gameText": "Reagrupación: Descarta X Orcos [ISENGARD] para hacer que el jugador de Gentes Libres hiera X compañeros.",
       "lore": "“Sus raíces son profundas.”"
      },
      "images": {
@@ -6188,6 +6477,7 @@
     "FR": {
      "fields": {
       "title": "Les Arbres Sont Solides",
+      "gameText": "Ralliement : Défaussez X Orques [ISENGARD] pour obliger le joueur des Peuples Libres à blesser X compagnons.",
       "lore": "« “Leurs racines sont profondes.” »"
      },
      "images": {
@@ -6197,6 +6487,7 @@
     "IT": {
      "fields": {
       "title": "Gli Alberi sono Forti",
+      "gameText": "Raccolta: Scarta X Orchi [ISENGARD] per far ferire al giocatore dei Popoli Liberi X compagni.",
       "lore": "“‘Le loro radici sono profonde.'”"
      },
      "images": {
@@ -6249,7 +6540,7 @@
      "releaseDate": "2025-04-18",
      "batch": "pc-2025-04-18",
      "fields": {
-      "gameText": "Tracker. Damage +1. While an ally is in the dead pile, this minion is strength +3 and fierce. Each time an ally exerts, you may spot another [isengard] card and exert this minion to wound that ally.",
+      "gameText": "Tracker. Damage +1. While an ally is in the dead pile, this minion is strength +3 and fierce. Each time an ally exerts, you may spot another [ISENGARD] card and exert this minion to wound that ally.",
       "homeSites": [
        "5"
       ]
@@ -6267,7 +6558,7 @@
      "batch": "pc-2025-10-05",
      "gemp_id": "53_74",
      "fields": {
-      "gameText": "Tracker. While an ally is in the dead pile, this minion is strength +3 and damage +1. Each time an ally exerts, you may spot another [isengard] card and exert this minion to wound that ally."
+      "gameText": "Tracker. While an ally is in the dead pile, this minion is strength +3 and damage +1. Each time an ally exerts, you may spot another [ISENGARD] card and exert this minion to wound that ally."
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S074.2_card.jpg"
@@ -6278,6 +6569,7 @@
     "DE": {
      "fields": {
       "title": "Uruk Räuber",
+      "gameText": "Schaden +1. Wenn ein Verbündeter im Friedhof liegt, erhält dieser Diener Stärke +3 und er ist Erbittert.",
       "lore": "Es gibt keine Sicherheit, wo sich Sarumans Zeichen zeigt."
      },
      "images": {
@@ -6287,6 +6579,7 @@
     "ES": {
      "fields": {
       "title": "Asaltador Uruk",
+      "gameText": "Daño +1. Mientras haya un aliado en la pila de muertos, este siervo es fuerza +3 y fiero.",
       "lore": "No hay seguridad allá donde se muestra el emblema de Saruman."
      },
      "images": {
@@ -6296,6 +6589,7 @@
     "FR": {
      "fields": {
       "title": "Pillard Ourouk",
+      "gameText": "Dégâts +1. Tant qu'il y a un allié dans le cimetière, ce séide a +3 en force et est acharné.",
       "lore": "Il n'y a pas de sécurité là où l'emblème de Saroumane est présent."
      },
      "images": {
@@ -6305,6 +6599,7 @@
     "IT": {
      "fields": {
       "title": "Predone Uruk",
+      "gameText": "Danno +1. Quando un alleato è nella pila dei morti, questo servitore aggiunge +3 alla forza e diventa Feroce.",
       "lore": "Non c'è riparo quando appare l'emblema di Saruman."
      },
      "images": {
@@ -6356,6 +6651,7 @@
     "DE": {
      "fields": {
       "title": "Uruk Vandale",
+      "gameText": "Schaden +1. Entdecke Saruman, wenn du diesen Diener spielst, um den Einfluss um (2) zu erhöhen.",
       "lore": "\"...eine zerstörte und schreckliche Lebensform.“"
      },
      "images": {
@@ -6365,6 +6661,7 @@
     "ES": {
      "fields": {
       "title": "Devastador Uruk",
+      "gameText": "Daño +1. Cuando juegas este siervo, puedes avistar a Saruman para añadir (2).",
       "lore": "“...una arruinada y terrible forma de vida.”"
      },
      "images": {
@@ -6374,6 +6671,7 @@
     "FR": {
      "fields": {
       "title": "Ravageur Ourouk",
+      "gameText": "Dégâts +1. Lorsque vous jouez ce séide, vous pouvez désigner Saroumane pour ajouter (2).",
       "lore": "« “...une forme de vie terrible et ruinée...” »"
      },
      "images": {
@@ -6383,6 +6681,7 @@
     "IT": {
      "fields": {
       "title": "Distruttore Uruk",
+      "gameText": "Danno +1. Quando giochi questo servitore, puoi avvistare Saruman per aggiungere (2).",
       "lore": "“‘...una forma di vita corrotta e terribile.'”"
      },
      "images": {
@@ -6430,6 +6729,7 @@
     "DE": {
      "fields": {
       "title": "Gefährliches Spiel",
+      "gameText": "Schatten: Entdecke einen [MORIA] Diener, um eine zufällig bestimmte Karte aus der Hand des Freie Völker Spielers aufzudecken. Erhöhe den Einfluss um (X), wobei X den Zwielichtkosten der aufgedeckten Karte entspricht.",
       "lore": "Fast begannen sie zu hoffen, dass sie entkommen könnten."
      },
      "images": {
@@ -6439,6 +6739,7 @@
     "ES": {
      "fields": {
       "title": "Jugada Peligrosa",
+      "gameText": "Sombra: Avista un siervo [MORIA] para revelar una carta al azar de la mano del jugador de Gentes Libres. Añade (X), donde X es el coste de penumbra de la carta revelada.",
       "lore": "“Casi empezaron a creer que lograrían escapar.”"
      },
      "images": {
@@ -6448,6 +6749,7 @@
     "FR": {
      "fields": {
       "title": "Un Dangeureux Pari",
+      "gameText": "Ombre : Désignez un séide [MORIA] pour révéler une carte au hasard de la main du joueur des Peuples Libres. Ajoutez (X), où X est le coût crépusculaire de la carte révélée.",
       "lore": "« Ils commençaient presque à espérer s'échapper. »"
      },
      "images": {
@@ -6457,6 +6759,7 @@
     "IT": {
      "fields": {
       "title": "Azzardo Pericoloso",
+      "gameText": "Ombra: Avvista un servitore [MORIA] per mostrare una carta a caso dalla mano del giocatore dei Popoli Liberi. Aggiungi (X), dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“...incominciarono quasi a sperare di fuggire.”"
      },
      "images": {
@@ -6504,6 +6807,7 @@
     "DE": {
      "fields": {
       "title": "Tief in Moria",
+      "gameText": "Entdecke einen [MORIA] Ork, um diese Karte in deinen Unterstützungsbereich zu spielen. Erhöhe den Einfluss um (2), wenn sich die Gemeinschaft in der Sammelphase bewegt.",
       "lore": "... hatte sich ein großer Spalt aufgetan. Aus ihm drang ein heller roter Lichtschein, und ab und zu züngelten Flammen am Rand.... Dunkle Rauchwölkchen zogen durch die heiße Luft."
      },
      "images": {
@@ -6513,6 +6817,7 @@
     "ES": {
      "fields": {
       "title": "Abismos de Moria",
+      "gameText": "Para jugarla, avista un Orco [MORIA]. Cada vez que la comunidad se mueve durante la fase de reagrupación, añade (2).",
       "lore": "“...se había abierto una gran fisura. Salió de ella una fiera luz roja, y de vez en cuando las llamas lamían el borde... Jirones de humo oscuro se agitaban en el cálido aire.”"
      },
      "images": {
@@ -6522,6 +6827,7 @@
     "FR": {
      "fields": {
       "title": "Les Profondeurs de la Moria",
+      "gameText": "Pour jouer, désigner un Orque [MORIA]. Chaque fois que la compagnie se déplace pendant la phase de ralliement, ajoutez (2).",
       "lore": "« ...une grande fissure s'était ouverte. Par là venait une ardente lumière rouge, et de temps à autre des flammes en léchaient le bord... De sombres rubans de fumée flottaient dans l'air chaud. »"
      },
      "images": {
@@ -6531,6 +6837,7 @@
     "IT": {
      "fields": {
       "title": "Profondità di Moria",
+      "gameText": "Per giocarla, avvista un Orco [MORIA]. Ogni volta che la compagnia si muove durante la fase di raccolta, aggiungi (2).",
       "lore": "“...si apriva una grande voragine. Irradiava una violenta luce rossa, e di tanto in tanto delle fiamme lambivano il bordo, attorcigliandosi intorno alla base delle colonne. Spirali di fumo scuro vibravano nell'aria calda.”"
      },
      "images": {
@@ -6578,6 +6885,7 @@
     "DE": {
      "fields": {
       "title": "Verstecken und Suchen",
+      "gameText": "Suche. Kampf Entdecke 2 [SHIRE] Gefährten, um einem [MORIA] Diener Schaden +1 zu geben.",
       "lore": "\"Welchen Weg wollen wir gehen?“"
      },
      "images": {
@@ -6587,6 +6895,7 @@
     "ES": {
      "fields": {
       "title": "Jugamos al Escondite",
+      "gameText": "Búsqueda. Escaramuza: Avista 2 compañeros [SHIRE] para dar a un siervo [MORIA] daño +1.",
       "lore": "“¿Por qué camino debemos ir?”"
      },
      "images": {
@@ -6596,6 +6905,7 @@
     "FR": {
      "fields": {
       "title": "Au Chat et à la Souris",
+      "gameText": "Recherche. Combat : Désignez deux compagnons [SHIRE] pour donner à un séide [MORIA] des dégâts +1.",
       "lore": "« “De quel côté irons-nous?” »"
      },
      "images": {
@@ -6605,6 +6915,7 @@
     "IT": {
      "fields": {
       "title": "Nascondere e Cercare",
+      "gameText": "Ricerca. Schermaglia: Avvista 2 compagni [SHIRE] per aggiungere Danno +1 a un servitore [MORIA].",
       "lore": "“‘Da che parte andiamo?'”"
      },
      "images": {
@@ -6668,6 +6979,7 @@
     "DE": {
      "fields": {
       "title": "Arglist",
+      "gameText": "FernKampf Entdecke einen [MORIA] Ork und einen [SAURON] Ork, um einen Bogenschützen zu verwunden.",
       "lore": "Von Saurons Hass auf alles Leben erfüllt, suchten die Orks nach dem Ring der Macht."
      },
      "images": {
@@ -6677,6 +6989,7 @@
     "ES": {
      "fields": {
       "title": "Malicia",
+      "gameText": "Arquería: Avista un Orco [MORIA] y un Orco [SAURON] para herir un arquero.",
       "lore": "Empujados por el odio de Sauron por las cosas vivas, los Orcos buscaron el Anillo de Poder."
      },
      "images": {
@@ -6686,6 +6999,7 @@
     "FR": {
      "fields": {
       "title": "Malveillance",
+      "gameText": "Archerie : Désignez un Orque [MORIA] et un Orque [SAURON] pour blesser un archer.",
       "lore": "Nourris par la haine de Sauron pour toute chose vivante, les Orques cherchèrent l'Anneau de Pouvoir."
      },
      "images": {
@@ -6695,6 +7009,7 @@
     "IT": {
      "fields": {
       "title": "Malvagità",
+      "gameText": "Arcieri: Avvista un Orco [MORIA] e un Orco [SAURON] per ferire un arciere.",
       "lore": "Spronati dall'odio di Sauron per tutto ciò che vive, gli Orchi cercavano incessantemente l'Anello del Potere."
      },
      "images": {
@@ -6790,6 +7105,7 @@
     "DE": {
      "fields": {
       "title": "So ein kleines Ding",
+      "gameText": "Manöver: Entdecke einen [MORIA] Diener, um Boromir dreimal zu verwunden. Der Freie Völker Spieler darf 2 Freie Völker Ausrüstungen ablegen, um dies zu verhindern.",
       "lore": "\"Boromir... gib Frodo den Ring zurück.“"
      },
      "images": {
@@ -6799,6 +7115,7 @@
     "ES": {
      "fields": {
       "title": "Una Cosa Tan Pequeña",
+      "gameText": "Maniobra: Avista un siervo [MORIA] para herir 3 veces a Boromir. El jugador de Gentes Libres puede descartar 2 posesiones de Gentes Libres para prevenir esto.",
       "lore": "“Boromir... dale el Anillo a Frodo.”"
      },
      "images": {
@@ -6808,6 +7125,7 @@
     "FR": {
      "fields": {
       "title": "Une Si Petite Chose",
+      "gameText": "Manœuvre : Désignez un séide [MORIA] pour blesser Boromir trois fois. Le joueur des Peuples Libres peut défausser 2 possessions des Peuples Libres pour prévenir ceci.",
       "lore": "« “Boromir... donne l'Anneau à Frodon.” »"
      },
      "images": {
@@ -6817,6 +7135,7 @@
     "IT": {
      "fields": {
       "title": "Una Così Piccola Cosa",
+      "gameText": "Manovra: Avvista un servitore [MORIA] per ferire Boromir 3 volte. Il giocatore dei Popoli Liberi può scartare 2 beni dei Popoli Liberi per prevenirlo.",
       "lore": "“‘Boromir... restituisci l'Anello a Frodo.'”"
      },
      "images": {
@@ -6864,6 +7183,7 @@
     "DE": {
      "fields": {
       "title": "Die Tore der Toten Stadt",
+      "gameText": "Entdecke einen Nazgûl, um diese Karte in deinen Unterstützungsbereich zu spielen. Jedes Mal, wenn eine [WRAITH] Karte eine Lastmarke auf den Ringträger legt, muss der Freie Völker Spieler einen Gefährten anstrengen.",
       "lore": "\"... und nahmen Minas Ithil und wohnten dort, und sie machten eine Stätte des Entsetzens daraus...“"
      },
      "images": {
@@ -6873,6 +7193,7 @@
     "ES": {
      "fields": {
       "title": "Puertas de la Ciudad Muerta",
+      "gameText": "Para jugarla, avista un Nazgûl. Cada vez que una carta [WRAITH] añade una carga, el jugador de Gentes Libres debe esforzar un compañero.",
       "lore": "“...y tomaron Minas Ithil, y allí se establecieron y lo transformaron en un sitio de terror...”"
      },
      "images": {
@@ -6882,6 +7203,7 @@
     "FR": {
      "fields": {
       "title": "Les Portes de la Cité Morte",
+      "gameText": "Pour jouer, désignez un Nazgûl. Chaque fois qu’une carte [WRAITH] ajoute un point-fardeau, le joueur des Peuples Libres doit affaiblir un compagnon.",
       "lore": "« “...elles prirent Minas Ithil, où elles s'établirent, la transformant en lieu de terreur...” »"
      },
      "images": {
@@ -6891,6 +7213,7 @@
     "IT": {
      "fields": {
       "title": "I Cancelli della Città Morta",
+      "gameText": "Per giocarla, avvista un Nazgûl. Ogni volta che una carta [WRAITH] aggiunge un segnalino fardello, il giocatore dei Popoli Liberi deve sforzare un compagno.",
       "lore": "“‘...il male avanzò, e s'impadronì di Minas Ithil, facendone la sua dimora, un luogo di terrore...'”"
      },
      "images": {
@@ -6954,6 +7277,7 @@
     "DE": {
      "fields": {
       "title": "Anweisungen aus Mordor",
+      "gameText": "Kampf Entdecke einen [ISENGARD] Diener, um einem Nazgûl Schaden +1 zu geben.",
       "lore": "\"Gib mir eine Armee, die Mordors würdig ist!“"
      },
      "images": {
@@ -6963,6 +7287,7 @@
     "ES": {
      "fields": {
       "title": "Noticias de Mordor",
+      "gameText": "Escaramuza: Avista un siervo [ISENGARD] para darle a un Nazgûl daño +1.",
       "lore": "“Prepárame un ejercito digno de Mordor.”"
      },
      "images": {
@@ -6972,6 +7297,7 @@
     "FR": {
      "fields": {
       "title": "Des Nouvelles du Mordor",
+      "gameText": "Combat : Désignez un séide [ISENGARD] pour donner des dégâts +1 à un Nazgûl.",
       "lore": "« Donnez-moi une armée digne du Mordor. »"
      },
      "images": {
@@ -6981,6 +7307,7 @@
     "IT": {
      "fields": {
       "title": "Notizie da Mordor",
+      "gameText": "Schermaglia: Avvista un servitore [ISENGARD] per aggiungere Danno +1 a un Nazgûl.",
       "lore": "“‘Costruiscimi un esercito degno di Mordor.'”"
      },
      "images": {
@@ -7028,6 +7355,7 @@
     "DE": {
      "fields": {
       "title": "Der Ring zieht sie an",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Jedes Mal, wenn sich die Gemeinschaft bewegt, erhöhe den Einfluss um (1) für jede Lastmarke, die du entdecken kannst. Strenge einen Nazgûl am Ende jeder deiner Schattenphasen an oder lege diesen Effekt ab.",
       "lore": "\"Wenn ich gehe, werde ich gesehen und gejagt!“"
      },
      "images": {
@@ -7037,6 +7365,7 @@
     "ES": {
      "fields": {
       "title": "El Anillo les Atrae",
+      "gameText": "Cada vez que la comunidad se mueve, añade (1) por cada carga que puedas avistar. Al final de cada una de tus fases de Sombra, esfuerza un Nazgûl o descarta esta condición.",
       "lore": "“¡Si me muevo me verán y me perseguirán!”"
      },
      "images": {
@@ -7046,6 +7375,7 @@
     "FR": {
      "fields": {
       "title": "L'Anneau les Attire",
+      "gameText": "Chaque fois que la compagnie se déplace, ajoutez (1) pour chaque point-fardeau que vous pouvez désigner. À la fin de chacune de vos phases de l’Ombre, affaiblissez un Nazgûl ou défaussez cette situation.",
       "lore": "« “Si je bouge, je serai vu et pourchassé!” »"
      },
      "images": {
@@ -7055,6 +7385,7 @@
     "IT": {
      "fields": {
       "title": "L'Anello li Attira",
+      "gameText": "Ogni volta che la compagnia si muove, aggiungi (1) per ogni segnalino fardello che puoi avvistare. Alla fine di ogni tua fase Ombra, sforza un Nazgûl o scarta questa condizione.",
       "lore": "“‘Se mi muovo, sarò visto e inseguito!'”"
      },
      "images": {
@@ -7102,6 +7433,7 @@
     "DE": {
      "fields": {
       "title": "Sie werden nie aufhören, dich zu jagen",
+      "gameText": "Manöver: Entdecke einen Nazgûl, um eine zufällig bestimmte Karte aus der Hand des Freien Völker Spielers aufzudecken. Strenge einen Gefährten, der mit einer Fernkampfwaffe ausgerüstet ist, X mal an, wobei X den Zwielicht-kosten der aufgedeckten Karte entspricht.",
       "lore": "\"Sie suchen Beutlin, und wenn sie was Gutes im Schilde führen, dann bin ich ein Hobbit.“"
      },
      "images": {
@@ -7111,6 +7443,7 @@
     "ES": {
      "fields": {
       "title": "Nunca Dejarán de Perseguirte",
+      "gameText": "Maniobra: Avista un Nazgûl para revelar una carta al azar de la mano del jugador de Gentes Libres. Esfuerza un compañero que lleve un arma de distancia X veces, donde X es el coste de penumbra de la carta revelada.",
       "lore": "“Están buscando a Bolsón, y si son gente de bien, entonces yo soy un Hobbit.”"
      },
      "images": {
@@ -7120,6 +7453,7 @@
     "FR": {
      "fields": {
       "title": "Ils ne Cesseront Jamais de Vous Pourchasser",
+      "gameText": "Manœuvre : Désignez un Nazgûl pour révéler une carte au hasard de la main du joueur des Peuples Libres. Affaiblissez X fois un compagnon détenteur d’une arme de portée, où X est le coût crépusculaire de la carte révélée.",
       "lore": "« “Ils sont à la recherche de Sacquet, et si leurs intentions sont bonnes, eh bien, moi je suis un Hobbit.” »"
      },
      "images": {
@@ -7129,6 +7463,7 @@
     "IT": {
      "fields": {
       "title": "Non Smetteranno Mai di Darti la Caccia",
+      "gameText": "Manovra: Avvista un Nazgûl per mostrare una carta a caso dalla mano del giocatore dei Popoli Liberi. Sforza X volte un compagno che porta un’arma da tiro, dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“‘Stanno cercando Baggins, e se le loro intenzioni sono buone, allora io sono un Hobbit.'”"
      },
      "images": {
@@ -7178,7 +7513,7 @@
      "batch": "pc-2024-04-21",
      "fields": {
       "twilight": 1,
-      "gameText": "To play, exert a [RINGWRAITH] minion. Bearer must be a companion or ally. Bearer cannot be exerted by Free Peoples cards. At the start of the regroup phase, the Free Peoples player may discard 1 card of bearer's culture from hand to discard this condition."
+      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally. Bearer cannot be exerted by Free Peoples cards. At the start of the regroup phase, the Free Peoples player may discard 1 card of bearer's culture from hand to discard this condition."
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S085.1_card.jpg",
@@ -7209,7 +7544,7 @@
      "batch": "pc-2024-12-06",
      "fields": {
       "twilight": 1,
-      "gameText": "To play, exert a [RINGWRAITH] minion. Bearer must be a companion or ally. Limit 1 per bearer. Each time bearer exerts, exhaust bearer unless the Free Peoples player discards a card from hand of bearer's culture."
+      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally. Limit 1 per bearer. Each time bearer exerts, exhaust bearer unless the Free Peoples player discards a card from hand of bearer's culture."
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S085.3_card.jpg",
@@ -7224,7 +7559,7 @@
      "batch": "pc-2025-04-18",
      "gemp_id": "53_85",
      "fields": {
-      "gameText": "To play, exert a [ringwraith] minion. Bearer must be a companion or ally (except the Ring-bearer). Limit 1 per bearer. Each time bearer is exerted by a Free Peoples card, exert bearer unless the Free Peoples player discards a card from hand of bearer's culture.",
+      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally (except the Ring-bearer). Limit 1 per bearer. Each time bearer is exerted by a Free Peoples card, exert bearer unless the Free Peoples player discards a card from hand of bearer's culture.",
       "type": "Condition"
      },
      "images": {
@@ -7238,6 +7573,7 @@
     "DE": {
      "fields": {
       "title": "Zu groß und schrecklich",
+      "gameText": "Manöver: Entdecke einen Nazgûl, um Gandalf zweimal zu verwunden. Der Freie Völker Spieler darf 2 [GANDALF] Karten aus seiner Hand ablegen, um dies zu verhindern.",
       "lore": "Seine Augen blitzten, und sein Gesicht war wie von einem inneren Feuer erleuchtet. \"Versuche mich nicht! Denn ich will nicht werden wie der Dunkle Herrscher.“"
      },
      "images": {
@@ -7247,6 +7583,7 @@
     "ES": {
      "fields": {
       "title": "Demasiado Grande y Terrible",
+      "gameText": "Maniobra: Avista un Nazgûl para herir a Gandalf 2 veces. El jugador de Gentes Libres puede descartar 2 cartas [GANDALF] de la mano para prevenir esto.",
       "lore": "“Los ojos de Gandalf relampaguearon y la cara se le iluminó como con un fuego interior. – ¡No me tientes! Pues no quiero convertirme en algo semejante al Señor Oscuro.”"
      },
      "images": {
@@ -7256,6 +7593,7 @@
     "FR": {
      "fields": {
       "title": "Trop Grand et Terrible",
+      "gameText": "Manœuvre : Désignez un Nazgûl pour blesser Gandalf deux fois. Le joueur des Peuples Libres peut défausser 2 cartes [GANDALF] de sa main pour empêcher ceci.",
       "lore": "« Ses yeux jetaient des éclairs et son visage était éclairé par un feu intérieur. “Ne me tentez pas! Car je ne souhaite pas devenir semblable au Seigneur Ténébreux lui-même.” »"
      },
      "images": {
@@ -7265,6 +7603,7 @@
     "IT": {
      "fields": {
       "title": "Troppo Grande e Terribile",
+      "gameText": "Manovra: Avvista un Nazgûl per ferire due volte Gandalf. Il giocatore dei Popoli Liberi può scartare dalla mano 2 carte [GANDALF] per prevenirlo.",
       "lore": "“I suoi occhi lanciarono fiamme ed il suo viso fu illuminato da un fuoco interno. ‘Non mi tentare! Non desidero eguagliare l'Oscuro Signore.'”"
      },
      "images": {
@@ -7317,6 +7656,7 @@
     "DE": {
      "fields": {
       "subtitle": "Ringgeist im Zwielicht",
+      "gameText": "Zwielicht. Jedes Mal, wenn Úlairë Otsëa einen Kampf gewinnt, darfst du ihn anstrengen, um eine Klingenspitze aus deinem Unterstützungsbereich auf den Ringträger zu verschieben.",
       "lore": "\"Und zu jeder Zeit riechen sie das Blut von lebenden Wesen, begehren und hassen es.“"
      },
      "images": {
@@ -7326,6 +7666,7 @@
     "ES": {
      "fields": {
       "subtitle": "Espectro en la Penumbra",
+      "gameText": "Penumbra. Cada vez que Úlairë Otsëa gana una escaramuza, puedes esforzarlo para transferir Punta de Hoja desde tu área de apoyo al Portador del Anillo.",
       "lore": "“...huelen la sangre de las cosas vivientes en todo momento, odiándola y deseándola.”"
      },
      "images": {
@@ -7335,6 +7676,7 @@
     "FR": {
      "fields": {
       "subtitle": "Spectre Crépusculaire",
+      "gameText": "Crépusculaire. Chaque fois que Úlairë Otsëa gagne un combat, vous pouvez l’affaiblir pour transférer Éclat de Lame de votre aire de soutien au Porteur de l’Anneau.",
       "lore": "« “... en tout temps, ils sentent le sang des êtres vivants, le désirant et le haïssant.” »"
      },
      "images": {
@@ -7344,6 +7686,7 @@
     "IT": {
      "fields": {
       "subtitle": "Spettro nel Crepuscolo",
+      "gameText": "Crepuscolo. Ogni volta che Úlairë Otsëa vince una schermaglia, puoi sforzarlo per spostare Punta di Coltello dalla tua area di supporto al Portatore dell’Anello.",
       "lore": "“‘...e ad ogni attimo fiutano il sangue dei vivi, desiderandolo e odiandolo.'”"
      },
      "images": {
@@ -7407,6 +7750,7 @@
     "DE": {
      "fields": {
       "title": "Der dunkle Herrscher rückt vor",
+      "gameText": "Sammeln: Strenge einen [SAURON] Diener, um eine zufällig bestimmte Karte aus der Hand des Freie Völker Spielers aufzudecken. Dieser Spieler muss nun X Karten aus seiner Hand ablegen, wobei X den Zwielichtkosten der aufgedeckten Karte entspricht.",
       "lore": "\"Es war eine Macht da, die wir früher nie gespürt hatten.“"
      },
      "images": {
@@ -7416,6 +7760,7 @@
     "ES": {
      "fields": {
       "title": "El Señor Oscuro Avanza",
+      "gameText": "Reagrupación: Esfuerza un siervo [SAURON] para revelar una carta al azar de la mano del jugador de Gentes Libres. Ese jugador debe descartar X cartas de su mano, donde X es el coste de penumbra de la carta revelada.",
       "lore": "“Había aquí un poder que nunca antes habíamos sentido.”"
      },
      "images": {
@@ -7425,6 +7770,7 @@
     "FR": {
      "fields": {
       "title": "Le Seigneur Ténébreux se Rapproche",
+      "gameText": "Ralliement : Affaiblissez un séide [SAURON] pour révéler une carte au hasard de la main du joueur des Peuples Libres. Ce joueur doit défausser X cartes de sa main, où X est le coût crépusculaire de la carte révélée.",
       "lore": "« “Un pouvoir était là que nous n'avons pas senti auparavant.” »"
      },
      "images": {
@@ -7434,6 +7780,7 @@
     "IT": {
      "fields": {
       "title": "L'Oscuro Signore Avanza",
+      "gameText": "Raccolta: Sforza un servitore [SAURON] per mostrare una carta a caso dalla mano del giocatore dei Popoli Liberi. Quel giocatore deve scartare X carte dalla mano, dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“‘Vi era un potere che mai prima d'oggi avevamo sentito.'”"
      },
      "images": {
@@ -7497,6 +7844,7 @@
     "DE": {
      "fields": {
       "title": "Los, von der Strasse runter!",
+      "gameText": "Suche. Schatten: Entdecke einen [SAURON] Diener und einen Nazgûl, um den Freie Völker Spieler zu zwingen, für jede Lastmarke, die du entdecken kannst, eine Karte von seinem Spieldeck abzulegen.",
       "lore": "\"Der Morgul-Fürst und seine Schwarzen Reiter sind wieder in Erscheinung getreten. Der Krieg bereitet sich vor!“"
      },
      "images": {
@@ -7506,6 +7854,7 @@
     "ES": {
      "fields": {
       "title": "¡Salid del Camino!",
+      "gameText": "Búsqueda. Sombra: Avista un siervo [SAURON] y un Nazgûl para hacer que el jugador de Gentes Libres descarte una carta de la parte superior de su mazo de robar por cada carga que puedas avistar.",
       "lore": "“El Señor de Morgul y sus Jinetes Negros han venido. ¡Se prepara la guerra!”"
      },
      "images": {
@@ -7515,6 +7864,7 @@
     "FR": {
      "fields": {
       "title": "Quittez la Route!",
+      "gameText": "Recherche. Ombre : Désignez un séide [SAURON] et un Nazgûl pour obliger le joueur des Peuples Libres à défausser une carte du dessus de sa pioche pour chaque point-fardeau que vous pouvez désigner.",
       "lore": "« “Le Seigneur de Morgul et ses Cavaliers Noirs se sont avancés. La guerre se prépare!” »"
      },
      "images": {
@@ -7524,6 +7874,7 @@
     "IT": {
      "fields": {
       "title": "Via dalla Strada!",
+      "gameText": "Ricerca. Ombra: Avvista un servitore [SAURON] e un Nazgûl per far scartare una carta al giocatore dei Popoli Liberi dalla cima del suo mazzo di gioco per ogni segnalino fardello che puoi avvistare.",
       "lore": "“‘Il Signore di Morgul ed i suoi Cavalieri Neri si sono fatti avanti. La guerra si sta preparando!'”"
      },
      "images": {
@@ -7571,6 +7922,7 @@
     "DE": {
      "fields": {
       "title": "Ein Glitzern im Schnee",
+      "gameText": "Sammeln: Strenge einen [SAURON] Ork an und entdecke einen [GONDOR] Gefährten, um eine Lastmarke auf den Ringträger zu legen.",
       "lore": "\"Ein Ring der Macht passt selbst auf sich auf. Er kann sich heimtückisch davonmachen, aber sein Hüter gibt ihn niemals auf.“"
      },
      "images": {
@@ -7580,6 +7932,7 @@
     "ES": {
      "fields": {
       "title": "Brillando en la Nieve",
+      "gameText": "Reagrupación: Esfuerza un Orco [SAURON] y avista un compañero [GONDOR] para añadir una carga.",
       "lore": "“Un Anillo de Poder cuida de si mismo... Se te puede salir del dedo de forma traicionera, pero su portador nunca lo abandona.”"
      },
      "images": {
@@ -7589,6 +7942,7 @@
     "FR": {
      "fields": {
       "title": "Un Miroitement dans la Neige",
+      "gameText": "Ralliement : Affaiblissez un Orque [SAURON] et désignez un compagnon [GONDOR] pour ajouter un point-fardeau.",
       "lore": "« “Un Anneau de Pouvoir a soin de lui-même... Il peut glisser traîtreusement du doigt, mais son gardien ne l'abandonne jamais.” »"
      },
      "images": {
@@ -7598,6 +7952,7 @@
     "IT": {
      "fields": {
       "title": "Brilla nella Neve",
+      "gameText": "Raccolta: Sforza un Orco [SAURON] e avvista un compagno [GONDOR] per aggiungere un segnalino fardello.",
       "lore": "“‘Un Anello del Potere vive la propria vita: può benissimo scivolare a tradimento, ma il suo custode non lo abbandonerà mai.'”"
      },
      "images": {
@@ -7675,6 +8030,7 @@
     "DE": {
      "fields": {
       "title": "Die Hand Saurons",
+      "gameText": "Manöver: Strenge einen [SAURON] Diener an, um den Freie Völker Spieler zu zwingen, eine zufällig bestimmte Karte aus seiner Hand abzuwerfen.",
       "lore": "\"Doch die Macht des Ringes konnte nicht gebrochen werden.“"
      },
      "images": {
@@ -7684,6 +8040,7 @@
     "ES": {
      "fields": {
       "title": "Mano de Sauron",
+      "gameText": "Maniobra: Esfuerza un siervo [SAURON] para hacer que el jugador de Gentes Libres descarte una carta al azar de su mano.",
       "lore": "“El Poder del Anillo no podía ser deshecho.”"
      },
      "images": {
@@ -7693,6 +8050,7 @@
     "FR": {
      "fields": {
       "title": "La Main de Sauron",
+      "gameText": "Manœuvre : Affaiblissez un séide [SAURON] pour obliger le joueur des Peuples Libres à défausser une carte au hasard de sa main.",
       "lore": "« Le pouvoir de l'Anneau ne pouvait être vaincu. »"
      },
      "images": {
@@ -7702,6 +8060,7 @@
     "IT": {
      "fields": {
       "title": "Mano di Sauron",
+      "gameText": "Manovra: Sforza un servitore [SAURON] per far scartare una carta a caso al giocatore dei Popoli Liberi dalla sua mano .",
       "lore": "“‘Il potere dell'Anello non può essere annullato.'”"
      },
      "images": {
@@ -7764,6 +8123,7 @@
     "DE": {
      "fields": {
       "title": "Seine Grausamkeit und Bosheit",
+      "gameText": "Spiele diese Karte in deinen Unterstützungs-bereich. Sammeln: Strenge einen [SAURON] Diener an, um den Freie Völker Spieler zu zwingen, die oberste Karte von seinem Spieldeck abzulegen.",
       "lore": "\"In diesen Ring floss seine Grausamkeit, seine Bosheit und sein Wille alles Leben zu unterdrücken.“"
      },
      "images": {
@@ -7773,6 +8133,7 @@
     "ES": {
      "fields": {
       "title": "Su Crueldad y Malicia",
+      "gameText": "Reagrupación: Esfuerza un siervo [SAURON] para hacer que el jugador de Gentes Libres descarte la carta superior de su mazo de robar.",
       "lore": "“En este Anillo él puso toda su crueldad, su maldad, y su voluntad de dominar todo lo vivo.”"
      },
      "images": {
@@ -7782,6 +8143,7 @@
     "FR": {
      "fields": {
       "title": "Sa Cruauté et sa Malveillance",
+      "gameText": "Ralliement : Affaiblissez un séide [SAURON] pour obliger le joueur des Peuples Libres à défausser la carte du dessus de sa pioche.",
       "lore": "« Dans cet Anneau il versa sa cruauté, sa malveillance et sa volonté de dominer toute vie. »"
      },
      "images": {
@@ -7791,6 +8153,7 @@
     "IT": {
      "fields": {
       "title": "La Sua Crudeltà e Malvagità",
+      "gameText": "Raccolta: Sforza un servitore [SAURON] per far scartare al giocatore dei Popoli Liberi la prima carta del suo mazzo di gioco.",
       "lore": "“‘In questo Anello egli riversò la sua crudeltà, la sua malvagità, e la sua volontà di dominio su tutti i viventi.'”"
      },
      "images": {
@@ -7854,6 +8217,7 @@
     "DE": {
      "fields": {
       "title": "Aushebungen im Osten",
+      "gameText": "Sammeln: Strenge einen [SAURON] Diener an, um den Freie Völker Spieler zu zwingen, eine Karte für jedes dieser Völker, die du in der Gemeinschaft entdecken kannst, von seinem Spieldeck abzulegen: Elb, Mensch, Zauberer und Zwerg.",
       "lore": "\"Der Schatten wächst...“"
      },
      "images": {
@@ -7863,6 +8227,7 @@
     "ES": {
      "fields": {
       "title": "Concentración en el Este",
+      "gameText": "Reagrupación: Esfuerza un siervo [SAURON] para descartar una carta de la parte superior del mazo de robar del jugador de Gentes Libres por cada una de estas razas que puedas avistar en la comunidad: Enano, Elfo, Hombre y Mago.",
       "lore": "“El poder de la Tierra Oscura crece...”"
      },
      "images": {
@@ -7872,6 +8237,7 @@
     "FR": {
      "fields": {
       "title": "Rassemblement dans l'Est",
+      "gameText": "Ralliement : Affaiblissez un séide [SAURON] pour défausser une carte du dessus de la pioche du joueur des Peuples Libres pour chacune des races suivantes que vous pouvez désigner dans la Compagnie : Nain, Elfe, Homme et Magicien.",
       "lore": "« “Le pouvoir de la Terre Noire s'accroît...” »"
      },
      "images": {
@@ -7881,6 +8247,7 @@
     "IT": {
      "fields": {
       "title": "Si Ammassano all'Est",
+      "gameText": "Raccolta: Sforza un servitore [SAURON] per scartare una carta dalla cima del mazzo di gioco del giocatore dei Popoli Liberi per ognuna di queste razze che puoi avvistare nella Compagnia: Nano, Elfo, Uomo, e Stregone",
       "lore": "“‘Il potere della Terra Oscura cresce...'”"
      },
      "images": {
@@ -7932,6 +8299,7 @@
     "DE": {
      "fields": {
       "title": "Morgul Mörder",
+      "gameText": "Sammeln: Strenge diesen Diener an, um einen Gefährten (außer den Ringträger) zu verwunden.",
       "lore": "\"Sauron war geschwächt, doch nicht vernichtet. Sein Ring war verloren, doch nicht zerstört.“"
      },
      "images": {
@@ -7941,6 +8309,7 @@
     "ES": {
      "fields": {
       "title": "Exterminador Morgul",
+      "gameText": "Reagrupación: Esfuerza este siervo para herir un compañero (excepto el Portador del Anillo).",
       "lore": "“Sauron fue debilitado, pero no destruido. El Anillo se perdió, y no alcanzamos a fundirlo.”"
      },
      "images": {
@@ -7950,6 +8319,7 @@
     "FR": {
      "fields": {
       "title": "Massacreur de Morgul",
+      "gameText": "Ralliement : Affaiblissez ce séide pour blesser un compagnon (excepté le Porteur de l’Anneau).",
       "lore": "« “Sauron fut diminué, mais non détruit. Son Anneau était perdu, mais non défait.” »"
      },
      "images": {
@@ -7959,6 +8329,7 @@
     "IT": {
      "fields": {
       "title": "Assassino di Morgul",
+      "gameText": "Raccolta: Sforza questo servitore per ferire un compagno (tranne il Portatore dell’Anello).",
       "lore": "“‘Sauron fu indebolito, ma non distrutto. Il suo Anello fu perduto, ma non annientato.'”"
      },
      "images": {
@@ -8010,6 +8381,7 @@
     "DE": {
      "fields": {
       "title": "Ork Schlachter",
+      "gameText": "Für jeden [SAURON] Effekt, den du entdecken kannst, erhält dieser Diener Stärke +1.",
       "lore": "\"Und dennoch sehen wir, dass Sauron sogar die Berge martern und zerstören kann.“"
      },
      "images": {
@@ -8019,6 +8391,7 @@
     "ES": {
      "fields": {
       "title": "Carnicero Orco",
+      "gameText": "Por cada condición [SAURON] que puedas avistar, este siervo es fuerza +1.",
       "lore": "“Y todavía vemos que Sauron puede torturar y destruir hasta las mismas colinas.”"
      },
      "images": {
@@ -8028,6 +8401,7 @@
     "FR": {
      "fields": {
       "title": "Boucher Orque",
+      "gameText": "Pour chaque situation [SAURON] que vous pouvez désigner, ce séide a +1 en force.",
       "lore": "« “Et pourtant on voit que Sauron est capable de torturer et de détruire jusqu'aux collines.” »"
      },
      "images": {
@@ -8037,6 +8411,7 @@
     "IT": {
      "fields": {
       "title": "Orco Macellaio",
+      "gameText": "Per ogni condizione [SAURON] che puoi avvistare, aggiungi +1 alla forza di questo servitore.",
       "lore": "“‘Noi tuttavia vediamo che Sauron può torturare ed annientare la terra stessa.'”"
      },
      "images": {
@@ -8107,6 +8482,7 @@
     "DE": {
      "fields": {
       "title": "Ork Wache",
+      "gameText": "Manöver: Strenge diesen Diener an und lege einen deiner [SAURON] Effekte ab, um einen Effekt der Freien Völker abzulegen.",
       "lore": "Die Bosheiten des Dunklen Turms lassen die Hoffnung der Menschen schwinden."
      },
      "images": {
@@ -8116,6 +8492,7 @@
     "ES": {
      "fields": {
       "title": "Guardián Orco",
+      "gameText": "Maniobra: Esfuerza este siervo y descarta tu condición [SAURON] para descartar una condición de Gentes Libres.",
       "lore": "La malicia de la Torre Oscura empequeñece las esperanzas de los Hombres."
      },
      "images": {
@@ -8125,6 +8502,7 @@
     "FR": {
      "fields": {
       "title": "Garde Orque",
+      "gameText": "Manœuvre : Affaiblissez ce séide et défaussez votre situation [SAURON] pour défausser une situation des Peuples Libres.",
       "lore": "La malveillance de la Tour Sombre éteint les espoirs de l'Homme."
      },
      "images": {
@@ -8134,6 +8512,7 @@
     "IT": {
      "fields": {
       "title": "Guardia degli Orchi",
+      "gameText": "Manovra: Sforza questo servitore e scarta una tua condizione [SAURON] per scartare una condizione dei Popoli Liberi.",
       "lore": "La malvagità della Torre Oscura indebolisce le speranze degli Uomini."
      },
      "images": {
@@ -8185,6 +8564,7 @@
     "DE": {
      "fields": {
       "title": "Ork Plünderer",
+      "gameText": "Ein Charakter, der gegen diesen Diener kämpft, erhält Stärke -1 für jede Karte der Freien Völker, die auf dem Charakter liegt.",
       "lore": "Die Waffen des Westens sind oft machtlos gegen die Bedrohung Saurons."
      },
      "images": {
@@ -8194,6 +8574,7 @@
     "ES": {
      "fields": {
       "title": "Saqueador Orco",
+      "gameText": "Por cada carta de Gentes Libres llevada por un personaje que esté en una escaramuza contra este siervo, ese personaje es fuerza -1.",
       "lore": "Las armas del Oeste a veces son inútiles contra la amenaza de Sauron."
      },
      "images": {
@@ -8203,6 +8584,7 @@
     "FR": {
      "fields": {
       "title": "Saccageur Orque",
+      "gameText": "Pour chaque carte des Peuples Libres portée par un personnage que ce séide combat, ce personnage a -1 en force.",
       "lore": "Les armes de l'Ouest sont souvent impuissantes contre les menaces de Sauron."
      },
      "images": {
@@ -8212,6 +8594,7 @@
     "IT": {
      "fields": {
       "title": "Orco Razziatore",
+      "gameText": "Per ogni carta dei Popoli Liberi portata da un personaggio con cui stia schermagliando questo servitore, sottrai -1 alla forza di quel personaggio.",
       "lore": "Le armi dell'Occidente sono spesso impotenti contro la minaccia di Sauron."
      },
      "images": {
@@ -8263,6 +8646,7 @@
     "DE": {
      "fields": {
       "title": "Ork Mörder",
+      "gameText": "Sammeln: Strenge diesen Diener an, um einen Gefährten (außer den Ringträger) zu verwunden.",
       "lore": "Denn es ist eine lange Erzählung über große und entsetzliche Taten..."
      },
      "images": {
@@ -8272,6 +8656,7 @@
     "ES": {
      "fields": {
       "title": "Exterminador Orco",
+      "gameText": "Reagrupación: Esfuerza este siervo para herir un compañero (excepto el Portador del Anillo).",
       "lore": "“Porque es una larga historia, llena de gestas grandes y terribles...”"
      },
      "images": {
@@ -8281,6 +8666,7 @@
     "FR": {
      "fields": {
       "title": "Massacreur Orque",
+      "gameText": "Ralliement : Affaiblissez ce séide pour blesser un compagnon (excepté le Porteur de l’Anneau).",
       "lore": "« Car c'est une longue histoire, pleine de grands et terribles faits... »"
      },
      "images": {
@@ -8290,6 +8676,7 @@
     "IT": {
      "fields": {
       "title": "Orco Uccisore",
+      "gameText": "Raccolta: Sforza questo servitore per ferire un compagno (tranne il Portatore dell’Anello).",
       "lore": "“E' infatti una storia lunga, irta di grandi e terribili gesta...'”"
      },
      "images": {
@@ -8341,6 +8728,7 @@
     "DE": {
      "fields": {
       "title": "Ork Schwertkämpfer",
+      "gameText": "Solange dieser Diener eine Waffe besitzt, erhält er Stärke +2.",
       "lore": "\"Viele böse Dinge gibt es, denen Eure starken Mauern und blitzenden Schwerter nicht Einhalt gebieten.“"
      },
      "images": {
@@ -8350,6 +8738,7 @@
     "ES": {
      "fields": {
       "title": "Espadachín Orco",
+      "gameText": "Mientras este siervo lleve un arma, él es fuerza +2.",
       "lore": "“Hay muchas cosas malvadas a las que vuestros fuertes muros y brillantes espadas no se pueden resistir.”"
      },
      "images": {
@@ -8359,6 +8748,7 @@
     "FR": {
      "fields": {
       "title": "Épéiste Orque",
+      "gameText": "Tant que ce séide détient une arme, il a +2 en force.",
       "lore": "« “Il y a bien des choses mauvaises que n'arrêtent pas vos murs puissants et vos brillantes épées.” »"
      },
      "images": {
@@ -8368,6 +8758,7 @@
     "IT": {
      "fields": {
       "title": "Spadaccino Orco",
+      "gameText": "Mentre questo servitore porta un’arma, aggiungi +2 alla sua forza.",
       "lore": "“‘Vi sono molte cose malvagie che le vostre forti mura e spade splendenti non arrestano.'”"
      },
      "images": {
@@ -8419,6 +8810,7 @@
     "DE": {
      "fields": {
       "title": "Ork Fußsoldat",
+      "gameText": "Für jede Karte auf deiner Hand erhält dieser Diener Stärke +1.",
       "lore": "Die Macht des Dunklen Herrschers wächst auf viele verborgene Weisen."
      },
      "images": {
@@ -8428,6 +8820,7 @@
     "ES": {
      "fields": {
       "title": "Soldado Orco",
+      "gameText": "Por cada carta en tu mano, este siervo es fuerza +1.",
       "lore": "El poder del Señor Oscuro crece en formas ocultas."
      },
      "images": {
@@ -8437,6 +8830,7 @@
     "FR": {
      "fields": {
       "title": "Fantassin Orque",
+      "gameText": "Pour chaque carte dans votre main, ce séide a +1 en force.",
       "lore": "Les pouvoirs du Seigneur Ténébreux s'étendent par des voies invisibles."
      },
      "images": {
@@ -8446,6 +8840,7 @@
     "IT": {
      "fields": {
       "title": "Fante Orco",
+      "gameText": "Per ogni carta che compone la tua mano, aggiungi +1 alla forza di questo servitore.",
       "lore": "La potenza dell'Oscuro Signore si accresce in modi sconosciuti."
      },
      "images": {
@@ -8497,6 +8892,7 @@
     "DE": {
      "fields": {
       "title": "Ork Veteran",
+      "gameText": "Kampf Lege einen deiner [SAURON] Effekte ab, um einem Gefährten oder Verbündeten, der gegen diesen Diener kämpft, Stärke -1 zu geben.",
       "lore": "... und es gab Krieg, und das Land wurde verwüstet..."
      },
      "images": {
@@ -8506,6 +8902,7 @@
     "ES": {
      "fields": {
       "title": "Veterano Orco",
+      "gameText": "Escaramuza: Descarta tu condición [SAURON] para dar al personaje que esté en una escaramuza contra este siervo fuerza -1.",
       "lore": "“Hubo guerra, y la tierra se convirtió en desolación...”"
      },
      "images": {
@@ -8515,6 +8912,7 @@
     "FR": {
      "fields": {
       "title": "Vétéran Orque",
+      "gameText": "Combat : Défausser votre situation [SAURON] pour donner -1 en force à un personnage qui combat ce séide.",
       "lore": "« “... il y eut la guerre, le pays fut dévasté...” »"
      },
      "images": {
@@ -8524,6 +8922,7 @@
     "IT": {
      "fields": {
       "title": "Orco Veterano",
+      "gameText": "Schermaglia: Scarta una tua condizione [SAURON] per sottrarre -1 alla forza di un personaggio che stia schermagliando con questo servitore.",
       "lore": "“Allora vi fu la guerra; e il paese fu spianato...'”"
      },
      "images": {
@@ -8575,6 +8974,7 @@
     "DE": {
      "fields": {
       "title": "Ork Krieger",
+      "gameText": "Manöver: Strenge diesen Diener an und lege einen deiner [SAURON] Effekte ab, um den Freie Völker Spieler zu zwingen, die beiden obersten Karten von seinem Spieldeck abzulegen.",
       "lore": "Die Orks nahmen wieder an Zahl zu in den Bergen."
      },
      "images": {
@@ -8584,6 +8984,7 @@
     "ES": {
      "fields": {
       "title": "Guerrero Orco",
+      "gameText": "Maniobra: Esfuerza este siervo y descarta tu condición [SAURON] para hacer que el jugador de Gentes Libres descarte las 2 cartas superiores de su mazo de robar.",
       "lore": "“Los Orcos se estaban multiplicando otra vez en las montañas.”"
      },
      "images": {
@@ -8593,6 +8994,7 @@
     "FR": {
      "fields": {
       "title": "Guerrier Orque",
+      "gameText": "Manœuvre : Affaiblissez ce séide et défaussez votre situation [SAURON] pour obliger le joueur des Peuples Libres à défausser deux cartes du dessus de sa pioche.",
       "lore": "« Les orques se multipliaient de nouveau dans les montagnes. »"
      },
      "images": {
@@ -8602,6 +9004,7 @@
     "IT": {
      "fields": {
       "title": "Guerriero Orco",
+      "gameText": "Manovra: Sforza questo servitore e scarta una tua condizione [SAURON] per far scartare al giocatore dei Popoli Liberi le prime due carte del suo mazzo di gioco.",
       "lore": "“Di nuovo gli Orchi si moltiplicavano, sulle montagne.”"
      },
      "images": {
@@ -8649,6 +9052,7 @@
     "DE": {
      "fields": {
       "title": "Die Liste unserer Anhänger ist kurz",
+      "gameText": "Strenge einen [SAURON] Diener an, um diese Karte in deinen Unterstützungsbereich zu spielen. Jedes Mal, wenn sich die Gemeinschaft bewegt, erhöhe den Einfluss um (1) für jeden Verbündeten, den du entdecken kannst.",
       "lore": "\"Der Feind rückt immer näher... Sein Auge blickt auf Bruchtal. Und Saruman hat uns, wie ihr sagt, verraten.“"
      },
      "images": {
@@ -8658,6 +9062,7 @@
     "ES": {
      "fields": {
       "title": "Nuestra Lista de Aliados se Reduce",
+      "gameText": "Para jugarla, esfuerza un siervo [SAURON]. Cada vez que la comunidad se mueve, añade (1) por cada aliado que puedas avistar.",
       "lore": "“El enemigo se mueve... Su ojo está fijo en Rivendel. Y Saruman, como me dices, nos ha traicionado.”"
      },
      "images": {
@@ -8667,6 +9072,7 @@
     "FR": {
      "fields": {
       "title": "Le Nombre de Nos Alliés S'Amenuise",
+      "gameText": "Pour jouer, affaiblissez un séide [SAURON]. Chaque fois que la compagnie se déplace, ajoutez (1) pour chaque allié que vous pouvez désigner.",
       "lore": "« “L'ennemi se déplace.. son *il fixé sur Fondcombe. Et vous me dites que Saroumane nous a trahis.” »"
      },
      "images": {
@@ -8676,6 +9082,7 @@
     "IT": {
      "fields": {
       "title": "La Nostra Lista di Alleati si Assottiglia",
+      "gameText": "Per giocarla, sforza un servitore [SAURON]. Ogni volta che la compagnia si muove, aggiungi (1) per ogni alleato che puoi avvistare.",
       "lore": "“‘Il nemico è in marcia... il suo occhio è fisso su Gran Burrone. E, a quanto mi dici, Saruman ci ha traditi.'”"
      },
      "images": {
@@ -8786,6 +9193,7 @@
     "DE": {
      "fields": {
       "title": "Entsetzlich wie der Morgen",
+      "gameText": "Manöver: Entdecke einen [SAURON] Diener, um Galadriel dreimal zu verwunden. Der Freie Völker Spieler darf 2 Elben ablegen, um dies zu verhindern.",
       "lore": "\"Anstelle eines dunklen Herrschers hättest du eine Königin.... Alle werden mich lieben und verzweifeln!“"
      },
      "images": {
@@ -8795,6 +9203,7 @@
     "ES": {
      "fields": {
       "title": "Terrible Como el Amanecer",
+      "gameText": "Maniobra: Avista un siervo [SAURON] para herir a Galadriel 3 veces. El jugador de Gentes Libres puede descartar 2 Elfos para prevenir esto.",
       "lore": "“En lugar del Señor Oscuro, tendríais a una Reina... ¡Todos me amaran y desesperaran!”"
      },
      "images": {
@@ -8804,6 +9213,7 @@
     "FR": {
      "fields": {
       "title": "Terrible Comme le Matin",
+      "gameText": "Manœuvre : Désignez un séide [SAURON] pour blesser Galadriel trois fois. Le joueur des Peuples Libres peut défausser deux Elfes pour empêcher ceci.",
       "lore": "« “À la place du Seigneur Ténébreux, vous établirez une Reine! Tous m'aimeront et désespéreront!” »"
      },
      "images": {
@@ -8813,6 +9223,7 @@
     "IT": {
      "fields": {
       "title": "Terribile come l'Alba",
+      "gameText": "Manovra: Avvista un servitore [SAURON] per ferire 3 volte Galadriel. Il giocatore dei Popoli Liberi può scartare 2 Elfi per prevenirlo.",
       "lore": "“‘Al posto dell'Oscuro Sire avresti una Regina... Tutti mi ameranno e si dispereranno!”"
      },
      "images": {
@@ -8876,6 +9287,7 @@
     "DE": {
      "fields": {
       "title": "Der Turm von Barad-dûr",
+      "gameText": "Strenge einen [SAURON] Diener an, um diese Karte in deinen Unterstützungsbereich zu spielen. Jedes Mal, wenn sich die Gemeinschaft bewegt, muss der Freie Völker Spieler eine Karte aus seiner Hand ablegen.",
       "lore": "\"Der Dunkle Turm sei wieder aufgebaut worden, hieß es. Von dort breitete sich die Macht weitum aus....“"
      },
      "images": {
@@ -8885,6 +9297,7 @@
     "ES": {
      "fields": {
       "title": "Torre de Barad-dûr",
+      "gameText": "Para jugarla, avista un siervo [SAURON]. Cada vez que la comunidad se mueve, el jugador de Gentes Libres debe descartar una carta de su mano.",
       "lore": "“La Torre Oscura ha sido erguida de nuevo, se dijo. Desde ahí el poder iba expandiéndose...”"
      },
      "images": {
@@ -8894,6 +9307,7 @@
     "FR": {
      "fields": {
       "title": "La Tour de Barad-dûr",
+      "gameText": "Pour jouer, affaiblissez un séide [SAURON]. Chaque fois que la compagnie se déplace, le joueur des Peuples Libres doit défausser une carte de sa main.",
       "lore": "« La Tour Noire avait été reconstruite, à ce qu'on disait. De là, la puissance s'étendait... »"
      },
      "images": {
@@ -8903,6 +9317,7 @@
     "IT": {
      "fields": {
       "title": "Torre di Barad-dûr",
+      "gameText": "Per giocarla, sforza un servitore [SAURON]. Ogni volta che la compagnia si muove, il giocatore dei Popoli Liberi deve scartare una carta dalla sua mano.",
       "lore": "“La Torre Oscura pareva fosse stata ricostruita: da lì le forze si diramavano in tutte le direzioni...”"
      },
      "images": {
@@ -8977,6 +9392,7 @@
     "DE": {
      "fields": {
       "title": "Warum sollte ich ihn nicht behalten?",
+      "gameText": "Manöver: Entdecke einen [SAURON] Diener, um Bilbo abzulegen. Der Freie Völker Spieler darf 2 Effekte der Freien Völker ablegen, um dies zu verhindern.",
       "lore": "\"Nein, warte, er ist hier in meiner Tasche. Ist das nicht, ist das nicht seltsam?“"
      },
      "images": {
@@ -8986,6 +9402,7 @@
     "ES": {
      "fields": {
       "title": "¿Porqué No Debería Quedármelo?",
+      "gameText": "Maniobra: Avista un siervo [SAURON] para descartar a Bilbo. El jugador de Gentes Libres puede descartar 2 condiciones de Gentes Libres para prevenir esto.",
       "lore": "“No, espera, está aquí en mi bolsillo. No es... ¿No es raro? Pero, después de todo, ¿porqué no?”"
      },
      "images": {
@@ -8995,6 +9412,7 @@
     "FR": {
      "fields": {
       "title": "Pourquoi ne le Garderais-Je Pas?",
+      "gameText": "Manœuvre : Désignez un séide [SAURON] pour défausser Bilbon. Le joueur des Peuples Libres peut défausser deux situations des Peuples Libres pour empêcher ceci.",
       "lore": "« “Non, attendez, il est ici dans ma poche. N'est-ce pas... n'est-ce pas étrange? Et puis après tout, pourquoi pas?” »"
      },
      "images": {
@@ -9004,6 +9422,7 @@
     "IT": {
      "fields": {
       "title": "Perché non Dovrei Tenerlo?",
+      "gameText": "Manovra: Avvista un servitore [SAURON] per scartare Bilbo. Il giocatore dei Popoli Liberi può scartare 2 condizioni dei Popoli Liberi per prevenirlo.",
       "lore": "“‘No, aspetta, sta qui nella mia tasca. Non è... non è strano?'”"
      },
      "images": {
@@ -9067,6 +9486,7 @@
     "DE": {
      "fields": {
       "title": "Lutz, das Pony",
+      "gameText": "Muss auf einen Hobbitgefährten gespielt werden. Die Schattenzahl jedes Ortes reduziert sich um 1. Lege Lutz, das Pony an einem unterirdischen Ort ab.",
       "lore": "\"Das Tier kann fast sprechen... Es warf mir einen Blick zu, der ebenso deutlich das besagte, was Herr Pippin ausgesprochen hat...“"
      },
      "images": {
@@ -9076,6 +9496,7 @@
     "ES": {
      "fields": {
       "title": "Bill el Pony",
+      "gameText": "El portador debe ser un compañero Hobbit. El número de Sombra de cada sitio es -1. Descarta a Bill el Pony cuando esté en un sitio Subterráneo.",
       "lore": "“Ese animal casi habla... me echó una mirada tan elocuente como las palabras del Señor Pippin...”"
      },
      "images": {
@@ -9085,6 +9506,7 @@
     "FR": {
      "fields": {
       "title": "Bill le Poney",
+      "gameText": "Le détenteur doit être un compagnon Hobbit. La puissance de l’Ombre à chaque site est de -1. Défaussez Bill le Poney s’il se trouve à un site souterrain pendant la phase de compagnie ou de ralliement.",
       "lore": "« “Cette bête peut presque parler... Elle m'a dit par le regard aussi clairement que M. Pippin aurait pu l'exprimer en paroles...” »"
      },
      "images": {
@@ -9094,6 +9516,7 @@
     "IT": {
      "fields": {
       "title": "Bill il Pony",
+      "gameText": "Il possessore deve essere un compagno Hobbit. Il numero Ombra di ogni sito diminuisce di -1. Scarta Bill il Pony quando sei in un sito Sotterraneo.",
       "lore": "“‘Quell'animale sa quasi parlare... mi ha lanciato uno sguardo esplicito quanto le parole del signor Pipino...'”"
      },
      "images": {
@@ -9158,6 +9581,7 @@
     "DE": {
      "fields": {
       "title": "Frodos Pfeife",
+      "gameText": "Muss auf Frodo gespielt werden. Gemeinschaft. Lege ein Pfeifenkraut ab und entdecke X Pfeifen, um einen Gefährten mit dem Frodosiegel X mal zu heilen.",
       "lore": "\"Beobachtungen, die ich selbst auf meinen vielen Reisen nach dem Süden machen konnte, haben mich indessen überzeugt, dass das Kraut nicht zu den einheimischen Pflanzen unseres Teils der Welt gehört...“"
      },
      "images": {
@@ -9167,6 +9591,7 @@
     "ES": {
      "fields": {
       "title": "La Pipa de Frodo",
+      "gameText": "El portador debe ser Frodo. Comunidad: Descarta una posesión hierba para pipa y avista X pipas para curar un compañero con el sello de Frodo X veces.",
       "lore": "“Al mismo tiempo, mis propias observaciones en los viajes que hice al sur me convencieron de que la hierba no es originaria de nuestra región.”"
      },
      "images": {
@@ -9176,6 +9601,7 @@
     "FR": {
      "fields": {
       "title": "La Pipe de Frodon",
+      "gameText": "Le détenteur doit être Frodon. Compagnie : Défaussez une possession Herbe à pipe et désignez X pipes pour guérir X fois un compagnon possédant le sceau de Frodon.",
       "lore": "« “Néanmoins, certaines observations que j'ai faites au cours de mes nombreux voyages dans le sud m'ont convaincu que l'herbe même n'est pas originaire de notre partie du monde...” »"
      },
      "images": {
@@ -9185,6 +9611,7 @@
     "IT": {
      "fields": {
       "title": "La Pipa di Frodo",
+      "gameText": "Il possessore deve essere Frodo. Compagnia: Scarta un bene Erba-pipa e avvista X pipe per curare X volte un compagno con il sigillo di Frodo.",
       "lore": "“‘Ciò nonostante, dalle ricerche compiute da me personalmente durante numerosi viaggi nel Sud, risulta che detta erba non è originaria delle nostre parti.'”"
      },
      "images": {
@@ -9249,6 +9676,7 @@
     "DE": {
      "fields": {
       "title": "Bratpfanne",
+      "gameText": "Muss auf einen Hobbit gespielt werden. Kampf: Strenge den Träger an, um einen Ork, den er bekämpft, zu verwunden.",
       "lore": "\"Ich glaub', langsam hab' ich den Dreh raus.“"
      },
      "images": {
@@ -9258,6 +9686,7 @@
     "ES": {
      "fields": {
       "title": "Sartén",
+      "gameText": "El portador debe ser un Hobbit. Escaramuza: Esfuerza al portador para herir un Orco con el que esté en una escaramuza.",
       "lore": "“¡Creo que le estoy pillando el truco!”"
      },
      "images": {
@@ -9267,6 +9696,7 @@
     "FR": {
      "fields": {
       "title": "Poêle à Frire",
+      "gameText": "Le détenteur doit être un Hobbit. Combat : Affaiblissez le détenteur pour blesser un Orque qu’il combat.",
       "lore": "« “Je crois que je commence à piger!” »"
      },
      "images": {
@@ -9276,6 +9706,7 @@
     "IT": {
      "fields": {
       "title": "Padella",
+      "gameText": "Il possessore deve essere un Hobbit. Schermaglia: Sforza il possessore per ferire un Orco con cui stia schermagliando.",
       "lore": "“‘Mi sembra di cominciare ad abituarmici!'”"
      },
      "images": {
@@ -9323,6 +9754,7 @@
     "DE": {
      "fields": {
       "title": "Dazu bestimmt, allein zu sein",
+      "gameText": "Gemeinschaft. Entdecke einen Hobbit-gefährten (außer dem Ringträger), um eine zufällig bestimmte Karte aus der Hand eines Gegenspielers aufzudecken. Verringere den Einfluss um (X), wobei X den Zwielichtkosten der aufgedeckten Karte entspricht.",
       "lore": "\"Du bist ein Ringträger, Frodo. Einen Ring der Macht zu tragen, bedeutet, allein zu sein.“"
      },
      "images": {
@@ -9332,6 +9764,7 @@
     "ES": {
      "fields": {
       "title": "Destinado a Estar Solo",
+      "gameText": "Comunidad: Avista un compañero Hobbit (excepto el Portador del Anillo) para revelar una carta al azar de la mano de un oponente. Quita (X), donde X es el coste de penumbra de la carta revelada.",
       "lore": "“Tu eres el Portador del Anillo, Frodo... Llevar un Anillo de Poder significa estar"
      },
      "images": {
@@ -9341,6 +9774,7 @@
     "FR": {
      "fields": {
       "title": "Destiné à Être Seul",
+      "gameText": "Compagnie : Désignez un compagnon Hobbit (excepté le Porteur de l’Anneau) pour révéler une carte au hasard de la main d’un adversaire. Retirez (X), où X est le coût crépusculaire de la carte révélée.",
       "lore": "« “Tu es le Porteur de l'Anneau, Frodon... porter un Anneau de Pouvoir signifie être seul.” »"
      },
      "images": {
@@ -9350,6 +9784,7 @@
     "IT": {
      "fields": {
       "title": "Restare Soli",
+      "gameText": "Compagnia: Avvista un compagno Hobbit (tranne il Portatore dell’Anello) per mostrare una carta a caso dalla mano di un avversario. Rimuovi (X), dove X è il costo crepuscolo della carta mostrata.",
       "lore": "“‘Tu sei il Portatore dell'Anello, Frodo... portare un Anello del Potere significa essere soli.'”"
      },
      "images": {
@@ -9419,6 +9854,7 @@
      "fields": {
       "title": "Melilot Brandibock",
       "subtitle": "Fröhliche Tänzerin",
+      "gameText": "Reaktion: Wenn eine Lastmarke durch eine Schattenkarte auf den Ringträger gelegt wird, strenge Melilot Brandibock an, um dies zu verhindern.",
       "lore": "Der junge Herr Everard Tuk und Fräulein Melilot Brandibock stiegen auf einen Tisch, und mit Schellen in den Händen begannen sie den Springerreihen zu tanzen: einen hübschen, wenn auch ziemlich lebhaften Tanz."
      },
      "images": {
@@ -9429,6 +9865,7 @@
      "fields": {
       "title": "Melilot Brandigamo",
       "subtitle": "Bailarina Alegre",
+      "gameText": "Respuesta: Si se va a añadir una carga por una carta de Sombra, esfuerza a Melilot Brandigamo para prevenir esa carga.",
       "lore": "“El señor Everardo Tuk y la señorita Melilot Brandigamo se subieron a una mesa, y llevando unas campanitas en las manos empezaron a bailar el “Repique de campanas”, bonita danza aunque algo vigorosa.”"
      },
      "images": {
@@ -9439,6 +9876,7 @@
      "fields": {
       "title": "Melilot Brandebouc",
       "subtitle": "Danseuse Enjouée",
+      "gameText": "Réponse : Si un point-fardeau est sur le point d’être ajouté par une carte de l’Ombre, affaiblissez Melilot Brandebouc pour empêcher ceci.",
       "lore": "« Le jeune M. Everard Touque et Mlle Melilot Brandebouc grimpèrent sur une table et, clochettes à la main, se mirent à danser la saltarelle: une jolie danse, mais assez vigoureuse. »"
      },
      "images": {
@@ -9448,6 +9886,7 @@
     "IT": {
      "fields": {
       "subtitle": "Allegra Ballerina",
+      "gameText": "Risposta: Se un segnalino fardello sta per essere aggiunto da una carta Ombra, sforza Melilot Brandybuck per prevenire quel segnalino fardello.",
       "lore": "“Messer Everardo Tuc e la signorina Melilot Brandibuck salirono sul tavolo e, scuotendo una campana che tenevano in mano, si lanciarono nello Scattanello: un ballo molto simpatico, ma un po' troppo sfrenato.”"
      },
      "images": {
@@ -9505,6 +9944,7 @@
      "fields": {
       "title": "Der alte Eichler",
       "subtitle": "Sprücheklopfer",
+      "gameText": "Jedes Mal, wenn dich eine Schattenkarte zwingt, eine Karte aus deiner Hand abzulegen, darfst du einen Diener oder einen Schatteneffekt ablegen.",
       "lore": "\"Seltsames Volk zieht durch das Auenland – Zwerge und andere, zwielichtige Gestalten.“"
      },
      "images": {
@@ -9515,6 +9955,7 @@
      "fields": {
       "title": "Viejo Nogales",
       "subtitle": "Proveedor de Sabiduría",
+      "gameText": "Cada vez que una carta de Sombra te hace descartar una carta de la mano, también puedes descartar un siervo o una condición de Sombra.",
       "lore": "“Ha habido gente extraña cruzando la Comarca, Enanos y otros de una naturaleza menos sana.”"
      },
      "images": {
@@ -9525,6 +9966,7 @@
      "fields": {
       "title": "Le Vieux Chénier",
       "subtitle": "Approvisionneur de Sagesse",
+      "gameText": "Chaque fois qu’une carte de l’Ombre vous oblige à défausser une carte de votre main, vous pouvez aussi défausser un séide ou une situation de l’ Ombre.",
       "lore": "« “D'étranges gens ont été vus traversant la Comté – des Nains, et d'autres encore mois ragoûtants.” »"
      },
      "images": {
@@ -9535,6 +9977,7 @@
      "fields": {
       "title": "Vecchio Naquercio",
       "subtitle": "Dispensatore di Saggezza",
+      "gameText": "Ogni volta che una carta Ombra ti fa scartare una carta dalla mano, puoi scartare anche un servitore o una condizione Ombra.",
       "lore": "“‘Ci sono strani personaggi che attraversano la Contea: Nani, e altri di una natura meno raccomandabile.'”"
      },
      "images": {
@@ -9582,6 +10025,7 @@
     "DE": {
      "fields": {
       "title": "Suchen und Verstecken",
+      "gameText": "Heimlichkeit. Kampf Entdecke 2 [SHIRE] Gefährten, damit ein Diener alle Schadensboni verliert.",
       "lore": "Der beste Freund eines Hobbits in Moria waren die Pfeiler, die die Hallen stützten."
      },
      "images": {
@@ -9591,6 +10035,7 @@
     "ES": {
      "fields": {
       "title": "Al Escondite Jugamos",
+      "gameText": "Sigilo. Escaramuza: Avista 2 compañeros [SHIRE] para hacer que un siervo pierda todos los bonos al daño.",
       "lore": "El mejor amigo de un Hobbit en Moria son los propios pilares que aguantan su estructura."
      },
      "images": {
@@ -9600,6 +10045,7 @@
     "FR": {
      "fields": {
       "title": "À la Souris et au Chat",
+      "gameText": "Dissimulation. Combat : Désignez deux compagnons [SHIRE] pour enlever à un séide tous ses bonus de dégâts.",
       "lore": "Les meilleurs amis d'un hobbit perdu au sein de la Moria sont sans contredit les piliers qui supportent la structure."
      },
      "images": {
@@ -9609,6 +10055,7 @@
     "IT": {
      "fields": {
       "title": "Cercare e Nascondere",
+      "gameText": "Segretezza. Schermaglia: Avvista 2 compagni [SHIRE] per far perdere a un servitore tutti i bonus ai danni.",
       "lore": "I migliori amici di uno Hobbit, a Moria, sono gli stessi pilastri che ne sostengono la struttura."
      },
      "images": {
@@ -9672,6 +10119,7 @@
     "DE": {
      "fields": {
       "title": "Landschaften des Auenlandes",
+      "gameText": "Entdecke 2 [SHIRE] Gefährten, um diese Karte in deinen Unterstützungsbereich zu spielen. Jedes Mal, wenn du eine Lastmarke entfernst (außer durch den Spieltext eines Hobbits), darfst du einen Gefährten heilen.",
       "lore": "\"Das Leben in der weiten Welt verläuft genauso.... Kaum jemand ist sich bewusst darüber, dass es die Hobbits überhaupt gibt....“"
      },
      "images": {
@@ -9681,6 +10129,7 @@
     "ES": {
      "fields": {
       "title": "La Campiña de la Comarca",
+      "gameText": "Para jugarla, avista 2 compañeros [SHIRE]. Cada vez que quitas una carga (excepto por el texto de juego de un Hobbit), puedes curar un compañero.",
       "lore": "“La vida en el mundo sigue... Bastante ignorante de la existencia de los Hobbits...”"
      },
      "images": {
@@ -9690,6 +10139,7 @@
     "FR": {
      "fields": {
       "title": "La Campagne de la Comté",
+      "gameText": "Pour jouer, désigner deux compagnons [SHIRE]. Chaque fois que vous retirez un point-fardeau (sauf grâce au descriptif d’un Hobbit), vous pouvez guérir un compagnon.",
       "lore": "« “ La vie continue dans le grand monde... à peine conscient de l'existence des Hobbits.” »"
      },
      "images": {
@@ -9699,6 +10149,7 @@
     "IT": {
      "fields": {
       "title": "La Campagna della Contea",
+      "gameText": "Per giocarla, avvista 2 compagni [SHIRE]. Ogni volta che rimuovi un segnalino fardello (tranne che per il testo di gioco di un Hobbit), puoi curare un compagno.",
       "lore": "“‘La vita nel grande mondo va avanti... consapevole a malapena dell'esistenza degli Hobbit...'”"
      },
      "images": {
@@ -9746,6 +10197,7 @@
     "DE": {
      "fields": {
       "title": "Drei furchterregende Trolle",
+      "gameText": "Erzählung. Reaktion: Wenn eine Schattenkarte den Einfluss um einen beliebigen Betrag erhöht, dann strenge einen Hobbitverbündeten an, um dies zu verhindern.",
       "lore": "\"Vor mir drei furchterregende Trolle und die stritten sich untereinander: Wie sollten sie uns am besten zubereiten?“"
      },
      "images": {
@@ -9755,6 +10207,7 @@
     "ES": {
      "fields": {
       "title": "Tres Monstruosos Trolls",
+      "gameText": "Cuento. Respuesta: Si una carta de Sombra va a añadir cualquier número de contadores de penumbra, esfuerza un aliado Hobbit para prevenir esto.",
       "lore": "“Cosas apestosas, enormes de más de tres metros, discutiendo... ¡Discutiendo sobre como nos iban a cocinar!”"
      },
      "images": {
@@ -9764,6 +10217,7 @@
     "FR": {
      "fields": {
       "title": "Trois Monstrueux Trolls",
+      "gameText": "Récit. Réponse : Si une carte de l’Ombre est sur le point d’ajouter un nombre quelconque de jetons-crépuscule, affaiblissez un allié Hobbit pour empêcher ceci.",
       "lore": "« “ De grandes, sales choses puantes de six mètres – et elles se disputent... se disputent quant à la façon dont elles allaient nous faire cuire!” »"
      },
      "images": {
@@ -9773,6 +10227,7 @@
     "IT": {
      "fields": {
       "title": "Tre Troll Mostruosi",
+      "gameText": "Racconto. Giocala nella tua area di supporto. Risposta: Se una carta Ombra sta per aggiungere un qualsiasi numero di segnalini crepuscolo, sforza un alleato Hobbit per prevenirlo.",
       "lore": "“‘Grandi, orribili e puzzolenti esseri alti venti piedi, che discutono... discutono su come dovrebbero cuocerci!'”"
      },
      "images": {
@@ -9822,24 +10277,34 @@
    ],
    "lang": {
     "DE": {
+     "fields": {
+      "gameText": "Wald. Zuflucht. Solange sich die Gemeinschaft hier befindet, darf nicht mehr als ein Diener jedem Kampf zugewiesen werden."
+     },
      "images": {
       "1x": "/1X/DE/03/LOTR-DE03S115.0_card.jpg"
      }
     },
     "ES": {
      "fields": {
-      "title": "Caras Galadon"
+      "title": "Caras Galadon",
+      "gameText": "Bosque. Santuario. Mientras la comunidad está en Caras Galadon, sólo se puede asignar un siervo a cada escaramuza."
      },
      "images": {
       "1x": "/1X/ES/03/LOTR-ES03S115.0_card.jpg"
      }
     },
     "FR": {
+     "fields": {
+      "gameText": "Forêt. Sanctuaire. Tant que la compagnie se trouve à Caras Galadhon, un maximum d’un séide peut être affecté à chaque combat."
+     },
      "images": {
       "1x": "/1X/FR/03/LOTR-FR03S115.0_card.jpg"
      }
     },
     "IT": {
+     "fields": {
+      "gameText": "Foresta. Rifugio. Mentre la compagnia è a Caras Galadhon, non più di un servitore può essere assegnato a ogni schermaglia."
+     },
      "images": {
       "1x": "/1X/IT/03/LOTR-IT03S115.0_card.jpg"
      }
@@ -9888,7 +10353,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Die Hügel Eregions"
+      "title": "Die Hügel Eregions",
+      "gameText": "Wenn die Gemeinschaft die Hügel erreicht, lege eine Lastmarke auf den Ringträger:"
      },
      "images": {
       "1x": "/1X/DE/03/LOTR-DE03S116.0_card.jpg"
@@ -9896,7 +10362,8 @@
     },
     "ES": {
      "fields": {
-      "title": "Colinas de Eregion"
+      "title": "Colinas de Eregion",
+      "gameText": "Cuando la comunidad se mueve a las Colinas de Eregion, añade una carga."
      },
      "images": {
       "1x": "/1X/ES/03/LOTR-ES03S116.0_card.jpg"
@@ -9904,7 +10371,8 @@
     },
     "FR": {
      "fields": {
-      "title": "Les Collines d'Eregion"
+      "title": "Les Collines d'Eregion",
+      "gameText": "Quand la compagnie se déplace jusqu’aux Collines d’Eregion, ajoutez un point-fardeau."
      },
      "images": {
       "1x": "/1X/FR/03/LOTR-FR03S116.0_card.jpg"
@@ -9912,7 +10380,8 @@
     },
     "IT": {
      "fields": {
-      "title": "Colline dell'Eregion"
+      "title": "Colline dell'Eregion",
+      "gameText": "Quando la compagnia si muove verso Colline dell’Eregion, aggiungi un segnalino fardello."
      },
      "images": {
       "1x": "/1X/IT/03/LOTR-IT03S116.0_card.jpg"
@@ -9962,7 +10431,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Argonath"
+      "title": "Argonath",
+      "gameText": "Fluss. Manöverereignisse dürfen hier nicht gespielt werden."
      },
      "images": {
       "1x": "/1X/DE/03/LOTR-DE03S117.0_card.jpg"
@@ -9970,7 +10440,8 @@
     },
     "ES": {
      "fields": {
-      "title": "Puertas de las Argonath"
+      "title": "Puertas de las Argonath",
+      "gameText": "Río. No se pueden jugar eventos de maniobra."
      },
      "images": {
       "1x": "/1X/ES/03/LOTR-ES03S117.0_card.jpg"
@@ -9978,7 +10449,8 @@
     },
     "FR": {
      "fields": {
-      "title": "Les Portes d'Argonath"
+      "title": "Les Portes d'Argonath",
+      "gameText": "Rivière. Les événements de manœuvre ne peuvent pas être joués."
      },
      "images": {
       "1x": "/1X/FR/03/LOTR-FR03S117.0_card.jpg"
@@ -9986,7 +10458,8 @@
     },
     "IT": {
      "fields": {
-      "title": "Cancelli degli Argonath"
+      "title": "Cancelli degli Argonath",
+      "gameText": "Fiume. Gli eventi Manovra non possono essere giocati."
      },
      "images": {
       "1x": "/1X/IT/03/LOTR-IT03S117.0_card.jpg"
@@ -10036,7 +10509,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Der große Strom"
+      "title": "Der große Strom",
+      "gameText": "Fluss. Solange sich die Gemeinschaft hier befindet, dürfen keine Karten aus den Spieldecks oder Ablagestapeln gespielt werden."
      },
      "images": {
       "1x": "/1X/DE/03/LOTR-DE03S118.0_card.jpg"
@@ -10044,7 +10518,8 @@
     },
     "ES": {
      "fields": {
-      "title": "El Gran Río"
+      "title": "El Gran Río",
+      "gameText": "Río. Mientras la comunidad está en El Gran Río, no se pueden jugar cartas de los mazos de robar ni de las pilas de descarte."
      },
      "images": {
       "1x": "/1X/ES/03/LOTR-ES03S118.0_card.jpg"
@@ -10052,7 +10527,8 @@
     },
     "FR": {
      "fields": {
-      "title": "Le Grand Fleuve"
+      "title": "Le Grand Fleuve",
+      "gameText": "Rivière. Tant que la compagnie se trouve au Grand Fleuve, il est interdit de jouer des cartes des pioches ou des piles de défausse."
      },
      "images": {
       "1x": "/1X/FR/03/LOTR-FR03S118.0_card.jpg"
@@ -10060,7 +10536,8 @@
     },
     "IT": {
      "fields": {
-      "title": "Il Grande Fiume"
+      "title": "Il Grande Fiume",
+      "gameText": "Fiume. Mentre la compagnia è a Il Grande Fiume, le carte non possono essere giocate dai mazzi di gioco o dalle pile degli scarti."
      },
      "images": {
       "1x": "/1X/IT/03/LOTR-IT03S118.0_card.jpg"
@@ -10110,7 +10587,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Elronds Haus"
+      "title": "Elronds Haus",
+      "gameText": "Zuflucht. Wenn die Gemeinschaft Elronds Haus erreicht, entdecke 2 Elben, um eine Lastmarke zu entfernen."
      },
      "images": {
       "1x": "/1X/DE/03/LOTR-DE03S119.0_card.jpg"
@@ -10118,7 +10596,8 @@
     },
     "ES": {
      "fields": {
-      "title": "Casa de Elrond"
+      "title": "Casa de Elrond",
+      "gameText": "Santuario. Cuando la comunidad se mueve a la Casa de Elrond, el jugador de Gentes Libres puede avistar 2 Elfos para quitar una carga."
      },
      "images": {
       "1x": "/1X/ES/03/LOTR-ES03S119.0_card.jpg"
@@ -10126,7 +10605,8 @@
     },
     "FR": {
      "fields": {
-      "title": "La Maison d'Elrond"
+      "title": "La Maison d'Elrond",
+      "gameText": "Sanctuaire. Quand la compagnie arrive à la Maison, le joueur des Peuples Libres peut désigner 2 Elfes pour retirer un point-fardeau."
      },
      "images": {
       "1x": "/1X/FR/03/LOTR-FR03S119.0_card.jpg"
@@ -10134,7 +10614,8 @@
     },
     "IT": {
      "fields": {
-      "title": "Casa di Elrond"
+      "title": "Casa di Elrond",
+      "gameText": "Rifugio. Quando la compagnia arriva nella Casa, il giocatore dei Popoli Liberi può avvistare 2 Elfi per rimuovere un segnalino fardello."
      },
      "images": {
       "1x": "/1X/IT/03/LOTR-IT03S119.0_card.jpg"
@@ -10211,7 +10692,8 @@
    "lang": {
     "DE": {
      "fields": {
-      "title": "Die Ödlande von Emyn Muil"
+      "title": "Die Ödlande von Emyn Muil",
+      "gameText": "Manöver: Entdecke 4 Gefährten und strenge einen [ISENGARD] Ork an, um den Freie Völker Spieler zu zwingen, einen Gefährten zu verwunden."
      },
      "images": {
       "1x": "/1X/DE/03/LOTR-DE03S120.0_card.jpg"
@@ -10219,7 +10701,8 @@
     },
     "ES": {
      "fields": {
-      "title": "Yermos de Emyn Muil"
+      "title": "Yermos de Emyn Muil",
+      "gameText": "Maniobra: Avista 4 compañeros y esfuerza tu Orco [ISENGARD] para hacer que el jugador de Gentes Libres hiera un compañero."
      },
      "images": {
       "1x": "/1X/ES/03/LOTR-ES03S120.0_card.jpg"
@@ -10227,7 +10710,8 @@
     },
     "FR": {
      "fields": {
-      "title": "Les Hamadas de l'Emyn Muil"
+      "title": "Les Hamadas de l'Emyn Muil",
+      "gameText": "Manœuvre : Désignez quatre compagnons et affaiblissez votre Orque [ISENGARD] pour obliger le joueur des Peuples Libres à blesser un compagnon."
      },
      "images": {
       "1x": "/1X/FR/03/LOTR-FR03S120.0_card.jpg"
@@ -10235,7 +10719,8 @@
     },
     "IT": {
      "fields": {
-      "title": "Distese di Emyn Muil"
+      "title": "Distese di Emyn Muil",
+      "gameText": "Manovra: Avvista 4 compagni e sforza un tuo Orco [ISENGARD] per far ferire al giocatore dei Popoli Liberi un compagno."
      },
      "images": {
       "1x": "/1X/IT/03/LOTR-IT03S120.0_card.jpg"
@@ -10289,6 +10774,7 @@
     "DE": {
      "fields": {
       "subtitle": "Sohn des Thranduil",
+      "gameText": "Bogenschütze. Solange sich Legolas an einem Fluss oder in einem Wald befindet, erhöht sich der Fernkampfwert der Gemeinschaft um 1.",
       "lore": "\"Gepriesen seien Galadriels Bogen, und Hand und Auge von Legolas!... Das war ein mächtiger Schuss im Dunkeln, mein Freund!“"
      },
      "images": {
@@ -10298,6 +10784,7 @@
     "ES": {
      "fields": {
       "subtitle": "Hijo de Thranduil",
+      "gameText": "Arquero. Mientras Legolas está en un río o un bosque, añade 1 al total de arquería de la comunidad.",
       "lore": "“¡Alabados sean el arco de Galadriel y la mano y el ojo de Legolas!... ¡Un buen tiro en la oscuridad, amigo mío!”"
      },
      "images": {
@@ -10307,6 +10794,7 @@
     "FR": {
      "fields": {
       "subtitle": "Fils de Thranduil",
+      "gameText": "Archer. Tant que Legolas est à une rivière ou une forêt, ajoutez 1 au total d’archerie de la compagnie.",
       "lore": "« “Loués soient l'arc de Galadriel et la main et l'*il de Legolas!... Ce fut un beau tir dans l'obscurité, ami!” »"
      },
      "images": {
@@ -10316,6 +10804,7 @@
     "IT": {
      "fields": {
       "subtitle": "Figlio di Thranduil",
+      "gameText": "Arciere. Quando Legolas è a un fiume o in una foresta, aggiungi +1 al totale degli arcieri della Compagnia.",
       "lore": "“‘Lodati siano l'arco di Galadriel, e la mano e la vista di Legolas!... Che meraviglioso tiro nel buio, amico mio!'”"
      },
      "images": {
@@ -10386,6 +10875,7 @@
     "DE": {
      "fields": {
       "subtitle": "Verteidiger Minas Tiriths",
+      "gameText": "Waldläufer. Gemeinschaft. Erhöhe den Einfluss um (2), um Boromir zu heilen.",
       "lore": "Und etwas abseits saß ein hochgewachsener Mann mit einem schönen und edlen Gesicht... und einem stolzen und ernsten Blick."
      },
      "images": {
@@ -10395,6 +10885,7 @@
     "ES": {
      "fields": {
       "subtitle": "Defensor de Minas Tirith",
+      "gameText": "Montaraz. Comunidad: Añade (2) para curar a Boromir.",
       "lore": "“...sentado un poco aparte había un hombre alto de cara hermosa y noble... de mirada orgullosa y seria.”"
      },
      "images": {
@@ -10404,6 +10895,7 @@
     "FR": {
      "fields": {
       "subtitle": "Défenseur de Minas Tirith",
+      "gameText": "Rôdeur. Compagnie : Ajoutez (2) pour guérir Boromir.",
       "lore": "« “ ... assis à part était un homme de haute taille au beau et noble visage... au regard fier et grave.” »"
      },
      "images": {
@@ -10413,6 +10905,7 @@
     "IT": {
      "fields": {
       "subtitle": "Difensore di Minas Tirith",
+      "gameText": "Ramingo. Compagnia: Aggiungi (2) per curare Boromir.",
       "lore": "“...un po' scostato dagli altri Frodo notò un uomo alto dal volto bello e nobile... dall'espressione orgogliosa e severa.”"
      },
      "images": {

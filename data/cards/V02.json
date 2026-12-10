@@ -19,7 +19,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, spot a [Dunland] minion. For each companion you can spot over 4, the Free Peoples player must have an additional card in hand to have initiative.",
+      "gameText": "To play, spot a [DUNLAND] minion. For each companion you can spot over 4, the Free Peoples player must have an additional card in hand to have initiative.",
       "lore": "\"'Not in half a thousand years have they forgotten their grievance that the lords of Gondor gave the Mark to Eorl the Young and made alliance with him.'\""
      },
      "images": {
@@ -115,7 +115,7 @@
       "unique": 4,
       "subtypes": "Shadow",
       "twilight": 1,
-      "gameText": "Play a non-unique [Dunland] minion from your discard pile. If you have initiative, you may play a [dunland] possession on that minion from your discard pile.",
+      "gameText": "Play a non-unique [DUNLAND] minion from your discard pile. If you have initiative, you may play a [DUNLAND] possession on that minion from your discard pile.",
       "lore": "\"They will not give way now for dusk or dawn...\""
      },
      "images": {
@@ -145,7 +145,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "While you can spot 18 twilight tokens in region 1, this card can be played from your draw deck. Shadow: Spot 18 twilight tokens (or 25 if in region 3) and remove (7) to add a [dunland] token here. Shadow: Spot a [dunland] token here to take control of 2 sites.  Discard this artifact."
+      "gameText": "While you can spot 18 twilight tokens in region 1, this card can be played from your draw deck. Shadow: Spot 18 twilight tokens (or 25 if in region 3) and remove (7) to add a [DUNLAND] token here. Shadow: Spot a [DUNLAND] token here to take control of 2 sites. Discard this artifact."
      },
      "images": {
       "1x": "/1X/EN/V2/LOTR-ENV2S005.0_card.jpg",
@@ -191,7 +191,7 @@
       "vitality": 3,
       "siteNumber": 3,
       "block": "Fellowship",
-      "gameText": "Aragorn is strength +1. While Arwen is exhausted, Aragorn is defender +1.Each time Aragorn is about to take a wound, you may wound Arwen to prevent that wound.",
+      "gameText": "Aragorn is strength +1. While Arwen is exhausted, Aragorn is defender +1. Each time Aragorn is about to take a wound, you may wound Arwen to prevent that wound.",
       "lore": "\"'Dark is the Shadow, and yet my heart rejoices; for you, Estel, shall be among the great whose valour will destroy it.'\"",
       "homeSites": [
        "3"
@@ -224,7 +224,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 2,
-      "gameText": "Spot an [elven] companion to reinforce a [dwarven] token or spot a [dwarven] companion to reinforce an [elven] token. If you can spot both Legolas and Gimli you may reinforce both an [elven] and [dwarven] token an additional time.",
+      "gameText": "Spot an [ELVEN] companion to reinforce a [DWARVEN] token or spot a [DWARVEN] companion to reinforce an [ELVEN] token. If you can spot both Legolas and Gimli you may reinforce both an [ELVEN] and [DWARVEN] token an additional time.",
       "lore": "\"'Good!' said Legolas. 'But my count is now two dozen. It has been knife-work up here.'\""
      },
      "images": {
@@ -259,7 +259,7 @@
       "vitality": 3,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Valiant. While Haldir bears a ranged weapon, each valiant Elf is strength +1 and each valiant Elf does not add to the fellowship archery total. Each time an [elven] possession is about to be discarded by a card effect, you may exert Haldir to prevent that."
+      "gameText": "Valiant. While Haldir bears a ranged weapon, each valiant Elf is strength +1 and each valiant Elf does not add to the fellowship archery total. Each time an [ELVEN] possession is about to be discarded by a card effect, you may exert Haldir to prevent that."
      },
      "images": {
       "1x": "/1X/EN/V2/LOTR-ENV2S008.0_card.jpg",
@@ -350,7 +350,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 1,
-      "gameText": "Exert a valiant companion (or spot 2 valiant Elves) to take a valiant [elven] companion or [elven] possession into hand from your draw deck.",
+      "gameText": "Exert a valiant companion (or spot 2 valiant Elves) to take a valiant [ELVEN] companion or [ELVEN] possession into hand from your draw deck.",
       "lore": "\"'It is told that Elendil stood there watching for the coming of Gil-galad out of the West, in the days of the Last Alliance.'\""
      },
      "images": {
@@ -597,7 +597,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Skirmish: Discard a [Sauron] tracker to make an [Isengard] tracker strength +2.Skirmish: Exert an [isengard] tracker to make a [sauron] tracker fierce until the regroup phase.",
+      "gameText": "Skirmish: Discard a [SAURON] tracker to make an [ISENGARD] tracker strength +2. Skirmish: Exert an [ISENGARD] tracker to make a [SAURON] tracker fierce until the regroup phase.",
       "lore": "\"Five dead Orcs lay there. They had been hewn with many cruel strokes, and two had been beheaded.\""
      },
      "images": {
@@ -630,7 +630,7 @@
       "strength": 10,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Damage +1.This minion is strength +1 for each wound on each character in its skirmish. When this minion is killed, add 3 [isengard] tokens to an [isengard] machine.",
+      "gameText": "Damage +1. This minion is strength +1 for each wound on each character in its skirmish. When this minion is killed, add 3 [ISENGARD] tokens to an [ISENGARD] machine.",
       "lore": "\"The foremost fell with Legolas' last arrow in his throat. but the rest sprang over him.\""
      },
      "images": {
@@ -663,7 +663,7 @@
       "strength": 8,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Damage +1. This minion is strength +1 for each wound on each character in its skirmish. When this minion dies in a skirmish, you may remove 2 [isengard] tokens from a machine to wound a character it was skirmishing.",
+      "gameText": "Damage +1. This minion is strength +1 for each wound on each character in its skirmish. When this minion dies in a skirmish, you may remove 2 [ISENGARD] tokens from a machine to wound a character it was skirmishing.",
       "lore": "\"Then the Orcs screamed, waving spear and sword, and shooting a cloud of arrows.\""
      },
      "images": {
@@ -752,7 +752,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "When you play this condition, spot 2 [Isengard] Orcs or a Wizard to add 2 [isengard] tokens here. At the start of the regroup phase, you may discard this condition (or remove an [isengard] token here), to heal an [Isengard] Orc.",
+      "gameText": "When you play this condition, spot 2 [ISENGARD] Orcs or a Wizard to add 2 [ISENGARD] tokens here. At the start of the regroup phase, you may discard this condition (or remove an [ISENGARD] token here), to heal an [ISENGARD] Orc.",
       "lore": "\"'For bole and bough are burning now, the furnace roars...'\""
      },
      "images": {
@@ -784,7 +784,7 @@
       "twilight": 2,
       "strengthMod": "+1",
       "vitalityMod": "+1",
-      "gameText": "Bearer must be a warg-rider&nbsp;.When you play this possession, you may take an [isengard] skirmish event into hand from your discard pile.",
+      "gameText": "Bearer must be a warg-rider&nbsp;.When you play this possession, you may take an [ISENGARD] skirmish event into hand from your discard pile.",
       "lore": "\"'He has taken Orcs into his service, and Wolf-riders, and evil Men...'\""
      },
      "images": {
@@ -817,7 +817,7 @@
       "strength": 7,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "When you play this minion, you may play an [isengard] Orc from your discard pile; it is strength +1 until the regroup phase. Regroup: Discard this minion to add two threats.",
+      "gameText": "When you play this minion, you may play an [ISENGARD] Orc from your discard pile; it is strength +1 until the regroup phase. Regroup: Discard this minion to add two threats.",
       "lore": "\"'He has taken up with foul folk, with the Orcs.'\""
      },
      "images": {
@@ -850,7 +850,7 @@
       "strength": 5,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "Skirmish: Exert this minion to prevent an [isengard] Orc from being overwhelmed unless its strength is tripled.",
+      "gameText": "Skirmish: Exert this minion to prevent an [ISENGARD] Orc from being overwhelmed unless its strength is tripled.",
       "lore": "\"...Saruman was mustering a great force on his own account, in rivalry of Sauron and not in his service yet.\""
      },
      "images": {
@@ -883,7 +883,7 @@
       "strength": 17,
       "vitality": 4,
       "siteNumber": 5,
-      "gameText": "Damage +1.While you control a battleground, this minion is damage +1.While at a battleground, skirmish special abilities cannot be used during skirmishes involving this minion.",
+      "gameText": "Damage +1. While you control a battleground, this minion is damage +1. While at a battleground, skirmish special abilities cannot be used during skirmishes involving this minion.",
       "lore": "\"...blazoned upon every helm and shield the ghastly hand of Isengard was seen...\""
      },
      "images": {
@@ -913,7 +913,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "When you play this condition, spot a Wizard to add 2 [isengard] tokens here. Each time an [isengard] Orc loses a skirmish, add an [isengard] token here. Skirmish: Discard this condition (or remove 2 [isengard] tokens here) to cancel a skirmish involving an [isengard] Orc."
+      "gameText": "When you play this condition, spot a Wizard to add 2 [ISENGARD] tokens here. Each time an [ISENGARD] Orc loses a skirmish, add an [ISENGARD] token here. Skirmish: Discard this condition (or remove 2 [ISENGARD] tokens here) to cancel a skirmish involving an [ISENGARD] Orc."
      },
      "images": {
       "1x": "/1X/EN/V2/LOTR-ENV2S028.0_card.jpg",
@@ -946,7 +946,7 @@
       "strength": 8,
       "vitality": 4,
       "siteNumber": 4,
-      "gameText": "Saruman may not be assigned to a skirmish. Companions skirmishing [Isengard] Orcs lose all damage bonuses. Response: If an [isengard] Orc is about to take a wound, exert Saruman to prevent that wound.",
+      "gameText": "Saruman may not be assigned to a skirmish. Companions skirmishing [ISENGARD] Orcs lose all damage bonuses. Response: If an [ISENGARD] Orc is about to take a wound, exert Saruman to prevent that wound.",
       "lore": "\"'I think that I now understand what he is up to. He\\is plotting to become a Power.'\""
      },
      "images": {
@@ -979,7 +979,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Mounted [Isengard] Orcs are strength +1.While you can spot 2 mounted [isengard] Orcs, your [isengard] mounts are twilight cost -1.",
+      "gameText": "Mounted [ISENGARD] Orcs are strength +1. While you can spot 2 mounted [ISENGARD] Orcs, your [ISENGARD] mounts are twilight cost -1.",
       "lore": "\"At a gap in the circle a great dark wolf-shape could be seen halted, gazing at them. A shuddering howl broke from him, as if he were a captain summoning his pack to the assault.\""
      },
      "images": {
@@ -1009,7 +1009,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each site you control gains battleground. Skirmish: Remove 2 [isengard] tokens to cancel a skirmish involving an Uruk-hai.",
+      "gameText": "Each site you control gains battleground. Skirmish: Remove 2 [ISENGARD] tokens to cancel a skirmish involving an Uruk-hai.",
       "lore": "\"'They are burning or despoiling all that is left in the vale.'\""
      },
      "images": {
@@ -1039,7 +1039,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Search. While you can spot an [Isengard] tracker and a [Sauron] tracker, trackers are strength +1.Shadow: Discard a [sauron] tracker from hand to play an [isengard] tracker from your discard pile. Discard this condition.",
+      "gameText": "Search. While you can spot an [ISENGARD] tracker and a [SAURON] tracker, trackers are strength +1. Shadow: Discard a [SAURON] tracker from hand to play an [ISENGARD] tracker from your discard pile. Discard this condition.",
       "lore": "\"...a quarrel seemed on the point of breaking out again between the Northerners and the Isengarders.\""
      },
      "images": {
@@ -1072,7 +1072,7 @@
       "strength": 7,
       "vitality": 1,
       "siteNumber": 5,
-      "gameText": "Tracker. Fierce. Each time this minion is assigned to skirmish a companion, you may spot a [sauron] tracker and discard this minion to wound that companion.",
+      "gameText": "Tracker. Fierce. Each time this minion is assigned to skirmish a companion, you may spot a [SAURON] tracker and discard this minion to wound that companion.",
       "lore": "\"'We came out of Isengard, and led you here, and we shall lead you back by the way we choose.'\""
      },
      "images": {
@@ -1105,7 +1105,7 @@
       "strength": 8,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Damage +1.This minion is strength +1 for each battleground you control. Shadow: If you control 3 battlegrounds, discard a card from hand to play this minion from your discard pile.",
+      "gameText": "Damage +1. This minion is strength +1 for each battleground you control. Shadow: If you control 3 battlegrounds, discard a card from hand to play this minion from your discard pile.",
       "lore": "\"'Our scouts have gained no news of him, and the enemy fills all the valley behind us.'\""
      },
      "images": {
@@ -1135,7 +1135,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Machine. Each time an Uruk-hai costingX is about to take a wound (except during a skirmish), prevent that and exert it. X is the number of [isengard] tokens you can spot here. Maneuver: Exert an Uruk-hai to add an[isengard] token here.",
+      "gameText": "Machine. Each time an Uruk-hai costingX is about to take a wound (except during a skirmish), prevent that and exert it. X is the number of [ISENGARD] tokens you can spot here. Maneuver: Exert an Uruk-hai to add an[ISENGARD] token here.",
       "lore": "\"They held their great shields above them like a roof...\""
      },
      "images": {
@@ -1165,7 +1165,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "When you play this possession, you may stack two [isengard] mounts here from your draw deck or discard pile. Shadow: Exert an [Isengard] minion to play an [Isengard] mount stacked here as if from hand.",
+      "gameText": "When you play this possession, you may stack two [ISENGARD] mounts here from your draw deck or discard pile. Shadow: Exert an [ISENGARD] minion to play an [ISENGARD] mount stacked here as if from hand.",
       "lore": "\"Horsemen were galloping on the grass of Rohan; wolves poured from Isengard.\""
      },
      "images": {
@@ -1195,7 +1195,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time a [moria] minion wins a skirmish, you may stack it here. Shadow: Play a unique minion stacked here, it is twilight cost -1 for each other card stacked here. Discard this condition.",
+      "gameText": "Each time a [MORIA] minion wins a skirmish, you may stack it here. Shadow: Play a unique minion stacked here, it is twilight cost -1 for each other card stacked here. Discard this condition.",
       "lore": "\"'...I found myself suddenly faced by something that I have not met before.'\""
      },
      "images": {
@@ -1229,7 +1229,7 @@
       "strength": 17,
       "vitality": 5,
       "siteNumber": 4,
-      "gameText": "Fierce. Damage +1.Each time a minion takes a wound, you may remove (1) to add a threat. Each time the Free Peoples player uses a skirmish special ability during a skirmish involving the Balrog, you may wound a companion it is skirmishing."
+      "gameText": "Fierce. Damage +1. Each time a minion takes a wound, you may remove (1) to add a threat. Each time the Free Peoples player uses a skirmish special ability during a skirmish involving the Balrog, you may wound a companion it is skirmishing."
      },
      "images": {
       "1x": "/1X/EN/V2/LOTR-ENV2S038.0_card.jpg",
@@ -1258,7 +1258,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Each time the fellowship moves, you may reveal The Balrog from your hand to add a threat. Shadow: Remove X threats.  Play The Balrog from your discard pile; its twilight cost is -X.",
+      "gameText": "Each time the fellowship moves, you may reveal The Balrog from your hand to add a threat. Shadow: Remove X threats. Play The Balrog from your discard pile; its twilight cost is -X.",
       "lore": "\"'Far, far below the deepest delving of the Dwarves, the world is gnawed by nameless things.'\""
      },
      "images": {
@@ -1288,7 +1288,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "Each time a unique [moria] minion wins a skirmish, you may remove a threat to exert a companion.",
+      "gameText": "Each time a unique [MORIA] minion wins a skirmish, you may remove a threat to exert a companion.",
       "lore": "\"'His fire was quenched, but now he was a thing of slime, stronger than a strangling snake.'\""
      },
      "images": {
@@ -1318,7 +1318,7 @@
       "unique": 4,
       "subtypes": "Regroup",
       "twilight": 1,
-      "gameText": "Discard X [Moria] minions to add X threats. The Free Peoples player may exert X companions to prevent this.",
+      "gameText": "Discard X [MORIA] minions to add X threats. The Free Peoples player may exert X companions to prevent this.",
       "lore": "\"'There was none to see, or perhaps in after ages songs would still be sung of the Battle of the Peak.'\""
      },
      "images": {
@@ -1436,7 +1436,7 @@
       "subtypes": ",",
       "twilight": 1,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a [rohan] companion. Bearer is valiant. At the start of the regroup phase, wound bearer or discard this condition.",
+      "gameText": "Bearer must be a [ROHAN] companion. Bearer is valiant. At the start of the regroup phase, wound bearer or discard this condition.",
       "lore": "\"'I fret in this prison,' said Théoden. 'If I could have set a spear in rest, riding before my men upon the field, maybe I could have felt again the joy of battle, and so ended. But I serve little purpose here.'\""
      },
      "images": {
@@ -1466,7 +1466,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 2,
-      "gameText": "Spot X [rohan] conditions and remove 2 tokens from each to make 3 valiant companions strength +X until the regroup phase.",
+      "gameText": "Spot X [ROHAN] conditions and remove 2 tokens from each to make 3 valiant companions strength +X until the regroup phase.",
       "lore": "\"Captains and champions fell or fled before them. Neither orc nor man withstood them.\""
      },
      "images": {
@@ -1502,7 +1502,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Gandalf",
-      "gameText": "When you play Erkenbrand, remove up to 3 non-unique [rohan] companions in the dead pile from the game. Each exhausted companion gains valiant.",
+      "gameText": "When you play Erkenbrand, remove up to 3 non-unique [ROHAN] companions in the dead pile from the game. Each exhausted companion gains valiant.",
       "lore": "\"'He was a mighty man. In him lived again the valour of Helm the Hammerhand.'\""
      },
      "images": {
@@ -1532,7 +1532,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Fortification. To play, spot 3 [rohan] companions (or 2 valiant companions). Response: If a [rohan] companion is about to take a wound, discard this or 2 other [rohan] possessions to prevent that wound.",
+      "gameText": "Fortification. To play, spot 3 [ROHAN] companions (or 2 valiant companions). Response: If a [ROHAN] companion is about to take a wound, discard this or 2 other [ROHAN] possessions to prevent that wound.",
       "lore": "\"'Is it not said that no foe has ever taken the Hornburg, if men defended it?'\""
      },
      "images": {
@@ -1564,7 +1564,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 2,
       "strengthMod": "+2",
-      "gameText": "Bearer must be a [rohan] companion. If bearer is Eomer, he is damage +1 and each time he wins a skirmish, you may reinforce a [rohan] token.",
+      "gameText": "Bearer must be a [ROHAN] companion. If bearer is Eomer, he is damage +1 and each time he wins a skirmish, you may reinforce a [ROHAN] token.",
       "lore": "\"The swords flashed from the sheath as one.\""
      },
      "images": {
@@ -1624,7 +1624,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time a [rohan] item or [rohan] ally is discarded or killed, add a [rohan] token here. Each time a minion is exerted by a Free Peoples card, you may remove a [rohan] token here and exert a valiant companion to wound that minion.",
+      "gameText": "Each time a [ROHAN] item or [ROHAN] ally is discarded or killed, add a [ROHAN] token here. Each time a minion is exerted by a Free Peoples card, you may remove a [ROHAN] token here and exert a valiant companion to wound that minion.",
       "lore": "\"'How shall any tower withstand such numbers and such reckless hate?'\""
      },
      "images": {
@@ -1640,7 +1640,7 @@
      "releaseDate": "2025-04-18",
      "batch": "pc-2025-04-18",
      "fields": {
-      "gameText": "Each time a [rohan] item or [rohan] ally is killed or discarded from play or from hand (except during the fellowship phase), add a [rohan] token here. Each time a minion is exerted by a Free Peoples card, you may remove 2 [rohan] tokens here and exert a valiant companion to wound that minion."
+      "gameText": "Each time a [ROHAN] item or [ROHAN] ally is killed or discarded from play or from hand (except during the fellowship phase), add a [ROHAN] token here. Each time a minion is exerted by a Free Peoples card, you may remove 2 [ROHAN] tokens here and exert a valiant companion to wound that minion."
      },
      "images": {
       "1x": "/1X/EN/V2/LOTR-ENV2S051.1_card.jpg",
@@ -1668,7 +1668,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "Each time a minion is killed, spot 2 valiant companions to add a [rohan] token here. Each time there are 3 [rohan] tokens here, remove all tokens here to play a [rohan] condition or event from your discard pile. The Shadow player may then play a minion from their discard pile."
+      "gameText": "Each time a minion is killed, spot 2 valiant companions to add a [ROHAN] token here. Each time there are 3 [ROHAN] tokens here, remove all tokens here to play a [ROHAN] condition or event from your discard pile. The Shadow player may then play a minion from their discard pile."
      },
      "images": {
       "1x": "/1X/EN/V2/LOTR-ENV2S052.0_card.jpg",
@@ -1697,7 +1697,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Maneuver: Spot 3 valiant companions to discard your hand. For each Shadow card discarded, exert a minion. For each Free Peoples card discarded, heal a valiant or [rohan] companion. You cannot make any more Maneuver actions.",
+      "gameText": "Maneuver: Spot 3 valiant companions to discard your hand. For each Shadow card discarded, exert a minion. For each Free Peoples card discarded, heal a valiant or [ROHAN] companion. You cannot make any more Maneuver actions.",
       "lore": "\"'The end will not be long,' said the king. 'But I will not end here, taken like an old badger in a trap.'\""
      },
      "images": {
@@ -1731,7 +1731,7 @@
       "vitality": 3,
       "siteNumber": 3,
       "block": "Towers",
-      "gameText": "To play, spot Theoden (or 3 [rohan] Men). Skirmish: Exert this ally to add his strength to a skirmishing Hobbit and make that Hobbit gain valiant until the regroup phase (limit once per phase).",
+      "gameText": "To play, spot Theoden (or 3 [ROHAN] Men). Skirmish: Exert this ally to add his strength to a skirmishing Hobbit and make that Hobbit gain valiant until the regroup phase (limit once per phase).",
       "lore": "\"'It is not as I would have it,' said Théoden; 'for this is little like my fair house in Edoras. And your friend is gone, who should also be here.'\"",
       "homeSites": [
        "3T"
@@ -1893,7 +1893,7 @@
       "strength": 11,
       "vitality": 3,
       "siteNumber": 6,
-      "gameText": "Tracker. The site number of each [sauron] orc is -3. Skirmish: Exert Grishnakh to make a skirmishing [sauron] Orc with a site number of 1 or less damage +1.",
+      "gameText": "Tracker. The site number of each [SAURON] orc is -3. Skirmish: Exert Grishnakh to make a skirmishing [SAURON] Orc with a site number of 1 or less damage +1.",
       "lore": "\"'My dear little fellows, please believe me when I say that it was not out of kindness: that's not even one of Uglúk's faults.'\""
      },
      "images": {
@@ -1989,7 +1989,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 1,
-      "gameText": "Search. Make a [Sauron] tracker strength +1 for each search card you can spot (limit +5).",
+      "gameText": "Search. Make a [SAURON] tracker strength +1 for each search card you can spot (limit +5).",
       "lore": "\"'You'll wish there was more that you could tell to satisfy the Questioner, indeed you will: quite soon.'\""
      },
      "images": {
@@ -2022,7 +2022,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 6,
-      "gameText": "Tracker. Each [sauron] orc with a site number of 1 or less cannot take wounds except during the skirmish phase.",
+      "gameText": "Tracker. Each [SAURON] orc with a site number of 1 or less cannot take wounds except during the skirmish phase.",
       "lore": "\"'Is Saruman the master or the Great Eye?' said the evil voice. 'We should go back at once to Lugbúrz.'\""
      },
      "images": {
@@ -2055,7 +2055,7 @@
       "strength": 7,
       "vitality": 2,
       "siteNumber": 6,
-      "gameText": "Tracker. The site number of each [Sauron] orc is -1.Skirmish: Discard this minion to cancel a skirmish involving an [isengard] tracker.",
+      "gameText": "Tracker. The site number of each [SAURON] orc is -1. Skirmish: Discard this minion to cancel a skirmish involving an [ISENGARD] tracker.",
       "lore": "\"'We'll find a use for your legs before long. You'll wish you had got none before we get home.'\""
      },
      "images": {

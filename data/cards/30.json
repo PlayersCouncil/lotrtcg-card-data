@@ -81,7 +81,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 1,
-      "gameText": "Make a Dwarf character strength +3 (or +4 if he bears a [Dwarven] follower).",
+      "gameText": "Make a Dwarf character strength +3 (or +4 if he bears a [DWARVEN] follower).",
       "lore": "The Dwarves quickly dispatch Orcs with their mighty battle axes."
      },
      "images": {
@@ -196,7 +196,7 @@
       "unique": 1,
       "subtypes": "Dwarf",
       "twilight": 3,
-      "gameText": "Aid – Exert a [Dwarven] companion. (At the start of the maneuver phase, you may exert a [Dwarven] companion to transfer this to a companion.) Bearer is damage +1.",
+      "gameText": "Aid – Exert a [DWARVEN] companion. (At the start of the maneuver phase, you may exert a [DWARVEN] companion to transfer this to a companion.) Bearer is damage +1.",
       "lore": "His immense size and voracious appetite causes frequent problems."
      },
      "images": {
@@ -291,7 +291,7 @@
       "vitality": 3,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Damage +1. Response: If a [Dwarven] companion is about to take a wound, exert Fili and add (1) to prevent that wound.",
+      "gameText": "Damage +1. Response: If a [DWARVEN] companion is about to take a wound, exert Fili and add (1) to prevent that wound.",
       "lore": "'Kili, grab my hand! Kili...'"
      },
      "images": {
@@ -482,7 +482,7 @@
       "vitality": 3,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Maneuver: Exert Nori twice and discard a [Dwarven] follower to discard a possession.",
+      "gameText": "Maneuver: Exert Nori twice and discard a [DWARVEN] follower to discard a possession.",
       "lore": "A Dwarf of independent spirit and inclinations, Nori was accustomed to relying on himself and trusting his own resourcefulness."
      },
      "images": {
@@ -511,7 +511,7 @@
       "unique": 1,
       "subtypes": "Dwarf",
       "twilight": 1,
-      "gameText": "Aid – Discard a [Dwarven] card from hand. (At the start of the maneuver phase, you may discard a [Dwarven] card from hand to transfer this to a companion.) When you transfer Óin, heal bearer.",
+      "gameText": "Aid – Discard a [DWARVEN] card from hand. (At the start of the maneuver phase, you may discard a [DWARVEN] card from hand to transfer this to a companion.) When you transfer Óin, heal bearer.",
       "lore": "Well read with an enquiring mind, Óin is the healer among the Company."
      },
      "images": {
@@ -569,7 +569,7 @@
       "unique": 1,
       "subtypes": "Dwarf",
       "twilight": 1,
-      "gameText": "Aid – Discard a [Dwarven] card from hand. (At the start of the maneuver phase, you may discard a [Dwarven] card from hand to transfer this to a companion.) When you transfer Ori to Balin, you may draw 3 cards.",
+      "gameText": "Aid – Discard a [DWARVEN] card from hand. (At the start of the maneuver phase, you may discard a [DWARVEN] card from hand to transfer this to a companion.) When you transfer Ori to Balin, you may draw 3 cards.",
       "lore": "'Ori is said to be the youngest of the company.'"
      },
      "images": {
@@ -602,7 +602,7 @@
       "vitality": 4,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Damage +1. Thorin is strength +1 for each [Dwarven] follower he bears. Fellowship: Discard a [Dwarven] follower to place a [Dwarven] artifact from your discard pile beneath your draw deck.",
+      "gameText": "Damage +1. Thorin is strength +1 for each [DWARVEN] follower he bears. Fellowship: Discard a [DWARVEN] follower to place a [DWARVEN] artifact from your discard pile beneath your draw deck.",
       "lore": "'We will seize this chance to take back Erebor.'"
      },
      "images": {
@@ -642,7 +642,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 0,
-      "gameText": "Play a [Dwarven] follower from your discard pile.",
+      "gameText": "Play a [DWARVEN] follower from your discard pile.",
       "lore": "'To me! To me! Elves and Men! To me! O my kinsfolk!'"
      },
      "images": {
@@ -839,7 +839,7 @@
       "vitality": 4,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Wise. Each time you reconcile, you may draw 2 cards. Skirmish: Play a [Gandalf] skirmish event and add a doubt to play a Dwarf from your draw deck. Skirmish: Play a [Dwarven] skirmish event to make an Orc skirmishing Bilbo strength -2.",
+      "gameText": "Wise. Each time you reconcile, you may draw 2 cards. Skirmish: Play a [GANDALF] skirmish event and add a doubt to play a Dwarf from your draw deck. Skirmish: Play a [DWARVEN] skirmish event to make an Orc skirmishing Bilbo strength -2.",
       "lore": "'You do know my name... I am Gandalf.'"
      },
      "images": {
@@ -872,7 +872,7 @@
       "vitality": 4,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Wise. While you can spot 2 [Dwarven] followers, Gandalf cannot be discarded. The twilight cost of Thorin is -2. Fellowship: Discard a [Dwarven] follower and add a doubt to draw 3 cards.",
+      "gameText": "Wise. While you can spot 2 [DWARVEN] followers, Gandalf cannot be discarded. The twilight cost of Thorin is -2. Fellowship: Discard a [DWARVEN] follower and add a doubt to draw 3 cards.",
       "lore": "'Well, that's decided. It will be very good for you...'"
      },
      "images": {
@@ -905,7 +905,7 @@
       "vitality": 4,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Wise. Each time you play a [Gandalf] event, you may wound a minion (except Smaug). Fellowship: Add 2 doubts to play an artifact or a Dwarf companion from your draw deck or discard pile.",
+      "gameText": "Wise. Each time you play a [GANDALF] event, you may wound a minion (except Smaug). Fellowship: Add 2 doubts to play an artifact or a Dwarf companion from your draw deck or discard pile.",
       "lore": "'Dragon sickness is a malady that affects all of us.'"
      },
      "images": {
@@ -995,7 +995,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 2,
-      "gameText": "Spot Gandalf to remove a doubt (or 2 doubts, if you exert Gandalf and a [Elven] Wise ally).",
+      "gameText": "Spot Gandalf to remove a doubt (or 2 doubts, if you exert Gandalf and a [ELVEN] Wise ally).",
       "lore": "'Perhaps because I am afraid, and he gives me courage.'"
      },
      "images": {
@@ -1223,7 +1223,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "If there is a [Dwarven] companion in the dead pile, each [Dwarven] companion comes into play exhausted. Regroup: Place a Shadow card (except Smaug) from your discard pile on top of your draw deck. Discard this condition.",
+      "gameText": "If there is a [DWARVEN] companion in the dead pile, each [DWARVEN] companion comes into play exhausted. Regroup: Place a Shadow card (except Smaug) from your discard pile on top of your draw deck. Discard this condition.",
       "lore": "'I'm sure the rain has got into the dry clothes.'"
      },
      "images": {
@@ -1266,7 +1266,7 @@
       "strength": 8,
       "vitality": 2,
       "siteNumber": 3,
-      "gameText": "When you play this minion, you may spot 4 [Dwarven] followers to exhaust a [Dwarven] companion. Maneuver: Spot 7 companions and remove (2) to wound a companion (except Bilbo).",
+      "gameText": "When you play this minion, you may spot 4 [DWARVEN] followers to exhaust a [DWARVEN] companion. Maneuver: Spot 7 companions and remove (2) to wound a companion (except Bilbo).",
       "lore": "'The scent is fresh! They took the mountain pass.'"
      },
      "images": {
@@ -1433,7 +1433,7 @@
      "revision": 1,
      "issuer": "PC",
      "fields": {
-      "gameText": "Burglar. Each time you play a [Dwarven] fellowship event, you may draw 2 cards. Fellowship or Skirmish: Discard a [Dwarven] follower to make Bilbo strength +1 (or +2 if you spot Gollum) until the regroup phase."
+      "gameText": "Burglar. Each time you play a [DWARVEN] fellowship event, you may draw 2 cards. Fellowship or Skirmish: Discard a [DWARVEN] follower to make Bilbo strength +1 (or +2 if you spot Gollum) until the regroup phase."
      },
      "images": {
       "1x": "/1X/EN/30/HDG-EN30S043.1_card.jpg"
@@ -1549,7 +1549,7 @@
       "vitality": 4,
       "resistance": 8,
       "canBearRing": false,
-      "gameText": "Burglar. Bilbo cannot be overwhelmed by Gollum unless his strength is tripled. ResponseÂ : If Bilbo wins a skirmish, reconcile your hand (limit once per turn)."
+      "gameText": "Burglar. Bilbo cannot be overwhelmed by Gollum unless his strength is tripled. ResponseÂ : If Bilbo wins a skirmish, reconcile your hand (limit once per turn)."
      },
      "images": {
       "1x": "/1X/EN/30/HDG-EN30S046.0_card.jpg"
@@ -1559,7 +1559,7 @@
      "revision": 1,
      "issuer": "PC",
      "fields": {
-      "gameText": "Burglar. Bilbo cannot be overwhelmed by Smaug or Gollum unless his strength is tripled. Skirmish: Play a [Dwarven] skirmish event to draw 2 cards (or 4 cards if Bilbo is skirmishing)."
+      "gameText": "Burglar. Bilbo cannot be overwhelmed by Smaug or Gollum unless his strength is tripled. Skirmish: Play a [DWARVEN] skirmish event to draw 2 cards (or 4 cards if Bilbo is skirmishing)."
      },
      "images": {
       "1x": "/1X/EN/30/HDG-EN30S046.1_card.jpg"
@@ -1587,7 +1587,7 @@
       "subtypes": "Hand Weapon",
       "twilight": 1,
       "strengthMod": "+2",
-      "gameText": "Bearer must be Bilbo. Each time Bilbo wins a skirmish in which you played a [Dwarven] event, you may discard a condition.",
+      "gameText": "Bearer must be Bilbo. Each time Bilbo wins a skirmish in which you played a [DWARVEN] event, you may discard a condition.",
       "lore": "'I will give you a name, and I will call you Sting.'"
      },
      "images": {
@@ -1645,7 +1645,7 @@
       "block": "Hobbit",
       "shadowNumber": 0,
       "arrowDirection": "Right",
-      "gameText": "Fellowship: Play a [Dwarven] follower to draw a card.",
+      "gameText": "Fellowship: Play a [DWARVEN] follower to draw a card.",
       "homeSites": [
        "1"
       ]
@@ -1800,7 +1800,7 @@
       "block": "Hobbit",
       "shadowNumber": 3,
       "arrowDirection": "Right",
-      "gameText": "River. Sanctuary. At the start of the regroup phase, you may play a [Esgaroth] or [Dwarven] ally from your draw deck.",
+      "gameText": "River. Sanctuary. At the start of the regroup phase, you may play a [Esgaroth] or [DWARVEN] ally from your draw deck.",
       "homeSites": [
        "6"
       ]
@@ -1924,7 +1924,7 @@
       "block": "Hobbit",
       "shadowNumber": 0,
       "arrowDirection": "Right",
-      "gameText": "At the start of your fellowship phase, you may exert a companion to play a [Dwarven] follower from your draw deck.",
+      "gameText": "At the start of your fellowship phase, you may exert a companion to play a [DWARVEN] follower from your draw deck.",
       "homeSites": [
        "1"
       ]
