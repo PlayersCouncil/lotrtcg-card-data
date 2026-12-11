@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/PlayersCouncil/lotrtcg-card-data/schema/card-set.schema.json",
   "title": "LOTR TCG card data: one set (data/cards/<set>.json)",
-  "description": "A field is present only when it has a value: there are no empty lists, and the one place a null is written is revision 0 of a reprint, for a value the original has and that printing doesn't.",
+  "description": "A field is present only when it has a value: there are no empty lists. A null is written only in `fields`, where a later revision or a reprint says the card has no such value: it is never a placeholder.",
   "type": "object",
   "required": [
     "set",
@@ -169,13 +169,12 @@
           "type": "string"
         }
       },
-      "description": "A card's fields. Revision 0 of a card in its own right has every field the card has; a later revision has only what it changes"
+      "description": "Revision 0 of a card in its own right: every field the card has, each with its value"
     },
-    "reprintFields": {
+    "changedFields": {
       "type": "object",
-      "minProperties": 1,
       "additionalProperties": false,
-      "description": "Revision 0 of a reprint: only what the printing shows otherwise than its original with Decipher's errata applied. A value is the printing's own; null says the original has a value here and this printing has none. A field not listed is the original's",
+      "description": "Fields as a later revision or a reprint gives them: a value, or null where it says the card has no such value. A field not listed is as it was",
       "properties": {
         "culture": {
           "type": [
@@ -373,7 +372,9 @@
           "const": 0
         },
         "fields": {
-          "$ref": "#/$defs/reprintFields"
+          "$ref": "#/$defs/changedFields",
+          "minProperties": 1,
+          "description": "Only what the printing shows otherwise than its original with Decipher's errata applied. A value is the printing's own; null says the original has a value here and this printing has none. A field not listed is the original's"
         },
         "images": {
           "$ref": "#/$defs/images",
@@ -413,8 +414,8 @@
           "description": "The PC errata blueprint of Gemp's that plays the card at this revision"
         },
         "fields": {
-          "$ref": "#/$defs/fields",
-          "description": "Only what the revision changes; anything not listed stays as the revision before left it"
+          "$ref": "#/$defs/changedFields",
+          "description": "Only what the revision changes. A value is the new one; null says the revision removes a value the card had. Anything not listed stays as the revision before left it"
         },
         "images": {
           "$ref": "#/$defs/images",

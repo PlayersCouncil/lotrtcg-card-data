@@ -125,14 +125,34 @@ def test_a_later_revision_lists_only_what_it_changes():
     _, records = build_from(wiki)
     assert records[LEGOLAS]["revs"][1]["fields"] == {"strength": 7, "gameText": "Archer. Errata."}
     standing = {"signet": "Frodo", "twilight": 2}
-    assert assemble.Build._changes(standing, {"signet": "None", "twilight": 2}) == {"signet": "None"}  # a removal is a change
+    assert assemble.Build._changes(standing, {"signet": None, "twilight": 2}) == {"signet": None}  # a removal is a change
     assert standing == {"signet": None, "twilight": 2}
-    assert assemble.Build._changes(standing, {"signet": "None"}) == {}
-    # Subtypes the same way: the revision that removes them says "None", and saying so again changes nothing
+    assert assemble.Build._changes(standing, {"signet": None}) == {}
+    # Subtypes the same way: the revision that removes them gives null, and saying so again changes nothing
     standing = {"subtypes": "Maneuver"}
-    assert assemble.Build._changes(standing, {"subtypes": "None"}) == {"subtypes": "None"} and standing == {"subtypes": None}
-    assert assemble.Build._changes(standing, {"subtypes": "None"}) == {}
+    assert assemble.Build._changes(standing, {"subtypes": None}) == {"subtypes": None} and standing == {"subtypes": None}
+    assert assemble.Build._changes(standing, {"subtypes": None}) == {}
     assert assemble.Build._changes(standing, {"subtypes": "Support Area"}) == {"subtypes": "Support Area"}
+
+
+def test_a_revision_that_removes_a_value_gives_null_not_the_wikis_word():
+    wiki = wiki_fixture()
+    next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S050.0").update(Signet="Aragorn", StrengthMod="+1")
+    next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S050.1").update(Signet="None", StrengthMod="0", Block="None")
+    build, records = build_from(wiki)
+    first, later = records[LEGOLAS]["revs"]
+    assert first["fields"]["signet"] == "Aragorn" and first["fields"]["strengthMod"] == "+1"
+    # null for what the revision removes; nothing for the block the card never had
+    assert later["fields"] == {"strengthMod": None, "signet": None, "gameText": "Archer. Errata."}
+    assert build.played["51_50"]["signet"] is None and build.played["1_50"]["signet"] == "Aragorn"
+    # Revision 0 saying "None" is a card without the value: the field is left out, as any value a card lacks
+    next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S050.0").update(Signet="None", StrengthMod="")
+    _, records = build_from(wiki)
+    first, later = records[LEGOLAS]["revs"]
+    assert "signet" not in first["fields"] and later["fields"] == {"gameText": "Archer. Errata."}
+    jsonschema = pytest.importorskip("jsonschema")
+    schema = json.loads((FIXTURES.parent.parent / "schema" / "card-set.schema.json").read_text(encoding="utf-8"))
+    jsonschema.validate({"set": "1", "cards": [records[LEGOLAS]]}, schema)
 
 
 def test_a_revision_without_subtypes_reaches_gemps_comparison_as_none():
@@ -141,7 +161,7 @@ def test_a_revision_without_subtypes_reaches_gemps_comparison_as_none():
     next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S003.1")["Subtypes"] = "None"
     build, records = build_from(wiki)
     first, later = records[AXE]["revs"]
-    assert first["fields"]["subtypes"] == "Skirmish" and later["fields"]["subtypes"] == "None"
+    assert first["fields"]["subtypes"] == "Skirmish" and later["fields"]["subtypes"] is None
     assert build.played["1_3"]["subtypes"] is None  # Decipher's revision applies under the card's own ID
     # A reprint is measured against that: one with no subtype shows no difference, one with the old subtype does
     for subtypes, expected in (("", None), ("None", None), ("Skirmish", {"subtypes": "Skirmish"})):
@@ -749,8 +769,8 @@ def test_report_home_sites():
 
 def test_revision_changes_card_type_and_removes_values():
     versions = [
-        {"revision": 0, "issuer": None, "fields": {"type": "Event", "strengthMod": "+2", "signet": "None", "homeSites": ["2T", "8T"]}},
-        {"revision": 1, "issuer": "PC", "fields": {"type": "Condition", "strengthMod": "0"}},
+        {"revision": 0, "issuer": None, "fields": {"type": "Event", "strengthMod": "+2", "signet": None, "homeSites": ["2T", "8T"]}},
+        {"revision": 1, "issuer": "PC", "fields": {"type": "Condition", "strengthMod": None}},
     ]
     current, last = assemble.Build.layer(versions, {"Decipher", "PC"})
     assert current == {"type": "Condition", "strengthMod": None, "signet": None, "homeSites": ["2T", "8T"]}

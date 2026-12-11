@@ -64,14 +64,15 @@ A card record is a wiki card, whether or not Gemp has it:
 - `id` is the card's wiki ID without its revision. A revision's own wiki ID is `id`, a dot and its `revision`: `LOTR-EN01S040.1`.
 - `gemp_id` is the card's Gemp blueprint ID. A card Gemp doesn't have has none.
 - `set` and `number` are the wiki's: the set's wiki ID (`1`, `V1`; `sets.json` gives each set's number in Gemp) and the card's number among the cards of its subset. In a set's file the standard cards come first, then each other subset (alternate images, masterworks and so on), by number.
-- **A field is there only when it has a value.** There are no empty lists, and no nulls but in a reprint's revision 0 (see "Reprints"): a card with no signet has no `signet`, one with no reprints has no `reprints`.
+- **A field is there only when it has a value.** A card with no signet has no `signet`, one with no reprints has no `reprints`, and there are no empty lists.
+- **`null` is a statement, never a placeholder.** It is written only in `fields`, and in two places: on a later revision, where the revision removes a value the card had, and on a reprint's revision 0, where the original has a value and that printing has none (see "Reprints").
 - `aka` lists nicknames players call the card by. They come from `aka.json` (by card `id`), kept by hand.
 - **The card itself is in `revs`**, revision by revision in order.
   - Revision 0 is the card as first printed, with every field it has, and that printing's `images`. Every record has it, first.
   - A later revision's `fields` are only what it changes; anything not listed stays as the revision before left it.
   - `issuer` (on a later revision) is `Decipher`, `PC` (the Player's Council) or `Gemp`. `Gemp` marks a correction Gemp plays the card with that is neither Decipher's errata nor a PC erratum (a clause the printed card left out, for instance); it has no `batch`.
   - A revision that changes the card type carries `type`; allies and sites carry `homeSites` (`["2T", "8T"]`).
-  - A revision that **removes** a printed value gives it explicitly as "none": `"0"` for a stat modifier (`strengthMod: "0"`), `"None"` for `signet`, `block`, `arrowDirection` or `subtypes`. From that revision on the card has no such value.
+  - A revision that **removes** a printed value gives it as `null` (`"signet": null`, `"subtypes": null`, `"strengthMod": null`). From that revision on the card has no such value. The wiki writes these as words (`None`; `0` for a stat modifier): the build reads each as the null it stands for, so none of them is in the data as a string.
   - A later revision carries its own `images`, with a `portrait` only where it differs from revision 0's.
 - `unique` is how many copies of the card a player may have in play: `1` for a unique card (one dot before its title), `2` or `3` for a two- or three-dot card, `4` for a card with no dot.
   - The wiki records only unique or not, so the dots of a two- or three-dot card are Gemp's; the report lists each one taken from there. A number of dots on the wiki itself stands over Gemp's.

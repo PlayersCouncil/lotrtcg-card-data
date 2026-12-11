@@ -59,16 +59,17 @@ INT_FIELDS = {"twilight", "strength", "vitality", "siteNumber", "resistance", "s
 BOOL_FIELDS = {"canBearRing"}
 LIST_FIELDS = {"homeSites"}
 
-# A revision removes a printed value by giving it explicitly as "none": 0 for a stat modifier, None for
-# Signet, Block, ArrowDir or Subtypes (Template:Errata). A blank field means "unchanged". After layering, those
-# explicit "none" values become null.
-NONE_VALUES = {"strengthMod": {"0", "+0", "-0"}, "vitalityMod": {"0", "+0", "-0"}, "resistanceMod": {"0", "+0", "-0"},
-               "siteNumberMod": {"0", "+0", "-0"}, "signet": {"None"}, "block": {"None"}, "arrowDirection": {"None"},
-               "subtypes": {"None"}}
+# The wiki's words for "the card has no such value": 0 for a stat modifier, None for Signet, Block, ArrowDir or
+# Subtypes (Template:Errata). A revision removes a printed value by giving one; a blank field says nothing, which
+# on a revision row means "unchanged". The build reads each as the null it stands for, and writes null.
+NONE_WORDS = {"strengthMod": {"0", "+0", "-0"}, "vitalityMod": {"0", "+0", "-0"}, "resistanceMod": {"0", "+0", "-0"},
+              "siteNumberMod": {"0", "+0", "-0"}, "signet": {"None"}, "block": {"None"}, "arrowDirection": {"None"},
+              "subtypes": {"None"}}
 
 
-def without_none_values(fields):
-    return {k: (None if v is not None and str(v) in NONE_VALUES.get(k, ()) else v) for k, v in fields.items()}
+def says_none(field, raw):
+    """Whether a wiki row's value for the field is the wiki's word for "no such value" (NONE_WORDS)."""
+    return raw is not None and str(raw).strip() in NONE_WORDS.get(field, ())
 
 # Every field of a card, in the order the data writes them: what the Cards row says, then the release row's
 FIELDS = list(dict.fromkeys(["culture", "side", "type", *VERSION_FIELDS.values()]))
@@ -191,7 +192,8 @@ def dots(raw):
 
 
 def to_value(field, raw):
-    # "None" (and a 0 modifier) is kept here so a revision can remove a printed value; layer() turns it into null
+    """A wiki row's value as the data writes it; None for a blank, which says nothing. A row's word for "no such
+    value" is not a value: says_none() tells those, and the build keeps them as an explicit null."""
     if raw is None or raw == "":
         return None
     if field == "unique":
@@ -444,9 +446,14 @@ class Build:
             if printed_only and int(release["Revision"] or 0) > 0:
                 self.report["reprintRevisionIgnored"].append({"wiki": release["ID"], "reprintOf": card["ReprintBaseID"]})
                 continue
+            # What the row gives: a value, or null where it says the card has no such value. A blank gives nothing.
             changes = {}
             for wiki_field, field in VERSION_FIELDS.items():
-                value = to_value(field, release.get(wiki_field))
+                raw = release.get(wiki_field)
+                if says_none(field, raw):
+                    changes[field] = None
+                    continue
+                value = to_value(field, raw)
                 if value is not None:
                     changes[field] = value
             # The report reads the text as the wiki has it, so tidying here hides no fault from it
@@ -479,7 +486,8 @@ class Build:
 
     @staticmethod
     def layer(versions, issuers):
-        """The card as of the last version from these issuers (revision 0 always applies)."""
+        """The card as of the last version from these issuers (revision 0 always applies). A field a version
+        removed is there as None."""
         current = {}
         last = None
         for version in versions:
@@ -487,7 +495,7 @@ class Build:
                 continue
             current.update(version["fields"])
             last = version
-        return without_none_values(current), last
+        return current, last
 
     # ---- images ----
 
@@ -777,14 +785,13 @@ class Build:
     @staticmethod
     def _changes(standing, fields):
         """The fields of a revision row that differ from the card as it stood, and `standing` brought up to the
-        revision. The wiki's rows repeat values that stay as they were; a value given as "none" (NONE_VALUES)
-        on a card that has none changes nothing either."""
+        revision. The wiki's rows repeat values that stay as they were, and a row that says "none" of a value
+        the card doesn't have changes nothing either. A value the revision removes is None."""
         changed = {}
         for field, value in fields.items():
-            now = without_none_values({field: value})[field]
-            if standing.get(field) != now:
+            if standing.get(field) != value:
                 changed[field] = value
-            standing[field] = now
+            standing[field] = value
         return changed
 
     def _file(self, version):
