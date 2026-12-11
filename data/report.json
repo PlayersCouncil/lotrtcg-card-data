@@ -10,10 +10,6 @@
    "wiki": "LOTR-EN00W038.0",
    "wikiGempId": "",
    "gempId": "15_207"
-  },
-  {
-   "gempId": "17_35",
-   "picture": "LOTR-EN17S035.0"
   }
  ],
  "wrongGempId": [],
@@ -2626,7 +2622,7 @@
   }
  ],
  "counts": {
-  "overridesApplied": 3,
+  "overridesApplied": 2,
   "wrongGempId": 0,
   "wikiOnly": 0,
   "gempOnly": 0,

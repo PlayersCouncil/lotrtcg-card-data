@@ -4,11 +4,10 @@ Wiki revision 132038, Gemp `feature/yuletide-2026`, CDN manifest `9a0189067980`.
 
 Where the wiki, Gemp and the CDN disagree. Fix the source (usually the wiki) and the next build picks it up.
 
-## One-off Gemp ID exceptions applied (overrides.json) (3)
+## One-off Gemp ID exceptions applied (overrides.json) (2)
 
 - wiki: `LOTR-EN00S085.0`, gempId: `0_85`, wikiTitle: `Olog-Hai Bestial`, gempTitle: `Beastly Olog-hai`
 - wiki: `LOTR-EN00W038.0`, wikiGempId: ``, gempId: `15_207`
-- gempId: `17_35`, picture: `LOTR-EN17S035.0`
 
 ## Wiki cards whose Gemp ID points at a different card (0)
 
@@ -22,7 +21,7 @@ None.
 
 None.
 
-## Gemp IDs no wiki card names that can't be listed on a card either (left out: no picture of their own, a picture that is a wiki card's, or no wiki card for the card they copy) (0)
+## Gemp IDs no wiki card names that can't be listed on a card either (left out: no wiki card for the card they copy, or a picture that is a wiki card's own) (0)
 
 None.
 

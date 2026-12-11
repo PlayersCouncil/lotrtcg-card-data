@@ -2122,13 +2122,7 @@
    ],
    "alts": [
     {
-     "id": "LOTR-EN17S035",
-     "gemp_id": "17_35",
-     "images": {
-      "1x": "/1X/EN/17/LOTR-EN17S035.0_card.jpg",
-      "2x": "/2X/EN/17/LOTR-EN17S035.0_card.jpg",
-      "4x": "/4X/EN/17/LOTR-EN17S035.0_card.jpg"
-     }
+     "gemp_id": "17_35"
     }
    ]
   },
