@@ -4337,7 +4337,8 @@
      "batch": "pc-2024-04-21",
      "fields": {
       "twilight": 1,
-      "gameText": "Bearer must be a companion or ally. Each time bearer wins a skirmish against an [ISENGARD] minion, add a burden. At the start of the regroup phase, the Free Peoples player may exert bearer twice to discard this condition."
+      "gameText": "Bearer must be a companion or ally. Each time bearer wins a skirmish against an [ISENGARD] minion, add a burden. At the start of the regroup phase, the Free Peoples player may exert bearer twice to discard this condition.",
+      "type": "Condition"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S050.1_card.jpg",
@@ -4353,7 +4354,8 @@
      "fields": {
       "subtypes": "Maneuver",
       "twilight": 0,
-      "gameText": "Spot an [ISENGARD] minion to exhaust Aragorn. The Free Peoples player may add 2 burdens to prevent this."
+      "gameText": "Spot an [ISENGARD] minion to exhaust Aragorn. The Free Peoples player may add 2 burdens to prevent this.",
+      "type": "Event"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S050.2_card.jpg",
@@ -4368,6 +4370,7 @@
      "batch": "pc-2024-12-06",
      "gemp_id": "53_50",
      "fields": {
+      "subtypes": null,
       "twilight": 1,
       "gameText": "Bearer must be a companion or ally. Limit 1 per bearer. Each time bearer wins a skirmish against an [ISENGARD] minion, add a burden. At the start of the regroup phase, the Free Peoples player may exert bearer twice to discard this condition.",
       "type": "Condition"
@@ -6967,7 +6970,8 @@
      "batch": "pc-2024-04-21",
      "fields": {
       "twilight": 1,
-      "gameText": "Bearer must be an unbound companion. Limit 1 per bearer. At the start of each skirmish involving bearer and a [MORIA] minion, discard a possession borne by bearer. The Free Peoples player may exert bearer or discard another Free Peoples item to prevent that."
+      "gameText": "Bearer must be an unbound companion. Limit 1 per bearer. At the start of each skirmish involving bearer and a [MORIA] minion, discard a possession borne by bearer. The Free Peoples player may exert bearer or discard another Free Peoples item to prevent that.",
+      "type": "Condition"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S080.1_card.jpg",
@@ -6983,7 +6987,8 @@
      "fields": {
       "subtypes": "Maneuver",
       "twilight": 0,
-      "gameText": "Spot a [MORIA] minion to wound Boromir three times (or exhaust him if Boromir is the Ring-bearer). The Free Peoples player may discard two possessions to prevent this."
+      "gameText": "Spot a [MORIA] minion to wound Boromir three times (or exhaust him if Boromir is the Ring-bearer). The Free Peoples player may discard two possessions to prevent this.",
+      "type": "Event"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S080.2_card.jpg",
@@ -6998,6 +7003,7 @@
      "batch": "pc-2024-12-06",
      "gemp_id": "53_80",
      "fields": {
+      "subtypes": null,
       "twilight": 1,
       "gameText": "Bearer must be an unbound companion. Limit 1 per bearer. At the start of each skirmish involving bearer and a [MORIA] minion, discard a possession borne by bearer. The Free Peoples player may exert bearer or discard another Free Peoples item to prevent that.",
       "type": "Condition"
@@ -7421,7 +7427,8 @@
      "batch": "pc-2024-04-21",
      "fields": {
       "twilight": 1,
-      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally. Bearer cannot be exerted by Free Peoples cards. At the start of the regroup phase, the Free Peoples player may discard 1 card of bearer's culture from hand to discard this condition."
+      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally. Bearer cannot be exerted by Free Peoples cards. At the start of the regroup phase, the Free Peoples player may discard 1 card of bearer's culture from hand to discard this condition.",
+      "type": "Condition"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S085.1_card.jpg",
@@ -7437,7 +7444,8 @@
      "fields": {
       "subtypes": "Maneuver",
       "twilight": 0,
-      "gameText": "Spot a Nazgul to wound Gandalf twice. The Free Peoples player may discard 2 [GANDALF] cards from hand to prevent this."
+      "gameText": "Spot a Nazgul to wound Gandalf twice. The Free Peoples player may discard 2 [GANDALF] cards from hand to prevent this.",
+      "type": "Event"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S085.2_card.jpg",
@@ -7451,8 +7459,10 @@
      "releaseDate": "2024-12-06",
      "batch": "pc-2024-12-06",
      "fields": {
+      "subtypes": null,
       "twilight": 1,
-      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally. Limit 1 per bearer. Each time bearer exerts, exhaust bearer unless the Free Peoples player discards a card from hand of bearer's culture."
+      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally. Limit 1 per bearer. Each time bearer exerts, exhaust bearer unless the Free Peoples player discards a card from hand of bearer's culture.",
+      "type": "Condition"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S085.3_card.jpg",
@@ -7467,8 +7477,7 @@
      "batch": "pc-2025-04-18",
      "gemp_id": "53_85",
      "fields": {
-      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally (except the Ring-bearer). Limit 1 per bearer. Each time bearer is exerted by a Free Peoples card, exert bearer unless the Free Peoples player discards a card from hand of bearer's culture.",
-      "type": "Condition"
+      "gameText": "To play, exert a [WRAITH] minion. Bearer must be a companion or ally (except the Ring-bearer). Limit 1 per bearer. Each time bearer is exerted by a Free Peoples card, exert bearer unless the Free Peoples player discards a card from hand of bearer's culture."
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S085.4_card.jpg",
@@ -9042,7 +9051,8 @@
      "fields": {
       "unique": 1,
       "twilight": 2,
-      "gameText": "To play, exert a [SAURON] Orc. Bearer must be a companion or ally. Each time one of bearer's special abilities are used, the Free Peoples player must discard a Free Peoples character or wound bearer."
+      "gameText": "To play, exert a [SAURON] Orc. Bearer must be a companion or ally. Each time one of bearer's special abilities are used, the Free Peoples player must discard a Free Peoples character or wound bearer.",
+      "type": "Condition"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S103.2_card.jpg",
@@ -9059,7 +9069,8 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 0,
-      "gameText": "Spot a [SAURON] minion to wound Galadriel three times (or exhaust her if Galadriel is the Ring-bearer). The Free Peoples player may discard two elves to prevent this."
+      "gameText": "Spot a [SAURON] minion to wound Galadriel three times (or exhaust her if Galadriel is the Ring-bearer). The Free Peoples player may discard two elves to prevent this.",
+      "type": "Event"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S103.3_card.jpg",
@@ -9258,11 +9269,12 @@
     {
      "revision": 1,
      "issuer": "PC",
-     "releaseDate": "2024-09-14",
-     "batch": "pc-2024-09-14",
+     "releaseDate": "2024-04-21",
+     "batch": "pc-2024-04-21",
      "fields": {
-      "subtypes": "Maneuver",
-      "gameText": "Spot a [SAURON] minion to discard Bilbo. The Free Peoples player may discard 2 Free Peoples conditions to prevent this."
+      "twilight": 1,
+      "gameText": "To play, spot a [SAURON] minion (or Gollum). Bearer must be a companion or ally. Each time one of bearer's special abilities are used, the Free Peoples player must make you discard a Free Peoples condition or add a burden.",
+      "type": "Condition"
      },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S105.1_card.jpg",
@@ -9275,7 +9287,12 @@
      "issuer": "PC",
      "releaseDate": "2024-09-14",
      "batch": "pc-2024-09-14",
-     "fields": {},
+     "fields": {
+      "subtypes": "Maneuver",
+      "twilight": 0,
+      "gameText": "Spot a [SAURON] minion to discard Bilbo. The Free Peoples player may discard 2 Free Peoples conditions to prevent this.",
+      "type": "Event"
+     },
      "images": {
       "1x": "/1X/EN/03/LOTR-EN03S105.2_card.jpg",
       "2x": "/2X/EN/03/LOTR-EN03S105.2_card.jpg",

@@ -22318,7 +22318,7 @@
       "culture": "Ringwraith",
       "side": "Shadow",
       "type": "Minion",
-      "title": "Úlairë Otsëa",
+      "title": "Úlairë Ostëa",
       "subtitle": "Lieutenant of Morgul",
       "unique": 1,
       "subtypes": "Nazgul",
@@ -22326,7 +22326,7 @@
       "strength": 9,
       "vitality": 3,
       "siteNumber": 3,
-      "gameText": "Shadow: Exert Ulaire Otsea to make a [WRAITH] minion fierce until the regroup phase.",
+      "gameText": "Shadow: Exert Ulaire Ostea to make a [WRAITH] minion fierce.",
       "lore": "“...under their mantles were long grey robes; upon their grey hairs were helms of silver; in their haggard hands were swords of steel.”"
      },
      "images": {
@@ -22340,9 +22340,23 @@
     {
      "revision": 1,
      "issuer": "Decipher",
-     "fields": {},
+     "releaseDate": "2001-11-20",
+     "batch": "decipher-2001-11-20",
+     "fields": {
+      "gameText": "Shadow: Exert Ulaire Ostea to make a [WRAITH] minion fierce until the regroup phase."
+     }
+    },
+    {
+     "revision": 2,
+     "issuer": "Decipher",
+     "releaseDate": "2002-09-03",
+     "batch": "decipher-2002-09-03",
+     "fields": {
+      "title": "Úlairë Otsëa",
+      "gameText": "Shadow: Exert Ulaire Otsea to make a [WRAITH] minion fierce until the regroup phase."
+     },
      "images": {
-      "1x": "/1X/EN/01/LOTR-EN01S235.1_card.jpg"
+      "1x": "/1X/EN/01/LOTR-EN01S235.2_card.jpg"
      }
     }
    ],
@@ -24961,10 +24975,19 @@
      "releaseDate": "2004-04-05",
      "batch": "decipher-2004-04-05",
      "fields": {
-      "gameText": "Plays to your support area. Each time a companion or ally loses a skirmish that involves a [SAURON] Orc, each [SAURON] Orc is strength +1 until the regroup phase."
+      "gameText": "Plays to your support area. Each time a companion or ally loses a skirmish that involves a [SAURON] minion, each [SAURON] Orc is strength +1 until the regroup phase."
+     }
+    },
+    {
+     "revision": 2,
+     "issuer": "Decipher",
+     "releaseDate": "2004-10-01",
+     "batch": "decipher-2004-10-01",
+     "fields": {
+      "gameText": "Plays to your support area. Each time a companion or ally loses a skirmish involving a [SAURON] Orc, each [SAURON] Orc is strength +1 until the regroup phase."
      },
      "images": {
-      "1x": "/1X/EN/01/LOTR-EN01S263.1_card.jpg"
+      "1x": "/1X/EN/01/LOTR-EN01S263.2_card.jpg"
      }
     }
    ],
@@ -26892,7 +26915,7 @@
       "culture": "Shire",
       "side": "Free Peoples",
       "type": "Ally",
-      "title": "Bilbo",
+      "title": "Bilbo Baggins",
       "subtitle": "Retired Adventurer",
       "unique": 1,
       "subtypes": "Hobbit",
@@ -26908,11 +26931,21 @@
       ]
      },
      "images": {
-      "1x": "/1X/EN/01/LOTR-EN01S284.0_card.jpg",
-      "2x": "/2X/EN/01/LOTR-EN01S284.0_card.jpg",
-      "4x": "/4X/EN/01/LOTR-EN01S284.0_card.jpg",
-      "foil": "/1X/EN/01/LOTR-EN01F284.0_card.jpg",
       "portrait": "/1X/EN/01/LOTR-EN01S284.0_portrait.jpg"
+     }
+    },
+    {
+     "revision": 1,
+     "issuer": "Decipher",
+     "releaseDate": "2004-03-02",
+     "batch": "decipher-2004-03-02",
+     "fields": {
+      "title": "Bilbo"
+     },
+     "images": {
+      "1x": "/1X/EN/01/LOTR-EN01S284.1_card.jpg",
+      "2x": "/2X/EN/01/LOTR-EN01S284.1_card.jpg",
+      "4x": "/4X/EN/01/LOTR-EN01S284.1_card.jpg"
      }
     }
    ],

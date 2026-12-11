@@ -373,7 +373,7 @@
       "subtitle": "Mirkwood Archer",
       "unique": 1,
       "twilight": 2,
-      "gameText": "Aid - (3). (At the start of the maneuver phase, you may add (3) to transfer this to a companion.) Each time you transfer this to a companion, except an [ELVEN]?companion, exert bearer. Bearer is an archer.",
+      "gameText": "Aid - (3). (At the start of the maneuver phase, you may add (3) to transfer this to a companion.) Each time you transfer this to a companion, except an [ELVEN] companion, exert bearer. Bearer is an archer.",
       "lore": "Elven archers were seldom seen before it was too late."
      },
      "images": {
@@ -880,7 +880,7 @@
       "unique": 1,
       "twilight": 2,
       "resistanceMod": "+1",
-      "gameText": "Aid - (1). (At the start of the maneuver phase, you may add(1) to transfer this to a companion.) Each time you transfer this to a companion, you may exert an Elf to make the fellowship?s current site a forest until the end of the turn."
+      "gameText": "Aid - (1). (At the start of the maneuver phase, you may add(1) to transfer this to a companion.) Each time you transfer this to a companion, you may exert an Elf to make the fellowship's current site a forest until the end of the turn."
      },
      "images": {
       "1x": "/1X/EN/15/LOTR-EN15S026.0_card.jpg",
@@ -982,6 +982,18 @@
    "reprints": [
     "LOTR-EN15A005",
     "LOTR-EN15O002"
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN00W038",
+     "wiki": "/Gandalf,_Powerful_Guide_(0W38)",
+     "gemp_id": "15_207",
+     "subset": "W",
+     "collInfo": "0W38",
+     "images": {
+      "1x": "/1X/EN/00/LOTR-EN00W038.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -1008,7 +1020,7 @@
       "vitality": 4,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Leaflock?s twilight cost is -1 for each Ent you can spot. While you can spot 4 other Ents, Leaflock is strength +4.",
+      "gameText": "Leaflock's twilight cost is -1 for each Ent you can spot. While you can spot 4 other Ents, Leaflock is strength +4.",
       "lore": "When roused to action, little could stop the destructive power of the Ents."
      },
      "images": {
@@ -1039,7 +1051,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 4,
-      "gameText": "To play, spot 2 [GANDALF] companions. At the start of the maneuver phase, discard this condition to make each player count the number of cards in his or?her hand, discard each of them and draw the same number of cards from the top of his or her draw deck."
+      "gameText": "To play, spot 2 [GANDALF] companions. At the start of the maneuver phase, discard this condition to make each player count the number of cards in his or her hand, discard each of them and draw the same number of cards from the top of his or her draw deck."
      },
      "images": {
       "1x": "/1X/EN/15/LOTR-EN15S031.0_card.jpg",
@@ -1100,7 +1112,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 2,
-      "gameText": "Spell. Spot Gandalf and an unbound companion skirmishing a minion to use Gandalf?s resistance to resolve that skirmish instead of that companion?s strength.",
+      "gameText": "Spell. Spot Gandalf and an unbound companion skirmishing a minion to use Gandalf's resistance to resolve that skirmish instead of that companion's strength.",
       "lore": "“The dragon passed like an express train...and burst over Bywater with a deafening explosion.”"
      },
      "images": {
@@ -1287,7 +1299,7 @@
       "vitality": 4,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "To play, spot 3 [GANDALF] companions. Each time Treebeard wins a skirmish, the first Shadow player must exert X minions, where X is the difference between Treebeard?s strength and the losing character?s strength.",
+      "gameText": "To play, spot 3 [GANDALF] companions. Each time Treebeard wins a skirmish, the first Shadow player must exert X minions, where X is the difference between Treebeard's strength and the losing character's strength.",
       "lore": "“My business is with Isengard tonight.”"
      },
      "images": {
@@ -1451,7 +1463,7 @@
       "twilight": 2,
       "vitality": 4,
       "siteNumber": 3,
-      "gameText": "At the start of each skirmish involving Gollum, he is strength +X until the end of that skirmish, where X is the Ring-bearer?s strength.",
+      "gameText": "At the start of each skirmish involving Gollum, he is strength +X until the end of that skirmish, where X is the Ring-bearer's strength.",
       "lore": "“Give it to us raw and wriggling!”"
      },
      "images": {
@@ -1719,7 +1731,7 @@
       "unique": 4,
       "subtypes": "Shadow",
       "twilight": 2,
-      "gameText": "Spot Gollum or Smeagol to play a minion?from your draw deck. If that minion is a [GOLLUM] minion, you may also play a Shadow possession or Shadow condition from your draw deck. Shuffle your draw deck.",
+      "gameText": "Spot Gollum or Smeagol to play a minion from your draw deck. If that minion is a [GOLLUM] minion, you may also play a Shadow possession or Shadow condition from your draw deck. Shuffle your draw deck.",
       "lore": "“...she drove her huge bulk down on him again.”"
      },
      "images": {
@@ -1750,7 +1762,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 2,
-      "gameText": "Spot Frodo and Smeagol to discard a minion. That minion?s owner may make each minion strength -2 until the end of the turn to prevent that.",
+      "gameText": "Spot Frodo and Smeagol to discard a minion. That minion's owner may make each minion strength -2 until the end of the turn to prevent that.",
       "lore": "“'I will serve the master of the Precious.'”"
      },
      "images": {
@@ -1893,7 +1905,7 @@
       "unique": 1,
       "subtypes": "Ranged Weapon",
       "twilight": 1,
-      "gameText": "Bearer must be Aragorn. He is an archer. Archery: Add a threat to wound a minion?with the lowest strength.",
+      "gameText": "Bearer must be Aragorn. He is an archer. Archery: Add a threat to wound a minion with the lowest strength.",
       "lore": "The bow can reach what the sword cannot."
      },
      "images": {
@@ -2618,7 +2630,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 3,
-      "gameText": "When you play this, spot 2 [MEN] Men to randomly reveal a site from the Free Peoples player?s adventure deck. Note its cardtitle. Each site on the adventure path with the same card title as the selected site loses its gametext.",
+      "gameText": "When you play this, spot 2 [MEN] Men to randomly reveal a site from the Free Peoples player's adventure deck. Note its cardtitle. Each site on the adventure path with the same card title as the selected site loses its gametext.",
       "lore": "Destruction sometimes brings new opportunities."
      },
      "images": {
@@ -2923,7 +2935,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 1,
-      "gameText": "Exert your [MEN] Man and spot an unbound companion bearing 3 or more cards to return each Free Peoples card that companion bears to its owner?s hand. The Free Peoples player may add a burden to discard those cards instead.",
+      "gameText": "Exert your [MEN] Man and spot an unbound companion bearing 3 or more cards to return each Free Peoples card that companion bears to its owner's hand. The Free Peoples player may add a burden to discard those cards instead.",
       "lore": "“‘Let your counsellor Gríma keep all things...'”"
      },
      "images": {
@@ -3097,7 +3109,7 @@
       "strength": 9,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "At the start of the regroup phase, the Free People?s player may liberate a site. You may spot 3 Men to prevent this. Maneuver: Spot another [MEN] Man and exert this minion to take control of a site.",
+      "gameText": "At the start of the regroup phase, the Free People's player may liberate a site. You may spot 3 Men to prevent this. Maneuver: Spot another [MEN] Man and exert this minion to take control of a site.",
       "lore": "Dunlendings take delight in destruction."
      },
      "images": {
@@ -3165,7 +3177,7 @@
       "strength": 8,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "Maneuver: If the Free People?s player has at least 1 site in his or her adventure deck, exert 2 [MEN] Men to randomly choose a site from that deck. Replace the fellowship?s current site with that site.",
+      "gameText": "Maneuver: If the Free People's player has at least 1 site in his or her adventure deck, exert 2 [MEN] Men to randomly choose a site from that deck. Replace the fellowship's current site with that site.",
       "lore": "The Southrons are skilled at fighting in many different kinds of terrain."
      },
      "images": {
@@ -3742,7 +3754,7 @@
       "strength": 13,
       "vitality": 3,
       "siteNumber": 4,
-      "gameText": "Hunter 3. (While skirmishing a non-hunter character, this character is strength +3.) When you play Gorbag, you may discard a card from the top of the Free Peoples player?s deck for each hunter character you can spot.",
+      "gameText": "Hunter 3. (While skirmishing a non-hunter character, this character is strength +3.) When you play Gorbag, you may discard a card from the top of the Free Peoples player's deck for each hunter character you can spot.",
       "lore": "“I'm gonna bleed you...like a stuck pig!”"
      },
      "images": {
@@ -3900,7 +3912,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "While you can spot a [ORC] Orc, the Free Peoples player cannot replace the fellowship?s current site. Shadow: Exert an [ORC] minion and remove (2) to reveal the bottom card of your draw deck. If it is an [ORC] Orc, take it into hand. Otherwise, discard it."
+      "gameText": "While you can spot a [ORC] Orc, the Free Peoples player cannot replace the fellowship's current site. Shadow: Exert an [ORC] minion and remove (2) to reveal the bottom card of your draw deck. If it is an [ORC] Orc, take it into hand. Otherwise, discard it."
      },
      "images": {
       "1x": "/1X/EN/15/LOTR-EN15S113.0_card.jpg",
@@ -3962,7 +3974,7 @@
       "unique": 1,
       "subtypes": "Site",
       "twilight": 0,
-      "gameText": "To play, exert an [ORC] minion. Plays on the fellowship?s current site. This site cannot be replaced. While the fellowship is at this site, each Troll is strength +1.",
+      "gameText": "To play, exert an [ORC] minion. Plays on the fellowship's current site. This site cannot be replaced. While the fellowship is at this site, each Troll is strength +1.",
       "lore": "Where battering rams failed, Trolls did not."
      },
      "images": {
@@ -4222,7 +4234,7 @@
       "vitality": 3,
       "resistance": 7,
       "canBearRing": false,
-      "gameText": "Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Eomer?s twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Eomer strength +2."
+      "gameText": "Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Eomer's twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Eomer strength +2."
      },
      "images": {
       "1x": "/1X/EN/15/LOTR-EN15S123.0_card.jpg",
@@ -4428,7 +4440,7 @@
       "unique": 4,
       "subtypes": "Mount",
       "twilight": 2,
-      "gameText": "Bearer must be a [ROHAN] Man. At the start of each skirmish involving?bearer, each minion skirmishing bearer must exert. Skirmish: Exert bearer to make a [ROHAN] Man strength +1.",
+      "gameText": "Bearer must be a [ROHAN] Man. At the start of each skirmish involving bearer, each minion skirmishing bearer must exert. Skirmish: Exert bearer to make a [ROHAN] Man strength +1.",
       "lore": "“Aragorn saw a shadow on the distant green, a dark swift-moving blur.”"
      },
      "images": {
@@ -4463,7 +4475,7 @@
       "vitality": 3,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "While you can spot a valiant Man, this companion?s twilight cost is -1. While no opponent controls a site, this companion is strength +2.",
+      "gameText": "While you can spot a valiant Man, this companion's twilight cost is -1. While no opponent controls a site, this companion is strength +2.",
       "lore": "“‘And they became our allies, and have ever proved true to us...'”"
      },
      "images": {
@@ -4525,7 +4537,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 1,
-      "gameText": "Spot 2 [ROHAN] Men (or 1 hunter [ROHAN]?Man) to play a [ROHAN] companion or a [ROHAN]?follower?from your draw deck.",
+      "gameText": "Spot 2 [ROHAN] Men (or 1 hunter [ROHAN] Man) to play a [ROHAN] companion or a [ROHAN] follower from your draw deck.",
       "lore": "“No parent should have to bury their child.”"
      },
      "images": {
@@ -4704,7 +4716,7 @@
       "vitality": 3,
       "resistance": 6,
       "canBearRing": false,
-      "gameText": "Valiant. While you can spot a [ROHAN] Man, this companion?s twilight cost is -1. This companion is strength +1 for each hunter minion you can spot.",
+      "gameText": "Valiant. While you can spot a [ROHAN] Man, this companion's twilight cost is -1. This companion is strength +1 for each hunter minion you can spot.",
       "lore": "“‘Let us ride on!'”"
      },
      "images": {
@@ -5138,7 +5150,7 @@
       "vitality": 4,
       "resistance": 9,
       "canBearRing": false,
-      "gameText": "Each [SHIRE] follower is twilight cost -1. Skirmish: If Pippin is skirmishing?a hunter minion, exert the Ring-bearer to make Pippin strength +2.",
+      "gameText": "Each [SHIRE] follower is twilight cost -1. Skirmish: If Pippin is skirmishing a hunter minion, exert the Ring-bearer to make Pippin strength +2.",
       "lore": "“I've always been taller than you.”"
      },
      "images": {
@@ -5508,7 +5520,7 @@
       "strength": 13,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Damage +1. Each time Lurtz wins a skirmish, the Free People?s player must exert X companions, where X is the current region number.",
+      "gameText": "Damage +1. Each time Lurtz wins a skirmish, the Free People's player must exert X companions, where X is the current region number.",
       "lore": "“You will taste man-flesh!”"
      },
      "images": {
@@ -5918,7 +5930,7 @@
       "strength": 11,
       "vitality": 3,
       "siteNumber": 5,
-      "gameText": "Damage +1. Skirmish: Spot a Free Peoples player?s site on the adventure path and exert this minion twice to exchange the spotted site with a site you control. You now control the spotted site.",
+      "gameText": "Damage +1. Skirmish: Spot a Free Peoples player's site on the adventure path and exert this minion twice to exchange the spotted site with a site you control. You now control the spotted site.",
       "lore": "“Get them into the caves.”"
      },
      "images": {
@@ -6147,7 +6159,7 @@
       "unique": 4,
       "subtypes": "Shadow",
       "twilight": 0,
-      "gameText": "Remove 2 threats to play a Nazgul. That Nazgul is twilight cost -2 and gains hunter?2 (While skirmishing a non-hunter character, this character is strength +2.) until the start of the regroup phase.",
+      "gameText": "Remove 2 threats to play a Nazgul. That Nazgul is twilight cost -2 and gains hunter 2 (While skirmishing a non-hunter character, this character is strength +2.) until the start of the regroup phase.",
       "lore": "“The Nine have left Minas Morgul.”"
      },
      "images": {

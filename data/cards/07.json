@@ -9695,7 +9695,7 @@
       "strength": 12,
       "vitality": 3,
       "siteNumber": 3,
-      "gameText": "Fierce. While you have initiative and can spot a Nazgul, Ulaire Toldea?s twilight cost is -6."
+      "gameText": "Fierce. While you have initiative and can spot a Nazgul, Ulaire Toldea's twilight cost is -6."
      },
      "images": {
       "1x": "/1X/EN/07/LOTR-EN07S219.0_card.jpg",
@@ -13440,10 +13440,19 @@
      "releaseDate": "2004-04-05",
      "batch": "decipher-2004-04-05",
      "fields": {
+      "gameText": "Each time a companion is overwhelmed in a skirmish that involves a [SAURON] minion, add 3 burdens."
+     }
+    },
+    {
+     "revision": 2,
+     "issuer": "Decipher",
+     "releaseDate": "2004-10-01",
+     "batch": "decipher-2004-10-01",
+     "fields": {
       "gameText": "Each time a companion is overwhelmed in a skirmish that involves a [SAURON] Orc, add 3 burdens."
      },
      "images": {
-      "1x": "/1X/EN/07/LOTR-EN07S302.1_card.jpg"
+      "1x": "/1X/EN/07/LOTR-EN07S302.2_card.jpg"
      }
     }
    ],

@@ -1422,7 +1422,7 @@
       "strength": 3,
       "vitality": 4,
       "resistance": 8,
-      "canBearRing": false,
+      "canBearRing": true,
       "gameText": "Burglar. Each time Bilbo wins a skirmish, you may draw 3 cards and then discard 2 cards from hand. Skirmish: Add 2 doubts to cancel a skirmish involving Gollum."
      },
      "images": {
@@ -1431,7 +1431,7 @@
     },
     {
      "revision": 1,
-     "issuer": "PC",
+     "issuer": "Enola",
      "fields": {
       "gameText": "Burglar. Each time you play a [DWARVEN] fellowship event, you may draw 2 cards. Fellowship or Skirmish: Discard a [DWARVEN] follower to make Bilbo strength +1 (or +2 if you spot Gollum) until the regroup phase."
      },
@@ -1464,7 +1464,7 @@
       "strength": 3,
       "vitality": 4,
       "resistance": 8,
-      "canBearRing": false,
+      "canBearRing": true,
       "gameText": "Burglar. While skirmishing Gollum, Bilbo is strength +2. Each time Bilbo wins a skirmish, you may take a Free Peoples artifact into hand from your draw deck."
      },
      "images": {
@@ -1473,7 +1473,7 @@
     },
     {
      "revision": 1,
-     "issuer": "PC",
+     "issuer": "Enola",
      "fields": {
       "gameText": "Burglar. When you discard a card from hand to transfer a follower, you may draw 2 cards. Skirmish: If Bilbo is skirmishing Smaug or Gollum, add a doubt to make Bilbo strength +3 (limit +3)."
      },
@@ -1506,7 +1506,7 @@
       "strength": 3,
       "vitality": 4,
       "resistance": 8,
-      "canBearRing": false,
+      "canBearRing": true,
       "gameText": "Burglar. Each time Bilbo wins a skimirsh, you may draw 3 cards. Skirmish: Discard 2 cards from hand to make Gollum strength -2 (limit -4)."
      },
      "images": {
@@ -1515,7 +1515,7 @@
     },
     {
      "revision": 1,
-     "issuer": "PC",
+     "issuer": "Enola",
      "fields": {
       "gameText": "Burglar. While skirmishing Smaug or Gollum, Bilbo is strength +2. Each time a companion heals, you may spot a minion to draw a card."
      },
@@ -1548,7 +1548,7 @@
       "strength": 3,
       "vitality": 4,
       "resistance": 8,
-      "canBearRing": false,
+      "canBearRing": true,
       "gameText": "Burglar. Bilbo cannot be overwhelmed by Gollum unless his strength is tripled. ResponseÂ : If Bilbo wins a skirmish, reconcile your hand (limit once per turn)."
      },
      "images": {
@@ -1557,7 +1557,7 @@
     },
     {
      "revision": 1,
-     "issuer": "PC",
+     "issuer": "Enola",
      "fields": {
       "gameText": "Burglar. Bilbo cannot be overwhelmed by Smaug or Gollum unless his strength is tripled. Skirmish: Play a [DWARVEN] skirmish event to draw 2 cards (or 4 cards if Bilbo is skirmishing)."
      },

@@ -6400,6 +6400,7 @@
      "releaseDate": "2024-09-14",
      "batch": "pc-2024-09-14",
      "fields": {
+      "subtypes": null,
       "twilight": 0,
       "gameText": "To play, spot a Nazgul. Plays on Sam. Bearer's special abilities may not be used."
      },
@@ -6416,6 +6417,7 @@
      "batch": "pc-2024-12-06",
      "gemp_id": "52_76",
      "fields": {
+      "subtypes": "Support Area",
       "twilight": 1,
       "gameText": "Bearer's special abilities cannot be used. Maneuver: If this is in your support area, exert a Nazgul to transfer this to a Ring-bound companion."
      },
@@ -8060,7 +8062,7 @@
       "culture": "Shire",
       "side": "Free Peoples",
       "type": "Ally",
-      "title": "Bilbo",
+      "title": "Bilbo Baggins",
       "subtitle": "Well-spoken Gentlehobbit",
       "unique": 1,
       "subtypes": "Hobbit",
@@ -8076,11 +8078,21 @@
       ]
      },
      "images": {
-      "1x": "/1X/EN/02/LOTR-EN02S096.0_card.jpg",
-      "2x": "/2X/EN/02/LOTR-EN02S096.0_card.jpg",
-      "4x": "/4X/EN/02/LOTR-EN02S096.0_card.jpg",
-      "foil": "/1X/EN/02/LOTR-EN02F096.0_card.jpg",
       "portrait": "/1X/EN/02/LOTR-EN02S096.0_portrait.jpg"
+     }
+    },
+    {
+     "revision": 1,
+     "issuer": "Decipher",
+     "releaseDate": "2004-03-02",
+     "batch": "decipher-2004-03-02",
+     "fields": {
+      "title": "Bilbo"
+     },
+     "images": {
+      "1x": "/1X/EN/02/LOTR-EN02S096.1_card.jpg",
+      "2x": "/2X/EN/02/LOTR-EN02S096.1_card.jpg",
+      "4x": "/4X/EN/02/LOTR-EN02S096.1_card.jpg"
      }
     }
    ],

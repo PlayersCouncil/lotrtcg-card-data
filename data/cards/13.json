@@ -826,7 +826,7 @@
       "unique": 4,
       "subtypes": "Archery",
       "twilight": 4,
-      "gameText": "Spot 3 Elves, spot a Shadow race, and choose a Shadow player to wound each of that player?s minions which is not of that race.",
+      "gameText": "Spot 3 Elves, spot a Shadow race, and choose a Shadow player to wound each of that player's minions which is not of that race.",
       "lore": "“‘Yet I make my tale twenty at the least. But that is only a few leaves in a forest.'”"
      },
      "images": {
@@ -930,7 +930,7 @@
       "unique": 4,
       "subtypes": "Archery",
       "twilight": 2,
-      "gameText": "Spot 2 Elf archers to make the fellowship archery total +1 (or +2 if a Shadow player has replaced the fellowship?s current site this turn).",
+      "gameText": "Spot 2 Elf archers to make the fellowship archery total +1 (or +2 if a Shadow player has replaced the fellowship's current site this turn).",
       "lore": "“‘I can see a darkness. There are shapes moving in it, great shapes far away upon the bank of the river; but what they are I cannot tell.'”"
      },
      "images": {
@@ -2171,7 +2171,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "To play, spot Smeagol. When you play this, add a [GOLLUM] token here for each [GOLLUM] card you can spot. Maneuver: Discard this from play or remove 2 tokens from here to spot a Shadow condition and place that condition on top of its owner?s draw deck."
+      "gameText": "To play, spot Smeagol. When you play this, add a [GOLLUM] token here for each [GOLLUM] card you can spot. Maneuver: Discard this from play or remove 2 tokens from here to spot a Shadow condition and place that condition on top of its owner's draw deck."
      },
      "images": {
       "1x": "/1X/EN/13/LOTR-EN13S049.0_card.jpg",
@@ -2465,7 +2465,7 @@
       "unique": 4,
       "subtypes": "Maneuver",
       "twilight": 1,
-      "gameText": "Spot Smeagol and discard 2 [GOLLUM] cards from hand to return a minion with strength 6 or less to its owner?s hand. While this is in your discard pile, Smeagol gains muster.",
+      "gameText": "Spot Smeagol and discard 2 [GOLLUM] cards from hand to return a minion with strength 6 or less to its owner's hand. While this is in your discard pile, Smeagol gains muster.",
       "lore": "“‘The Ring went into the shadows with him, and even the maker... could learn nothing of it.'”"
      },
      "images": {
@@ -3357,7 +3357,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "When you play this, add a [GONDOR] token here for each [GONDOR] companion who has resistance 7 or more. Response: If a minion?s special ability is used, discard this condition or remove 2 [GONDOR] tokens from here to cancel its effect.",
+      "gameText": "When you play this, add a [GONDOR] token here for each [GONDOR] companion who has resistance 7 or more. Response: If a minion's special ability is used, discard this condition or remove 2 [GONDOR] tokens from here to cancel its effect.",
       "lore": "“...a silent company of tall images graven in cold stone.”"
      },
      "images": {
@@ -3656,7 +3656,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, spot a [MEN] minion. When you play this, if you spot a plains site on the adventure path, reinforce 3 [MEN] tokens. Each time the Free Peoples player plays the fellowship?s next site, you may discard a possession from play."
+      "gameText": "To play, spot a [MEN] minion. When you play this, if you spot a plains site on the adventure path, reinforce 3 [MEN] tokens. Each time the Free Peoples player plays the fellowship's next site, you may discard a possession from play."
      },
      "images": {
       "1x": "/1X/EN/13/LOTR-EN13S083.0_card.jpg",
@@ -5041,7 +5041,7 @@
       "strength": 7,
       "vitality": 2,
       "siteNumber": 4,
-      "gameText": "Regroup: Discard this minion from play (or exert this minion if the fellowship?s next site is an underground site) and spot another [ORC] minion to return that minion to your hand.",
+      "gameText": "Regroup: Discard this minion from play (or exert this minion if the fellowship's next site is an underground site) and spot another [ORC] minion to return that minion to your hand.",
       "lore": "Saruman unleashed the remaining minions to ravage the countryside of Rohan."
      },
      "images": {
@@ -5311,7 +5311,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 0,
-      "gameText": "While you can spot 3 underground sites, each [ORC] Orc gains muster. Shadow: Discard this condition from play and spot an [ORC] minion to replace the fellowship?s current site with an underground site from your adventure deck."
+      "gameText": "While you can spot 3 underground sites, each [ORC] Orc gains muster. Shadow: Discard this condition from play and spot an [ORC] minion to replace the fellowship's current site with an underground site from your adventure deck."
      },
      "images": {
       "1x": "/1X/EN/13/LOTR-EN13S120.0_card.jpg",
@@ -5889,7 +5889,7 @@
       "vitality": 3,
       "resistance": 5,
       "canBearRing": false,
-      "gameText": "When you play this, you may reinforce a [ROHAN] token. Each time a Shadow player replaces the fellowship?s current site, you may spot another [ROHAN] Man to make, until the regroup phase, the fellowship archery total +2 and the minion archery total -2."
+      "gameText": "When you play this, you may reinforce a [ROHAN] token. Each time a Shadow player replaces the fellowship's current site, you may spot another [ROHAN] Man to make, until the regroup phase, the fellowship archery total +2 and the minion archery total -2."
      },
      "images": {
       "1x": "/1X/EN/13/LOTR-EN13S133.0_card.jpg",
@@ -5969,7 +5969,7 @@
       "type": "Possession",
       "title": "Rider’s Bow",
       "unique": 4,
-      "subtypes": "Ranged Weapon",
+      "subtypes": "Ranged",
       "twilight": 1,
       "gameText": "Bearer must be a [ROHAN] Man. If bearer is mounted, he or she is strength +1. Each time bearer wins a skirmish, you may choose a Shadow player who must wound one of his or her minions.",
       "lore": "Riders of the Mark carried short bows easily fired from horseback."
@@ -5983,7 +5983,9 @@
      "revision": 1,
      "issuer": "Gemp",
      "releaseDate": "2022-11-10",
-     "fields": {},
+     "fields": {
+      "subtypes": "Ranged Weapon"
+     },
      "images": {
       "1x": "/1X/EN/13/LOTR-EN13S135.1_card.jpg",
       "2x": "/2X/EN/13/LOTR-EN13S135.1_card.jpg",
@@ -7313,7 +7315,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, spot an [URUK-HAI] minion. When you play this, if you spot a battleground site on the adventure path, reinforce 3 [URUK-HAI] tokens. Each time the Free Peoples player plays the fellowship?s next site, you may discard a condition from play."
+      "gameText": "To play, spot an [URUK-HAI] minion. When you play this, if you spot a battleground site on the adventure path, reinforce 3 [URUK-HAI] tokens. Each time the Free Peoples player plays the fellowship's next site, you may discard a condition from play."
      },
      "images": {
       "1x": "/1X/EN/13/LOTR-EN13S164.0_card.jpg",

@@ -1478,6 +1478,7 @@
      "releaseDate": "2024-12-06",
      "batch": "pc-2024-12-06",
      "fields": {
+      "strength": 5,
       "gameText": "To play, spot 2 [GONDOR] Men. Fellowship: If at a sanctuary, exert Denethor to take a [GONDOR] item or condition into hand from your draw deck. Choose an opponent who may draw a card."
      },
      "images": {
@@ -1492,7 +1493,9 @@
      "releaseDate": "2025-10-05",
      "batch": "pc-2025-10-05",
      "gemp_id": "60_28",
-     "fields": {},
+     "fields": {
+      "strength": 8
+     },
      "images": {
       "1x": "/1X/EN/10/LOTR-EN10S028.2_card.jpg"
      }

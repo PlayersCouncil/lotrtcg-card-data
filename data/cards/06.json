@@ -1574,6 +1574,15 @@
       "foil": "/1X/EN/06/LOTR-EN06F033.0_card.jpg",
       "portrait": "/1X/EN/06/LOTR-EN06S033.0_portrait.jpg"
      }
+    },
+    {
+     "revision": 1,
+     "issuer": "Decipher",
+     "releaseDate": "2003-07-08",
+     "batch": "decipher-2003-07-08",
+     "fields": {
+      "gameText": "Quickbeam's twilight cost is -1 for each Ent or unbound Hobbit you can spot."
+     }
     }
    ],
    "lang": {

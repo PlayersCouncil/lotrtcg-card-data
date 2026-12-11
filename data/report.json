@@ -22,15 +22,7 @@
  "gempOnly": [],
  "gempCopyWithoutWikiCard": [],
  "sharedGempId": [],
- "reprintMismatch": [
-  {
-   "wiki": "LOTR-EN00W038.0",
-   "gempId": "15_207",
-   "gempCopyOf": "15_29",
-   "gempCard": "LOTR-EN15S029.0",
-   "wikiReprintOf": null
-  }
- ],
+ "reprintMismatch": [],
  "reprintOfReprint": [],
  "reprintOfUnknown": [],
  "reprintRevisionIgnored": [
@@ -775,38 +767,6 @@
    ]
   },
   {
-   "gempId": "30_43",
-   "wiki": "HDG-EN30S043.0",
-   "title": "Bilbo, Expert Burglar",
-   "field": "canBearRing",
-   "gemp": true,
-   "wiki_value": false
-  },
-  {
-   "gempId": "30_44",
-   "wiki": "HDG-EN30S044.0",
-   "title": "Bilbo, Collector of Treasures",
-   "field": "canBearRing",
-   "gemp": true,
-   "wiki_value": false
-  },
-  {
-   "gempId": "30_45",
-   "wiki": "HDG-EN30S045.0",
-   "title": "Bilbo, Master in Riddles",
-   "field": "canBearRing",
-   "gemp": true,
-   "wiki_value": false
-  },
-  {
-   "gempId": "30_46",
-   "wiki": "HDG-EN30S046.0",
-   "title": "Bilbo, Reliable Companion",
-   "field": "canBearRing",
-   "gemp": true,
-   "wiki_value": false
-  },
-  {
    "gempId": "30_49",
    "wiki": "HDG-EN30S049.0",
    "title": "Bag End",
@@ -1478,11 +1438,6 @@
    "TaggedGameText": "Damage +1. Fierce. To play, spot an [ORC] minion. Assignment: Exert this minion to assign it to a companion bearing an artifact. The Free Peoples player may discard an artifact from play to prevent this."
   },
   {
-   "wiki": "LOTR-EN00S126.0",
-   "GameText": "Damage +1. Each time Lurtz wins a skirmish, the Free People?s player must exert X companions, where X is the current region number.",
-   "TaggedGameText": "Damage +1 . Each time Lurtz wins a skirmish, the Free People’s player must exert X companions, where X is the current region number."
-  },
-  {
    "wiki": "LOTR-EN00S127.0",
    "GameText": "Valiant. While the Ringbearer is assigned to a skirmish, each [ROHAN] companion gains hunter 1.",
    "TaggedGameText": "Valiant. While the Ring-bearer is assigned to a skirmish, each [ROHAN] companion gains hunter 1 ."
@@ -1848,11 +1803,6 @@
    "TaggedGameText": "Bearer must be a [ROHAN] Man. Skirmish: Discard this possession to cancel a skirmish involving bearer. A minion in this skirmish may exert to prevent this."
   },
   {
-   "wiki": "LOTR-EN06S033.0",
-   "GameText": "Quickbeam's twilight cost is -1 for each Ent and unbound Hobbit you can spot.",
-   "TaggedGameText": "Quickbeam’s twilight cost is –1 for each Ent or unbound Hobbit you can spot."
-  },
-  {
    "wiki": "LOTR-EN06S075.0",
    "GameText": "Plays to your support area. Each time a companion or ally loses a skirmish involving a [ISENGARD] Man, you may spot a possession to stack that possession here.",
    "TaggedGameText": "Each time a companion or ally loses a skirmish involving an [ISENGARD] Man, you may spot a possession to stack that possession here."
@@ -1901,11 +1851,6 @@
    "wiki": "LOTR-EN07S218.0",
    "GameText": "Regroup: If you have initiative, discard Ulaire Otsea to make the Free Peoples player exert a Ring-bound companion twice or return and unbound companion to his or her hand.",
    "TaggedGameText": "Regroup: If you have initiative, discard Úlairë Otsëa to make the Free Peoples player exert a Ring–bound companion twice or return an unbound companion to his or her hand."
-  },
-  {
-   "wiki": "LOTR-EN07S219.0",
-   "GameText": "Fierce. While you have initiative and can spot a Nazgul, Ulaire Toldea?s twilight cost is -6.",
-   "TaggedGameText": "Fierce. While you have initiative and can spot a Nazgûl, Úlairë Toldëa’s twilight cost is –6."
   },
   {
    "wiki": "LOTR-EN07S279.0",
@@ -1963,11 +1908,6 @@
    "TaggedGameText": "If Gandalf is not assigned to a skirmish, spot Shadowfax or exert Gandalf to have him replace an unbound companion in a skirmish."
   },
   {
-   "wiki": "LOTR-EN08S019.0",
-   "GameText": "Spot Gandalf and exert a companion to place a card of that companion?s culture from your discard pile on top of your draw deck.",
-   "TaggedGameText": "Spot Gandalf and exert a companion to place a card of that companion’s culture from your discard pile on top of your draw deck."
-  },
-  {
    "wiki": "LOTR-EN08S024.0",
    "GameText": "Each time a companion takes a wound during a skirmish that involves a [GOLLUM] minion, exert a companion.",
    "TaggedGameText": "Each time a companion takes a wound during a skirmish that involved a [GOLLUM] minion, exert a companion."
@@ -1978,39 +1918,14 @@
    "TaggedGameText": "Ring-bound. To play, add a burden. Skirmish: Add a number of threats equal to the total vitality of the minions Sméagol is skirmishing to discard Sméagol. Regroup: Discard Sméagol to take a [GOLLUM] minion from your discard pile into hand."
   },
   {
-   "wiki": "LOTR-EN08S029.0",
-   "GameText": "Spot Smeagol to play the fellowship?s next site (replacing opponent?s site if necessary). The Shadow number of the fellowship?s next site is -1 until the end of the turn.",
-   "TaggedGameText": "Spot Sméagol to play the fellowship’s next site (replacing opponent’s site if necessary). The Shadow number of the fellowship’s next site is -1 until the end of the turn."
-  },
-  {
    "wiki": "LOTR-EN08S031.0",
    "GameText": "Exert Aragorn to make an unbound companion with the Aragorn signet strength +1 for each threat you spot.",
    "TaggedGameText": "Exert Aragorn to make an unbound companion with the Aragorn signet strength +1 for each threat you can spot."
   },
   {
-   "wiki": "LOTR-EN08S032.0",
-   "GameText": "To play, spot 2 [GONDOR] knights. Maneuver: Discard 2 cards from hand to reveal the top card of an opponent?s draw deck. Choose an opponent who must discard a Shadow card that has a twilight cost that is the same as the twilight cost of the revealed card.",
-   "TaggedGameText": "To play, spot 2 [GONDOR] knights. Maneuver: Discard 2 cards from hand to reveal the top card of an opponent’s draw deck. Choose an opponent who must discard a Shadow card that has a twilight cost that is the same as the twilight cost of the revealed card."
-  },
-  {
-   "wiki": "LOTR-EN08S059.0",
-   "GameText": "When you play this possession, you may add a [RAIDER] token here. While you can spot 6 [RAIDER] tokens and a [RAIDER] Man, the Shadow has initiative, regardless of the Free Peoples player?s hand. Regroup: Add (1) for each [RAIDER] token you can spot. Discard this possession.",
-   "TaggedGameText": "When you play this possession, you may add a [RAIDER] token here. While you can spot 6 [RAIDER] tokens and a [RAIDER] Man, the Shadow has initiative, regardless of the Free Peoples player's hand. Regroup: Add (1) for each [RAIDER] token you can spot. Discard this possession."
-  },
-  {
-   "wiki": "LOTR-EN08S059.1",
-   "GameText": "When you play this possession, you may add a [RAIDER] token here. While you can spot 4 [RAIDER] tokens here and a [RAIDER] Man, the Shadow has initiative, regardless of the Free Peoples player?s hand. Regroup: Add (1) for each [RAIDER] token you can spot. Discard this possession.",
-   "TaggedGameText": "When you play this possession, you may add a [RAIDER] token here. While you can spot 4 [RAIDER] tokens here and a [RAIDER] Man, the Shadow has initiative, regardless of the Free Peoples player's hand. Regroup: Add (1) for each [RAIDER] token you can spot. Discard this possession."
-  },
-  {
    "wiki": "LOTR-EN08S061.0",
-   "GameText": "While you can spot a [RAIDER] minion at site 4K, the Shadow has initiative, regardless of the Free Peoples player?s hand. Response: If a companion is played, discard a [RAIDER] card from hand to add (5). Discard this condition.",
+   "GameText": "While you can spot a [RAIDER] minion at site 4K, the Shadow has initiative, regardless of the Free Peoples player's hand. Response: If a companion is played, discard a [RAIDER] card from hand to add (5). Discard this condition.",
    "TaggedGameText": "While you can spot a [RAIDER] minion at site 4[KING], you have initiative, regardless of the Free Peoples player’s hand. Response: If a companion is played, discard this condition and a [RAIDER] card from hand to add (5)."
-  },
-  {
-   "wiki": "LOTR-EN08S082.0",
-   "GameText": "Make a Nazgul strength +2. If that Nazgul wins this skirmish, the Shadow has initiative until the end of the turn, regardless of the Free Peoples player?s hand.",
-   "TaggedGameText": "Make a Nazgûl strength +2. If that Nazgûl wins this skirmish, the Shadow has initiative until the end of the turn, regardless of the Free Peoples player’s hand."
   },
   {
    "wiki": "LOTR-EN08S087.0",
@@ -2019,18 +1934,13 @@
   },
   {
    "wiki": "LOTR-EN08S088.0",
-   "GameText": "Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: If bearer is Eowyn, add a threat and discard Eowyn?s Shield to discard a hand weapon borne by a minion she is skirmishing.",
+   "GameText": "Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: If bearer is Eowyn, add a threat and discard Eowyn's Shield to discard a hand weapon borne by a minion she is skirmishing.",
    "TaggedGameText": "Bearer must be a [ROHAN] Man. The minion archery total is –1. Skirmish: If bearer is Éowyn, add a threat and discard this possession to discard a hand weapon borne by a minion she is skirmishing."
   },
   {
    "wiki": "LOTR-EN08S092.0",
-   "GameText": "Valiant. While you can spot a [ROHAN] Man, Theoden?s twilight cost is -1. When Theoden is killed, you may play a [ROHAN] companion from your discard pile or draw deck.",
+   "GameText": "Valiant. While you can spot a [ROHAN] Man, Theoden's twilight cost is -1. When Theoden is killed, you may play a [ROHAN] companion from your discard pile or draw deck.",
    "TaggedGameText": "Valiant. While you can spot a [ROHAN] Man, Théoden’s twilight cost is –1. If Théoden is killed, you may play a [ROHAN] companion from your discard pile or draw deck."
-  },
-  {
-   "wiki": "LOTR-EN08S093.0",
-   "GameText": "Regroup: Discard a [SAURON] minion, spot a companion (except the Ring-bearer), and remove X burdens, where X is that companion?s vitality, to return that companion to its owner?s hand.",
-   "TaggedGameText": "Regroup: Discard a [SAURON] minion, spot a companion (except the Ring-bearer), and remove X burdens, where X is that companion's vitality, to return that companion to its owner's hand."
   },
   {
    "wiki": "LOTR-EN08S095.0",
@@ -2054,7 +1964,7 @@
   },
   {
    "wiki": "LOTR-EN08S104.0",
-   "GameText": "While you can spot a [SAURON] minion at site 5K, the Shadow has initiative, regardless of the Free Peoples player?s hand. Response: If a companion is played, discard a [SAURON] card from hand to take control of a site. Discard this condition.",
+   "GameText": "While you can spot a [SAURON] minion at site 5K, the Shadow has initiative, regardless of the Free Peoples player's hand. Response: If a companion is played, discard a [SAURON] card from hand to take control of a site. Discard this condition.",
    "TaggedGameText": "While you can spot a [SAURON] minion at site 5[KING], the Shadow has initiative, regardless of the Free Peoples player’s hand. Response: If a companion is played, discard a [SAURON] card from hand to take control of a site. Discard this condition."
   },
   {
@@ -2071,11 +1981,6 @@
    "wiki": "LOTR-EN09S017.0",
    "GameText": "Bearer must be a [GONDOR] Man. If bearer is Aragorn, he may bear this hand weapon in addition to 1 other hand weapon. Skirmish: Discard this weapon to wound a minion bearer is skirmishing.",
    "TaggedGameText": "Bearer must be a [GONDOR] Man. If bearer is Aragorn, he may bear this hand weapon in addition to 1 other hand weapon. Skirmish: Discard this possession to wound a minion bearer is skirmishing."
-  },
-  {
-   "wiki": "LOTR-EN09S019.0",
-   "GameText": "Bearer must be Cirdan or Gandalf. Fellowship: Remove X culture tokens, where X is equal to bearer?s vitality. Discard this artifact.",
-   "TaggedGameText": "Bearer must be Círdan or Gandalf. Fellowship: Remove X culture tokens, where X is equal to bearer’s vitality. Discard this artifact."
   },
   {
    "wiki": "LOTR-EN09S026.0",
@@ -2208,79 +2113,14 @@
    "TaggedGameText": "Denethor is resistance +1 for each [GONDOR] possession in your discard pile. Maneuver: Spot a [GONDOR] possession borne by a companion and remove that posssession from the game to exert a minion twice."
   },
   {
-   "wiki": "LOTR-EN13S019.0",
-   "GameText": "Spot 3 Elves, spot a Shadow race, and choose a Shadow player to wound each of that player?s minions which is not of that race.",
-   "TaggedGameText": "Spot 3 Elves, spot a Shadow race, and choose a Shadow player to wound each of that player’s minions which is not of that race."
-  },
-  {
-   "wiki": "LOTR-EN13S021.0",
-   "GameText": "Spot 2 Elf archers to make the fellowship archery total +1 (or +2 if a Shadow player has replaced the fellowship?s current site this turn).",
-   "TaggedGameText": "Spot 2 Elf archers to make the fellowship archery total +1 (or +2 if a Shadow player has replaced the fellowship’s current site this turn)."
-  },
-  {
-   "wiki": "LOTR-EN13S049.0",
-   "GameText": "To play, spot Smeagol. When you play this, add a [GOLLUM] token here for each [GOLLUM] card you can spot. Maneuver: Discard this from play or remove 2 tokens from here to spot a Shadow condition and place that condition on top of its owner?s draw deck.",
-   "TaggedGameText": "To play, spot Sméagol. When you play this, add a [GOLLUM] token here for each [GOLLUM]card you can spot. Maneuver: Discard this from play or remove 2 tokens from here to spot a Shadow condition and place that condition on top of its owner’s draw deck."
-  },
-  {
-   "wiki": "LOTR-EN13S056.0",
-   "GameText": "Spot Smeagol and discard 2 [GOLLUM] cards from hand to return a minion with strength 6 or less to its owner?s hand. While this is in your discard pile, Smeagol gains muster.",
-   "TaggedGameText": "Spot Sméagol and discard 2 [GOLLUM]cards from hand to return a minion with strength 6 or less to its owner’s hand. While this is in your discard pile, Sméagol gains muster ."
-  },
-  {
    "wiki": "LOTR-EN13S064.0",
    "GameText": "Denethor is resistance +1 for each [GONDOR] possession in your discard pile. Maneuver: Spot a [GONDOR] possession borne by a companion and remove that possession from the game to exert a minion twice.",
    "TaggedGameText": "Denethor is resistance +1 for each [GONDOR] possession in your discard pile. Maneuver: Spot a [GONDOR] possession borne by a companion and remove that posssession from the game to exert a minion twice."
   },
   {
-   "wiki": "LOTR-EN13S076.0",
-   "GameText": "When you play this, add a [GONDOR] token here for each [GONDOR] companion who has resistance 7 or more. Response: If a minion?s special ability is used, discard this condition or remove 2 [GONDOR] tokens from here to cancel its effect.",
-   "TaggedGameText": "When you play this, add a [GONDOR] token here for each [GONDOR] companion who has resistance 7 or more. Response: If a minion’s special ability is used, discard this condition or remove 2 [GONDOR] tokens from here to cancel its effect."
-  },
-  {
-   "wiki": "LOTR-EN13S083.0",
-   "GameText": "To play, spot a [MEN] minion. When you play this, if you spot a plains site on the adventure path, reinforce 3 [MEN] tokens. Each time the Free Peoples player plays the fellowship?s next site, you may discard a possession from play.",
-   "TaggedGameText": "To play, spot a [MEN] minion. When you play this, if you spot a plains site on the adventure path, reinforce 3 [MEN] tokens. Each time the Free Peoples player plays the fellowship’s next site, you may discard a possession from play."
-  },
-  {
-   "wiki": "LOTR-EN13S114.0",
-   "GameText": "Regroup: Discard this minion from play (or exert this minion if the fellowship?s next site is an underground site) and spot another [ORC] minion to return that minion to your hand.",
-   "TaggedGameText": "Regroup: Discard this minion from play (or exert this minion if the fellowship’s next site is an underground site) and spot another [ORC] minion to return that minion to your hand."
-  },
-  {
-   "wiki": "LOTR-EN13S120.0",
-   "GameText": "While you can spot 3 underground sites, each [ORC] Orc gains muster. Shadow: Discard this condition from play and spot an [ORC] minion to replace the fellowship?s current site with an underground site from your adventure deck.",
-   "TaggedGameText": "While you can spot 3 underground sites, each [ORC] Orc gains muster . Shadow: Discard this condition from play and spot an [ORC] minion to replace the fellowship’s current site with an underground site from your adventure deck."
-  },
-  {
-   "wiki": "LOTR-EN13S133.0",
-   "GameText": "When you play this, you may reinforce a [ROHAN] token. Each time a Shadow player replaces the fellowship?s current site, you may spot another [ROHAN] Man to make, until the regroup phase, the fellowship archery total +2 and the minion archery total -2.",
-   "TaggedGameText": "When you play this, you may reinforce a [ROHAN] token. Each time a Shadow player replaces the fellowship’s current site, you may spot another [ROHAN] Man to make, until the regroup phase, the fellowship archery total +2 and the minion archery total –2."
-  },
-  {
    "wiki": "LOTR-EN13S147.0",
    "GameText": "When you play this, add a [SHIRE] token here. At the start of the regroup phase, you may discard this from play or remove a token from here to heal a [SHIRE] companion.",
    "TaggedGameText": "When you play this, add a [SHIRE] token here. At the start of the regoup phase, you may discard this from play or remove a token from here to heal a [SHIRE] companion."
-  },
-  {
-   "wiki": "LOTR-EN13S164.0",
-   "GameText": "To play, spot an [URUK-HAI] minion. When you play this, if you spot a battleground site on the adventure path, reinforce 3 [URUK-HAI] tokens. Each time the Free Peoples player plays the fellowship?s next site, you may discard a condition from play.",
-   "TaggedGameText": "To play, spot an [URUK-HAI] minion. When you play this, if you spot a battleground site on the adventure path, reinforce 3 [URUK-HAI] tokens. Each time the Free Peoples player plays the fellowship’s next site, you may discard a condition from play."
-  },
-  {
-   "wiki": "LOTR-EN15A006.0",
-   "GameText": "Spell. Spot Gandalf and an unbound companion skirmishing a minion to use Gandalf?s resistance to resolve that skirmish instead of that companion?s strength.",
-   "TaggedGameText": "Spell . Spot Gandalf and an unbound companion skirmishing a minion to use Gandalf’s resistance to resolve that skirmish instead of that companion’s strength."
-  },
-  {
-   "wiki": "LOTR-EN15A012.0",
-   "GameText": "Hunter 3. (While skirmishing a non-hunter character, this character is strength +3.) When you play Gorbag, you may discard a card from the top of the Free Peoples player?s deck for each hunter character you can spot.",
-   "TaggedGameText": "Hunter 3. (While skirmishing a non-hunter character, this character is strength +3.) When you play Gorbag, you may discard a card from the top of the Free Peoples player’s deck for each hunter character you can spot."
-  },
-  {
-   "wiki": "LOTR-EN15A013.0",
-   "GameText": "Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Eomer?s twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Eomer strength +2.",
-   "TaggedGameText": "Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Éomer’s twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Éomer strength +2."
   },
   {
    "wiki": "LOTR-EN15O001.0",
@@ -2318,29 +2158,9 @@
    "TaggedGameText": "Spot an Elf to make the fellowship archery total +1 for each minion with twilight cost of 2 or less that you can spot."
   },
   {
-   "wiki": "LOTR-EN15S026.0",
-   "GameText": "Aid - (1). (At the start of the maneuver phase, you may add(1) to transfer this to a companion.) Each time you transfer this to a companion, you may exert an Elf to make the fellowship?s current site a forest until the end of the turn.",
-   "TaggedGameText": "Aid – (1). (At the start of the maneuver phase, you may add (1) to transfer this to a companion.) Each time you transfer this to a companion, you may exert an Elf to make the fellowship’s current site a forest until the end of the turn."
-  },
-  {
    "wiki": "LOTR-EN15S030.0",
-   "GameText": "Leaflock?s twilight cost is -1 for each Ent you can spot. While you can spot 4 other Ents, Leaflock is strength +4.",
+   "GameText": "Leaflock's twilight cost is -1 for each Ent you can spot. While you can spot 4 other Ents, Leaflock is strength +4.",
    "TaggedGameText": "Leaflock’s twilight cost is -1 for each Ent you can spot. While you can spot 3 other Ents, Leaflock is strength +4."
-  },
-  {
-   "wiki": "LOTR-EN15S033.0",
-   "GameText": "Spell. Spot Gandalf and an unbound companion skirmishing a minion to use Gandalf?s resistance to resolve that skirmish instead of that companion?s strength.",
-   "TaggedGameText": "Spell . Spot Gandalf and an unbound companion skirmishing a minion to use Gandalf’s resistance to resolve that skirmish instead of that companion’s strength."
-  },
-  {
-   "wiki": "LOTR-EN15S038.0",
-   "GameText": "To play, spot 3 [GANDALF] companions. Each time Treebeard wins a skirmish, the first Shadow player must exert X minions, where X is the difference between Treebeard?s strength and the losing character?s strength.",
-   "TaggedGameText": "To play, spot 3 [GANDALF] companions. Each time Treebeard wins a skirmish, the first Shadow player must exert X minions, where X is the difference between Treebeard’s strength and the losing character’s strength."
-  },
-  {
-   "wiki": "LOTR-EN15S043.0",
-   "GameText": "At the start of each skirmish involving Gollum, he is strength +X until the end of that skirmish, where X is the Ring-bearer?s strength.",
-   "TaggedGameText": "At the start of each skirmish involving Gollum, he is strength +X until the end of that skirmish, where X is the Ring-bearer’s strength."
   },
   {
    "wiki": "LOTR-EN15S046.0",
@@ -2359,13 +2179,8 @@
   },
   {
    "wiki": "LOTR-EN15S051.0",
-   "GameText": "Spot Gollum or Smeagol to play a minion?from your draw deck. If that minion is a [GOLLUM] minion, you may also play a Shadow possession or Shadow condition from your draw deck. Shuffle your draw deck.",
+   "GameText": "Spot Gollum or Smeagol to play a minion from your draw deck. If that minion is a [GOLLUM] minion, you may also play a Shadow possession or Shadow condition from your draw deck. Shuffle your draw deck.",
    "TaggedGameText": "Spot Gollum or Sméagol to play a minion from your draw deck. If that minion is a [GOLLUM] minion, you may also play a Shadow possession or Shadow condition from your draw deck."
-  },
-  {
-   "wiki": "LOTR-EN15S052.0",
-   "GameText": "Spot Frodo and Smeagol to discard a minion. That minion?s owner may make each minion strength -2 until the end of the turn to prevent that.",
-   "TaggedGameText": "Spot Frodo and Sméagol to discard a minion. That minion’s owner may make each minion strength –2 until the end of the turn to prevent that."
   },
   {
    "wiki": "LOTR-EN15S061.0",
@@ -2373,64 +2188,14 @@
    "TaggedGameText": "Ranger. Hunter 1. When this companion is in your starting fellowship, he is twilight cost –1. Skirmish: Remove a [GONDOR] token or exert a [GONDOR] Man to make the site number of a minion +2."
   },
   {
-   "wiki": "LOTR-EN15S076.0",
-   "GameText": "When you play this, spot 2 [MEN] Men to randomly reveal a site from the Free Peoples player?s adventure deck. Note its cardtitle. Each site on the adventure path with the same card title as the selected site loses its gametext.",
-   "TaggedGameText": "When you play this, spot 2 [MEN] Men to randomly reveal a site from the Free Peoples player’s adventure deck. Note its cardtitle. Each site on the adventure path with the same card title as the selected site loses its gametext."
-  },
-  {
    "wiki": "LOTR-EN15S081.0",
    "GameText": "To play, spot a [MEN] Man. Bearer must be a companion. Bearer cannot take wounds during the archery phase. At the start of the regroup phase, discard this condition.",
    "TaggedGameText": "To play, spot a [MEN] Man. Bearer must be a companion (except the Ring-bearer). Bearer cannot take wounds during the archery phase. At the start of the regroup phase, discard this condition."
   },
   {
-   "wiki": "LOTR-EN15S085.0",
-   "GameText": "Exert your [MEN] Man and spot an unbound companion bearing 3 or more cards to return each Free Peoples card that companion bears to its owner?s hand. The Free Peoples player may add a burden to discard those cards instead.",
-   "TaggedGameText": "Exert your [MEN] Man and spot an unbound companion bearing 3 or more cards to return each Free Peoples card that companion bears to its owner’s hand. The Free Peoples player may add a burden to discard those cards instead."
-  },
-  {
-   "wiki": "LOTR-EN15S090.0",
-   "GameText": "At the start of the regroup phase, the Free People?s player may liberate a site. You may spot 3 Men to prevent this. Maneuver: Spot another [MEN] Man and exert this minion to take control of a site.",
-   "TaggedGameText": "At the start of the regroup phase, the Free People’s player may liberate a site. You may spot 3 Men to prevent this. Maneuver: Spot another [MEN] Man and exert this minion to take control of a site."
-  },
-  {
-   "wiki": "LOTR-EN15S092.0",
-   "GameText": "Maneuver: If the Free People?s player has at least 1 site in his or her adventure deck, exert 2 [MEN] Men to randomly choose a site from that deck. Replace the fellowship?s current site with that site.",
-   "TaggedGameText": "Maneuver: If the Free People’s player has at least 1 site in his or her adventure deck, exert 2 [MEN] Men to randomly choose a site from that deck. Replace the fellowship’s current site with that site."
-  },
-  {
-   "wiki": "LOTR-EN15S109.0",
-   "GameText": "Hunter 3. (While skirmishing a non-hunter character, this character is strength +3.) When you play Gorbag, you may discard a card from the top of the Free Peoples player?s deck for each hunter character you can spot.",
-   "TaggedGameText": "Hunter 3. (While skirmishing a non-hunter character, this character is strength +3.) When you play Gorbag, you may discard a card from the top of the Free Peoples player’s deck for each hunter character you can spot."
-  },
-  {
-   "wiki": "LOTR-EN15S113.0",
-   "GameText": "While you can spot a [ORC] Orc, the Free Peoples player cannot replace the fellowship?s current site. Shadow: Exert an [ORC] minion and remove (2) to reveal the bottom card of your draw deck. If it is an [ORC] Orc, take it into hand. Otherwise, discard it.",
-   "TaggedGameText": "While you can spot a [ORC] Orc, the Free Peoples player cannot replace the fellowship’s current site. Shadow: Exert an [ORC] minion and remove (2) to reveal the bottom card of your draw deck. If it is an [ORC] Orc, take it into hand. Otherwise, discard it."
-  },
-  {
-   "wiki": "LOTR-EN15S115.0",
-   "GameText": "To play, exert an [ORC] minion. Plays on the fellowship?s current site. This site cannot be replaced. While the fellowship is at this site, each Troll is strength +1.",
-   "TaggedGameText": "To play, exert an [ORC] minion. Plays on the fellowship’s current site. This site cannot be replaced. While the fellowship is at this site, each Troll is strength +1."
-  },
-  {
-   "wiki": "LOTR-EN15S123.0",
-   "GameText": "Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Eomer?s twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Eomer strength +2.",
-   "TaggedGameText": "Valiant. Hunter 2. (While skirmishing a non-hunter character, this character is strength +2.) While you can spot a [ROHAN] Man, Éomer’s twilight cost is -1. Skirmish: Discard a [ROHAN] card from hand to make Éomer strength +2."
-  },
-  {
    "wiki": "LOTR-EN15S130.0",
-   "GameText": "While you can spot a valiant Man, this companion?s twilight cost is -1. While no opponent controls a site, this companion is strength +2.",
+   "GameText": "While you can spot a valiant Man, this companion's twilight cost is -1. While no opponent controls a site, this companion is strength +2.",
    "TaggedGameText": "While you can spot a valiant Man, this companion’s twilight cost is -1. This companion is strength +2 while no opponent controls a site."
-  },
-  {
-   "wiki": "LOTR-EN15S138.0",
-   "GameText": "Valiant. While you can spot a [ROHAN] Man, this companion?s twilight cost is -1. This companion is strength +1 for each hunter minion you can spot.",
-   "TaggedGameText": "Valiant. While you can spot a [ROHAN] Man, this companion’s twilight cost is -1. This companion is strength +1 for each hunter minion you can spot."
-  },
-  {
-   "wiki": "LOTR-EN15S162.0",
-   "GameText": "Damage +1. Each time Lurtz wins a skirmish, the Free People?s player must exert X companions, where X is the current region number.",
-   "TaggedGameText": "Damage +1 . Each time Lurtz wins a skirmish, the Free People’s player must exert X companions, where X is the current region number."
   },
   {
    "wiki": "LOTR-EN15S167.0",
@@ -2438,13 +2203,8 @@
    "TaggedGameText": "Fierce. During a fierce skirmish involving this minion, he gains hunter 4 ."
   },
   {
-   "wiki": "LOTR-EN15S174.0",
-   "GameText": "Damage +1. Skirmish: Spot a Free Peoples player?s site on the adventure path and exert this minion twice to exchange the spotted site with a site you control. You now control the spotted site.",
-   "TaggedGameText": "Damage +1 . Skirmish: Spot a Free Peoples player’s site on the adventure path and exert this minion twice to exchange the spotted site with a site you control. You now control the spotted site."
-  },
-  {
    "wiki": "LOTR-EN15S181.0",
-   "GameText": "Remove 2 threats to play a Nazgul. That Nazgul is twilight cost -2 and gains hunter?2 (While skirmishing a non-hunter character, this character is strength +2.) until the start of the regroup phase.",
+   "GameText": "Remove 2 threats to play a Nazgul. That Nazgul is twilight cost -2 and gains hunter 2 (While skirmishing a non-hunter character, this character is strength +2.) until the start of the regroup phase.",
    "TaggedGameText": "Remove 2 threats to play a Nazgûl. That Nazgûl is twilight cost –2 and gains hunter 2 until the start of the regroup phase."
   },
   {
@@ -2738,136 +2498,56 @@
   "LOTR-EN00W015.1",
   "LOTR-EN00W016.1",
   "LOTR-EN00W016.2",
-  "LOTR-EN01S235.1",
   "LOTR-EN13S190.1",
   "LOTR-EN15S081.1"
  ],
  "revisionWithoutIssuer": [],
+ "unknownIssuer": [],
  "noImage": [
   {
    "gempId": null,
    "wikiId": "LOTR-DE00T001.0",
    "file": null,
    "what": "card"
+  },
+  {
+   "gempId": "1_235",
+   "wikiId": "LOTR-EN01S235.1",
+   "file": null,
+   "what": "version"
+  },
+  {
+   "gempId": "1_263",
+   "wikiId": "LOTR-EN01S263.1",
+   "file": null,
+   "what": "version"
+  },
+  {
+   "gempId": "1_284",
+   "wikiId": "LOTR-EN01S284.0",
+   "file": null,
+   "what": "card"
+  },
+  {
+   "gempId": "2_96",
+   "wikiId": "LOTR-EN02S096.0",
+   "file": null,
+   "what": "card"
+  },
+  {
+   "gempId": "6_33",
+   "wikiId": "LOTR-EN06S033.1",
+   "file": null,
+   "what": "version"
+  },
+  {
+   "gempId": "7_302",
+   "wikiId": "LOTR-EN07S302.1",
+   "file": null,
+   "what": "version"
   }
  ],
- "uniqueFromGemp": [
-  {
-   "gempId": "103_112",
-   "wiki": "LOTR-ENV3S112.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_25",
-   "wiki": "LOTR-ENV3S025.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_28",
-   "wiki": "LOTR-ENV3S028.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_29",
-   "wiki": "LOTR-ENV3S029.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_30",
-   "wiki": "LOTR-ENV3S030.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_35",
-   "wiki": "LOTR-ENV3S035.0",
-   "unique": 3
-  },
-  {
-   "gempId": "103_39",
-   "wiki": "LOTR-ENV3S039.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_4",
-   "wiki": "LOTR-ENV3S004.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_49",
-   "wiki": "LOTR-ENV3S049.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_51",
-   "wiki": "LOTR-ENV3S051.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_55",
-   "wiki": "LOTR-ENV3S055.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_57",
-   "wiki": "LOTR-ENV3S057.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_63",
-   "wiki": "LOTR-ENV3S063.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_64",
-   "wiki": "LOTR-ENV3S064.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_65",
-   "wiki": "LOTR-ENV3S065.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_81",
-   "wiki": "LOTR-ENV3S081.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_86",
-   "wiki": "LOTR-ENV3S086.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_87",
-   "wiki": "LOTR-ENV3S087.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_92",
-   "wiki": "LOTR-ENV3S092.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_93",
-   "wiki": "LOTR-ENV3S093.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_94",
-   "wiki": "LOTR-ENV3S094.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_95",
-   "wiki": "LOTR-ENV3S095.0",
-   "unique": 2
-  },
-  {
-   "gempId": "103_97",
-   "wiki": "LOTR-ENV3S097.0",
-   "unique": 3
-  }
- ],
+ "uniqueFromGemp": [],
  "oddDataPage": [],
  "akaWithoutRecord": [],
  "timeline": [],
@@ -2953,7 +2633,7 @@
   "gempOnly": 0,
   "gempCopyWithoutWikiCard": 0,
   "sharedGempId": 0,
-  "reprintMismatch": 1,
+  "reprintMismatch": 0,
   "reprintOfReprint": 0,
   "reprintOfUnknown": 0,
   "reprintRevisionIgnored": 1,
@@ -2961,15 +2641,16 @@
   "wikiWithoutGempId": 125,
   "pcErrataMissingOnWiki": 0,
   "erratumNotRecordedOnWiki": 0,
-  "valueMismatch": 68,
+  "valueMismatch": 64,
   "keywordNotOnWiki": 0,
   "gameTextNumbers": 10,
   "textHygiene": 0,
-  "gameTextFields": 260,
-  "decipherErrataWithoutDate": 7,
+  "gameTextFields": 220,
+  "decipherErrataWithoutDate": 6,
   "revisionWithoutIssuer": 0,
-  "noImage": 1,
-  "uniqueFromGemp": 23,
+  "unknownIssuer": 0,
+  "noImage": 7,
+  "uniqueFromGemp": 0,
   "oddDataPage": 0,
   "akaWithoutRecord": 0,
   "timeline": 0,

@@ -5102,39 +5102,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "LOTR-EN00W038",
-   "gemp_id": "15_207",
-   "set": "0",
-   "number": 38,
-   "wiki": "/Gandalf,_Powerful_Guide_(0W38)",
-   "collInfo": "0W38",
-   "rarity": "W",
-   "revs": [
-    {
-     "revision": 0,
-     "fields": {
-      "culture": "Gandalf",
-      "side": "Free Peoples",
-      "type": "Companion",
-      "title": "Gandalf",
-      "subtitle": "Powerful Guide",
-      "unique": 1,
-      "subtypes": "Wizard",
-      "twilight": 4,
-      "strength": 8,
-      "vitality": 4,
-      "resistance": 7,
-      "canBearRing": false,
-      "gameText": "To play, spot 2 Hobbits. Each time you play a spell, you may add a burden to wound a minion. At the start of each skirmish involving Gandalf, you may draw a card and then discard a card from your hand."
-     },
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00W038.0_card.jpg",
-      "portrait": "/1X/EN/15/LOTR-EN15S029.0_portrait.jpg"
-     }
-    }
-   ]
   }
  ]
 }

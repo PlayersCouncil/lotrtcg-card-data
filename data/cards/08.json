@@ -858,7 +858,7 @@
       "unique": 4,
       "subtypes": "Fellowship",
       "twilight": 1,
-      "gameText": "Spot Gandalf and exert a companion to place a card of that companion?s culture from your discard pile on top of your draw deck.",
+      "gameText": "Spot Gandalf and exert a companion to place a card of that companion's culture from your discard pile on top of your draw deck.",
       "lore": "“‘Lord Denethor is a Steward only.'”"
      },
      "images": {
@@ -1351,7 +1351,7 @@
       "unique": 4,
       "subtypes": "Fellowship,Regroup",
       "twilight": 0,
-      "gameText": "Spot Smeagol to play the fellowship?s next site (replacing opponent?s site if necessary). The Shadow number of the fellowship?s next site is -1 until the end of the turn.",
+      "gameText": "Spot Smeagol to play the fellowship's next site (replacing opponent's site if necessary). The Shadow number of the fellowship's next site is -1 until the end of the turn.",
       "lore": "“...the very crown of this bitter road.”"
      },
      "images": {
@@ -1480,7 +1480,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "To play, spot 2 [GONDOR] knights. Maneuver: Discard 2 cards from hand to reveal the top card of an opponent?s draw deck. Choose an opponent who must discard a Shadow card that has a twilight cost that is the same as the twilight cost of the revealed card."
+      "gameText": "To play, spot 2 [GONDOR] knights. Maneuver: Discard 2 cards from hand to reveal the top card of an opponent's draw deck. Choose an opponent who must discard a Shadow card that has a twilight cost that is the same as the twilight cost of the revealed card."
      },
      "images": {
       "1x": "/1X/EN/08/LOTR-EN08S032.0_card.jpg",
@@ -2824,7 +2824,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "When you play this possession, you may add a [RAIDER] token here. While you can spot 6 [RAIDER] tokens and a [RAIDER] Man, the Shadow has initiative, regardless of the Free Peoples player?s hand. Regroup: Add (1) for each [RAIDER] token you can spot. Discard this possession."
+      "gameText": "When you play this possession, you may add a [RAIDER] token here. While you can spot 6 [RAIDER] tokens and a [RAIDER] Man, the Shadow has initiative, regardless of the Free Peoples player's hand. Regroup: Add (1) for each [RAIDER] token you can spot. Discard this possession."
      },
      "images": {
       "1x": "/1X/EN/08/LOTR-EN08S059.0_card.jpg",
@@ -2840,7 +2840,7 @@
      "releaseDate": "2022-07-07",
      "batch": "pc-2022-07-07",
      "fields": {
-      "gameText": "When you play this possession, you may add a [RAIDER] token here. While you can spot 4 [RAIDER] tokens here and a [RAIDER] Man, the Shadow has initiative, regardless of the Free Peoples player?s hand. Regroup: Add (1) for each [RAIDER] token you can spot. Discard this possession."
+      "gameText": "When you play this possession, you may add a [RAIDER] token here. While you can spot 4 [RAIDER] tokens here and a [RAIDER] Man, the Shadow has initiative, regardless of the Free Peoples player's hand. Regroup: Add (1) for each [RAIDER] token you can spot. Discard this possession."
      },
      "images": {
       "1x": "/1X/EN/08/LOTR-EN08S059.1_card.jpg",
@@ -2941,7 +2941,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 1,
-      "gameText": "While you can spot a [RAIDER] minion at site 4K, the Shadow has initiative, regardless of the Free Peoples player?s hand. Response: If a companion is played, discard a [RAIDER] card from hand to add (5). Discard this condition."
+      "gameText": "While you can spot a [RAIDER] minion at site 4K, the Shadow has initiative, regardless of the Free Peoples player's hand. Response: If a companion is played, discard a [RAIDER] card from hand to add (5). Discard this condition."
      },
      "images": {
       "1x": "/1X/EN/08/LOTR-EN08S061.0_card.jpg",
@@ -3878,7 +3878,7 @@
       "unique": 4,
       "subtypes": "Skirmish",
       "twilight": 2,
-      "gameText": "Make a Nazgul strength +2. If that Nazgul wins this skirmish, the Shadow has initiative until the end of the turn, regardless of the Free Peoples player?s hand."
+      "gameText": "Make a Nazgul strength +2. If that Nazgul wins this skirmish, the Shadow has initiative until the end of the turn, regardless of the Free Peoples player's hand."
      },
      "images": {
       "1x": "/1X/EN/08/LOTR-EN08S082.0_card.jpg",
@@ -4151,7 +4151,7 @@
       "unique": 1,
       "subtypes": "Shield",
       "twilight": 1,
-      "gameText": "Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: If bearer is Eowyn, add a threat and discard Eowyn?s Shield to discard a hand weapon borne by a minion she is skirmishing.",
+      "gameText": "Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: If bearer is Eowyn, add a threat and discard Eowyn's Shield to discard a hand weapon borne by a minion she is skirmishing.",
       "lore": "“‘Up Eorlingas! Fear no darkness!'”"
      },
      "images": {
@@ -4348,7 +4348,7 @@
       "resistance": 6,
       "canBearRing": false,
       "signet": "Aragorn",
-      "gameText": "Valiant. While you can spot a [ROHAN] Man, Theoden?s twilight cost is -1. When Theoden is killed, you may play a [ROHAN] companion from your discard pile or draw deck.",
+      "gameText": "Valiant. While you can spot a [ROHAN] Man, Theoden's twilight cost is -1. When Theoden is killed, you may play a [ROHAN] companion from your discard pile or draw deck.",
       "lore": "“...into their minds a blackness came, and they thought no more of war, but only of hiding and of crawling, and of death.”"
      },
      "images": {
@@ -4400,7 +4400,7 @@
       "unique": 4,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "Regroup: Discard a [SAURON] minion, spot a companion (except the Ring-bearer), and remove X burdens, where X is that companion?s vitality, to return that companion to its owner?s hand.",
+      "gameText": "Regroup: Discard a [SAURON] minion, spot a companion (except the Ring-bearer), and remove X burdens, where X is that companion's vitality, to return that companion to its owner's hand.",
       "lore": "“‘...spear shall be shaken, shield shall be splintered....'”"
      },
      "images": {
@@ -4938,7 +4938,7 @@
       "unique": 1,
       "subtypes": "Support Area",
       "twilight": 2,
-      "gameText": "While you can spot a [SAURON] minion at site 5K, the Shadow has initiative, regardless of the Free Peoples player?s hand. Response: If a companion is played, discard a [SAURON] card from hand to take control of a site. Discard this condition.",
+      "gameText": "While you can spot a [SAURON] minion at site 5K, the Shadow has initiative, regardless of the Free Peoples player's hand. Response: If a companion is played, discard a [SAURON] card from hand to take control of a site. Discard this condition.",
       "lore": "“‘Need brooks no delay, yet late is better than never....'”"
      },
      "images": {
