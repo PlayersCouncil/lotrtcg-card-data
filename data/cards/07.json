@@ -3522,7 +3522,7 @@
      "gemp_id": "57_80",
      "fields": {
       "title": "Anduril",
-      "strengthMod": "0",
+      "strengthMod": null,
       "gameText": "Bearer must be Aragorn. He is strength +2 for each minion he is skirmishing. Assignment: Add a threat to make Aragorn defender +1 (limit +1)."
      },
      "images": {
