@@ -398,9 +398,10 @@
           "enum": [
             "Decipher",
             "PC",
-            "Gemp"
+            "Gemp",
+            "Enola"
           ],
-          "description": "PC: the Player's Council. Gemp: a correction Gemp plays the card with that is neither Decipher's errata nor the PC's"
+          "description": "PC: the Player's Council. Gemp: a correction Gemp plays the card with that is neither Decipher's errata nor the PC's. Enola: the maker of the Hobbit Draft Game"
         },
         "releaseDate": {
           "type": "string"

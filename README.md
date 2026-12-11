@@ -70,14 +70,14 @@ A card record is a wiki card, whether or not Gemp has it:
 - **The card itself is in `revs`**, revision by revision in order.
   - Revision 0 is the card as first printed, with every field it has, and that printing's `images`. Every record has it, first.
   - A later revision's `fields` are only what it changes; anything not listed stays as the revision before left it.
-  - `issuer` (on a later revision) is `Decipher`, `PC` (the Player's Council) or `Gemp`. `Gemp` marks a correction Gemp plays the card with that is neither Decipher's errata nor a PC erratum (a clause the printed card left out, for instance); it has no `batch`.
+  - `issuer` (on a later revision) is `Decipher`, `PC` (the Player's Council), `Gemp` or `Enola` (the maker of the Hobbit Draft Game, on that game's cards). `Gemp` marks a correction Gemp plays the card with that is neither Decipher's errata nor a PC erratum (a clause the printed card left out, for instance); it has no `batch`.
   - A revision that changes the card type carries `type`; allies and sites carry `homeSites` (`["2T", "8T"]`).
   - A revision that **removes** a printed value gives it as `null` (`"signet": null`, `"subtypes": null`, `"strengthMod": null`). From that revision on the card has no such value. The wiki writes these as words (`None`; `0` for a stat modifier): the build reads each as the null it stands for, so none of them is in the data as a string.
   - A later revision carries its own `images`, with a `portrait` only where it differs from revision 0's.
 - `unique` is how many copies of the card a player may have in play: `1` for a unique card (one dot before its title), `2` or `3` for a two- or three-dot card, `4` for a card with no dot.
   - The wiki records only unique or not, so the dots of a two- or three-dot card are Gemp's; the report lists each one taken from there. A number of dots on the wiki itself stands over Gemp's.
 - **Which revision is "the card" depends on who is asking**, so the data doesn't pick one. What Gemp does:
-  - Under the card's `gemp_id`, Gemp plays the card with Decipher's and Gemp's revisions applied. For a Decipher set that leaves the PC's revisions out. Any other set (the V-sets, the Hobbit Draft Game) has no errata blueprints, so there the PC's revisions apply too.
+  - Under the card's `gemp_id`, Gemp plays the card with Decipher's and Gemp's revisions applied. For a Decipher set that leaves the PC's revisions out. Any other set (the V-sets, the Hobbit Draft Game) has no errata blueprints, so there every revision applies, whoever issued it.
   - A PC erratum of a Decipher card is a blueprint of its own in Gemp (`51_40`, set + 50). That blueprint is the `gemp_id` of the revision it plays: the card with every revision up to that one applied.
 - Companions with no printed resistance have resistance 6 (how they're ruled in post-Shadows play); the wiki stores that 6.
 - `lang` holds the card in other languages, by language code: `fields` (only what differs from English) and `images`, each where the wiki has it. `{}` is a language the card is known to be printed in and nothing more. A language's printings (standard, foil) are one entry.

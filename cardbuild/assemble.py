@@ -30,6 +30,10 @@ from .gemp import in_ranges, split_id
 ISSUER_PC = "PC"
 ISSUER_DECIPHER = "Decipher"
 ISSUER_GEMP = "Gemp"
+# The maker of the Hobbit Draft Game, who issues that game's revisions
+ISSUER_ENOLA = "Enola"
+# Every issuer the data writes (the schema's list). A revision of any other is listed in the report.
+ISSUERS = (ISSUER_DECIPHER, ISSUER_PC, ISSUER_GEMP, ISSUER_ENOLA)
 # Whose revisions make up a card under its own Gemp ID: Decipher's errata, and the corrections Gemp plays the card
 # with that are neither Decipher's nor the PC's (a clause the print left out, say). The PC's errata are not among
 # them: on Gemp those are a blueprint of their own (set + 50).
@@ -466,6 +470,8 @@ class Build:
             issuer = issuer_of(release)
             if revision > 0 and not issuer:
                 self.report["revisionWithoutIssuer"].append({"wiki": release["ID"]})
+            elif revision > 0 and issuer not in ISSUERS:
+                self.report["unknownIssuer"].append({"wiki": release["ID"], "issuer": issuer})
             version = {
                 "wikiId": release["ID"],
                 "revision": revision,
@@ -711,8 +717,9 @@ class Build:
 
         if plays:
             # A set whose PC errata are blueprints of their own (set 1's are set 51) leaves them to those.
-            # Any other set (the V-sets, the Hobbit Draft Game) has its PC revisions in the card itself.
-            issuers = BASE_ISSUERS if self._has_errata_set(split_id(gemp_id)[0]) else BASE_ISSUERS | {ISSUER_PC}
+            # Any other set (the V-sets, the Hobbit Draft Game) has every revision in the card itself, whoever
+            # issued it.
+            issuers = BASE_ISSUERS if self._has_errata_set(split_id(gemp_id)[0]) else {version["issuer"] for version in versions}
             current, _ = self.layer(versions, issuers)
             self.played[gemp_id] = {"id": gemp_id, "kind": "card", "wikiId": card["ID"], **facts, **current, "versions": versions}
             if errata_version:

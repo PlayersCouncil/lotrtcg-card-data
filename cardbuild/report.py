@@ -185,6 +185,7 @@ SECTIONS = [
     ("gameTextFields", "English cards whose GameText and TaggedGameText say different things on the wiki (the data has GameText)"),
     ("decipherErrataWithoutDate", "Decipher errata revisions without a release date"),
     ("revisionWithoutIssuer", "Revisions without an issuer"),
+    ("unknownIssuer", "Revisions whose issuer is none the data knows (add it to the build's and the schema's issuers, or correct the wiki)"),
     ("noImage", "English cards, revisions and alternate printings with no image in the tree"),
     ("uniqueFromGemp", "Two- and three-dot cards: the number of dots is Gemp's, since the wiki records only unique or not"),
     ("oddDataPage", "Wiki cards not stored on Data:<card page>/Data (page is the card's page as worked out, if any)"),

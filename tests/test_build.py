@@ -577,6 +577,18 @@ def test_aka_is_the_cards_nicknames():
         build_from(wiki_fixture(), aka={"LOTR-EN99S999": ["Nobody"]})
 
 
+def test_every_issuer_the_build_knows_is_in_the_schema_and_any_other_is_reported():
+    schema = json.loads((FIXTURES.parent.parent / "schema" / "card-set.schema.json").read_text(encoding="utf-8"))
+    assert schema["$defs"]["laterRevision"]["properties"]["issuer"]["enum"] == list(assemble.ISSUERS)
+    wiki = wiki_fixture()
+    next(r for r in wiki["releases"] if r["ID"] == "HDG-EN30S043.1")["Issuer"] = "Somebody New"
+    build, records = build_from(wiki)
+    assert build.report["unknownIssuer"] == [{"wiki": "HDG-EN30S043.1", "issuer": "Somebody New"}]
+    assert not run()[0].report["unknownIssuer"] and "unknownIssuer" in dict(report.SECTIONS)
+    # In a set with no errata blueprints Gemp plays the card with every revision, whoever issued it
+    assert records[BILBO]["revs"][1]["issuer"] == "Somebody New" and build.played["30_43"]["gameText"] == "Burglar. Revised."
+
+
 def test_the_wiki_issuer_name_is_written_short():
     assert assemble.issuer_of({"Issuer": "Player's Council"}) == "PC"
     assert assemble.issuer_of({"Issuer": "Decipher"}) == "Decipher" and assemble.issuer_of({"Issuer": ""}) is None
@@ -599,7 +611,7 @@ def test_hobbit_draft_game_card_is_played_with_its_pc_revision(built):
     assert bilbo["gemp_id"] == "30_43" and first["fields"]["gameText"] == "Burglar."
     # No errata blueprint for set 30 (there is no set 80): the revision has no Gemp ID of its own,
     # and Gemp plays 30_43 with it applied
-    assert revision == {"revision": 1, "issuer": "PC", "fields": {"gameText": "Burglar. Revised."},
+    assert revision == {"revision": 1, "issuer": "Enola", "fields": {"gameText": "Burglar. Revised."},
                         "images": {"1x": "/1X/EN/30/HDG-EN30S043.1_card.jpg"}}
     assert build.played["30_43"]["gameText"] == "Burglar. Revised."
     assert first["images"] == {"1x": "/1X/EN/30/HDG-EN30S043.0_card.jpg"}
