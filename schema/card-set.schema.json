@@ -175,7 +175,7 @@
       "type": "object",
       "minProperties": 1,
       "additionalProperties": false,
-      "description": "Revision 0 of a reprint: only what the printing shows otherwise than its original's revision 0. A value is the printing's own; null says the original has a value here and this printing has none. A field not listed is the original's",
+      "description": "Revision 0 of a reprint: only what the printing shows otherwise than its original with Decipher's errata applied. A value is the printing's own; null says the original has a value here and this printing has none. A field not listed is the original's",
       "properties": {
         "culture": {
           "type": [
@@ -367,7 +367,7 @@
         "revision"
       ],
       "additionalProperties": false,
-      "description": "Revision 0 of a reprint: the printing's own images, and `fields` only where it shows something otherwise than its original. With neither, the wiki has no English printing under this ID",
+      "description": "A reprint's one revision: the printing's own images, and `fields` only where it shows something otherwise than its original. With neither, the wiki has no English printing under this ID",
       "properties": {
         "revision": {
           "const": 0
@@ -529,7 +529,7 @@
         "alts": {
           "type": "array",
           "minItems": 1,
-          "description": "Printings of this card that were never physical (a tournament prize image, say): listed here, with no record of their own",
+          "description": "Printings of this card that were never physical, each with no record of its own: the wiki's (a tournament prize image, say), and the art cards Gemp has as copies of the card under a picture of their own",
           "items": {
             "type": "object",
             "required": [
@@ -538,16 +538,22 @@
             "additionalProperties": false,
             "properties": {
               "id": {
-                "$ref": "#/$defs/wikiId"
+                "$ref": "#/$defs/wikiId",
+                "description": "The printing's ID. An art card of Gemp's has the ID its picture is named by"
               },
-              "gemp_id": {
-                "$ref": "#/$defs/gempId",
-                "description": "The Gemp ID the printing is under, where Gemp has it"
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Where several art cards share an `id` (the prize versions of one piece of art), which of them this is; left out for revision 0"
               },
               "wiki": {
                 "type": "string",
                 "pattern": "^/",
-                "description": "The printing's own page on the wiki, as a path like the card's"
+                "description": "The printing's own page on the wiki, as a path like the card's, where it has one"
+              },
+              "gemp_id": {
+                "$ref": "#/$defs/gempId",
+                "description": "The Gemp ID the printing is under, where Gemp has it"
               },
               "subset": {
                 "type": "string"
@@ -569,17 +575,15 @@
         ]
       },
       "then": {
-        "description": "A reprint: its revision 0 is measured against its original, and it has no reprints or alts of its own",
+        "description": "A reprint: revision 0 only, measured against its original, and no reprints or alts of its own",
         "properties": {
           "revs": {
+            "maxItems": 1,
             "prefixItems": [
               {
                 "$ref": "#/$defs/printedReprint"
               }
-            ],
-            "items": {
-              "$ref": "#/$defs/laterRevision"
-            }
+            ]
           },
           "reprints": false,
           "alts": false

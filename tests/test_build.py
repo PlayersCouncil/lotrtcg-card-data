@@ -317,18 +317,39 @@ def test_the_same_text_typed_another_way_is_no_difference():
     assert assemble.same_value(4, 4) and not assemble.same_value(4, "4") and assemble.same_value(None, None)
 
 
-def test_a_reprints_later_revision_changes_the_reprint():
+def test_a_reprint_has_revision_0_only():
     wiki = wiki_fixture()
     promo = next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN00S013.0")
     promo["GameText"] = "Archer. Promo wording."
     wiki["releases"].append({**promo, "ID": "LOTR-EN00S013.1", "Revision": "1", "Issuer": "Decipher", "ReleaseDate": "2002-09-03",
                              "GameText": "Archer.", "PromoText": "", "ImageFilename": "", "PortraitFilename": ""})
-    _, records = build_from(wiki)
-    first, later = records[PROMO]["revs"]
+    build, records = build_from(wiki)
+    (first,) = records[PROMO]["revs"]  # errata are the original's: the reprint's later row is left out, and reported
     assert first["fields"] == {"gameText": "Archer. Promo wording.", "lore": None, "promoText": "Promo line."}
-    # Only what the revision changes of the reprint: the lore it never had is not removed again
-    assert later == {"revision": 1, "issuer": "Decipher", "releaseDate": "2002-09-03", "batch": "decipher-2002-09-03",
-                     "fields": {"gameText": "Archer."}}
+    assert build.report["reprintRevisionIgnored"] == [{"wiki": "LOTR-EN00S013.1", "reprintOf": "LOTR-EN01S050.0"}]
+    assert not any(b["id"] == "decipher-2002-09-03" for b in build.batches.values())
+    assert not any(e["wikiId"] == "LOTR-EN00S013.1" for e in build.report["noImage"])
+
+
+def reprint_of_axe(wiki, game_text):
+    """The fixtures with Wrong Card made a reprint of Axe Strike that reads game_text."""
+    axe = next(c for c in wiki["cards"] if c["ID"] == "LOTR-EN01S003.0")
+    next(c for c in wiki["cards"] if c["ID"] == "LOTR-EN01A003.0").update(
+        Title="Axe Strike", Culture=axe["Culture"], CardType=axe["CardType"], ReprintBaseID="LOTR-EN01S003.0")
+    row = next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S003.0")
+    wiki["releases"].append({**row, "ID": "LOTR-EN01A003.0", "BaseCardID": "LOTR-EN01A003.0", "GameText": game_text})
+    return wiki
+
+
+def test_a_reprint_is_measured_against_its_original_with_deciphers_errata():
+    # Axe Strike was printed with "Old text." and Decipher's erratum made it "Decipher errata text."
+    _, records = build_from(reprint_of_axe(wiki_fixture(), "Decipher errata text."))
+    assert records[WRONG]["reprintOf"] == AXE and "fields" not in records[WRONG]["revs"][0]
+    _, records = build_from(reprint_of_axe(wiki_fixture(), "Old text."))
+    assert records[WRONG]["revs"][0]["fields"] == {"gameText": "Old text."}  # a printing from before the erratum
+    # The PC's erratum of Legolas ("Archer. Errata.") is no Decipher printing: the promo's "Archer." is no difference
+    _, records = build_from(wiki_fixture())
+    assert "gameText" not in records[PROMO]["revs"][0]["fields"]
 
 
 def test_a_reprint_has_its_own_languages():
@@ -405,17 +426,31 @@ def test_reprints_that_point_at_each_other_fail_the_build():
         build_from(wiki)
 
 
-def test_a_gemp_copy_no_wiki_card_names_is_reported(tmp_path):
+def test_a_gemp_copy_with_its_own_picture_is_an_art_card_of_the_card_it_copies(tmp_path):
     mapping_file = tmp_path / "blueprintMapping.txt"
-    mapping_file.write_text("# promos\n0_13,1_50\n1_366,1_50,LOTR-EN01U050.0\ngl_theOneRing,1_3\n", encoding="utf-8")
-    assert gemp.load_pictures(mapping_file) == {"1_366": "LOTR-EN01U050.0"}
+    mapping_file.write_text("# promos\n0_13,1_50\n1_366,1_50,LOTR-EN01S050.1\n1_367,1_50,LOTR-EN01U050.0\n1_368,1_50\n"
+                            "1_369,1_99,LOTR-EN01U099.0\n1_370,1_50,LOTR-EN01S003.0\ngl_theOneRing,1_3\n", encoding="utf-8")
+    pictures = gemp.load_pictures(mapping_file)
+    assert pictures == {"1_366": "LOTR-EN01S050.1", "1_367": "LOTR-EN01U050.0", "1_369": "LOTR-EN01U099.0", "1_370": "LOTR-EN01S003.0"}
     index = cdn.Cdn(json.loads((FIXTURES / "manifest.json").read_text()), CDN, TREE)
     build = assemble.Build(CONFIG, wiki_fixture(), gemp.load_blueprints(FIXTURES / "gemp" / "cards"), gemp.load_mapping(mapping_file),
-                           index, OVERRIDES, {}, pictures=gemp.load_pictures(mapping_file))
+                           index, OVERRIDES, {}, pictures=pictures)
     records, _ = build.run()
-    assert build.report["gempCopyWithoutWikiCard"] == [
-        {"gempId": "1_366", "copyOf": "1_50", "wiki": "LOTR-EN01S050.0", "title": "Legolas", "picture": "LOTR-EN01U050.0"}]
-    assert records[LEGOLAS]["reprints"] == [PROMO]  # the data lists wiki cards only
+    # Listed on the card it copies, by the ID its picture is named by; the second of an ID says which it is
+    assert records[LEGOLAS]["alts"] == [
+        {"id": "LOTR-EN01S050", "revision": 1, "gemp_id": "1_366",
+         "images": {"1x": "/1X/EN/01/LOTR-EN01S050.1_card.jpg", "4x": "/4X/EN/01/LOTR-EN01S050.1_card.jpg"}},
+        {"id": "LOTR-EN01U050", "gemp_id": "1_367"}]
+    assert records[LEGOLAS]["reprints"] == [PROMO] and "LOTR-EN01U050" not in records  # not reprints, not records
+    assert {"gempId": "1_367", "wikiId": "LOTR-EN01U050.0", "file": "LOTR-EN01U050.0_card.jpg", "what": "alt"} in build.report["noImage"]
+    # No picture of its own, no wiki card for the original, or a picture that is a wiki card's: only the report has it
+    assert sorted(build.report["gempCopyWithoutWikiCard"], key=lambda e: e["gempId"]) == [
+        {"gempId": "1_368", "copyOf": "1_50", "wiki": "LOTR-EN01S050.0", "title": "Legolas", "picture": None},
+        {"gempId": "1_369", "copyOf": "1_99", "wiki": None, "title": "Gemp Only Card", "picture": "LOTR-EN01U099.0"},
+        {"gempId": "1_370", "copyOf": "1_50", "wiki": "LOTR-EN01S050.0", "title": "Legolas", "picture": "LOTR-EN01S003.0"}]
+    jsonschema = pytest.importorskip("jsonschema")
+    schema = json.loads((FIXTURES.parent.parent / "schema" / "card-set.schema.json").read_text(encoding="utf-8"))
+    jsonschema.validate({"set": "1", "cards": [records[LEGOLAS]]}, schema)
 
 
 def test_wiki_is_the_page_the_card_is_stored_under(built):

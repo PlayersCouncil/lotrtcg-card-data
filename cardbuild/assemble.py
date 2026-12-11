@@ -5,9 +5,10 @@ the card. A record says which card it is; the card itself is in `revs`: revision
 with every field, and each later revision has only what it changes.
 
 A physical printing of another card (the wiki's ReprintBaseID: a promo, an alternate image, a later set's reprint)
-is a record too, with `reprintOf` naming its original. Its revision 0 has only what the printing shows otherwise
-than the original, and the original lists it in `reprints`. A printing that was never physical is listed on its
-original instead, in `alts`.
+is a record too, with `reprintOf` naming its original. It has a revision 0 and no other, with only what the
+printing shows otherwise than the original as Decipher's errata left it, and the original lists it in `reprints`.
+A printing that was never physical is listed on its original instead, in `alts`: the wiki's, and the art cards
+Gemp has as copies of a card under a picture of their own.
 
 Card facts, revision history, which card is a printing of which and each card's wiki page come from the wiki. Gemp
 supplies which blueprint IDs exist and which are copies of which: a record's `gemp_id` is the ID the wiki card
@@ -82,6 +83,8 @@ ENGLISH_ID = re.compile(r"^[A-Z]+-EN")
 
 # A wiki card ID's set and number: LOTR-EN | 01 | S | 050 | .0
 ID_PARTS = re.compile(r"^[A-Z]+-[A-Z]{2}([0-9A-Z]{2})[A-Z](\d{3})(?:\.|$)")
+# A wiki ID with its revision, as blueprintMapping.txt names a copy's own picture: LOTR-EN01U298.0
+PICTURE_ID = re.compile(r"^[A-Z]+-[A-Z]{2}[0-9A-Z]{2}[A-Z]\d{3}\.(\d+)$")
 # A V-set's wiki ID: V1 is Gemp set 101
 V_SET = re.compile(r"^V(\d+)$")
 V_SET_OFFSET = 100
@@ -319,13 +322,23 @@ class Build:
                 self.report["reprintMismatch"].append({
                     "wiki": card["ID"], "gempId": self.gemp_of[card["ID"]], "gempCopyOf": copied, "gempCard": gemp_card["ID"],
                     "wikiReprintOf": original["ID"] if original is not None else None})
+        self.art_of = collections.defaultdict(list)
         for alternate, base in self.mapping.items():
-            # A copy Gemp has that the wiki doesn't: the data can't list it until it is a wiki card
-            if alternate not in named and self._wanted(alternate):
-                card = self.card_of.get(base)
+            # A copy Gemp has that no wiki card names. One with a picture of its own is an art card: the same card
+            # under other art, listed on the card it copies. Without a picture to tell it by, or without a wiki
+            # card to list it on, there is nothing to say of it but in the report.
+            if alternate in named or not self._wanted(alternate):
+                continue
+            card = self.card_of.get(base)
+            if card is not None and self._original(card) is not None:
+                card = self._original(card)
+            picture = self.pictures.get(alternate)
+            if card is not None and picture and PICTURE_ID.match(picture) and picture not in self.cards_by_id:
+                self.art_of[card["ID"]].append((alternate, picture))
+            else:
                 self.report["gempCopyWithoutWikiCard"].append({
                     "gempId": alternate, "copyOf": base, "wiki": card["ID"] if card is not None else None,
-                    "title": self.blueprints.get(base, {}).get("title"), "picture": self.pictures.get(alternate)})
+                    "title": self.blueprints.get(base, {}).get("title"), "picture": picture})
         for card in self.english:
             # Foil (F) and rare foil (RF) printings never get Gemp blueprints of their own (Ketura, 2026-11-01)
             if card.get("Subset") in IGNORED_SUBSETS:
@@ -419,12 +432,17 @@ class Build:
         self.batches[key]["cards"] += 1
         return key
 
-    def _versions(self, card, inherited_portrait=None):
+    def _versions(self, card, inherited_portrait=None, printed_only=False):
         """The card's English rows as revisions, in order, each with the fields its row gives and its images.
-        inherited_portrait is the portrait a printing of another card would show without one of its own."""
+        inherited_portrait is the portrait a printing of another card would show without one of its own.
+        printed_only leaves out every row after revision 0 (and lists it in the report): a reprint is a printing,
+        and errata are the original's."""
         versions = []
         base_portrait = self._base_portrait(card) or inherited_portrait
         for release in self._revisions(card):
+            if printed_only and int(release["Revision"] or 0) > 0:
+                self.report["reprintRevisionIgnored"].append({"wiki": release["ID"], "reprintOf": card["ReprintBaseID"]})
+                continue
             changes = {}
             for wiki_field, field in VERSION_FIELDS.items():
                 value = to_value(field, release.get(wiki_field))
@@ -547,7 +565,8 @@ class Build:
         where it has one other than its original's."""
         if card["ID"] not in self._versions_of:
             original = self._original(card)
-            versions = self._versions(card, self._base_portrait(original) if original is not None else None)
+            versions = self._versions(card, self._base_portrait(original) if original is not None else None,
+                                      printed_only=original is not None)
             if original is None:
                 if self.gemp_of.get(card["ID"]):
                     self._gemp_dots(self._blueprint_id(card), card, versions)
@@ -572,8 +591,10 @@ class Build:
         return {**self._card_fields(card), **printed}
 
     def _reprint_baseline(self, original):
-        """What a reprint's revision 0 is measured against: its original as first printed."""
-        return self._printed(original)
+        """What a reprint is measured against: its original with every erratum of Decipher's applied. The PC's
+        errata and Gemp's corrections are not part of it: no Decipher printing shows those."""
+        current, _ = self.layer(self._card_versions(original), {ISSUER_DECIPHER})
+        return {**self._printed(original), **current}
 
     def run(self):
         """(records, batches): the records by wiki ID, and the errata batches. Also sets self.played."""
@@ -623,13 +644,17 @@ class Build:
                   "collInfo": card.get("CollInfo") or None, "rarity": card.get("Rarity") or None}
         return {key: value for key, value in record.items() if value is not None}
 
-    def _later_revs(self, card, versions, standing, errata_version=None, errata_id=None):
-        """The revisions after revision 0, each with only what it changes of the card as it stood (`standing`,
-        which is brought up to each revision in turn). Reports the revisions, and a revision 0, with no image."""
-        revs = []
+    def _report_no_image(self, card, versions):
+        """Report the card's revisions that have no image, revision 0 included."""
         for version in versions:
             self._no_image("version" if version["revision"] else "card", self.gemp_of.get(card["ID"]), version["wikiId"],
                            self._file(version), version.get("images"))
+
+    def _later_revs(self, versions, standing, errata_version, errata_id):
+        """The revisions after revision 0, each with only what it changes of the card as it stood (`standing`,
+        which is brought up to each revision in turn)."""
+        revs = []
+        for version in versions:
             if version["revision"] == 0:
                 continue
             rev = {key: version[key] for key in ("revision", "issuer", "releaseDate", "batch") if version[key] is not None}
@@ -672,7 +697,8 @@ class Build:
         first = {"revision": 0, "fields": {key: value for key, value in standing.items() if value is not None}}
         if base and base.get("images"):
             first["images"] = base["images"]
-        record["revs"] = [first, *self._later_revs(card, versions, standing, errata_version, errata_id)]
+        self._report_no_image(card, versions)
+        record["revs"] = [first, *self._later_revs(versions, standing, errata_version, errata_id)]
 
         if plays:
             # A set whose PC errata are blueprints of their own (set 1's are set 51) leaves them to those.
@@ -701,18 +727,28 @@ class Build:
                 alt["images"] = images
             alts.append({key: value for key, value in alt.items() if value is not None})
             self._no_image("alt", alt.get("gemp_id"), printing["ID"], release.get("ImageFilename") or None, images)
+        for gemp_copy, picture in self.art_of.get(card["ID"], []):
+            # An art card of Gemp's: known by its Gemp ID and its picture, which is named as a wiki ID would be
+            file = picture + "_card.jpg"
+            alt = {"id": stem(picture), "revision": int(PICTURE_ID.match(picture).group(1)) or None, "gemp_id": gemp_copy}
+            images = self._images({"ImageFilename": file}, base_portrait)
+            if images:
+                alt["images"] = images
+            alts.append({key: value for key, value in alt.items() if value is not None})
+            self._no_image("alt", gemp_copy, picture, file, images)
         if alts:
-            record["alts"] = alts
+            record["alts"] = sorted(alts, key=lambda alt: (alt["id"], alt.get("revision", 0)))
         return record
 
     def _reprint(self, card, original):
         """The record of a physical printing of another card. It says which card it is and has its own images and
-        languages; of the card itself, its revision 0 has only what this printing shows otherwise than the
-        original: a value of its own, or null for a value the original has and this printing doesn't."""
+        languages; of the card itself it has a revision 0 and no other, with only what this printing shows
+        otherwise than the original (_reprint_baseline): a value of its own, or null for a value the original has
+        and this printing doesn't."""
         versions = self._card_versions(card)
         base = versions[0] if versions and versions[0]["revision"] == 0 else None
         record = self._head(card, original)
-        standing = dict(self._reprint_baseline(original))
+        standing = self._reprint_baseline(original)
         first = {"revision": 0}
         if base:
             printed, _ = self.layer([base], ())
@@ -721,7 +757,7 @@ class Build:
             for field in FIELDS:
                 if same_value(printed.get(field), standing.get(field)):
                     continue
-                differs[field] = standing[field] = printed.get(field)
+                differs[field] = printed.get(field)
                 if printed.get(field) is None:
                     self.report["reprintWithoutValue"].append({"wiki": card["ID"], "reprintOf": original["ID"], "field": field})
             if differs:
@@ -730,7 +766,8 @@ class Build:
                 first["images"] = base["images"]
         else:
             self._no_image("card", self.gemp_of.get(card["ID"]), card["ID"], None, None)
-        record["revs"] = [first, *self._later_revs(card, versions, standing)]
+        self._report_no_image(card, versions)
+        record["revs"] = [first]
         lang = self._lang(card)
         if lang:
             record["lang"] = lang
