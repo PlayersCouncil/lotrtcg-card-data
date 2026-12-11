@@ -1336,7 +1336,16 @@
     "ES": {},
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN06U028",
+     "gemp_id": "6_130",
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06U028.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN06S029",
@@ -5689,7 +5698,16 @@
     "ES": {},
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN06U122",
+     "gemp_id": "6_129",
+     "images": {
+      "1x": "/1X/EN/06/LOTR-EN06U122.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN06S123",
@@ -5779,9 +5797,6 @@
    "revs": [
     {
      "revision": 0,
-     "fields": {
-      "gameText": "Plays to your support area. Skirmish: Spot Smeagol and discard 3 cards from hand to wound a minion Smeagol is skirmishing once (or twice if that minion is a [WRAITH] minion)."
-     },
      "images": {
       "1x": "/1X/EN/06/LOTR-EN06S125.0_card.jpg",
       "2x": "/2X/EN/06/LOTR-EN06S125.0_card.jpg",

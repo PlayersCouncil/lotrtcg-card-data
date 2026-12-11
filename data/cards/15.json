@@ -1297,6 +1297,15 @@
       "portrait": "/1X/EN/15/LOTR-EN15S038.0_portrait.jpg"
      }
     }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN15O038",
+     "gemp_id": "15_209",
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O038.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -1892,6 +1901,15 @@
       "2x": "/2X/EN/15/LOTR-EN15S056.0_card.jpg",
       "4x": "/4X/EN/15/LOTR-EN15S056.0_card.jpg",
       "portrait": "/1X/EN/15/LOTR-EN15S056.0_portrait.jpg"
+     }
+    }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN15O056",
+     "gemp_id": "15_208",
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15O056.0_card.jpg"
      }
     }
    ]
@@ -2948,6 +2966,15 @@
       "2x": "/2X/EN/15/LOTR-EN15S086.0_card.jpg",
       "4x": "/4X/EN/15/LOTR-EN15S086.0_card.jpg",
       "portrait": "/1X/EN/15/LOTR-EN15S086.0_portrait.jpg"
+     }
+    }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN15U086",
+     "gemp_id": "15_211",
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15U086.0_card.jpg"
      }
     }
    ]
@@ -6535,6 +6562,15 @@
    ],
    "reprints": [
     "LOTR-EN15A018"
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN15U193",
+     "gemp_id": "15_210",
+     "images": {
+      "1x": "/1X/EN/15/LOTR-EN15U193.0_card.jpg"
+     }
+    }
    ]
   },
   {

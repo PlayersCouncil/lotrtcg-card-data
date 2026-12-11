@@ -1714,7 +1714,16 @@
       "1x": "/1X/IT/05/LOTR-IT05S022.0_card.jpg"
      }
     }
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN05U022",
+     "gemp_id": "5_129",
+     "images": {
+      "1x": "/1X/EN/05/LOTR-EN05U022.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN05S023",

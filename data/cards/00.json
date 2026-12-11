@@ -111,6 +111,9 @@
    "revs": [
     {
      "revision": 0,
+     "fields": {
+      "gameText": "Underground. Maneuver: Discard a tale from play or from hand to heal your companion."
+     },
      "images": {
       "1x": "/1X/EN/00/LOTR-EN00S006.0_card.jpg",
       "portrait": "/1X/EN/00/LOTR-EN00S006.0_portrait.jpg"
@@ -136,18 +139,6 @@
      "images": {
       "1x": "/1X/EN/00/LOTR-EN00S007.0_card.jpg",
       "portrait": "/1X/EN/00/LOTR-EN00S007.0_portrait.jpg"
-     }
-    },
-    {
-     "revision": 1,
-     "issuer": "Decipher",
-     "releaseDate": "2002-09-03",
-     "batch": "decipher-2002-09-03",
-     "fields": {
-      "gameText": "Tale. Bearer must be a Dwarf. At the start of each fellowship phase when the fellowship is at site 4 or higher, you may draw a card for each Dwarf companion."
-     },
-     "images": {
-      "1x": "/1X/EN/00/LOTR-EN00S007.1_card.jpg"
      }
     }
    ]
@@ -5114,6 +5105,7 @@
   },
   {
    "id": "LOTR-EN00W038",
+   "gemp_id": "15_207",
    "set": "0",
    "number": 38,
    "wiki": "/Gandalf,_Powerful_Guide_(0W38)",

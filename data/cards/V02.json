@@ -956,6 +956,15 @@
       "portrait": "/1X/EN/V2/LOTR-ENV2S029.0_portrait.jpg"
      }
     }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-ENV2U029",
+     "gemp_id": "102_100",
+     "images": {
+      "1x": "/1X/EN/V2/LOTR-ENV2U029.0_card.jpg"
+     }
+    }
    ]
   },
   {

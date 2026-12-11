@@ -91,7 +91,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09U002",
+     "gemp_id": "9_60",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09U002.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S003",
@@ -140,7 +149,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09O003",
+     "gemp_id": "9_55",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09O003.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S004",
@@ -203,7 +221,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09O004",
+     "gemp_id": "9_56",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09O004.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S005",
@@ -673,7 +700,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09U014",
+     "gemp_id": "9_54",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09U014.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S015",
@@ -1351,7 +1387,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09U028",
+     "gemp_id": "9_59",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09U028.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S029",
@@ -1647,7 +1692,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09U033",
+     "gemp_id": "9_53",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09U033.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S034",
@@ -1751,7 +1805,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09O035",
+     "gemp_id": "9_58",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09O035.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S036",
@@ -2012,7 +2075,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09U041",
+     "gemp_id": "9_61",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09U041.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S042",
@@ -2289,7 +2361,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN09U047",
+     "gemp_id": "9_57",
+     "images": {
+      "1x": "/1X/EN/09/LOTR-EN09U047.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN09S048",

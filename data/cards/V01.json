@@ -136,6 +136,15 @@
       "4x": "/4X/EN/V1/LOTR-ENV1S003.2_card.jpg"
      }
     }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-ENV1O003",
+     "gemp_id": "101_103",
+     "images": {
+      "1x": "/1X/EN/V1/LOTR-ENV1O003.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -746,6 +755,16 @@
       "1x": "/1X/EN/V1/LOTR-ENV1S020.1_card.jpg",
       "2x": "/2X/EN/V1/LOTR-ENV1S020.1_card.jpg",
       "4x": "/4X/EN/V1/LOTR-ENV1S020.1_card.jpg"
+     }
+    }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-ENV1U020",
+     "revision": 1,
+     "gemp_id": "101_101",
+     "images": {
+      "1x": "/1X/EN/V1/LOTR-ENV1U020.1_card.jpg"
      }
     }
    ]
@@ -1486,6 +1505,15 @@
       "portrait": "/1X/EN/V1/LOTR-ENV1S040.0_portrait.jpg"
      }
     }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-ENV1U040",
+     "gemp_id": "101_104",
+     "images": {
+      "1x": "/1X/EN/V1/LOTR-ENV1U040.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -1664,6 +1692,15 @@
       "2x": "/2X/EN/V1/LOTR-ENV1S046.0_card.jpg",
       "4x": "/4X/EN/V1/LOTR-ENV1S046.0_card.jpg",
       "portrait": "/1X/EN/V1/LOTR-ENV1S046.0_portrait.jpg"
+     }
+    }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-ENV1U046",
+     "gemp_id": "101_102",
+     "images": {
+      "1x": "/1X/EN/V1/LOTR-ENV1U046.0_card.jpg"
      }
     }
    ]

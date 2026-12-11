@@ -1659,6 +1659,15 @@
    "reprints": [
     "LOTR-EN13A005",
     "LOTR-EN13O005"
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN13U037",
+     "gemp_id": "13_206",
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13U037.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -6332,6 +6341,15 @@
    },
    "reprints": [
     "LOTR-EN00D008"
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN13O142",
+     "gemp_id": "13_205",
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O142.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -6957,6 +6975,15 @@
    },
    "reprints": [
     "LOTR-EN13A016"
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN13O156",
+     "gemp_id": "13_204",
+     "images": {
+      "1x": "/1X/EN/13/LOTR-EN13O156.0_card.jpg"
+     }
+    }
    ]
   },
   {

@@ -2911,6 +2911,15 @@
    ],
    "reprints": [
     "LOTR-EN18A010"
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN18U080",
+     "gemp_id": "18_150",
+     "images": {
+      "1x": "/1X/EN/18/LOTR-EN18U080.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -4995,6 +5004,15 @@
       "portrait": "/1X/EN/18/LOTR-EN18S138.0_portrait.jpg"
      }
     }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN18U138",
+     "gemp_id": "18_151",
+     "images": {
+      "1x": "/1X/EN/18/LOTR-EN18U138.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -5308,9 +5326,6 @@
    "revs": [
     {
      "revision": 0,
-     "fields": {
-      "gameText": "Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: If bearer is Erkenbrand, you may add (2) to cancel a fierce skirmish involving him. Response: If a [ROHAN] Man is about to take a wound, spot Gandalf and exert bearer to prevent that wound."
-     },
      "images": {
       "1x": "/1X/EN/18/LOTR-EN18S097.0_card.jpg",
       "2x": "/2X/EN/18/LOTR-EN18S097.0_card.jpg",
@@ -5431,9 +5446,6 @@
    "revs": [
     {
      "revision": 0,
-     "fields": {
-      "gameText": "Remove a burden to choose one: assign a [WRAITH] minion to a companion who has resistance 0; or have a [WRAITH] minion lose fierce and gain hunter 2 until the regroup phase."
-     },
      "images": {
       "1x": "/1X/EN/18/LOTR-EN18S133.0_card.jpg",
       "2x": "/2X/EN/18/LOTR-EN18S133.0_card.jpg",
@@ -5569,9 +5581,6 @@
    "revs": [
     {
      "revision": 0,
-     "fields": {
-      "gameText": "Bearer must be a [ROHAN] Man. The minion archery total is -1. Skirmish: If bearer is Erkenbrand, you may add (2) to cancel a fierce skirmish involving him. Response: If a [ROHAN] Man is about to take a wound, spot Gandalf and exert bearer to prevent that wound."
-     },
      "images": {
       "1x": "/1X/EN/18/LOTR-EN18O097.0_card.jpg",
       "foil": "/1X/EN/18/LOTR-EN18G097.0_card.jpg"
@@ -5610,9 +5619,6 @@
    "revs": [
     {
      "revision": 0,
-     "fields": {
-      "gameText": "Remove a burden to choose one: assign a [WRAITH] minion to a companion who has resistance 0; or have a [WRAITH] minion lose fierce and gain hunter 2 until the regroup phase."
-     },
      "images": {
       "1x": "/1X/EN/18/LOTR-EN18O133.0_card.jpg",
       "foil": "/1X/EN/18/LOTR-EN18G133.0_card.jpg"

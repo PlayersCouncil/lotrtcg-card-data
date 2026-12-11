@@ -1323,6 +1323,15 @@
       "portrait": "/1X/EN/17/LOTR-EN17S038.0_portrait.jpg"
      }
     }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN17U038",
+     "gemp_id": "17_158",
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17U038.0_card.jpg"
+     }
+    }
    ]
   },
   {

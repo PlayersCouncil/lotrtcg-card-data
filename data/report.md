@@ -4,9 +4,10 @@ Wiki revision 131952, Gemp `feature/yuletide-2026`, CDN manifest `3362f2a0e53a`.
 
 Where the wiki, Gemp and the CDN disagree. Fix the source (usually the wiki) and the next build picks it up.
 
-## One-off Gemp ID exceptions applied (overrides.json) (2)
+## One-off Gemp ID exceptions applied (overrides.json) (3)
 
 - wiki: `LOTR-EN00S085.0`, gempId: `0_85`, wikiTitle: `Olog-Hai Bestial`, gempTitle: `Beastly Olog-hai`
+- wiki: `LOTR-EN00W038.0`, wikiGempId: ``, gempId: `15_207`
 - wiki: `LOTR-EN18S058.0`, wikiGempId: `18_58`, gempId: `17_35`
 
 ## Wiki cards whose Gemp ID points at a different card (0)
@@ -21,124 +22,17 @@ None.
 
 None.
 
-## Gemp copies of a card (blueprintMapping.txt) that no wiki card names (left out until the wiki has them; picture is the mapping's name for the copy's own image) (108)
+## Gemp copies of a card (blueprintMapping.txt) that no wiki card names and that are no art card to list on it (left out: no picture of their own, a picture that is a wiki card's, or no wiki card for the original) (0)
 
-- gempId: `0_130`, copyOf: `4_117`, wiki: `LOTR-EN04S117.0`, title: `Faramir`, picture: `LOTR-EN00O016.0`
-- gempId: `0_131`, copyOf: `4_270`, wiki: `LOTR-EN04S270.0`, title: `Éowyn`, picture: `LOTR-EN00O017.0`
-- gempId: `101_101`, copyOf: `101_20`, wiki: `LOTR-ENV1S020.0`, title: `Boromir`, picture: `LOTR-ENV1U020.1`
-- gempId: `101_102`, copyOf: `101_46`, wiki: `LOTR-ENV1S046.0`, title: `I See You`, picture: `LOTR-ENV1U046.0`
-- gempId: `101_103`, copyOf: `101_3`, wiki: `LOTR-ENV1S003.0`, title: `Gimli`, picture: `LOTR-ENV1O003.0`
-- gempId: `101_104`, copyOf: `101_40`, wiki: `LOTR-ENV1S040.0`, title: `Ringwraith in Twilight`, picture: `LOTR-ENV1U040.0`
-- gempId: `102_100`, copyOf: `102_29`, wiki: `LOTR-ENV2S029.0`, title: `Saruman`, picture: `LOTR-ENV2U029.0`
-- gempId: `10_123`, copyOf: `10_23`, wiki: `LOTR-EN10S023.0`, title: `Shelob`, picture: `LOTR-EN10U123.0`
-- gempId: `10_124`, copyOf: `10_72`, wiki: `LOTR-EN10S072.0`, title: `Éowyn`, picture: `LOTR-EN10O072.0`
-- gempId: `10_125`, copyOf: `10_6`, wiki: `LOTR-EN10S006.0`, title: `Arwen`, picture: `LOTR-EN10H006.0`
-- gempId: `10_126`, copyOf: `10_116`, wiki: `LOTR-EN10S116.0`, title: `The Tale of the Great Ring`, picture: `LOTR-EN10O116.0`
-- gempId: `10_127`, copyOf: `10_25`, wiki: `LOTR-EN10S025.0`, title: `Aragorn`, picture: `LOTR-EN10U025.0`
-- gempId: `10_128`, copyOf: `10_6`, wiki: `LOTR-EN10S006.0`, title: `Arwen`, picture: `LOTR-EN10U006.0`
-- gempId: `10_129`, copyOf: `10_122`, wiki: `LOTR-EN10S122.0`, title: `Sam`, picture: `LOTR-EN10U122.0`
-- gempId: `11_267`, copyOf: `11_54`, wiki: `LOTR-EN11S054.0`, title: `Aragorn`, picture: `LOTR-EN11U054.0`
-- gempId: `11_268`, copyOf: `11_226`, wiki: `LOTR-EN11S226.0`, title: `The Witch-king`, picture: `LOTR-EN11U226.0`
-- gempId: `11_269`, copyOf: `11_33`, wiki: `LOTR-EN11S033.0`, title: `Gandalf`, picture: `LOTR-EN11O033.0`
-- gempId: `11_270`, copyOf: `11_94`, wiki: `LOTR-EN11S094.0`, title: `Pavise`, picture: `LOTR-EN11U094.0`
-- gempId: `11_271`, copyOf: `11_8`, wiki: `LOTR-EN11S008.0`, title: `Gimli`, picture: `LOTR-EN11H008.0`
-- gempId: `13_204`, copyOf: `13_156`, wiki: `LOTR-EN13S156.0`, title: `Sam`, picture: `LOTR-EN13O156.0`
-- gempId: `13_205`, copyOf: `13_142`, wiki: `LOTR-EN13S142.0`, title: `Bilbo`, picture: `LOTR-EN13O142.0`
-- gempId: `13_206`, copyOf: `13_37`, wiki: `LOTR-EN13S037.0`, title: `Pallando`, picture: `LOTR-EN13U037.0`
-- gempId: `14_16`, copyOf: `14_9`, wiki: `LOTR-EN14S009.0`, title: `Halbarad`, picture: `LOTR-EN14O009.0`
-- gempId: `15_207`, copyOf: `15_29`, wiki: `LOTR-EN15S029.0`, title: `Gandalf`, picture: `LOTR-EN15J029.0`
-- gempId: `15_208`, copyOf: `15_56`, wiki: `LOTR-EN15S056.0`, title: `Aragorn's Bow`, picture: `LOTR-EN15O056.0`
-- gempId: `15_209`, copyOf: `15_38`, wiki: `LOTR-EN15S038.0`, title: `Treebeard`, picture: `LOTR-EN15O038.0`
-- gempId: `15_210`, copyOf: `15_193`, wiki: `LOTR-EN15S193.0`, title: `Mount Doom`, picture: `LOTR-EN15U193.0`
-- gempId: `15_211`, copyOf: `15_86`, wiki: `LOTR-EN15S086.0`, title: `Mûmak Commander`, picture: `LOTR-EN15U086.0`
-- gempId: `17_158`, copyOf: `17_38`, wiki: `LOTR-EN17S038.0`, title: `Saruman`, picture: `LOTR-EN17U038.0`
-- gempId: `18_150`, copyOf: `18_80`, wiki: `LOTR-EN18S080.0`, title: `Gothmog`, picture: `LOTR-EN18U080.0`
-- gempId: `18_151`, copyOf: `18_138`, wiki: `LOTR-EN18S138.0`, title: `Sirannon Ruins`, picture: `LOTR-EN18U138.0`
-- gempId: `19_41`, copyOf: `19_18`, wiki: `LOTR-EN19S018.0`, title: `The Balrog`, picture: `LOTR-EN19U018.0`
-- gempId: `1_366`, copyOf: `1_298`, wiki: `LOTR-EN01S298.0`, title: `Hobbit Stealth`, picture: `LOTR-EN01U298.0`
-- gempId: `1_367`, copyOf: `1_349`, wiki: `LOTR-EN01S349.0`, title: `The Bridge of Khazad-dûm`, picture: `LOTR-EN01U349.0`
-- gempId: `1_368`, copyOf: `1_83`, wiki: `LOTR-EN01S083.0`, title: `Servant of the Secret Fire`, picture: `LOTR-EN01U083.0`
-- gempId: `1_369`, copyOf: `1_127`, wiki: `LOTR-EN01S127.0`, title: `Lurtz`, picture: `LOTR-EN01U127.0`
-- gempId: `1_370`, copyOf: `1_97`, wiki: `LOTR-EN01S097.0`, title: `Boromir`, picture: `LOTR-EN01O097.0`
-- gempId: `1_371`, copyOf: `1_89`, wiki: `LOTR-EN01S089.0`, title: `Aragorn`, picture: `LOTR-EN01O089.0`
-- gempId: `1_372`, copyOf: `1_50`, wiki: `LOTR-EN01S050.0`, title: `Legolas`, picture: `LOTR-EN01O050.0`
-- gempId: `1_373`, copyOf: `1_173`, wiki: `LOTR-EN01S173.0`, title: `Goblin Armory`, picture: `LOTR-EN01O173.0`
-- gempId: `1_374`, copyOf: `1_299`, wiki: `LOTR-EN01S299.0`, title: `Hobbit Sword`, picture: `LOTR-EN01U299.0`
-- gempId: `1_375`, copyOf: `1_365`, wiki: `LOTR-EN01S365.0`, title: `Aragorn`, picture: `LOTR-EN01U365.0`
-- gempId: `1_376`, copyOf: `1_72`, wiki: `LOTR-EN01S072.0`, title: `Gandalf`, picture: `LOTR-EN01U072.0`
-- gempId: `1_377`, copyOf: `1_302`, wiki: `LOTR-EN01S302.0`, title: `Merry`, picture: `LOTR-EN01O302.0`
-- gempId: `1_378`, copyOf: `1_50`, wiki: `LOTR-EN01S050.0`, title: `Legolas`, picture: `LOTR-EN01H050.0`
-- gempId: `1_379`, copyOf: `1_30`, wiki: `LOTR-EN01S030.0`, title: `Arwen`, picture: `LOTR-EN01O030.0`
-- gempId: `1_380`, copyOf: `1_165`, wiki: `LOTR-EN01S165.0`, title: `Cave Troll of Moria`, picture: `LOTR-EN01U165.0`
-- gempId: `1_381`, copyOf: `1_209`, wiki: `LOTR-EN01S209.0`, title: `Blade Tip`, picture: `LOTR-EN01U209.0`
-- gempId: `1_382`, copyOf: `1_231`, wiki: `LOTR-EN01S231.0`, title: `Úlairë Enquëa`, picture: `LOTR-EN01U231.0`
-- gempId: `1_383`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.2`
-- gempId: `1_384`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.3`
-- gempId: `1_385`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.4`
-- gempId: `1_386`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.1`
-- gempId: `1_387`, copyOf: `1_307`, wiki: `LOTR-EN01S307.0`, title: `Pippin`, picture: `LOTR-EN01H307.1`
-- gempId: `1_388`, copyOf: `1_302`, wiki: `LOTR-EN01S302.0`, title: `Merry`, picture: `LOTR-EN01H302.1`
-- gempId: `1_389`, copyOf: `1_143`, wiki: `LOTR-EN01S143.0`, title: `Troop of Uruk-hai`, picture: `LOTR-EN01U143.0`
-- gempId: `1_390`, copyOf: `1_230`, wiki: `LOTR-EN01S230.0`, title: `Úlairë Cantëa`, picture: `LOTR-EN01O230.0`
-- gempId: `1_391`, copyOf: `1_50`, wiki: `LOTR-EN01S050.0`, title: `Legolas`, picture: `LOTR-EN01U050.0`
-- gempId: `1_392`, copyOf: `1_178`, wiki: `LOTR-EN01S178.0`, title: `Goblin Runner`, picture: `LOTR-EN01U178.5`
-- gempId: `1_393`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.0`
-- gempId: `1_394`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.1`
-- gempId: `1_395`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.2`
-- gempId: `1_396`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.3`
-- gempId: `1_397`, copyOf: `1_196`, wiki: `LOTR-EN01S196.0`, title: `They Are Coming`, picture: `LOTR-EN01U196.4`
-- gempId: `1_398`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.0`
-- gempId: `1_399`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.1`
-- gempId: `1_400`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.2`
-- gempId: `1_401`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.3`
-- gempId: `1_402`, copyOf: `1_309`, wiki: `LOTR-EN01S309.0`, title: `Rosie Cotton`, picture: `LOTR-EN01U309.4`
-- gempId: `1_403`, copyOf: `1_72`, wiki: `LOTR-EN01S072.0`, title: `Gandalf`, picture: `LOTR-EN01H072.0`
-- gempId: `1_404`, copyOf: `1_298`, wiki: `LOTR-EN01S298.0`, title: `Hobbit Stealth`, picture: `LOTR-EN01H298.0`
-- gempId: `1_405`, copyOf: `1_297`, wiki: `LOTR-EN01S297.0`, title: `Hobbit Party Guest`, picture: `LOTR-EN01U297.0`
-- gempId: `2_123`, copyOf: `2_85`, wiki: `LOTR-EN02S085.0`, title: `The Witch-king`, picture: `LOTR-EN02U085.0`
-- gempId: `2_124`, copyOf: `2_102`, wiki: `LOTR-EN02S102.0`, title: `Frodo`, picture: `LOTR-EN02O102.0`
-- gempId: `2_125`, copyOf: `2_51`, wiki: `LOTR-EN02S051.0`, title: `The Balrog`, picture: `LOTR-EN02U051.0`
-- gempId: `2_126`, copyOf: `2_122`, wiki: `LOTR-EN02S122.0`, title: `Gandalf`, picture: `LOTR-EN02O122.0`
-- gempId: `2_127`, copyOf: `2_22`, wiki: `LOTR-EN02S022.0`, title: `Gandalf's Staff`, picture: `LOTR-EN02O022.0`
-- gempId: `2_128`, copyOf: `2_3`, wiki: `LOTR-EN02S003.0`, title: `Dwarven Bracers`, picture: `LOTR-EN02U003.0`
-- gempId: `2_129`, copyOf: `2_52`, wiki: `LOTR-EN02S052.0`, title: `The Balrog`, picture: `LOTR-EN02O052.0`
-- gempId: `2_130`, copyOf: `2_102`, wiki: `LOTR-EN02S102.0`, title: `Frodo`, picture: `LOTR-EN02H102.0`
-- gempId: `2_131`, copyOf: `2_73`, wiki: `LOTR-EN02S073.0`, title: `Watcher in the Water`, picture: `LOTR-EN02U073.0`
-- gempId: `2_132`, copyOf: `2_112`, wiki: `LOTR-EN02S112.0`, title: `A Promise`, picture: `LOTR-EN02U112.0`
-- gempId: `4_366`, copyOf: `4_219`, wiki: `LOTR-EN04S219.0`, title: `Desert Lord`, picture: `LOTR-EN04U219.0`
-- gempId: `4_367`, copyOf: `4_225`, wiki: `LOTR-EN04S225.0`, title: `Easterling Captain`, picture: `LOTR-EN04U225.0`
-- gempId: `4_368`, copyOf: `4_173`, wiki: `LOTR-EN04S173.0`, title: `Saruman`, picture: `LOTR-EN04U173.0`
-- gempId: `4_369`, copyOf: `4_174`, wiki: `LOTR-EN04S174.0`, title: `Saruman's Staff`, picture: `LOTR-EN04U174.0`
-- gempId: `4_370`, copyOf: `4_267`, wiki: `LOTR-EN04S267.0`, title: `Éomer`, picture: `LOTR-EN04U267.0`
-- gempId: `5_129`, copyOf: `5_22`, wiki: `LOTR-EN05S022.0`, title: `Evil-smelling Fens`, picture: `LOTR-EN05U022.0`
-- gempId: `6_129`, copyOf: `6_122`, wiki: `LOTR-EN06S122.0`, title: `The Witch-king`, picture: `LOTR-EN06U122.0`
-- gempId: `6_130`, copyOf: `6_28`, wiki: `LOTR-EN06S028.0`, title: `Ent Horde`, picture: `LOTR-EN06U028.0`
-- gempId: `7_366`, copyOf: `7_79`, wiki: `LOTR-EN07S079.0`, title: `Andúril`, picture: `LOTR-EN07U079.0`
-- gempId: `7_367`, copyOf: `7_112`, wiki: `LOTR-EN07S112.0`, title: `Noble Leaders`, picture: `LOTR-EN07O112.0`
-- gempId: `7_368`, copyOf: `7_53`, wiki: `LOTR-EN07S053.0`, title: `Captured by the Ring`, picture: `LOTR-EN07U053.0`
-- gempId: `7_369`, copyOf: `7_327`, wiki: `LOTR-EN07S327.0`, title: `Sam`, picture: `LOTR-EN07H327.0`
-- gempId: `8_123`, copyOf: `8_102`, wiki: `LOTR-EN08S102.0`, title: `Great Hill Troll`, picture: `LOTR-EN08U102.0`
-- gempId: `8_124`, copyOf: `8_15`, wiki: `LOTR-EN08S015.0`, title: `Gandalf`, picture: `LOTR-EN08O015.0`
-- gempId: `8_125`, copyOf: `8_77`, wiki: `LOTR-EN08S077.0`, title: `Morgul Squealer`, picture: `LOTR-EN08O077.0`
-- gempId: `8_126`, copyOf: `8_113`, wiki: `LOTR-EN08S113.0`, title: `Sting`, picture: `LOTR-EN08O113.0`
-- gempId: `8_127`, copyOf: `8_92`, wiki: `LOTR-EN08S092.0`, title: `Théoden`, picture: `LOTR-EN08U092.0`
-- gempId: `9_53`, copyOf: `9_33`, wiki: `LOTR-EN09S033.0`, title: `Isildur`, picture: `LOTR-EN09U033.0`
-- gempId: `9_54`, copyOf: `9_14`, wiki: `LOTR-EN09S014.0`, title: `Galadriel`, picture: `LOTR-EN09U014.0`
-- gempId: `9_55`, copyOf: `9_3`, wiki: `LOTR-EN09S003.0`, title: `Durin III`, picture: `LOTR-EN09O003.0`
-- gempId: `9_56`, copyOf: `9_4`, wiki: `LOTR-EN09S004.0`, title: `Gimli`, picture: `LOTR-EN09O004.0`
-- gempId: `9_57`, copyOf: `9_47`, wiki: `LOTR-EN09S047.0`, title: `Ithil Stone`, picture: `LOTR-EN09U047.0`
-- gempId: `9_58`, copyOf: `9_35`, wiki: `LOTR-EN09S035.0`, title: `Sapling of the White Tree`, picture: `LOTR-EN09O035.0`
-- gempId: `9_59`, copyOf: `9_28`, wiki: `LOTR-EN09S028.0`, title: `Gollum`, picture: `LOTR-EN09U028.0`
-- gempId: `9_60`, copyOf: `9_2`, wiki: `LOTR-EN09S002.0`, title: `Freca`, picture: `LOTR-EN09U002.0`
-- gempId: `9_61`, copyOf: `9_41`, wiki: `LOTR-EN09S041.0`, title: `Host of Moria`, picture: `LOTR-EN09U041.0`
+None.
 
 ## Wiki cards in their own right that name a Gemp ID another wiki card is played under (0)
 
 None.
 
-## Printings the wiki's ReprintBaseID and Gemp's mapping place under different cards (0)
+## Printings the wiki's ReprintBaseID and Gemp's mapping place under different cards (1)
 
-None.
+- wiki: `LOTR-EN00W038.0`, gempId: `15_207`, gempCopyOf: `15_29`, gempCard: `LOTR-EN15S029.0`, wikiReprintOf: `None`
 
 ## Printings whose ReprintBaseID names another printing (followed to the original) (0)
 
@@ -147,6 +41,10 @@ None.
 ## Printings whose ReprintBaseID names no wiki card (kept as cards in their own right) (0)
 
 None.
+
+## Later revisions the wiki has of a reprint (left out: a reprint has its revision 0 only) (1)
+
+- wiki: `LOTR-EN00S007.1`, reprintOf: `LOTR-EN03S001.0`
 
 ## Reprints with no value where their original has one (null in the data: check the wiki row isn't just incomplete) (36)
 

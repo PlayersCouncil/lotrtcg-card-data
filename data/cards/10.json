@@ -294,7 +294,23 @@
       "1x": "/1X/TW/10/LOTR-TW10S006.0_card.jpg"
      }
     }
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN10H006",
+     "gemp_id": "10_125",
+     "images": {
+      "1x": "/1X/EN/10/LOTR-EN10H006.0_card.jpg"
+     }
+    },
+    {
+     "id": "LOTR-EN10U006",
+     "gemp_id": "10_128",
+     "images": {
+      "1x": "/1X/EN/10/LOTR-EN10U006.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN10S007",
@@ -1207,7 +1223,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN10U123",
+     "gemp_id": "10_123",
+     "images": {
+      "1x": "/1X/EN/10/LOTR-EN10U123.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN10S024",
@@ -1306,6 +1331,15 @@
    },
    "reprints": [
     "LOTR-EN10M001"
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN10U025",
+     "gemp_id": "10_127",
+     "images": {
+      "1x": "/1X/EN/10/LOTR-EN10U025.0_card.jpg"
+     }
+    }
    ]
   },
   {
@@ -3511,7 +3545,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN10O072",
+     "gemp_id": "10_124",
+     "images": {
+      "1x": "/1X/EN/10/LOTR-EN10O072.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN10S073",
@@ -5485,7 +5528,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN10O116",
+     "gemp_id": "10_126",
+     "images": {
+      "1x": "/1X/EN/10/LOTR-EN10O116.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN10S117",
@@ -5771,7 +5823,16 @@
       "1x": "/1X/TW/10/LOTR-TW10S122.0_card.jpg"
      }
     }
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN10U122",
+     "gemp_id": "10_129",
+     "images": {
+      "1x": "/1X/EN/10/LOTR-EN10U122.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN10M001",

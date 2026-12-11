@@ -2322,7 +2322,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN07U053",
+     "gemp_id": "7_368",
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07U053.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN07S054",
@@ -3462,7 +3471,16 @@
       "1x": "/1X/TW/07/LOTR-TW07S079.0_card.jpg"
      }
     }
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN07U079",
+     "gemp_id": "7_366",
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07U079.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN07S080",
@@ -4966,7 +4984,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN07O112",
+     "gemp_id": "7_367",
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07O112.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN07S113",
@@ -14535,7 +14562,16 @@
     },
     "FR": {},
     "IT": {}
-   }
+   },
+   "alts": [
+    {
+     "id": "LOTR-EN07H327",
+     "gemp_id": "7_369",
+     "images": {
+      "1x": "/1X/EN/07/LOTR-EN07H327.0_card.jpg"
+     }
+    }
+   ]
   },
   {
    "id": "LOTR-EN07S328",

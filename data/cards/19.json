@@ -627,6 +627,15 @@
       "portrait": "/1X/EN/19/LOTR-EN19F018.0_portrait.jpg"
      }
     }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN19U018",
+     "gemp_id": "19_41",
+     "images": {
+      "1x": "/1X/EN/19/LOTR-EN19U018.0_card.jpg"
+     }
+    }
    ]
   },
   {
