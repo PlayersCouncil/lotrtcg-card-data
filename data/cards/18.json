@@ -2092,7 +2092,7 @@
   },
   {
    "id": "LOTR-EN18S058",
-   "gemp_id": "17_35",
+   "gemp_id": "18_58",
    "set": "18",
    "number": 58,
    "wiki": "/Soldier%27s_Cache_(18U58)",
@@ -2117,6 +2117,17 @@
       "2x": "/2X/EN/18/LOTR-EN18S058.0_card.jpg",
       "4x": "/4X/EN/18/LOTR-EN18S058.0_card.jpg",
       "portrait": "/1X/EN/18/LOTR-EN18S058.0_portrait.jpg"
+     }
+    }
+   ],
+   "alts": [
+    {
+     "id": "LOTR-EN17S035",
+     "gemp_id": "17_35",
+     "images": {
+      "1x": "/1X/EN/17/LOTR-EN17S035.0_card.jpg",
+      "2x": "/2X/EN/17/LOTR-EN17S035.0_card.jpg",
+      "4x": "/4X/EN/17/LOTR-EN17S035.0_card.jpg"
      }
     }
    ]

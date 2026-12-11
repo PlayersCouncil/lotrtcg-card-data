@@ -8,7 +8,7 @@ Where the wiki, Gemp and the CDN disagree. Fix the source (usually the wiki) and
 
 - wiki: `LOTR-EN00S085.0`, gempId: `0_85`, wikiTitle: `Olog-Hai Bestial`, gempTitle: `Beastly Olog-hai`
 - wiki: `LOTR-EN00W038.0`, wikiGempId: ``, gempId: `15_207`
-- wiki: `LOTR-EN18S058.0`, wikiGempId: `18_58`, gempId: `17_35`
+- gempId: `17_35`, picture: `LOTR-EN17S035.0`
 
 ## Wiki cards whose Gemp ID points at a different card (0)
 
@@ -22,7 +22,7 @@ None.
 
 None.
 
-## Gemp copies of a card (blueprintMapping.txt) that no wiki card names and that are no art card to list on it (left out: no picture of their own, a picture that is a wiki card's, or no wiki card for the original) (0)
+## Gemp IDs no wiki card names that can't be listed on a card either (left out: no picture of their own, a picture that is a wiki card's, or no wiki card for the card they copy) (0)
 
 None.
 
