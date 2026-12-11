@@ -119,8 +119,9 @@ A physical printing of another card (a promo, an alternate image, a masterwork, 
 - A reprint the wiki has no English printing of (a tournament foil printed only in other languages) has a revision 0 with nothing in it, and its printings under `lang`.
 - A printing that was never physical has no record. It is listed on its card in `alts`:
   - one the wiki has (a prize image made for an online tournament), with its own `id`, `wiki` page, `subset`, `collInfo` and `images`, and its `gemp_id` where Gemp has one;
-  - a Gemp ID of the card that no wiki card names and that has a picture of its own: the art cards Gemp has as copies of a card in `blueprintMapping.txt`, and a version of a card that was never printed (Soldier's Cache's 17S35). Its `id` is the ID its picture is named by (`LOTR-EN01U298`), with its `gemp_id` and `images`. Several can share an `id` (the prize versions of one piece of art): each after the first has a `revision`, as its picture's name does (`LOTR-EN01U178.2`).
-- A Gemp ID no wiki card names that has no picture of its own, or that belongs to a card the wiki doesn't have, is not in the data: the report lists it.
+  - an art card of Gemp's: a copy of the card in `blueprintMapping.txt` that no wiki card names and that has a picture of its own. Its `id` is the ID its picture is named by (`LOTR-EN01U298`), with its `gemp_id` and `images`. Several can share an `id` (the prize versions of one piece of art): each after the first has a `revision`, as its picture's name does (`LOTR-EN01U178.2`).
+  - the card itself under another Gemp ID: a Gemp ID of the card that no wiki card names and that has no picture of its own. The entry is its `gemp_id` and nothing else, and it shows the card's own picture. Soldier's Cache has one: the card was printed as 18U58, which is the wiki's card and Gemp's `18_58`, while Gemp's blueprint for it is `17_35`, the card as first laid out for a Rise of Saruman starter, which was never printed.
+- A Gemp ID no wiki card names that belongs to a card the wiki doesn't have is not in the data: the report lists it.
 
 Pin a commit or tag rather than reading `main` if a consumer needs stable data.
 
@@ -161,8 +162,6 @@ rebuild, and with it the report.
 `aka.json` holds the cards' nicknames, by card `id`: `{"aka": {"LOTR-EN01S040": ["…"]}}`. An `id` that is no wiki card fails the build; a wiki card with no record in the data is listed in the report. Its hash is one of the sources in `data/version.json`, so committing a change makes the next scheduled check rebuild.
 
 `overrides.json` holds one-off Gemp ID fixes the wiki can't express. Each rule must match exactly one English wiki card or the build fails, so a rule never silently stops applying. Today there's one: the online game's Gandalf, Powerful Guide (0W38), which the wiki gives no Gemp ID and Gemp has as 15_207.
-
-`overrides.json` → `pictures` names the picture of a Gemp ID that no wiki card names and `blueprintMapping.txt` gives no picture for, so the ID can be listed in `alts` on its card. Each rule is `{gempId, picture, note}`, with the picture named as the mapping's third value would name it. Today there's one: Soldier's Cache. The card was printed as 18U58, which is the wiki's card and Gemp's `18_58`; Gemp's blueprint for it is `17_35`, the card as first laid out for a Rise of Saruman starter, which was never printed. The record has `gemp_id` `18_58`, and `17_35` is an `alt` of it under the picture `LOTR-EN17S035.0`. A rule fails the build once a wiki card names the ID or the mapping names a picture for it, or if the ID belongs to no wiki card.
 
 `overrides.json` → `titles` lists wiki cards that are a printing of a Gemp card under another title, which the build would otherwise take for a wrong Gemp ID and leave out. Today there's one: `0_85`, the French promo of Beastly Olog-hai, which Gemp maps to `11_108`. Each rule is `{wiki, gempId, note}` and must name a wiki card carrying that Gemp ID, or the build fails.
 

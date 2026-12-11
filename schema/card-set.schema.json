@@ -531,17 +531,26 @@
         "alts": {
           "type": "array",
           "minItems": 1,
-          "description": "Printings of this card that were never physical, each with no record of its own: the wiki's (a tournament prize image, say), and the art cards Gemp has as copies of the card under a picture of their own",
+          "description": "Printings of this card that were never physical, each with no record of its own: the wiki's (a tournament prize image, say), and the Gemp IDs of the card that no wiki card names (an art card under a picture of its own, or the card itself under another Gemp ID)",
           "items": {
             "type": "object",
-            "required": [
-              "id"
+            "anyOf": [
+              {
+                "required": [
+                  "id"
+                ]
+              },
+              {
+                "required": [
+                  "gemp_id"
+                ]
+              }
             ],
             "additionalProperties": false,
             "properties": {
               "id": {
                 "$ref": "#/$defs/wikiId",
-                "description": "The printing's ID. An art card of Gemp's has the ID its picture is named by"
+                "description": "The printing's ID. An art card of Gemp's has the ID its picture is named by. Left out where the entry is the card itself under another Gemp ID: it has no picture of its own and shows the card's"
               },
               "revision": {
                 "type": "integer",

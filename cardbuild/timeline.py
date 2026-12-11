@@ -37,7 +37,8 @@ def check(timeline, records):
     revisions = {record["id"]: {rev["revision"] for rev in record.get("revs") or []} for record in records.values()}
     for record in records.values():
         for alt in record.get("alts") or []:
-            revisions.setdefault(alt["id"], revisions[record["id"]])
+            if "id" in alt:  # one without is the card itself under another Gemp ID
+                revisions.setdefault(alt["id"], revisions[record["id"]])
     for record in records.values():
         if record.get("reprintOf"):
             revisions[record["id"]] = revisions[record["id"]] | revisions.get(record["reprintOf"], set())

@@ -12,8 +12,7 @@ WIKI = "https://wiki.lotrtcgpc.net/wiki/"
 CONFIG = {"wiki": {"pages": WIKI}, "sets": {"cards": [[0, 19], [30, 33], [100, 149]], "errata": [[50, 69]]}}
 TREE = {"prefix": "wiki/", "sizes": {"1x": "1X", "2x": "2X", "4x": "4X"}}
 CDN = "https://cdn.lotrtcgpc.net/"
-# Soldier's Cache: the wiki's card is Gemp's 18_58, and Gemp's blueprint 17_35 is a version that was never printed
-OVERRIDES = {"pictures": [{"gempId": "17_35", "picture": "LOTR-EN17S035.0"}]}
+OVERRIDES = {}
 
 
 def run(overrides=OVERRIDES):
@@ -479,16 +478,17 @@ def test_a_gemp_copy_with_its_own_picture_is_an_art_card_of_the_card_it_copies(t
     build = assemble.Build(CONFIG, wiki_fixture(), gemp.load_blueprints(FIXTURES / "gemp" / "cards"), gemp.load_mapping(mapping_file),
                            index, {}, {}, pictures=pictures)
     records, _ = build.run()
-    # Listed on the card it copies, by the ID its picture is named by; the second of an ID says which it is
+    # Listed on the card it copies. One with no picture of its own is the card under another Gemp ID; the others
+    # go by the ID their picture is named by, and the second of an ID says which it is
     assert records[LEGOLAS]["alts"] == [
+        {"gemp_id": "1_368"},
         {"id": "LOTR-EN01S050", "revision": 1, "gemp_id": "1_366",
          "images": {"1x": "/1X/EN/01/LOTR-EN01S050.1_card.jpg", "4x": "/4X/EN/01/LOTR-EN01S050.1_card.jpg"}},
         {"id": "LOTR-EN01U050", "gemp_id": "1_367"}]
     assert records[LEGOLAS]["reprints"] == [PROMO] and "LOTR-EN01U050" not in records  # not reprints, not records
     assert {"gempId": "1_367", "wikiId": "LOTR-EN01U050.0", "file": "LOTR-EN01U050.0_card.jpg", "what": "alt"} in build.report["noImage"]
-    # No picture of its own, no wiki card for the original, or a picture that is a wiki card's: only the report has it
+    # No wiki card for the original, or a picture that is a wiki card's own: only the report has it
     assert sorted(build.report["gempCopyWithoutWikiCard"], key=lambda e: e["gempId"]) == [
-        {"gempId": "1_368", "copyOf": "1_50", "wiki": "LOTR-EN01S050.0", "title": "Legolas", "picture": None},
         {"gempId": "1_369", "copyOf": "1_99", "wiki": None, "title": "Gemp Only Card", "picture": "LOTR-EN01U099.0"},
         {"gempId": "1_370", "copyOf": "1_50", "wiki": "LOTR-EN01S050.0", "title": "Legolas", "picture": "LOTR-EN01S003.0"}]
     jsonschema = pytest.importorskip("jsonschema")
@@ -674,39 +674,18 @@ def test_the_printed_card_keeps_its_gemp_id_and_the_unprinted_blueprint_is_an_al
     # The wiki's card names 18_58, which Gemp has as a copy of 17_35: the record is the wiki's card under its own ID
     cache = records[CACHE]
     assert cache["gemp_id"] == "18_58" and cache["set"] == "18" and "reprintOf" not in cache
-    # 17_35 is no wiki card: it is listed on the card, under the picture overrides.json names for it
-    assert cache["alts"] == [{"id": "LOTR-EN17S035", "gemp_id": "17_35", "images": {"1x": "/1X/EN/17/LOTR-EN17S035.0_card.jpg"}}]
-    assert {"gempId": "17_35", "picture": "LOTR-EN17S035.0"} in build.report["overridesApplied"]
+    # 17_35 is no wiki card and has no picture of its own: the card itself under another Gemp ID
+    assert cache["alts"] == [{"gemp_id": "17_35"}]
     # Gemp plays the card as its blueprint 17_35: that is what the report compares, and no blueprint is left over
     assert build.played["17_35"]["wikiId"] == "LOTR-EN18S058.0" and "18_58" not in build.played
     assert not any(e["gempId"] in ("17_35", "18_58") for e in build.report["gempOnly"])
     assert not build.report["reprintMismatch"] and not build.report["gempCopyWithoutWikiCard"]
-
-
-def test_without_a_picture_the_unprinted_blueprint_is_only_in_the_report():
-    build, records, _, _ = run({})
-    assert records[CACHE]["gemp_id"] == "18_58" and "alts" not in records[CACHE]
-    assert build.report["gempCopyWithoutWikiCard"] == [
-        {"gempId": "17_35", "copyOf": None, "wiki": "LOTR-EN18S058.0", "title": "Soldier's Cache", "picture": None}]
-    assert build.played["17_35"]["wikiId"] == "LOTR-EN18S058.0"
-
-
-def test_a_picture_rule_that_no_longer_applies_fails_the_build():
-    with pytest.raises(RuntimeError, match="Gemp has no 99_1"):
-        run({"pictures": [{"gempId": "99_1", "picture": "LOTR-EN17S035.0"}]})
-    with pytest.raises(RuntimeError, match="a wiki card names 1_50 now"):
-        run({"pictures": [{"gempId": "1_50", "picture": "LOTR-EN17S035.0"}]})
-    with pytest.raises(RuntimeError, match="is the Gemp ID of no wiki card's"):
-        run({"pictures": [{"gempId": "1_99", "picture": "LOTR-EN17S035.0"}]})
-    with pytest.raises(RuntimeError, match="must be a picture's ID"):
-        run({"pictures": [{"gempId": "17_35", "picture": "LOTR-EN01S050.0"}]})  # a wiki card's own ID
-    with pytest.raises(RuntimeError, match="must be a picture's ID"):
-        run({"pictures": [{"gempId": "17_35", "picture": "LOTR17035.jpg"}]})
-    mapping = {"0_13": "1_50", "18_58": "17_35"}
-    index = cdn.Cdn(json.loads((FIXTURES / "manifest.json").read_text()), CDN, TREE)
-    with pytest.raises(RuntimeError, match="blueprintMapping.txt names a picture for 17_35 itself now"):
-        assemble.Build(CONFIG, wiki_fixture(), gemp.load_blueprints(FIXTURES / "gemp" / "cards"), mapping, index, OVERRIDES, {},
-                       pictures={"17_35": "LOTR-EN17S035.0"}).run()
+    assert not build.report["overridesApplied"] and not any(e["gempId"] == "17_35" for e in build.report["noImage"])
+    jsonschema = pytest.importorskip("jsonschema")
+    schema = json.loads((FIXTURES.parent.parent / "schema" / "card-set.schema.json").read_text(encoding="utf-8"))
+    jsonschema.validate({"set": "18", "cards": [cache]}, schema)
+    with pytest.raises(jsonschema.ValidationError):
+        jsonschema.validate({"set": "18", "cards": [{**cache, "alts": [{"images": {"1x": "/x.jpg"}}]}]}, schema)  # neither id nor gemp_id
 
 
 def test_a_gemp_id_override_gives_a_wiki_card_the_id_gemp_has_it_under():
@@ -714,6 +693,7 @@ def test_a_gemp_id_override_gives_a_wiki_card_the_id_gemp_has_it_under():
     build, records, _, _ = run({"gempIds": [{"match": {"title": "Soldier's Cache"}, "gempId": "17_35"}]})
     assert records[CACHE]["gemp_id"] == "17_35" and "alts" not in records[CACHE]
     assert build.report["overridesApplied"] == [{"wiki": "LOTR-EN18S058.0", "wikiGempId": "18_58", "gempId": "17_35"}]
+    assert "18_58" not in build.played and build.played["17_35"]["wikiId"] == "LOTR-EN18S058.0"
     assert not build.report["gempCopyWithoutWikiCard"]  # 18_58 is the ID the wiki card itself names
 
 

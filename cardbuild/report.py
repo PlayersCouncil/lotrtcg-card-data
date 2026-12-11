@@ -168,7 +168,7 @@ SECTIONS = [
     ("wrongGempId", "Wiki cards whose Gemp ID points at a different card"),
     ("wikiOnly", "Wiki Gemp IDs with no Gemp blueprint"),
     ("gempOnly", "Gemp blueprints with no wiki card (left out: a record is a wiki card)"),
-    ("gempCopyWithoutWikiCard", "Gemp IDs no wiki card names that can't be listed on a card either (left out: no picture of their own, a picture that is a wiki card's, or no wiki card for the card they copy)"),
+    ("gempCopyWithoutWikiCard", "Gemp IDs no wiki card names that can't be listed on a card either (left out: no wiki card for the card they copy, or a picture that is a wiki card's own)"),
     ("sharedGempId", "Wiki cards in their own right that name a Gemp ID another wiki card is played under"),
     ("reprintMismatch", "Printings the wiki's ReprintBaseID and Gemp's mapping place under different cards"),
     ("reprintOfReprint", "Printings whose ReprintBaseID names another printing (followed to the original)"),

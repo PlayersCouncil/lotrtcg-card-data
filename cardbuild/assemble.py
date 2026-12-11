@@ -271,16 +271,6 @@ class Build:
             # The ID the wiki gave is still one a wiki card names: Gemp's copy under it is not a copy the wiki lacks
             self._overridden_gemp_ids.update(wiki_gemp_ids(card))
             card["GEMP_ID"] = rule["gempId"]
-        # The picture of a Gemp ID that blueprintMapping.txt names none for (overrides.json: pictures)
-        for rule in self.overrides.get("pictures", []):
-            gemp_id, picture = rule["gempId"], rule["picture"]
-            if gemp_id not in self.blueprints and gemp_id not in self.mapping:
-                raise RuntimeError(f"override pictures: Gemp has no {gemp_id}")
-            if gemp_id in self.pictures:
-                raise RuntimeError(f"override pictures: blueprintMapping.txt names a picture for {gemp_id} itself now: remove the rule")
-            if not PICTURE_ID.match(picture) or picture in self.cards_by_id:
-                raise RuntimeError(f"override pictures: {picture} for {gemp_id} must be a picture's ID (LOTR-EN17S035.0) that is no wiki card's")
-            self.pictures = {**self.pictures, gemp_id: picture}
         # Wiki cards known to carry another title than the Gemp card they are a printing of
         self.title_exceptions = set()
         for rule in self.overrides.get("titles", []):
@@ -292,7 +282,8 @@ class Build:
     def _assign_gemp(self):
         """Where Gemp comes into it. gemp_of: the Gemp ID each wiki card is under, where it names one Gemp has.
         A printing of another card names its own alternate ID, which blueprintMapping.txt maps to the blueprint
-        of the card it copies. card_of: the wiki card Gemp plays under each blueprint."""
+        of the card it copies. card_of: the wiki card Gemp plays under each blueprint. art_of: the Gemp IDs of each
+        card that no wiki card names."""
         self.gemp_of = {}
         self.card_of = {}
         named = set(self._overridden_gemp_ids)
@@ -346,33 +337,25 @@ class Build:
                     "wiki": card["ID"], "gempId": self.gemp_of[card["ID"]], "gempCopyOf": copied, "gempCard": gemp_card["ID"],
                     "wikiReprintOf": original["ID"] if original is not None else None})
         # A Gemp ID no wiki card names, of a card the wiki has: a copy (blueprintMapping.txt) of the card's
-        # blueprint, or the blueprint itself where the wiki card names a copy of it. One with a picture of its own
-        # is listed on the card, in `alts`: the same card under other art, or as a version that was never printed.
-        # Without a picture to tell it by, or without a wiki card to list it on, only the report can say of it.
+        # blueprint, or the blueprint itself where the wiki card names a copy of it. It is listed on the card, in
+        # `alts`: with the picture blueprintMapping.txt names for it (an art card), or with none, where it is the
+        # card under another Gemp ID and shows the card's own picture. One with no wiki card to list it on, or
+        # whose picture is a wiki card's own, is only in the report.
         self.art_of = collections.defaultdict(list)
         unnamed = [(alternate, base, self.card_of.get(base)) for alternate, base in self.mapping.items()]
         unnamed += [(base, None, card) for base, card in self.card_of.items()]
-        listed = set()
         for gemp_id, copy_of, card in unnamed:
             if gemp_id in named or not self._wanted(gemp_id):
                 continue
             if card is not None and self._original(card) is not None:
                 card = self._original(card)
             picture = self.pictures.get(gemp_id)
-            if card is not None and picture and PICTURE_ID.match(picture) and picture not in self.cards_by_id:
-                self.art_of[card["ID"]].append((gemp_id, picture))
-                listed.add(gemp_id)
+            if card is not None and (not picture or (PICTURE_ID.match(picture) and picture not in self.cards_by_id)):
+                self.art_of[card["ID"]].append((gemp_id, picture or None))
             else:
                 self.report["gempCopyWithoutWikiCard"].append({
                     "gempId": gemp_id, "copyOf": copy_of, "wiki": card["ID"] if card is not None else None,
                     "title": self.blueprints.get(copy_of or gemp_id, {}).get("title"), "picture": picture})
-        for rule in self.overrides.get("pictures", []):
-            # A rule that no longer does anything fails the build, as every override does
-            if rule["gempId"] in named:
-                raise RuntimeError(f"override pictures: a wiki card names {rule['gempId']} now: remove the rule")
-            if rule["gempId"] not in listed:
-                raise RuntimeError(f"override pictures: {rule['gempId']} is the Gemp ID of no wiki card's")
-            self.report["overridesApplied"].append({"gempId": rule["gempId"], "picture": rule["picture"]})
         for card in self.english:
             # Foil (F) and rare foil (RF) printings never get Gemp blueprints of their own (Ketura, 2026-11-01)
             if card.get("Subset") in IGNORED_SUBSETS:
@@ -773,8 +756,11 @@ class Build:
             alts.append({key: value for key, value in alt.items() if value is not None})
             self._no_image("alt", alt.get("gemp_id"), printing["ID"], release.get("ImageFilename") or None, images)
         for gemp_copy, picture in self.art_of.get(card["ID"], []):
-            # A Gemp ID of the card that is no wiki card: known by that ID and its picture, which is named as a
-            # wiki ID would be
+            # A Gemp ID of the card that is no wiki card. With a picture of its own it is known by that picture,
+            # which is named as a wiki ID would be; with none it is the card itself under another Gemp ID
+            if picture is None:
+                alts.append({"gemp_id": gemp_copy})
+                continue
             file = picture + "_card.jpg"
             alt = {"id": stem(picture), "revision": int(PICTURE_ID.match(picture).group(1)) or None, "gemp_id": gemp_copy}
             images = self._images({"ImageFilename": file}, base_portrait)
@@ -783,7 +769,7 @@ class Build:
             alts.append({key: value for key, value in alt.items() if value is not None})
             self._no_image("alt", gemp_copy, picture, file, images)
         if alts:
-            record["alts"] = sorted(alts, key=lambda alt: (alt["id"], alt.get("revision", 0)))
+            record["alts"] = sorted(alts, key=lambda alt: (alt.get("id", ""), alt.get("revision", 0), alt.get("gemp_id", "")))
         return record
 
     def _reprint(self, card, original):
