@@ -18,3 +18,15 @@ def test_wiki_none_strings_are_empty():
     current, _ = assemble.Build.layer(versions, {"Decipher"})
     assert current == {"signet": None, "block": None}
     assert assemble.to_value("gameText", "None") == "None"
+
+
+def test_a_revision_that_says_no_subtypes_removes_them():
+    # An Event turned Condition loses its phase: the revision says Subtypes=None, as one says Signet=None
+    assert assemble.to_value("subtypes", "None") == "None"
+    versions = [{"revision": 0, "issuer": None, "fields": {"type": "Event", "subtypes": "Maneuver"}},
+                {"revision": 1, "issuer": "PC", "fields": {"type": "Condition", "subtypes": "None"}},
+                {"revision": 2, "issuer": "PC", "fields": {"subtypes": "Support Area"}}]
+    assert assemble.Build.layer(versions[:2], {"PC"})[0] == {"type": "Condition", "subtypes": None}
+    assert assemble.Build.layer(versions, {"PC"})[0] == {"type": "Condition", "subtypes": "Support Area"}
+    # The report reads the card with the revisions applied: no subtype, not one called "None"
+    assert report._subtypes({"subtypes": None}) == set()

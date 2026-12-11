@@ -60,10 +60,11 @@ BOOL_FIELDS = {"canBearRing"}
 LIST_FIELDS = {"homeSites"}
 
 # A revision removes a printed value by giving it explicitly as "none": 0 for a stat modifier, None for
-# Signet, Block or ArrowDir (Template:Errata). A blank field means "unchanged". After layering, those
+# Signet, Block, ArrowDir or Subtypes (Template:Errata). A blank field means "unchanged". After layering, those
 # explicit "none" values become null.
 NONE_VALUES = {"strengthMod": {"0", "+0", "-0"}, "vitalityMod": {"0", "+0", "-0"}, "resistanceMod": {"0", "+0", "-0"},
-               "siteNumberMod": {"0", "+0", "-0"}, "signet": {"None"}, "block": {"None"}, "arrowDirection": {"None"}}
+               "siteNumberMod": {"0", "+0", "-0"}, "signet": {"None"}, "block": {"None"}, "arrowDirection": {"None"},
+               "subtypes": {"None"}}
 
 
 def without_none_values(fields):

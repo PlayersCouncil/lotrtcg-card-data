@@ -128,6 +128,29 @@ def test_a_later_revision_lists_only_what_it_changes():
     assert assemble.Build._changes(standing, {"signet": "None", "twilight": 2}) == {"signet": "None"}  # a removal is a change
     assert standing == {"signet": None, "twilight": 2}
     assert assemble.Build._changes(standing, {"signet": "None"}) == {}
+    # Subtypes the same way: the revision that removes them says "None", and saying so again changes nothing
+    standing = {"subtypes": "Maneuver"}
+    assert assemble.Build._changes(standing, {"subtypes": "None"}) == {"subtypes": "None"} and standing == {"subtypes": None}
+    assert assemble.Build._changes(standing, {"subtypes": "None"}) == {}
+    assert assemble.Build._changes(standing, {"subtypes": "Support Area"}) == {"subtypes": "Support Area"}
+
+
+def test_a_revision_without_subtypes_reaches_gemps_comparison_as_none():
+    wiki = wiki_fixture()
+    next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S003.0")["Subtypes"] = "Skirmish"
+    next(r for r in wiki["releases"] if r["ID"] == "LOTR-EN01S003.1")["Subtypes"] = "None"
+    build, records = build_from(wiki)
+    first, later = records[AXE]["revs"]
+    assert first["fields"]["subtypes"] == "Skirmish" and later["fields"]["subtypes"] == "None"
+    assert build.played["1_3"]["subtypes"] is None  # Decipher's revision applies under the card's own ID
+    # A reprint is measured against that: one with no subtype shows no difference, one with the old subtype does
+    for subtypes, expected in (("", None), ("None", None), ("Skirmish", {"subtypes": "Skirmish"})):
+        wiki_with_reprint = reprint_of_axe(wiki_fixture(), "Decipher errata text.")
+        next(r for r in wiki_with_reprint["releases"] if r["ID"] == "LOTR-EN01S003.0")["Subtypes"] = "Skirmish"
+        next(r for r in wiki_with_reprint["releases"] if r["ID"] == "LOTR-EN01S003.1")["Subtypes"] = "None"
+        next(r for r in wiki_with_reprint["releases"] if r["ID"] == "LOTR-EN01A003.0")["Subtypes"] = subtypes
+        _, records = build_from(wiki_with_reprint)
+        assert records[WRONG]["revs"][0].get("fields") == expected
 
 
 def test_errata_blueprint_without_a_pc_revision_on_the_wiki_is_reported():

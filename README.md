@@ -71,7 +71,7 @@ A card record is a wiki card, whether or not Gemp has it:
   - A later revision's `fields` are only what it changes; anything not listed stays as the revision before left it.
   - `issuer` (on a later revision) is `Decipher`, `PC` (the Player's Council) or `Gemp`. `Gemp` marks a correction Gemp plays the card with that is neither Decipher's errata nor a PC erratum (a clause the printed card left out, for instance); it has no `batch`.
   - A revision that changes the card type carries `type`; allies and sites carry `homeSites` (`["2T", "8T"]`).
-  - A revision that **removes** a printed value gives it explicitly as "none": `"0"` for a stat modifier (`strengthMod: "0"`), `"None"` for `signet`, `block` or `arrowDirection`.
+  - A revision that **removes** a printed value gives it explicitly as "none": `"0"` for a stat modifier (`strengthMod: "0"`), `"None"` for `signet`, `block`, `arrowDirection` or `subtypes`. From that revision on the card has no such value.
   - A later revision carries its own `images`, with a `portrait` only where it differs from revision 0's.
 - `unique` is how many copies of the card a player may have in play: `1` for a unique card (one dot before its title), `2` or `3` for a two- or three-dot card, `4` for a card with no dot.
   - The wiki records only unique or not, so the dots of a two- or three-dot card are Gemp's; the report lists each one taken from there. A number of dots on the wiki itself stands over Gemp's.
