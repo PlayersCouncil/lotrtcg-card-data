@@ -1,11 +1,11 @@
 {
  "schema": "format-timeline/4",
- "generatedAt": "2026-12-01T19:22:28",
+ "generatedAt": "2026-12-11T22:19:44",
  "generatedBy": "decipher-map ru_formats.py",
  "description": "RULINGS / FORMATS: the format timeline. Every event that changed what a deck could legally be (a set or card\nbecoming legal, an X-list or R-list change, a rotation, a rules change counted as a boundary), the official formats'\nspans, Gemp's best-fit format for each era, and the micro-formats: each official format cut at every boundary that\naffects it, named <Family>-<YYYY-MM> ('Standard-2004-07-13' when two start in one month).",
  "cardData": {
-  "contentHash": "d0d2d23322c154f644c88ff7a560659ba9b2962379c3e4d7405c6640db115071",
-  "builtAt": "2026-11-30T21:39:49Z"
+  "contentHash": "8d7a5ce84179ebda77b0cf6d48e6c84cc1a3c851a073952296704344d2d709a8",
+  "builtAt": "2026-12-11T03:21:10Z"
  },
  "gempFormatsSource": {
   "repo": "PlayersCouncil/gemp-lotr",
@@ -480,6 +480,13 @@
      "change": "Clarification in FAQ-EN_2002-09-03"
     },
     {
+     "card": "LOTR-EN01S235",
+     "title": "Úlairë Otsëa",
+     "set": "1",
+     "revision": 2,
+     "change": "Clarification in FAQ-EN_2002-09-03"
+    },
+    {
      "card": "LOTR-EN01S331",
      "title": "Ettenmoors",
      "set": "1",
@@ -515,7 +522,7 @@
      "change": "Errata in FAQ-EN_2002-09-03"
     }
    ],
-   "title": "Errata: 7 cards",
+   "title": "Errata: 8 cards",
    "detail": "Effective: the date of FAQ-EN_2002-09-03.",
    "sources": [
     {
@@ -527,6 +534,11 @@
      "url": "https://wiki.lotrtcgpc.net/wiki/File:FAQ-EN_2002-09-03.pdf",
      "clause": "FAQ-EN_2002-09-03#card/1_211.1",
      "quote": "Drawn to Its Power: Plays to your support area. Each time a companion is killed in a skirmish involving a Nazgûl, add a burden."
+    },
+    {
+     "url": "https://wiki.lotrtcgpc.net/wiki/File:FAQ-EN_2002-09-03.pdf",
+     "clause": "FAQ-EN_2002-09-03#card/1_235.1",
+     "quote": "Úlairë Otsëa: **Shadow:** Exert Úlairë Ostëa to make a {culture:wraith} minion **fierce** until the regroup phase. The name “Ostëa” in the title of this card should be “Otsëa.” Future printings will have this correction. All versions of this card have the same card title for uniqueness purposes."
     },
     {
      "url": "https://wiki.lotrtcgpc.net/wiki/File:FAQ-EN_2002-09-03.pdf",
@@ -752,6 +764,13 @@
      "change": "Clarification in CRD-EN_2003-07-08"
     },
     {
+     "card": "LOTR-EN06S033",
+     "title": "Quickbeam",
+     "set": "6",
+     "revision": 1,
+     "change": null
+    },
+    {
      "card": "LOTR-EN06S085",
      "title": "Sword of Dol Guldur",
      "set": "6",
@@ -759,8 +778,8 @@
      "change": "Clarification in CRD-EN_2003-07-08"
     }
    ],
-   "title": "Errata: Elven Brooch, Sword of Dol Guldur",
-   "detail": "Effective: the date of CRD-EN_2003-07-08.",
+   "title": "Errata: Elven Brooch, Quickbeam, Sword of Dol Guldur",
+   "detail": "Effective: the card data's date (no statement found); the date of CRD-EN_2003-07-08.",
    "sources": [
     {
      "url": "https://wiki.lotrtcgpc.net/wiki/File:CRD-EN_2003-07-08.pdf",
@@ -1163,11 +1182,25 @@
    "kind": "errata",
    "cards": [
     {
+     "card": "LOTR-EN01S284",
+     "title": "Bilbo",
+     "set": "1",
+     "revision": 1,
+     "change": null
+    },
+    {
      "card": "LOTR-EN01S309",
      "title": "Rosie Cotton",
      "set": "1",
      "revision": 1,
      "change": "Clarification in CRD-EN_2004-03-02"
+    },
+    {
+     "card": "LOTR-EN02S096",
+     "title": "Bilbo",
+     "set": "2",
+     "revision": 1,
+     "change": null
     },
     {
      "card": "LOTR-EN03S110",
@@ -1198,8 +1231,8 @@
      "change": "Clarification in CRD-EN_2004-03-02"
     }
    ],
-   "title": "Errata: 5 cards",
-   "detail": "Effective: the date of CRD-EN_2004-03-02.",
+   "title": "Errata: 7 cards",
+   "detail": "Effective: the card data's date (no statement found); the date of CRD-EN_2004-03-02.",
    "sources": [
     {
      "url": "https://wiki.lotrtcgpc.net/wiki/File:CRD-EN_2004-03-02.pdf",
@@ -1372,6 +1405,47 @@
      "url": "https://wiki.lotrtcgpc.net/wiki/File:CRD-EN_2004-04-05.pdf",
      "clause": "CRD-EN_2004-04-05#card/8_69.1",
      "quote": "Black Dart: **Archery:** Spot your enduring or mounted Nazgûl to transfer this condition from your support area to an unbound companion. Discard a mount borne by that companion. Bearer cannot heal or bear mounts."
+    }
+   ],
+   "boundary": true,
+   "affects": [
+    "open",
+    "standard",
+    "king_block"
+   ]
+  },
+  {
+   "id": "errata-2004-04-29",
+   "date": "2004-04-29",
+   "kind": "errata",
+   "cards": [
+    {
+     "card": "LOTR-EN01S263",
+     "title": "Orc Banner",
+     "set": "1",
+     "revision": 2,
+     "change": "Clarification in Rules-Comprehensive-EN-3.0"
+    },
+    {
+     "card": "LOTR-EN07S302",
+     "title": "Orc Officer",
+     "set": "7",
+     "revision": 2,
+     "change": "Clarification in Rules-Comprehensive-EN-3.0"
+    }
+   ],
+   "title": "Errata: Orc Banner, Orc Officer",
+   "detail": "Effective: the date of Rules-Comprehensive-EN-3.0.",
+   "sources": [
+    {
+     "url": "https://wiki.lotrtcgpc.net/wiki/File:Rules-Comprehensive-EN-3.0.pdf",
+     "clause": "Rules-Comprehensive-EN-3.0#card/1_263.1",
+     "quote": "Orc Banner: Plays to your support area. Each time a companion or ally loses a skirmish involving a {culture:sauron} Orc, each {culture:sauron} Orc is strength +1 until the regroup phase."
+    },
+    {
+     "url": "https://wiki.lotrtcgpc.net/wiki/File:Rules-Comprehensive-EN-3.0.pdf",
+     "clause": "Rules-Comprehensive-EN-3.0#card/7_302.1",
+     "quote": "Orc Officer: Each time a companion is overwhelmed in a skirmish that involves a {culture:sauron} Orc, add 3 burdens."
     }
    ],
    "boundary": true,
@@ -2593,14 +2667,14 @@
      "card": "LOTR-EN01S138",
      "name": "SARUMAN’S SNOWS",
      "change": "listed",
-     "earliest_mention": "2004-10-11",
-     "mentioned_in": "dgma.com/content/default.asp?id=1015",
+     "earliest_mention": "2004-06-28",
+     "mentioned_in": "dgma.com/content/default.asp?id=853",
      "mention_basis": "Last Updated line",
      "title": "Saruman's Snows",
      "effective_source": {
-      "url": "https://web.archive.org/web/20070204065617/http://www.dgma.com:80/content/default.asp?id=1015",
-      "archived": "https://web.archive.org/web/20070204065617/http://www.dgma.com:80/content/default.asp?id=1015",
-      "captured": "20070204065617"
+      "url": "https://web.archive.org/web/20040721180851/http://www.dgma.com:80/content/default.asp?id=853",
+      "archived": "https://web.archive.org/web/20040721180851/http://www.dgma.com:80/content/default.asp?id=853",
+      "captured": "20040721180851"
      }
     },
     {
@@ -3562,6 +3636,36 @@
    "set": "17",
    "title": "Rise of Saruman (set 17) constructed-legal",
    "detail": "Released 2007-03-01; legal for sealed play on release, for constructed on 2007-03-08 (rule (card data date)).",
+   "sources": [
+    {
+     "url": "https://wiki.lotrtcgpc.net/wiki/DecipherArchive:decipher.com/newsflash/2002/New_Policy_for_Tournament_Legality_of_New_Releases",
+     "captured": "20020404053406",
+     "quote": "Upon release, all cards are legal for Sanctioned Sealed Deck play. Cards are not legal for Sanctioned Constructed Deck play until seven days after the entirety of the set releases.",
+     "archived": "https://web.archive.org/web/20020404053406/http://www1.decipher.com:80/newsflash/2002/040202tournamentlegality.html"
+    }
+   ],
+   "boundary": true,
+   "affects": [
+    "open",
+    "standard",
+    "expanded",
+    "hunter_block"
+   ]
+  },
+  {
+   "id": "card-2007-03-08",
+   "date": "2007-03-08",
+   "kind": "card",
+   "cards": [
+    {
+     "card": "LOTR-EN18S058",
+     "printing": "LOTR-EN18S058",
+     "title": "Soldier's Cache",
+     "set": "18"
+    }
+   ],
+   "title": "Soldier's Cache (17_35) legal",
+   "detail": "Soldier's Cache (17_35): legal on a date of their own, ahead of their set (or in no set).",
    "sources": [
     {
      "url": "https://wiki.lotrtcgpc.net/wiki/DecipherArchive:decipher.com/newsflash/2002/New_Policy_for_Tournament_Legality_of_New_Releases",
@@ -8709,6 +8813,7 @@
     "open@2004-03-02",
     "open@2004-03-17",
     "open@2004-04-05",
+    "open@2004-04-29",
     "open@2004-05-19",
     "open@2004-07-21",
     "open@2004-08-03",
@@ -8719,6 +8824,7 @@
     "standard@2004-03-02",
     "standard@2004-03-17",
     "standard@2004-04-05",
+    "standard@2004-04-29",
     "standard@2004-05-19",
     "standard@2004-07-06",
     "standard@2004-07-13",
@@ -8838,7 +8944,7 @@
   {
    "code": "king_block",
    "name": "King Block",
-   "representative": "king_block@2004-04-05",
+   "representative": "king_block@2004-04-29",
    "micro": [
     "king_block@2003-11-12",
     "king_block@2003-12-02",
@@ -8847,6 +8953,7 @@
     "king_block@2004-03-02",
     "king_block@2004-03-17",
     "king_block@2004-04-05",
+    "king_block@2004-04-29",
     "king_block@2004-05-19",
     "king_block@2004-07-21",
     "king_block@2004-08-03"
@@ -8866,7 +8973,7 @@
   {
    "code": "multipath",
    "name": "Pre-Shadows Multipath",
-   "representative": "standard@2004-07-13",
+   "representative": "standard@2004-08-30",
    "micro": [],
    "note": "no micro-format has this as its base; the representative is the closest micro-format"
   },
@@ -9070,7 +9177,7 @@
        },
        {
         "card": "LOTR-EN01S235",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN01S318",
@@ -9240,6 +9347,10 @@
     "errata": {
      "decipher": {
       "add": [
+       {
+        "card": "LOTR-EN06S033",
+        "revision": 1
+       },
        {
         "card": "LOTR-EN06S085",
         "revision": 1
@@ -9479,7 +9590,15 @@
      "decipher": {
       "add": [
        {
+        "card": "LOTR-EN01S284",
+        "revision": 1
+       },
+       {
         "card": "LOTR-EN01S309",
+        "revision": 1
+       },
+       {
+        "card": "LOTR-EN02S096",
         "revision": 1
        },
        {
@@ -9547,17 +9666,19 @@
   },
   {
    "key": "open@2004-04-05",
-   "id": "Open-2004-04",
-   "name": "Open-2004-04",
+   "id": "Open-2004-04-05",
+   "name": "Open-2004-04-05",
    "family": "Open",
    "format": "open",
    "pc": false,
    "start": "2004-04-05",
-   "end": "2004-05-19",
+   "end": "2004-04-29",
    "startEvents": [
     "errata-2004-04-05"
    ],
-   "aliases": [],
+   "aliases": [
+    "Open-2004-04"
+   ],
    "base": {
     "gemp": "movie",
     "name": "Movie Block",
@@ -9606,6 +9727,45 @@
        {
         "card": "LOTR-EN08S069",
         "revision": 1
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "key": "open@2004-04-29",
+   "id": "Open-2004-04-29",
+   "name": "Open-2004-04-29",
+   "family": "Open",
+   "format": "open",
+   "pc": false,
+   "start": "2004-04-29",
+   "end": "2004-05-19",
+   "startEvents": [
+    "errata-2004-04-29"
+   ],
+   "aliases": [],
+   "base": {
+    "gemp": "movie",
+    "name": "Movie Block",
+    "fit": "close",
+    "basis": "rule",
+    "extraSets": [
+     "9"
+    ]
+   },
+   "changes": {
+    "errata": {
+     "decipher": {
+      "add": [
+       {
+        "card": "LOTR-EN01S263",
+        "revision": 2
+       },
+       {
+        "card": "LOTR-EN07S302",
+        "revision": 2
        }
       ]
      }
@@ -10094,7 +10254,8 @@
    "start": "2007-03-08",
    "end": "2007-05-08",
    "startEvents": [
-    "set-17"
+    "set-17",
+    "card-2007-03-08"
    ],
    "sets": [
     "0",
@@ -10123,11 +10284,16 @@
     "fit": "close",
     "basis": "rule",
     "extraSets": [
-     "18",
      "19"
     ]
    },
-   "changes": {}
+   "changes": {
+    "extraCards": {
+     "add": [
+      "LOTR-EN18S058"
+     ]
+    }
+   }
   },
   {
    "key": "open@2007-05-08",
@@ -10172,7 +10338,13 @@
      "19"
     ]
    },
-   "changes": {}
+   "changes": {
+    "extraCards": {
+     "remove": [
+      "LOTR-EN18S058"
+     ]
+    }
+   }
   },
   {
    "key": "open@2007-06-08",
@@ -10530,7 +10702,7 @@
        },
        {
         "card": "LOTR-EN01S235",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN01S318",
@@ -10689,6 +10861,10 @@
     "errata": {
      "decipher": {
       "add": [
+       {
+        "card": "LOTR-EN06S033",
+        "revision": 1
+       },
        {
         "card": "LOTR-EN06S085",
         "revision": 1
@@ -10967,7 +11143,15 @@
      "decipher": {
       "add": [
        {
+        "card": "LOTR-EN01S284",
+        "revision": 1
+       },
+       {
         "card": "LOTR-EN01S309",
+        "revision": 1
+       },
+       {
+        "card": "LOTR-EN02S096",
         "revision": 1
        },
        {
@@ -11035,17 +11219,19 @@
   },
   {
    "key": "standard@2004-04-05",
-   "id": "Standard-2004-04",
-   "name": "Standard-2004-04",
+   "id": "Standard-2004-04-05",
+   "name": "Standard-2004-04-05",
    "family": "Standard",
    "format": "standard",
    "pc": false,
    "start": "2004-04-05",
-   "end": "2004-05-19",
+   "end": "2004-04-29",
    "startEvents": [
     "errata-2004-04-05"
    ],
-   "aliases": [],
+   "aliases": [
+    "Standard-2004-04"
+   ],
    "base": {
     "gemp": "movie",
     "name": "Movie Block",
@@ -11094,6 +11280,45 @@
        {
         "card": "LOTR-EN08S069",
         "revision": 1
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "key": "standard@2004-04-29",
+   "id": "Standard-2004-04-29",
+   "name": "Standard-2004-04-29",
+   "family": "Standard",
+   "format": "standard",
+   "pc": false,
+   "start": "2004-04-29",
+   "end": "2004-05-19",
+   "startEvents": [
+    "errata-2004-04-29"
+   ],
+   "aliases": [],
+   "base": {
+    "gemp": "movie",
+    "name": "Movie Block",
+    "fit": "close",
+    "basis": "rule",
+    "extraSets": [
+     "9"
+    ]
+   },
+   "changes": {
+    "errata": {
+     "decipher": {
+      "add": [
+       {
+        "card": "LOTR-EN01S263",
+        "revision": 2
+       },
+       {
+        "card": "LOTR-EN07S302",
+        "revision": 2
        }
       ]
      }
@@ -11519,12 +11744,14 @@
        "LOTR-EN01S211",
        "LOTR-EN01S235",
        "LOTR-EN01S263",
+       "LOTR-EN01S284",
        "LOTR-EN01S309",
        "LOTR-EN01S318",
        "LOTR-EN01S331",
        "LOTR-EN01S338",
        "LOTR-EN01S343",
        "LOTR-EN01S360",
+       "LOTR-EN02S096",
        "LOTR-EN03S048",
        "LOTR-EN03S110"
       ]
@@ -11711,6 +11938,7 @@
        "LOTR-EN04S236",
        "LOTR-EN04S237",
        "LOTR-EN04S352",
+       "LOTR-EN06S033",
        "LOTR-EN06S039",
        "LOTR-EN06S046",
        "LOTR-EN06S085"
@@ -11845,7 +12073,8 @@
    "start": "2007-03-08",
    "end": "2007-05-08",
    "startEvents": [
-    "set-17"
+    "set-17",
+    "card-2007-03-08"
    ],
    "sets": [
     "0",
@@ -11868,11 +12097,16 @@
     "fit": "close",
     "basis": "rule",
     "extraSets": [
-     "18",
      "19"
     ]
    },
-   "changes": {}
+   "changes": {
+    "extraCards": {
+     "add": [
+      "LOTR-EN18S058"
+     ]
+    }
+   }
   },
   {
    "key": "standard@2007-05-08",
@@ -11911,7 +12145,13 @@
      "19"
     ]
    },
-   "changes": {}
+   "changes": {
+    "extraCards": {
+     "remove": [
+      "LOTR-EN18S058"
+     ]
+    }
+   }
   },
   {
    "key": "standard@2007-06-08",
@@ -12284,10 +12524,14 @@
        },
        {
         "card": "LOTR-EN01S235",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN01S263",
+        "revision": 2
+       },
+       {
+        "card": "LOTR-EN01S284",
         "revision": 1
        },
        {
@@ -12315,6 +12559,10 @@
         "revision": 1
        },
        {
+        "card": "LOTR-EN02S096",
+        "revision": 1
+       },
+       {
         "card": "LOTR-EN03S048",
         "revision": 1
        },
@@ -12336,6 +12584,10 @@
        },
        {
         "card": "LOTR-EN04S352",
+        "revision": 1
+       },
+       {
+        "card": "LOTR-EN06S033",
         "revision": 1
        },
        {
@@ -12396,7 +12648,7 @@
        },
        {
         "card": "LOTR-EN07S302",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN07S331",
@@ -12722,7 +12974,8 @@
    "start": "2007-03-08",
    "end": "2007-05-08",
    "startEvents": [
-    "set-17"
+    "set-17",
+    "card-2007-03-08"
    ],
    "sets": [
     "0",
@@ -12751,11 +13004,16 @@
     "fit": "close",
     "basis": "rule",
     "extraSets": [
-     "18",
      "19"
     ]
    },
-   "changes": {}
+   "changes": {
+    "extraCards": {
+     "add": [
+      "LOTR-EN18S058"
+     ]
+    }
+   }
   },
   {
    "key": "expanded@2007-05-08",
@@ -12800,7 +13058,13 @@
      "19"
     ]
    },
-   "changes": {}
+   "changes": {
+    "extraCards": {
+     "remove": [
+      "LOTR-EN18S058"
+     ]
+    }
+   }
   },
   {
    "key": "expanded@2007-06-08",
@@ -13463,6 +13727,10 @@
         "revision": 1
        },
        {
+        "card": "LOTR-EN01S235",
+        "revision": 2
+       },
+       {
         "card": "LOTR-EN01S331",
         "revision": 1
        },
@@ -13646,6 +13914,10 @@
     "errata": {
      "decipher": {
       "add": [
+       {
+        "card": "LOTR-EN06S033",
+        "revision": 1
+       },
        {
         "card": "LOTR-EN06S085",
         "revision": 1
@@ -13934,17 +14206,19 @@
   },
   {
    "key": "king_block@2004-04-05",
-   "id": "King-2004-04",
-   "name": "King-2004-04",
+   "id": "King-2004-04-05",
+   "name": "King-2004-04-05",
    "family": "King",
    "format": "king_block",
    "pc": false,
    "start": "2004-04-05",
-   "end": "2004-05-19",
+   "end": "2004-04-29",
    "startEvents": [
     "errata-2004-04-05"
    ],
-   "aliases": [],
+   "aliases": [
+    "King-2004-04"
+   ],
    "base": {
     "gemp": "king_block",
     "name": "King Block",
@@ -13983,6 +14257,39 @@
        {
         "card": "LOTR-EN08S069",
         "revision": 1
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "key": "king_block@2004-04-29",
+   "id": "King-2004-04-29",
+   "name": "King-2004-04-29",
+   "family": "King",
+   "format": "king_block",
+   "pc": false,
+   "start": "2004-04-29",
+   "end": "2004-05-19",
+   "startEvents": [
+    "errata-2004-04-29"
+   ],
+   "aliases": [],
+   "base": {
+    "gemp": "king_block",
+    "name": "King Block",
+    "fit": "close",
+    "basis": "rule",
+    "extraSets": []
+   },
+   "changes": {
+    "errata": {
+     "decipher": {
+      "add": [
+       {
+        "card": "LOTR-EN07S302",
+        "revision": 2
        }
       ]
      }
@@ -14304,7 +14611,8 @@
    "start": "2007-03-08",
    "end": "2007-05-08",
    "startEvents": [
-    "set-17"
+    "set-17",
+    "card-2007-03-08"
    ],
    "sets": [
     "15",
@@ -14316,11 +14624,15 @@
     "name": "Hunters Block",
     "fit": "close",
     "basis": "rule",
-    "extraSets": [
-     "18"
-    ]
+    "extraSets": []
    },
-   "changes": {}
+   "changes": {
+    "extraCards": {
+     "add": [
+      "LOTR-EN18S058"
+     ]
+    }
+   }
   },
   {
    "key": "hunter_block@2007-05-08",
@@ -14347,7 +14659,13 @@
     "basis": "rule",
     "extraSets": []
    },
-   "changes": {}
+   "changes": {
+    "extraCards": {
+     "remove": [
+      "LOTR-EN18S058"
+     ]
+    }
+   }
   },
   {
    "key": "hunter_block@2007-08-13",
@@ -14663,10 +14981,14 @@
        },
        {
         "card": "LOTR-EN01S235",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN01S263",
+        "revision": 2
+       },
+       {
+        "card": "LOTR-EN01S284",
         "revision": 1
        },
        {
@@ -14691,6 +15013,10 @@
        },
        {
         "card": "LOTR-EN01S360",
+        "revision": 1
+       },
+       {
+        "card": "LOTR-EN02S096",
         "revision": 1
        },
        {
@@ -16030,10 +16356,14 @@
        },
        {
         "card": "LOTR-EN01S235",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN01S263",
+        "revision": 2
+       },
+       {
+        "card": "LOTR-EN01S284",
         "revision": 1
        },
        {
@@ -16061,6 +16391,10 @@
         "revision": 1
        },
        {
+        "card": "LOTR-EN02S096",
+        "revision": 1
+       },
+       {
         "card": "LOTR-EN03S048",
         "revision": 1
        },
@@ -16082,6 +16416,10 @@
        },
        {
         "card": "LOTR-EN04S352",
+        "revision": 1
+       },
+       {
+        "card": "LOTR-EN06S033",
         "revision": 1
        },
        {
@@ -16142,7 +16480,7 @@
        },
        {
         "card": "LOTR-EN07S302",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN07S331",
@@ -18322,10 +18660,14 @@
        },
        {
         "card": "LOTR-EN01S235",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN01S263",
+        "revision": 2
+       },
+       {
+        "card": "LOTR-EN01S284",
         "revision": 1
        },
        {
@@ -18353,6 +18695,10 @@
         "revision": 1
        },
        {
+        "card": "LOTR-EN02S096",
+        "revision": 1
+       },
+       {
         "card": "LOTR-EN03S048",
         "revision": 1
        },
@@ -18374,6 +18720,10 @@
        },
        {
         "card": "LOTR-EN04S352",
+        "revision": 1
+       },
+       {
+        "card": "LOTR-EN06S033",
         "revision": 1
        },
        {
@@ -18434,7 +18784,7 @@
        },
        {
         "card": "LOTR-EN07S302",
-        "revision": 1
+        "revision": 2
        },
        {
         "card": "LOTR-EN07S331",
